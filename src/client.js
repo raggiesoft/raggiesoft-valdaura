@@ -258,14 +258,22 @@
 
   function localizePortalUrl(rawHref, preferredLocale) {
     if (!rawHref || !preferredLocale || !VALID_SITE_LOCALES[preferredLocale]) return rawHref;
-    if (preferredLocale === 'x-valdauran') return rawHref;
     try {
       var u = new window.URL(rawHref, window.location.origin);
-      var h = u.hostname.toLowerCase();
+      var h = u.hostname.toLowerCase().replace(/^www\./, '');
+      var p = u.pathname || '/';
+      if (h === 'raggiesoft.com') {
+        if (p.indexOf('/assets/') === 0 || p === '/sitemap.xml' || p === '/robots.txt') return rawHref;
+        var hSeg = (p.split('/')[1] || '').toLowerCase();
+        if (VALID_SITE_LOCALES[hSeg] || hSeg === 'cs') return rawHref;
+        if (preferredLocale === 'en-us') return rawHref;
+        u.pathname = '/' + preferredLocale + (p === '/' ? '' : p);
+        return u.toString();
+      }
+      if (preferredLocale === 'x-valdauran') return rawHref;
       if (h !== 'valdaura.raggiesoft.com' && h !== 'pieralta.raggiesoft.com') {
         return rawHref;
       }
-      var p = u.pathname || '/';
       if (p.indexOf('/api/') === 0 || p.indexOf('/assets/') === 0 || p === '/sw.js' || p === '/404.html') {
         return rawHref;
       }
@@ -283,10 +291,10 @@
   function syncCrossPortalLinks() {
     var explicitCode = (document.documentElement.getAttribute('data-site-locale') || '').toLowerCase();
     var activeLocale = VALID_SITE_LOCALES[explicitCode] ? explicitCode : readSavedSiteLocale();
-    if (!activeLocale || activeLocale === 'x-valdauran') return;
+    if (!activeLocale) return;
 
     var anchors = document.querySelectorAll(
-      'a[href^="https://pieralta.raggiesoft.com"], a[href^="https://valdaura.raggiesoft.com"]'
+      'a[href^="https://pieralta.raggiesoft.com"], a[href^="https://valdaura.raggiesoft.com"], a[href^="https://raggiesoft.com"]'
     );
     for (var i = 0; i < anchors.length; i++) {
       var a = anchors[i];
