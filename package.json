@@ -1,0 +1,14 @@
+{
+  "name": "raggiesoft-valdaura",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Republica de Valdaura (valdaura.raggiesoft.com) — Official 7-locale civic, constitutional history, fare-free TPV transit, and interactive Learn Valdauran portal for the Ocean View Archives novel The Keys to Pieralta.",
+  "author": "Michael P. Ragsdale (https://raggiesoft.com)",
+  "license": "MIT",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/build.mjs --serve",
+    "preview": "node scripts/build.mjs --serve"
+  }
+}

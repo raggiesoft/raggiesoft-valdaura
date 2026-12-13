@@ -1,0 +1,5 @@
+# Republica de Valdaura Civic & Language Portal (https://valdaura.raggiesoft.com)
+User-agent: *
+Allow: /
+
+Sitemap: https://valdaura.raggiesoft.com/sitemap.xml
