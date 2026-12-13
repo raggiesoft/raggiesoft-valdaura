@@ -4,14 +4,14 @@
  * READ-ALONG TEACHING OVERVIEW: src/locales/registry.mjs
  * Property: https://valdaura.raggiesoft.com & https://pieralta.raggiesoft.com
  * ============================================================================
- * PLAIN-ENGLISH PURPOSE (HOW OUR 7-LOCALE ARCHITECTURE WORKS):
+ * PLAIN-ENGLISH PURPOSE (HOW OUR 8-LOCALE ARCHITECTURE WORKS):
  *   This file is the **single master control panel** for every language on the
  *   website. It defines:
- *     1. All 7 supported locales (`x-valdauran`, `en-gb`, `en-us`, `en-ca`,
- *        `de`, `fr`, and `fr-ca`), their URL prefixes, HTML `lang` / `hreflang`
- *        codes, OpenGraph `og:locale` tags, and crisp inline `<svg>` flags
- *        (so Windows, macOS, iOS, Android, and Linux render identical flags
- *        without relying on missing OS flag emojis!).
+ *     1. All 8 supported locales (`x-valdauran`, `en-gb`, `de`, `fr`, `la`
+ *        [Classical Roman Latin], `en-us`, `en-ca`, and `fr-ca`), their URL
+ *        prefixes, HTML `lang` / `hreflang` codes, OpenGraph `og:locale` tags,
+ *        and crisp inline `<svg>` flags (so Windows, macOS, iOS, Android, and
+ *        Linux render identical flags without relying on missing OS emojis!).
  *     2. `deriveRegionalLocale(baseTree, swapRules, overridesTree)` — our
  *        **Dialect Inheritance Helper** so `en-US` and `en-CA` inherit cleanly
  *        from `en-GB` (and `fr-CA` inherits from `fr-FR`), applying automatic
@@ -51,7 +51,10 @@ export const FLAG_SVGS = {
   fr: `<svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="12" height="24" x="0" fill="#002395"/><rect width="12" height="24" x="12" fill="#ffffff"/><rect width="12" height="24" x="24" fill="#ed2939"/></svg>`,
 
   // Québec Fleurdelisé Flag (fr-CA — Added at the Request of Cuont Benedìt for Sherbrooke Family & Guests)
-  'fr-ca': `<svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="36" height="24" fill="#003399"/><rect width="36" height="4" y="10" fill="#ffffff"/><rect width="4" height="24" x="16" fill="#ffffff"/><g fill="#ffffff"><path d="M8,3.2 C8.8,4.6 8.8,5.8 8,6.8 C9.2,5.8 10.3,6 10.4,7 C9.6,7.2 8.8,7 8.4,7.6 H9.6 V8.3 H6.4 V7.6 H7.6 C7.2,7 6.4,7.2 5.6,7 C5.7,6 6.8,5.8 8,6.8 C7.2,5.8 7.2,4.6 8,3.2 Z"/><path d="M28,3.2 C28.8,4.6 28.8,5.8 28,6.8 C29.2,5.8 30.3,6 30.4,7 C29.6,7.2 28.8,7 28.4,7.6 H29.6 V8.3 H26.4 V7.6 H27.6 C27.2,7 26.4,7.2 25.6,7 C25.7,6 26.8,5.8 28,6.8 C27.2,5.8 27.2,4.6 28,3.2 Z"/><path d="M8,15.2 C8.8,16.6 8.8,17.8 8,18.8 C9.2,17.8 10.3,18 10.4,19 C9.6,19.2 8.8,19 8.4,19.6 H9.6 V20.3 H6.4 V19.6 H7.6 C7.2,19 6.4,19.2 5.6,19 C5.7,18 6.8,17.8 8,18.8 C7.2,17.8 7.2,16.6 8,15.2 Z"/><path d="M28,15.2 C28.8,16.6 28.8,17.8 28,18.8 C29.2,17.8 30.3,18 30.4,19 C29.6,19.2 28.8,19 28.4,19.6 H29.6 V20.3 H26.4 V19.6 H27.6 C27.2,19 26.4,19.2 25.6,19 C25.7,18 26.8,17.8 28,18.8 C27.2,17.8 27.2,16.6 28,15.2 Z"/></g></svg>`
+  'fr-ca': `<svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="36" height="24" fill="#003399"/><rect width="36" height="4" y="10" fill="#ffffff"/><rect width="4" height="24" x="16" fill="#ffffff"/><g fill="#ffffff"><path d="M8,3.2 C8.8,4.6 8.8,5.8 8,6.8 C9.2,5.8 10.3,6 10.4,7 C9.6,7.2 8.8,7 8.4,7.6 H9.6 V8.3 H6.4 V7.6 H7.6 C7.2,7 6.4,7.2 5.6,7 C5.7,6 6.8,5.8 8,6.8 C7.2,5.8 7.2,4.6 8,3.2 Z"/><path d="M28,3.2 C28.8,4.6 28.8,5.8 28,6.8 C29.2,5.8 30.3,6 30.4,7 C29.6,7.2 28.8,7 28.4,7.6 H29.6 V8.3 H26.4 V7.6 H27.6 C27.2,7 26.4,7.2 25.6,7 C25.7,6 26.8,5.8 28,6.8 C27.2,5.8 27.2,4.6 28,3.2 Z"/><path d="M8,15.2 C8.8,16.6 8.8,17.8 8,18.8 C9.2,17.8 10.3,18 10.4,19 C9.6,19.2 8.8,19 8.4,19.6 H9.6 V20.3 H6.4 V19.6 H7.6 C7.2,19 6.4,19.2 5.6,19 C5.7,18 6.8,17.8 8,18.8 C7.2,17.8 7.2,16.6 8,15.2 Z"/><path d="M28,15.2 C28.8,16.6 28.8,17.8 28,18.8 C29.2,17.8 30.3,18 30.4,19 C29.6,19.2 28.8,19 28.4,19.6 H29.6 V20.3 H26.4 V19.6 H27.6 C27.2,19 26.4,19.2 25.6,19 C25.7,18 26.8,17.8 28,18.8 C27.2,17.8 27.2,16.6 28,15.2 Z"/></g></svg>`,
+
+  // Classical Roman Republic Vexillum (la — Classical Roman Latin / SPQR Civic Laurel Banner, NOT Vatican/Church Latin)
+  la: `<svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="36" height="24" fill="#8b1a20"/><rect x="1.5" y="1.5" width="33" height="21" rx="1" fill="none" stroke="#e5b53a" stroke-width="1.3"/><path d="M9.5,18.2 C6.4,15.5 6.4,8.5 9.5,5.8 M26.5,18.2 C29.6,15.5 29.6,8.5 26.5,5.8" fill="none" stroke="#f0c351" stroke-width="1.4" stroke-linecap="round"/><text x="18" y="15.1" text-anchor="middle" fill="#f7d56e" font-family="Georgia,'Times New Roman',serif" font-size="8.4" font-weight="700" letter-spacing="0.7">SPQR</text></svg>`
 };
 
 // ----------------------------------------------------------------------------
@@ -134,6 +137,17 @@ export const LOCALE_DEFINITIONS = [
     urlPrefix: '/fr-ca',
     suppressBrowserTranslate: false,
     officialStatus: 'count-guest'
+  },
+  {
+    code: 'la',
+    shortCode: 'LA',
+    nativeName: 'Latina (Romana)',
+    htmlLang: 'la',
+    hreflang: 'la',
+    ogLocale: 'la_IT',
+    urlPrefix: '/la',
+    suppressBrowserTranslate: false,
+    officialStatus: 'classical-heritage'
   }
 ];
 

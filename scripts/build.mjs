@@ -163,6 +163,7 @@ function buildLocalizedHref(urlPrefix, routeSlug) {
  * (`x-valdauran`, `en`, `de`, `fr`) used in `VALDAURAN_LEXICON` & `PHRASEBOOK_ENTRIES`.
  */
 function resolveLexiconLangKey(localeCode) {
+  if (localeCode === 'la') return 'la';
   if (localeCode === 'de') return 'de';
   if (localeCode === 'fr' || localeCode === 'fr-ca') return 'fr';
   return 'en';
@@ -170,6 +171,7 @@ function resolveLexiconLangKey(localeCode) {
 
 function resolveRuleLangKey(localeCode) {
   if (localeCode === 'x-valdauran') return 'x-valdauran';
+  if (localeCode === 'la') return 'la';
   if (localeCode === 'de') return 'de';
   if (localeCode === 'fr' || localeCode === 'fr-ca') return 'fr';
   return 'en-gb';
@@ -754,6 +756,34 @@ function renderLearnPage(t, localeCode) {
         <img src="${escapeHtml(IMAGES.renaissanceLibrary)}" width="1200" height="675" fetchpriority="high" alt="15,000-Volume Renaissance Archive Library at Castèld de Pieralta" />
         <figcaption>La Biblioteca de Pieralta — seven centuries of Valdauràn, Latin, German, and French charters.</figcaption>
       </figure>
+    </section>
+
+    <section class="section-block" aria-labelledby="desktop-lexicon-heading">
+      <div class="civic-card" style="border-left:4px solid var(--valdaura-gold, #f0b429);">
+        <span class="section-kicker">${escapeHtml(t.learn.desktopEyebrow)}</span>
+        <h2 id="desktop-lexicon-heading" class="section-title" style="margin-top:0.25rem;margin-bottom:0.45rem;">${escapeHtml(t.learn.desktopTitle)}</h2>
+        <p style="margin:0 0 0.75rem;color:var(--ink-secondary);line-height:1.65;">${escapeHtml(t.learn.desktopBody)}</p>
+        <div class="cta-row" style="align-items:center;gap:0.65rem;flex-wrap:wrap;">
+          <span class="eyebrow-badge" style="display:inline-block;">${escapeHtml(t.learn.desktopBadge)}</span>${
+            fs.existsSync(
+              path.join(
+                localAssetsRoot,
+                'desktop-apps',
+                'windows',
+                'apps',
+                'lexicon-valdauran',
+                'releases',
+                'v0.1.0',
+                'raggiesoft-lexicon-valdauran-v0.1.0-web-setup.exe'
+              )
+            )
+              ? `
+          <a class="btn-azure" href="${escapeHtml(`${ORIGINS.assets}/desktop-apps/windows/apps/lexicon-valdauran/releases/v0.1.0/raggiesoft-lexicon-valdauran-v0.1.0-web-setup.exe`)}">${escapeHtml(t.learn.desktopCtaWeb)}</a>
+          <a class="btn-surface" href="${escapeHtml(`${ORIGINS.assets}/desktop-apps/windows/apps/lexicon-valdauran/releases/v0.1.0/raggiesoft-lexicon-valdauran-v0.1.0-offline-setup.exe`)}">${escapeHtml(t.learn.desktopCtaOffline)}</a>`
+              : ''
+          }
+        </div>
+      </div>
     </section>
 
     <section class="section-block" aria-labelledby="learner-dict-heading">
@@ -1383,20 +1413,34 @@ function buildSite() {
   auditRenderedHtml(notFoundHtml, '404.html');
   fs.writeFileSync(path.join(distRoot, '404.html'), notFoundHtml, 'utf8');
 
-  // Emit read-only JSON endpoint (`/api/lexicon.json` — strictly zero comments in JSON!)
+  // Emit read-only JSON endpoint (`/api/lexicon.json` v1.1.0 — strictly zero comments in JSON!)
   const lexiconApiPayload = {
+    schemaVersion: '1.1.0',
+    generatedAt: BUILD_ISO_DATE,
     portal: SITE_ORIGIN,
     sisterCastlePortal: ORIGINS.pieralta,
     novelUrl: `${ORIGINS.books}/pieralta`,
+    desktopApp: {
+      slug: 'lexicon-valdauran',
+      name: 'Lexicòn Valdauràn',
+      version: '0.1.0',
+      learnDownloadPage: `${SITE_ORIGIN}/learn#desktop-lexicon-heading`,
+      webSetupUrl: `${ORIGINS.assets}/desktop-apps/windows/apps/lexicon-valdauran/releases/v0.1.0/raggiesoft-lexicon-valdauran-v0.1.0-web-setup.exe`,
+      offlineSetupUrl: `${ORIGINS.assets}/desktop-apps/windows/apps/lexicon-valdauran/releases/v0.1.0/raggiesoft-lexicon-valdauran-v0.1.0-offline-setup.exe`,
+      releaseManifestUrl: `${ORIGINS.assets}/desktop-apps/windows/apps/lexicon-valdauran/releases/v0.1.0/release-manifest.json`
+    },
     locales: LOCALE_DEFINITIONS.map((d) => ({
       code: d.code,
       nativeName: d.nativeName,
       urlPrefix: d.urlPrefix,
       officialStatus: d.officialStatus
     })),
+    learnerSourceLanguages: LEARNER_SOURCE_LANGUAGES,
+    categories: DICTIONARY_UI_TEXT['en-gb'].categories,
     rules: COMPILER_RULES,
     lexicon: VALDAURAN_LEXICON,
-    phrasebook: PHRASEBOOK_ENTRIES
+    phrasebook: PHRASEBOOK_ENTRIES,
+    learnerDictionary: LEARNER_DICTIONARY_ENTRIES
   };
   fs.writeFileSync(
     path.join(distRoot, 'api', 'lexicon.json'),
@@ -1426,7 +1470,7 @@ function buildSite() {
   fs.writeFileSync(path.join(distRoot, `${INDEXNOW_KEY}.txt`), INDEXNOW_KEY, 'utf8');
 
   console.log(
-    `🏔️  [valdaura.raggiesoft.com] Built ${sitemapUrls.length} multilingual routes (bare Valdauràn root + 7 explicit locale trees) into ${distRoot}`
+    `🏔️  [valdaura.raggiesoft.com] Built ${sitemapUrls.length} multilingual routes (bare Valdauràn root + 8 explicit locale trees incl. Classical Roman Latin) into ${distRoot}`
   );
 }
 

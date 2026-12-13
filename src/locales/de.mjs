@@ -271,6 +271,13 @@ export const DE = {
     frenchSidebarBody:
       'Während Gesetzestexte in {capitalCity} traditionell in europäischem Französisch (fr-FR) verfasst wurden, machten Tausende kanadische Streitkräftefamilien auf der Valdaura Joint NATO Air Base — sowie Cuont Benedìts eigener Familienkreis aus Sherbrooke (Québec) — das kanadische Französisch (fr-CA) im ganzen Tal heimisch. Vergleichen Sie beide Flaggen oben in der Kopfleiste!',
     dictTitle: 'Viersprachiges Sofort-Wörterbuch',
-    dictPlaceholder: 'Filtern nach Valdauràn, Latein, Deutsch, Englisch oder Französisch (z. B. Castèld, Aufzug, Schild)...'
+    dictPlaceholder: 'Filtern nach Valdauràn, Latein, Deutsch, Englisch oder Französisch (z. B. Castèld, Aufzug, Schild)...',
+    desktopEyebrow: 'Institut Nacionàld de la Lengua Valdaurana · Offizielle Desktop-Ausgabe',
+    desktopTitle: 'Lexicòn Valdauràn für Windows',
+    desktopBody:
+      'Übersetzen Sie auch ohne Internetverbindung zwischen neun Sprachen — darunter Valdauràn, Englisch (US, UK, Kanada), Deutsch, europäisches und Québec-Französisch, Tschechisch über Puorta d’Orient sowie klassisches römisches Latein. Startet mit einem schlanken Web-Installationsprogramm und lädt weitere Sprachpakete, Ausspracheklänge und das Benutzerhandbuch bei Bedarf mit einem Klick nach.',
+    desktopBadge: 'Neunsprachige Desktop-Ausgabe · Vorschau 0.1',
+    desktopCtaWeb: 'Für Windows herunterladen',
+    desktopCtaOffline: 'Vollständiges Offline-Installationsprogramm'
   }
 };

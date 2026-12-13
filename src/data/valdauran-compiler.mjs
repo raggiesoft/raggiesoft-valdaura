@@ -52,13 +52,15 @@ export const COMPILER_RULES = [
       'x-valdauran': 'Règla 1 — Finals Retalhadas (-um / -em / -us)',
       'en-gb': 'Rule 1 — Clipped Case Endings (-um / -em / -us)',
       de: 'Regel 1 — Wegfall der lateinischen Endungen (-um / -em / -us)',
-      fr: 'Règle 1 — Chute des désinences finales (-um / -em / -us)'
+      fr: 'Règle 1 — Chute des désinences finales (-um / -em / -us)',
+      la: 'Regula I — Apocope Terminationum Casuum (-um / -em / -us)'
     },
     descriptions: {
       'x-valdauran': 'Las desinéncias latinas non accentuadas a la fin del mot tomban netamènt.',
       'en-gb': 'Unstressed Vulgar Latin noun and adjective endings drop cleanly off the stem.',
       de: 'Unbetonte vulgärlateinische Kasusendungen am Wortende entfallen vollständig.',
-      fr: 'Les terminaisons latines non accentuées tombent net à la fin du radical.'
+      fr: 'Les terminaisons latines non accentuées tombent net à la fin du radical.',
+      la: 'Terminationes casuum sine accentu in fine stirpis Latinae prorsus cadunt.'
     }
   },
   {
@@ -70,13 +72,15 @@ export const COMPILER_RULES = [
       'x-valdauran': 'Règla 2 — Fortificaziòn Alpina (-LL -> -LD)',
       'en-gb': 'Rule 2 — Alpine Lateral Fortification (-LL -> -LD)',
       de: 'Regel 2 — Alpine Konsonantenstärkung (-LL -> -LD)',
-      fr: 'Règle 2 — Renforcement alpin (-LL -> -LD)'
+      fr: 'Règle 2 — Renforcement alpin (-LL -> -LD)',
+      la: 'Regula II — Fortificatio Lateralis Alpina (-LL -> -LD)'
     },
     descriptions: {
       'x-valdauran': 'La dobla -LL- latina se refòrza en -LD, el trach mai famòs del valdauràn.',
       'en-gb': 'Latin geminate -LL- hardens into crisp -LD—the signature sound of Valdauran.',
       de: 'Doppeltes lateinisches -LL- verhärtet sich zum charakteristischen valdaurischen -LD.',
-      fr: 'Le double -LL- latin se durcit en -LD, la signature sonore la plus célèbre du valdauran.'
+      fr: 'Le double -LL- latin se durcit en -LD, la signature sonore la plus célèbre du valdauran.',
+      la: 'Geminata littera -LL- Latina in sonum firmum -LD induratur, nota propria sermonis Valdaurani.'
     }
   },
   {
@@ -88,13 +92,15 @@ export const COMPILER_RULES = [
       'x-valdauran': 'Règla 3 — Evoluziòn del Grop (-CT- -> -IT)',
       'en-gb': 'Rule 3 — Medial Cluster Shift (-CT- -> -IT)',
       de: 'Regel 3 — Lautverschiebung (-CT- -> -IT)',
-      fr: 'Règle 3 — Palatalisation du groupe (-CT- -> -IT)'
+      fr: 'Règle 3 — Palatalisation du groupe (-CT- -> -IT)',
+      la: 'Regula III — Mutatio Nexus Consonantium (-CT- -> -IT)'
     },
     descriptions: {
       'x-valdauran': 'El grop consonantic -CT- s’adolzìs en -IT (o -ìt en sillaba finàlda tònica).',
       'en-gb': 'Latin -CT- softens into -IT (simplifying to -ìt after a stressed front vowel).',
       de: 'Die Konsonantengruppe -CT- wandelt sich zu -IT (bzw. betontem -ìt am Wortende).',
-      fr: 'Le groupe -CT- s’adoucit en -IT (ou -ìt après une voyelle antérieure accentuée).'
+      fr: 'Le groupe -CT- s’adoucit en -IT (ou -ìt après une voyelle antérieure accentuée).',
+      la: 'Nexus consonantium -CT- (in Latina Romana /kt/ pronuntiatus) in -IT vel -ìt mollitur.'
     }
   },
   {
@@ -106,13 +112,15 @@ export const COMPILER_RULES = [
       'x-valdauran': 'Règla 4 — Diftongaziòn Tònica (E -> IE, O -> UO)',
       'en-gb': 'Rule 4 — Stressed Short-Vowel Diphthongs (E -> IE, O -> UO)',
       de: 'Regel 4 — Betonte Diphthongierung (E -> IE, O -> UO)',
-      fr: 'Règle 4 — Diphtongaison tonique (E -> IE, O -> UO)'
+      fr: 'Règle 4 — Diphtongaison tonique (E -> IE, O -> UO)',
+      la: 'Regula IV — Diphthongizatio Vocalium Brevium (Ĕ -> IE, Ŏ -> UO)'
     },
     descriptions: {
       'x-valdauran': 'Las vocalas brèvas tònicas E e O se dobrìsson sistematicamènt en IE e UO.',
       'en-gb': 'Stressed short Latin E and O break systematically into ascending diphthongs IE and UO.',
       de: 'Kurzes betontes E und O brechen regelmäßig zu den Diphthongen IE und UO auf.',
-      fr: 'Les voyelles brèves toniques E et O s’ouvrent systématiquement en diphtongues IE et UO.'
+      fr: 'Les voyelles brèves toniques E et O s’ouvrent systématiquement en diphtongues IE et UO.',
+      la: 'Vocales breves sub accentu Ĕ et Ŏ constanter in diphthongos ascendentes IE et UO solvuntur.'
     }
   },
   {
@@ -124,13 +132,15 @@ export const COMPILER_RULES = [
       'x-valdauran': 'Règla 5 — Sonorisaziòn Intervocalica (-T- -> -D-, -P- -> -V-)',
       'en-gb': 'Rule 5 — Intervocalic Softening (-T- -> -D-, -P- -> -V-)',
       de: 'Regel 5 — Zwischenvokalische Erweichung (-T- -> -D-, -P- -> -V-)',
-      fr: 'Règle 5 — Sonorisation intervocalique (-T- -> -D-, -P- -> -V-)'
+      fr: 'Règle 5 — Sonorisation intervocalique (-T- -> -D-, -P- -> -V-)',
+      la: 'Regula V — Lenitio Intervocalica (-T- -> -D-, -P- -> -V-)'
     },
     descriptions: {
       'x-valdauran': 'Entre doas vocalas, -T- passa a -D- e -P- s’adolzìs en -V-.',
       'en-gb': 'Between two vowels, voiceless -T- voices to -D- and -P- softens to -V-.',
       de: 'Zwischen zwei Vokalen wird stimmloses -T- zu -D- und -P- erweicht sich zu -V-.',
-      fr: 'Entre deux voyelles, le -T- sourd devient -D- et le -P- s’adoucit en -V-.'
+      fr: 'Entre deux voyelles, le -T- sourd devient -D- et le -P- s’adoucit en -V-.',
+      la: 'Inter duas vocales positae, muta surda -T- in -D- atque -P- in -V- leniuntur.'
     }
   },
   {
@@ -142,13 +152,15 @@ export const COMPILER_RULES = [
       'x-valdauran': 'Règla 6 — Accènt Grèu sus la Finàlda Tònica (à, è, ì, ò, ù)',
       'en-gb': 'Rule 6 — Mandatory Final-Stress Grave Accent (à, è, ì, ò, ù)',
       de: 'Regel 6 — Gravis-Akzent auf betonter Endsilbe (à, è, ì, ò, ù)',
-      fr: 'Règle 6 — Accent grave obligatoire sur la finale tonique (à, è, ì, ò, ù)'
+      fr: 'Règle 6 — Accent grave obligatoire sur la finale tonique (à, è, ì, ò, ù)',
+      la: 'Regula VI — Accentus Gravis in Ultima Syllaba Tonica (à, è, ì, ò, ù)'
     },
     descriptions: {
       'x-valdauran': 'Tot mot polisillabìc accentuàld sus la darrèra sillaba pòrta un accènt grèu clar.',
       'en-gb': 'Every multi-syllable word stressed on its final syllable marks that stress with a grave accent.',
       de: 'Jedes mehrsilbige Wort mit Endbetonung trägt zur klaren Aussprache einen Gravis-Akzent.',
-      fr: 'Tout mot polysyllabique accentué sur sa dernière syllabe porte un accent grave explicite.'
+      fr: 'Tout mot polysyllabique accentué sur sa dernière syllabe porte un accent grave explicite.',
+      la: 'Omne vocabulum plurium syllabarum in ultima syllaba acutum nota accentus gravis signatur.'
     }
   }
 ];
@@ -411,7 +423,8 @@ export const PHRASEBOOK_ENTRIES = [
     phonetic: 'BWON DZÒRN! mehr-SÌ PLAHN pehr VÒS-trah ah-kweh-LYEHN-zah',
     en: 'Good day! Thank you very much for your welcome.',
     de: 'Guten Tag! Herzlichen Dank für Ihren Empfang.',
-    fr: 'Bonjour ! Merci beaucoup pour votre accueil.'
+    fr: 'Bonjour ! Merci beaucoup pour votre accueil.',
+    la: 'Salve! Magnas gratias pro benigno hospitio vestro agimus.'
   },
   {
     category: 'transit',
@@ -419,7 +432,8 @@ export const PHRASEBOOK_ENTRIES = [
     phonetic: 'ONT ÈS lah-sehn-SWOR pehr ehl meh-TRÒ EHM-oon eh low-toh-BÙS SEH-oon',
     en: 'Where is the step-free lift for Metrò M1 and Bus C1?',
     de: 'Wo ist der stufenfreie Aufzug zur Metrò M1 und zum Bus C1?',
-    fr: 'Où se trouve l’ascenseur sans marche pour le Metrò M1 et l’autobus C1 ?'
+    fr: 'Où se trouve l’ascenseur sans marche pour le Metrò M1 et l’autobus C1 ?',
+    la: 'Ubi est pegma scansorium sine gradibus ad Metrò M1 et autoraedam C1?'
   },
   {
     category: 'transit',
@@ -427,7 +441,8 @@ export const PHRASEBOOK_ENTRIES = [
     phonetic: 'TOTS ehls TREHNS eh ow-toh-BÙS TEH-PEH-VEH SÒN grah-TWÌTS SEHN-sah tor-nee-KÈTS',
     en: 'All TPV trains and buses are free of charge with zero ticket barriers.',
     de: 'Alle TPV-Züge und -Busse sind kostenlos und ohne Drehkreuze.',
-    fr: 'Tous les trains et autobus TPV sont gratuits et sans portillons.'
+    fr: 'Tous les trains et autobus TPV sont gratuits et sans portillons.',
+    la: 'Omnia tramina et autoraedae TPV gratuita sunt nullis clathris interpositis.'
   },
   {
     category: 'sanctuary',
@@ -435,7 +450,8 @@ export const PHRASEBOOK_ENTRIES = [
     phonetic: 'see-LEHN-see eh reh-SPÈT dah-VAHNT lahs kwah-RAHN-tah SYÈYS lahn-TEHR-nahs SKOO-rahs',
     en: 'Silence and respect before the forty-six darkened lanterns.',
     de: 'Stille und Respekt vor den sechsundvierzig verdunkelten Laternen.',
-    fr: 'Silence et respect devant les quarante-six lanternes éteintes.'
+    fr: 'Silence et respect devant les quarante-six lanternes éteintes.',
+    la: 'Silentium ac reverentia coram quadraginta sex lucernis obscuratis.'
   },
   {
     category: 'castle',
@@ -443,7 +459,8 @@ export const PHRASEBOOK_ENTRIES = [
     phonetic: 'PWOR-tah SEHM-preh ah-VYÈR-tah: ehn ah-KÈST kah-STÈLD, TOTS VAHN ahl soh-MÈT',
     en: 'The gate ever open: in this castle, everyone reaches the keep.',
     de: 'Das Tor steht immer offen: In dieser Burg erreicht jeder den Bergfried.',
-    fr: 'La porte toujours ouverte : dans ce château, tout le monde accède au donjon.'
+    fr: 'La porte toujours ouverte : dans ce château, tout le monde accède au donjon.',
+    la: 'Porta semper aperta: in hoc castello omnes ad summam arcem ascendunt.'
   },
   {
     category: 'dining',
@@ -451,7 +468,8 @@ export const PHRASEBOOK_ENTRIES = [
     phonetic: 'OON SEE-dreh KOWD deh POH-mah SEHN-sah ahl-KÒL, pehr plah-ZÈR — ZÈ-roh tah-BÀK ay-SÌ',
     en: 'One warm alcohol-free spiced apple cider, please — strictly smoke-free here.',
     de: 'Einen warmen alkoholfreien Gewürzapfelmost, bitte — hier gilt Rauchverbot.',
-    fr: 'Un cidre chaud aux pommes sans alcool, s’il vous plaît — zéro tabac ici.'
+    fr: 'Un cidre chaud aux pommes sans alcool, s’il vous plaît — zéro tabac ici.',
+    la: 'Unam potionem calidam malorum sine temeto, quaeso — nullus fumus nicotianus hic.'
   }
 ];
 

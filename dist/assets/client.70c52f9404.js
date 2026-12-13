@@ -91,6 +91,7 @@
       if (tag === 'fr-ca' || tag.indexOf('fr-ca') === 0) return 'fr-ca';
       if (tag.indexOf('fr') === 0) return 'fr';
       if (tag.indexOf('de') === 0) return 'de';
+      if (tag === 'la' || tag.indexOf('la-') === 0) return 'la';
       if (tag === 'en-ca' || tag.indexOf('en-ca') === 0) return 'en-ca';
       if (tag === 'en-us' || tag.indexOf('en-us') === 0) return 'en-us';
       if (tag.indexOf('en') === 0) return 'en-gb';

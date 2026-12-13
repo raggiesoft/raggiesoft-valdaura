@@ -144,6 +144,22 @@ export const TPV_PLANNER_UI = {
     carCompareLabel: 'Stationnement dissuasif en vallée',
     accessNote: '100 % sans marches · Quais à 550 mm · Baies doubles fauteuils · 100 % sans fumée',
     exhibitStamp: 'Simulation d’horaire littéraire · Ocean View Archives (The Keys to Pieralta)'
+  },
+  la: {
+    badge: ' Computatrum Itinerum Horariorum TPV · Nulli Clathri',
+    title: ' Describere Iter Sine Gradibus per Vallem et Caput',
+    lead: 'Elige stationem profectionis et adventus ut minuta exacta itineris horarii, transitus aequatos 550 mm duabus sellis rotatis aptos, inscriptiones luminosas LED, et comparationem €0,00 ferriviae gratuitae cum €25,00 statione autocinetorum videas.',
+    fromLabel: 'Statio Profectionis',
+    toLabel: 'Statio Adventus',
+    presetMorning: 'Iter Matutinum Comitis (Castellum → UNV · 39 min)',
+    presetLiceu: 'Iter Scholare Maudae (Castellum → Lyceum · 41 min)',
+    presetMuseum: 'Castellum → Museum Stationis Delta (14 min)',
+    presetFrankfurt: 'Portus Francofurtensis → Castèld de Pieralta',
+    totalTimeLabel: 'Tempus totum a porta ad portam',
+    fareLabel: 'Vectigal domesticum TPV (ferrivia, Metrò, autoraeda)',
+    carCompareLabel: 'Portorium stationis autocinetorum in valle',
+    accessNote: 'Omnino sine gradibus · Crepidines 550 mm · Spatia bina sellarum rotatarum · Sine fumo',
+    exhibitStamp: 'Simulatio Horaria Ficta · Ocean View Archives (The Keys to Pieralta)'
   }
 };
 
@@ -262,6 +278,22 @@ export const CURRENCY_CONVERTER_UI = {
     scripWarning: 'VALEUR 0,00 € — Papier-scrip non convertible en circuit fermé, annulé en mai 1888 (conservé dans le Coffre n° 14 avec le registre de troc de blé de minuit).',
     banknotesTitle: 'Coupures de 1889–2001 (« Cap Persona Viva » — Aucune personne vivante sur l’argent)',
     exhibitStamp: 'Exposition numismatique fictive · Ocean View Archives'
+  },
+  la: {
+    badge: 'Ratiocinator Monetarius Historicus · 1889–2003',
+    title: 'Ratiocinator Euronis (€) ↔ Scuti Valdaurani (₠) et Schedularum Directorii (℔)',
+    lead: 'Converte quamlibet summam secundum paritatem certam (€1,00 = ₠1,95583, 1:1 cum Marca Germanica), inspice quinque chartas nummarias legis "Cap Persona Viva", atque experire cur schedulae Directorii (℔, 1869–1888) exacte €0,00 valeant.',
+    amountLabel: 'Summa convertenda',
+    unitLabel: 'Moneta originis',
+    unitEur: 'Euro recens (€ · ab Kal. Ian. MMII in usu)',
+    unitEsc: 'Scutum Valdauranum / Escùd (₠ · 1889–2001, 1:1 DEM)',
+    unitScrip: 'Bons del Directori (℔ · schedulae coactae 1869–1888)',
+    outEurLabel: 'Pretium in Euronibus (€)',
+    outEscLabel: 'Pretium in Scutis Valdauranis (₠)',
+    outDemLabel: 'Aequatio Marcae Germanicae (DEM)',
+    scripWarning: 'PRETIUM €0,00 — Schedula operaria clausa nec convertibilis, mense Maio 1888 irrita facta (in Arca Romana XIV cum codice permutationis tritici ad exemplum servata).',
+    banknotesTitle: 'Series Chartarum Scuti 1889–2001 ("Cap Persona Viva" — Nulla Effigies Hominis Vivi)',
+    exhibitStamp: ' Specimen Numismaticum Fictum · Ocean View Archives'
   }
 };
 
@@ -277,7 +309,8 @@ export const ESCUD_BANKNOTES = [
       'en-ca': 'Alpine Gorge Stone Rail Viaduct · Slate Blue-Grey',
       de: 'Eisenbahnviadukt der Alpenschlucht · Schieferblau',
       fr: 'Viaduc ferroviaire des gorges alpines · Gris ardoise',
-      'fr-ca': 'Viaduc ferroviaire des gorges alpines · Gris ardoise'
+      'fr-ca': 'Viaduc ferroviaire des gorges alpines · Gris ardoise',
+      la: 'Pons Ferriviarius Lapideus Faucium Alpinarum · Color Ardesiacus'
     }
   },
   {
@@ -291,7 +324,8 @@ export const ESCUD_BANKNOTES = [
       'en-ca': '1887 Midnight Wheat-Barter Bakehouse · Warm Amber',
       de: 'Mitternachts-Backstube des Weizentauschs 1887 · Bernstein',
       fr: 'Fournil du troc de blé de minuit 1887 · Ambre doré',
-      'fr-ca': 'Fournil du troc de blé de minuit 1887 · Ambre doré'
+      'fr-ca': 'Fournil du troc de blé de minuit 1887 · Ambre doré',
+      la: 'Pistrinum Permutationis Tritici Nocturnae (1887) · Color Sucineus'
     }
   },
   {
@@ -305,7 +339,8 @@ export const ESCUD_BANKNOTES = [
       'en-ca': 'Memorial of the 46 Darkened Bronze Lanterns · Crimson',
       de: 'Ehrenmal der 46 Verdunkelten Bronzelaternen · Karmesinrot',
       fr: 'Mémorial des 46 Lanternes de bronze éteintes · Cramoisi',
-      'fr-ca': 'Mémorial des 46 Lanternes de bronze éteintes · Cramoisi'
+      'fr-ca': 'Mémorial des 46 Lanternes de bronze éteintes · Cramoisi',
+      la: 'Sacrarium XLVI Lucernarum Aenearum Obscuratarum · Color Puniceus'
     }
   },
   {
@@ -319,7 +354,8 @@ export const ESCUD_BANKNOTES = [
       'en-ca': 'Castèld de Pieralta Sanctuary Towers (Specimen #0001) · Pine Emerald',
       de: 'Zufluchtsburg Castèld de Pieralta (Muster #0001) · Tannengrün',
       fr: 'Forteresse-sanctuaire Castèld de Pieralta (Spécimen #0001) · Émeraude',
-      'fr-ca': 'Forteresse-sanctuaire Castèld de Pieralta (Spécimen #0001) · Émeraude'
+      'fr-ca': 'Forteresse-sanctuaire Castèld de Pieralta (Spécimen #0001) · Émeraude',
+      la: 'Arx Perfugii Castèld de Pieralta (Exemplar #0001) · Color Smaragdinus'
     }
   },
   {
@@ -333,7 +369,8 @@ export const ESCUD_BANKNOTES = [
       'en-ca': 'Roman Bridge of Puont-Aurel & Star of Liberty · Civic Azure & Gold',
       de: 'Römerbrücke von Puont-Aurel & Freiheitsstern · Azurblau & Gold',
       fr: 'Pont romain de Puont-Aurel & Étoile de la Liberté · Azur & Or',
-      'fr-ca': 'Pont romain de Puont-Aurel & Étoile de la Liberté · Azur & Or'
+      'fr-ca': 'Pont romain de Puont-Aurel & Étoile de la Liberté · Azur & Or',
+      la: 'Pons Romanus Aurelii et Stella Libertatis · Caeruleus et Aureus'
     }
   }
 ];
@@ -383,6 +420,12 @@ export const GAZETTE_UI = {
     title: 'Chartes et lois fondamentales de la République de Valdaure',
     lead: 'Lisez les quatre textes constitutionnels phares en valdauran original juste à côté de leur version française.',
     stamp: 'Document constitutionnel littéraire · Ocean View Archives (Œuvre de fiction)'
+  },
+  la: {
+    eyebrow: 'Acta Diurna Constitutionalia · Tabulae Bilingues Parallelae',
+    title: 'Leges Fundamentales Rei Publicae Vallis Aureliae',
+    lead: 'Perlege quattuor leges primarias Rei Publicae in sermone Valdaurano originali iuxta versionem Latinam Romanam classicam.',
+    stamp: 'Monumentum Iuris Fictum · Ocean View Archives (Opus Fictum)'
   }
 };
 
@@ -401,7 +444,8 @@ export const GAZETTE_STATUTES = [
       'en-ca': '“No officer of the State nor any public visitor may demean, mock, or discriminate against any person because of physical or cognitive disability. Every violation carries immediate dismissal without sovereign immunity and a €500 civil fine dedicated wholly to the Barrier-Free Monday Sanctuary Fund. Honoring the 214 sheltered children, the Republic abolishes all royal crowns while preserving the sole civic title of Count of Valbrun.”',
       de: '„Kein Staatsbeamter und kein Besucher darf einen Menschen wegen einer körperlichen oder geistigen Behinderung herabwürdigen oder benachteiligen. Jeder Verstoß zieht die sofortige Entlassung ohne Amtsimmunität sowie ein Bußgeld von 500 € zugunsten des Fonds für den Barrierefreien Montag nach sich. Zum Dank für die 214 geretteten Kinder schafft die Republik alle Königskronen ab und bewahrt einzig den bürgerlichen Ehrentitel des Grafen von Valbrun.“',
       fr: '« Aucun agent de l’État ni aucun visiteur ne peut mépriser, railler ou discriminer une personne en raison de son handicap physique ou cognitif. Toute violation entraîne la révocation immédiate sans immunité souveraine ainsi qu’une amende civile de 500 € intégralement versée au Fonds du Lundi sans barrières. En mémoire des 214 enfants sauvés, la République abolit toute couronne royale mais conserve l’unique titre civique de Comte de Valbrun. »',
-      'fr-ca': '« Aucun agent de l’État ni aucun visiteur peut rabaisser, niaiser ou discriminer une personne à cause de son handicap physique ou cognitif. Chaque violation entraîne le renvoi immédiat sans aucune immunité d’État pis une amende civile de 500 € versée à 100 % au Fonds du Lundi sans barrières. En mémoire des 214 enfants protégés dans les caves, la République abolit toute royauté mais garde le seul titre civique de Comte de Valbrun. »'
+      'fr-ca': '« Aucun agent de l’État ni aucun visiteur peut rabaisser, niaiser ou discriminer une personne à cause de son handicap physique ou cognitif. Chaque violation entraîne le renvoi immédiat sans aucune immunité d’État pis une amende civile de 500 € versée à 100 % au Fonds du Lundi sans barrières. En mémoire des 214 enfants protégés dans les caves, la République abolit toute royauté mais garde le seul titre civique de Comte de Valbrun. »',
+      la: '“Nullus magistratus Rei Publicae neve ullus hospes publicus quemquam propter infirmitatem corporis aut mentis contemnere, irridere, aut secernere licet. Omnis violatio amotionem protinus ab officio sine ulla immunitate ac multam civilem €500 in Aerarium Diei Lunae Sine Clathris integre solvendam affert. Ob CCXIV pueros in cellis servatos, Res Publica omne diadema regium tollit, unico titulo civili Comitis Vallis Brunae servato.”'
     }
   },
   {
@@ -418,7 +462,8 @@ export const GAZETTE_STATUTES = [
       'en-ca': '“All issuance of non-convertible closed-loop labour scrip is prohibited forever. Coins and banknotes of the Republic shall depict only bridges, Alpine peaks, and the sanctuary of Pieralta — never any living person, monarch, or head of government.”',
       de: '„Jede Ausgabe nicht konvertierbarer Zwangsbezugsscheine (Scrip) ist auf Dauer verboten. Münzen und Banknoten der Republik zeigen ausschließlich Brücken, Alpengipfel und die Zufluchtsburg Pieralta — niemals eine lebende Person, einen Monarchen oder einen Regierungschef.“',
       fr: '« Toute émission de bons de travail captifs non convertibles est interdite à jamais. Les pièces et billets de la République ne porteront que les ponts, les sommets alpins et le sanctuaire de Pieralta — jamais aucune personne vivante, monarque ou chef de gouvernement. »',
-      'fr-ca': '« Toute impression de papier-scrip fermé non convertible est interdite pour toujours. Les pièces pis les billets d’la République montrent rien que les ponts, les montagnes pis le sanctuaire de Pieralta — jamais une personne vivante, un roi ou un politicien au pouvoir. »'
+      'fr-ca': '« Toute impression de papier-scrip fermé non convertible est interdite pour toujours. Les pièces pis les billets d’la République montrent rien que les ponts, les montagnes pis le sanctuaire de Pieralta — jamais une personne vivante, un roi ou un politicien au pouvoir. »',
+      la: '“Omnis editio schedularum operariarum non convertibilium in perpetuum vetatur. Nummi et chartae Rei Publicae solos pontes, iuga Alpina, atque arcem perfugii Pieraltae exhibento — numquam hominem vivum, regem, aut principem magistratum.”'
     }
   },
   {
@@ -435,7 +480,8 @@ export const GAZETTE_STATUTES = [
       'en-ca': '“So that every citizen and student with life-threatening medical interactions may travel, dine, and study safely, tobacco smoking is prohibited across all TPV trains and stations, cafés, restaurants, museums, and university campuses nationwide.”',
       de: '„Damit jeder Bürger und Studierende mit lebensbedrohlichen Medikamenten-Wechselwirkungen sicher reisen und studieren kann, ist Tabakrauch in sämtlichen TPV-Zügen und -Bahnhöfen, Cafés, Restaurants, Museen und Hochschulen der Republik untersagt.“',
       fr: '« Afin que chaque citoyen et étudiant exposé à des contre-indications médicales vitales puisse circuler et étudier en sécurité, la fumée de tabac est interdite dans tous les trains et gares TPV, cafés, restaurants, musées et campus universitaires de la République. »',
-      'fr-ca': '« Pour que chaque citoyen pis chaque étudiant qui prend un médicament vital incompatible avec la fumée puisse prendre le train, manger au café pis aller à l’université sans risquer sa vie, le tabac est interdit dans tous les trains, gares, cafés, musées et campus du pays. »'
+      'fr-ca': '« Pour que chaque citoyen pis chaque étudiant qui prend un médicament vital incompatible avec la fumée puisse prendre le train, manger au café pis aller à l’université sans risquer sa vie, le tabac est interdit dans tous les trains, gares, cafés, musées et campus du pays. »',
+      la: '“Ut quisque civis et alumnus cuius medicamenta cum nicotiana mortifere pugnant tuto iter facere ac litteris studere possit, fumus tabaci in omnibus traminibus stationibusque TPV, thermopoliis, popinis, museis, et campis academicis Rei Publicae penitus interdicitur.”'
     }
   },
   {
@@ -452,7 +498,8 @@ export const GAZETTE_STATUTES = [
       'en-ca': '“In Grade 10 and at the National University, every student examines on the left-hand page the primary decrees of the three tyrannies (1869 Directorate, 1933–1945 Nazi regime, and 1917–1991 Soviet Bloc) and on the right-hand page the forensic victim ledgers — paired with the 100% publicly funded three-stage memorial practicum: Pieralta, Dachau, and Auschwitz-Birkenau.”',
       de: '„In der 10. Jahrgangsstufe sowie an der Nationalen Universität studiert jeder Lernende auf der linken Buchseite die Originaldekrete der drei Gewaltherrschaften (Direktorat 1869, NS-Regime 1933–1945, Sowjetblock 1917–1991) und auf der rechten Seite die Opfer- und Überlebendenakten — verbunden mit der zu 100 % staatlich finanzierten dreistufigen Gedenkfahrt: Pieralta, Dachau und Auschwitz-Birkenau.“',
       fr: '« En classe de seconde et à l’Université nationale, chaque étudiant analyse sur la page de gauche les décrets originaux des trois tyrannies (Directoire de 1869, régime nazi 1933–1945 et bloc soviétique 1917–1991) et sur la page de droite les registres forensiques des victimes — complétés par le voyage mémoriel gratuit en trois étapes : Pieralta, Dachau et Auschwitz-Birkenau. »',
-      'fr-ca': '« En quatrième secondaire (10e année) pis à l’Université nationale, chaque élève étudie sur la page de gauche les décrets originaux des trois tyrannies (Directoire de 1869, régime nazi 1933–1945 et bloc soviétique 1917–1991) et sur la page de droite les registres réels des victimes — avec le voyage de mémoire en trois étapes payé à 100 % par l’éducation publique : Pieralta, Dachau et Auschwitz-Birkenau. »'
+      'fr-ca': '« En quatrième secondaire (10e année) pis à l’Université nationale, chaque élève étudie sur la page de gauche les décrets originaux des trois tyrannies (Directoire de 1869, régime nazi 1933–1945 et bloc soviétique 1917–1991) et sur la page de droite les registres réels des victimes — avec le voyage de mémoire en trois étapes payé à 100 % par l’éducation publique : Pieralta, Dachau et Auschwitz-Birkenau. »',
+      la: '“In decimo anno scholae atque in Universitate Nationali quisque discipulus in pagina sinistra decreta ipsa trium tyrannidum (Directorii 1869, dominationis Nazisticae 1933–1945, et imperii Sovietici 1917–1991), in pagina vero dextra tabulas ipsas victimarum inspicit — addito itinere memoriali triplici publico sumptu gratuito: Pieralta, Dachau, et Auschwitz-Birkenau.”'
     }
   }
 ];

@@ -270,6 +270,13 @@ export const FR_FR = {
     frenchSidebarBody:
       'Si les textes législatifs de {capitalCity} employaient historiquement le français juridique européen (fr-FR), des milliers de familles des Forces armées canadiennes en poste à la Base aérienne OTAN de Valdaure — ainsi que le cercle familial de Sherbrooke (Québec) de Cuont Benedìt — ont fait du français canadien (fr-CA) une voix familière et célébrée dans toute la vallée. Comparez le Tricolore et le Fleurdelisé dans l’en-tête !',
     dictTitle: 'Lexique quadrilingue à recherche instantanée',
-    dictPlaceholder: 'Filtrer en valdauran, latin, français, anglais ou allemand (ex. Castèld, ascenseur, écu)...'
+    dictPlaceholder: 'Filtrer en valdauran, latin, français, anglais ou allemand (ex. Castèld, ascenseur, écu)...',
+    desktopEyebrow: 'Institut Nacionàld de la Lengua Valdaurana · Publication officielle pour ordinateur',
+    desktopTitle: 'Lexicòn Valdauràn pour Windows',
+    desktopBody:
+      'Traduisez hors connexion entre neuf langues — valdauran, anglais (US, UK, Canada), allemand, français d’Europe et du Québec, tchèque par Puorta d’Orient et latin romain classique. Démarre avec un installateur léger et ajoute à la demande les modules linguistiques supplémentaires, les repères sonores et le guide illustré en un seul clic.',
+    desktopBadge: 'Édition de bureau en neuf langues · Aperçu 0.1',
+    desktopCtaWeb: 'Télécharger pour Windows',
+    desktopCtaOffline: 'Installateur complet hors connexion'
   }
 };

@@ -2,13 +2,13 @@
  * @license MIT
  * ============================================================================
  * READ-ALONG TEACHING OVERVIEW: src/locales/index.mjs
- * Property: https://valdaura.raggiesoft.com (7-Locale Aggregator & Validator)
+ * Property: https://valdaura.raggiesoft.com (8-Locale Aggregator & Validator)
  * ============================================================================
  * PLAIN-ENGLISH PURPOSE:
- *   Imports all 7 locale dictionaries, runs our two automatic compile-time
- *   safety gates (`assertCompleteKeyParity` across all 7 languages +
- *   `validateValdauranStrings` on `x-valdauran`), and exports a single ready-to-render
- *   `LOCALES_BY_CODE` map for `scripts/build.mjs`!
+ *   Imports all 8 locale dictionaries (including Classical Roman Latin `la`),
+ *   runs our two automatic compile-time safety gates (`assertCompleteKeyParity`
+ *   across all 8 languages + `validateValdauranStrings` on `x-valdauran`), and
+ *   exports a single ready-to-render `LOCALES_BY_CODE` map for `scripts/build.mjs`!
  * ============================================================================
  */
 
@@ -19,6 +19,7 @@ import { EN_GB } from './en-gb.mjs';
 import { EN_US } from './en-us.mjs';
 import { FR_CA } from './fr-ca.mjs';
 import { FR_FR } from './fr.mjs';
+import { LA } from './la.mjs';
 import {
   assertCompleteKeyParity,
   FLAG_SVGS,
@@ -34,7 +35,8 @@ export const LOCALES_BY_CODE = {
   'en-ca': EN_CA,
   de: DE,
   fr: FR_FR,
-  'fr-ca': FR_CA
+  'fr-ca': FR_CA,
+  la: LA
 };
 
 // Gate 1: Verify every locale has 100% of the keys defined in `en-gb.mjs`.

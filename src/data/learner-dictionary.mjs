@@ -37,7 +37,8 @@ export const LEARNER_SOURCE_LANGUAGES = [
   { code: 'en-ca', shortCode: 'EN-CA', label: 'English (CA)' },
   { code: 'de', shortCode: 'DE', label: 'Deutsch' },
   { code: 'fr', shortCode: 'FR', label: 'Français (Europe)' },
-  { code: 'fr-ca', shortCode: 'FR-CA', label: 'Français (Québec)' }
+  { code: 'fr-ca', shortCode: 'FR-CA', label: 'Français (Québec)' },
+  { code: 'la', shortCode: 'LA', label: 'Latina (Romana)' }
 ];
 
 export const DICTIONARY_UI_TEXT = {
@@ -264,6 +265,38 @@ export const DICTIONARY_UI_TEXT = {
     quizCheckBtn: 'Vérifier',
     quizCorrect: 'En plein dans le mille !',
     quizTryAgain: 'Pas tout à fait — regardez l’indice :'
+  },
+  la: {
+    eyebrow: 'Lexicon Tironum Septem Linguarum · Pronuntiatio Romana Restituta',
+    title: 'Disce Valdauranam ex Lingua Latina Romana (vel Sex Aliis Linguis)',
+    lead: 'Elige Linguam Latinam Romanam classicam (vel Anglicam, Germanicam, aut Francogallicam) ut vocabula quotidiana cum stirpibus phoneticis et sententiis integris in sermonem Valdauranum vertas.',
+    iSpeakLabel: 'Loquor:',
+    directionLabel: 'Ordo:',
+    dirToValdauran: 'Lingua Mea → Valdauràn',
+    dirFromValdauran: 'Valdauràn → Lingua Mea',
+    searchLabel: 'Quaere vocabulum vel locutionem',
+    searchPlaceholder: 'Exempli gratia: castellum, scutum, sella rotata, pegma, prandium, salve, castèld…',
+    categoryAll: 'Omnia Capita',
+    categories: {
+      greetings: 'Salutationes et Urbanitas',
+      meals: 'Epulae, Tempora et Numeri',
+      family: 'Familia et Domus',
+      transit: 'Tramina et Autoraedae',
+      castle: 'Arx et Architectura',
+      civic: 'Res Publica et Dignitas',
+      bakery: 'Pistrinum et Mustum',
+      access: 'Valetudo et Aditus Planus'
+    },
+    hearWord: 'Audi',
+    latinRootLabel: 'Stirps Latina:',
+    exampleLabel: 'Exemplum:',
+    countSuffix: 'lemmata ostensa',
+    quizEyebrow: 'Exercitatio Phonetica · Lingua Latina Alpina et Duplex Francogallica',
+    quizTitle: 'Certamen Sex Legum Sonorum et Sermonum',
+    quizLead: 'Experire sex leges mutationum a Latina Romana ad Valdauranam una cum discrimine inter Francogallicam Lutetianam et Canadensem.',
+    quizCheckBtn: 'Proba',
+    quizCorrect: 'Rectissime!',
+    quizTryAgain: 'Nondum — respice legem phoneticam:'
   }
 };
 
@@ -285,7 +318,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'Hello / Good morning / Good day',
       de: 'Guten Tag / Guten Morgen',
       fr: 'Bonjour',
-      'fr-ca': 'Bonjour / Bon matin'
+      'fr-ca': 'Bonjour / Bon matin',
+      la: 'Salve / Ave (salutatio diurna)'
     },
     exampleValdauran: 'Buon dzòrn, Cuont Benedìt! La puorta ès avièrta.',
     examples: {
@@ -294,7 +328,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'Good morning, Count Benedìt! The gate is open.',
       de: 'Guten Tag, Graf Benedìt! Das Tor steht offen.',
       fr: 'Bonjour, Comte Benedìt ! La porte est ouverte.',
-      'fr-ca': 'Bonjour, Comte Benedìt ! La porte est ouverte.'
+      'fr-ca': 'Bonjour, Comte Benedìt ! La porte est ouverte.',
+      la: 'Salve, Comes Benedicte! Porta patet.'
     }
   },
   {
@@ -310,7 +345,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'Good evening / Good night',
       de: 'Guten Abend / Gute Nacht',
       fr: 'Bonsoir / Bonne nuit',
-      'fr-ca': 'Bonsoir / Bonne nuit'
+      'fr-ca': 'Bonsoir / Bonne nuit',
+      la: 'Vesper felix / Nox placida'
     },
     exampleValdauran: 'Buona noit, e laissàtz la lanterna d’ambra alucada.',
     examples: {
@@ -319,7 +355,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'Good night, and leave the amber night-light on.',
       de: 'Gute Nacht, und lasst die bernsteinfarbene Laterne brennen.',
       fr: 'Bonne nuit, et laissez la veilleuse ambrée allumée.',
-      'fr-ca': 'Bonne nuit, pis laissez la veilleuse ambrée allumée.'
+      'fr-ca': 'Bonne nuit, pis laissez la veilleuse ambrée allumée.',
+      la: 'Nox placida sit, ac lucernam sucineam accensam relinquite.'
     }
   },
   {
@@ -335,7 +372,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'Thank you very much / Thanks so much',
       de: 'Herzlichen Dank / Vielen Dank',
       fr: 'Merci beaucoup',
-      'fr-ca': 'Merci ben gros / Merci beaucoup'
+      'fr-ca': 'Merci ben gros / Merci beaucoup',
+      la: 'Gratias maximas ago / Multam gratiam habeo'
     },
     exampleValdauran: 'Mercì plan per el cidre caud sensa alcòl.',
     examples: {
@@ -344,7 +382,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'Thank you so much for the warm alcohol-free apple cider.',
       de: 'Herzlichen Dank für den warmen alkoholfreien Apfelmost.',
       fr: 'Merci beaucoup pour le cidre chaud sans alcool.',
-      'fr-ca': 'Merci beaucoup pour le cidre chaud sans alcool.'
+      'fr-ca': 'Merci beaucoup pour le cidre chaud sans alcool.',
+      la: 'Gratias maximas pro musto malorum calido sine temeto ago.'
     }
   },
   {
@@ -360,7 +399,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'Please',
       de: 'Bitte',
       fr: 'S’il vous plaît',
-      'fr-ca': 'S’il vous plaît / S’il te plaît'
+      'fr-ca': 'S’il vous plaît / S’il te plaît',
+      la: 'Quaeso / Sis (si vis)'
     },
     exampleValdauran: 'Dobrètz la puorta de l’ascensuor, per plazèr.',
     examples: {
@@ -369,7 +409,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'Please open the elevator door.',
       de: 'Öffnen Sie bitte die Aufzugstür.',
       fr: 'Ouvrez la porte de l’ascenseur, s’il vous plaît.',
-      'fr-ca': 'Ouvrez la porte de l’ascenseur, s’il vous plaît.'
+      'fr-ca': 'Ouvrez la porte de l’ascenseur, s’il vous plaît.',
+      la: 'Aperi ostium pegmatis scansorii, quaeso.'
     }
   },
   {
@@ -385,7 +426,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'Welcome (everyone)',
       de: 'Herzlich willkommen',
       fr: 'Bienvenue à tous',
-      'fr-ca': 'Bienvenue à tout le monde'
+      'fr-ca': 'Bienvenue à tout le monde',
+      la: 'Salvete omnes / Gratus est adventus vester'
     },
     exampleValdauran: 'Benvengùds a Castèld de Pieralta e a la Republica de Valdaura.',
     examples: {
@@ -394,7 +436,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'Welcome to Castèld de Pieralta and the Republic of Valdaura.',
       de: 'Willkommen auf Castèld de Pieralta und in der Republik Valdauren.',
       fr: 'Bienvenue à Castèld de Pieralta et en République de Valdaure.',
-      'fr-ca': 'Bienvenue à Castèld de Pieralta et en République de Valdaure.'
+      'fr-ca': 'Bienvenue à Castèld de Pieralta et en République de Valdaure.',
+      la: 'Salvete ad Arcem Petrae Altae et ad Rem Publicam Vallis Aureliae.'
     }
   },
   {
@@ -410,7 +453,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'Excuse me / Sorry',
       de: 'Entschuldigung / Verzeihung',
       fr: 'Excusez-moi / Pardon',
-      'fr-ca': 'Excusez-moi / Pardon'
+      'fr-ca': 'Excusez-moi / Pardon',
+      la: 'Ignosce mihi / Da veniam'
     },
     exampleValdauran: 'Perdonàtz, ont ès el quai per Gara de Pieralta-Vald?',
     examples: {
@@ -419,7 +463,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'Excuse me, where is the platform for Pieralta-Vald Station?',
       de: 'Entschuldigung, wo ist der Bahnsteig nach Pieralta-Vald?',
       fr: 'Excusez-moi, où est le quai pour la gare de Pieralta-Vald ?',
-      'fr-ca': 'Excusez-moi, où est le quai pour la gare de Pieralta-Vald ?'
+      'fr-ca': 'Excusez-moi, où est le quai pour la gare de Pieralta-Vald ?',
+      la: 'Ignoscite, ubi est crepido ad stationem Pieralta-Vald?'
     }
   },
   {
@@ -435,7 +480,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'Silence and respect (sacred memorial decorum)',
       de: 'Stille und Respekt (Ehrenmal-Ordnung)',
       fr: 'Silence et respect (recueillement au mémorial)',
-      'fr-ca': 'Silence et respect (recueillement au mémorial)'
+      'fr-ca': 'Silence et respect (recueillement au mémorial)',
+      la: 'Silentium ac reverentia (mos sacrarii publici)'
     },
     exampleValdauran: 'Silenci e respèt davant el Memoriàld de las Lanternas Scuras.',
     examples: {
@@ -444,7 +490,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'Silence and respect before the Memorial of the Darkened Lanterns.',
       de: 'Stille und Respekt vor dem Ehrenmal der Verdunkelten Laternen.',
       fr: 'Silence et respect devant le Mémorial des Lanternes Éteintes.',
-      'fr-ca': 'Silence et respect devant le Mémorial des Lanternes Éteintes.'
+      'fr-ca': 'Silence et respect devant le Mémorial des Lanternes Éteintes.',
+      la: 'Silentium ac reverentia coram Sacrario Lucernarum Obscuratarum.'
     }
   },
 
@@ -462,7 +509,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'breakfast',
       de: 'Frühstück',
       fr: 'petit-déjeuner (du matin)',
-      'fr-ca': 'déjeuner (repas du matin)'
+      'fr-ca': 'déjeuner (repas du matin)',
+      la: 'ientaculum (cibus matutinus)'
     },
     exampleValdauran: 'Grand-maman verifica las redacciòns pendent l’esmorzàr.',
     examples: {
@@ -471,7 +519,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'Grand-maman checks the school essays over breakfast.',
       de: 'Die Großmutter prüft beim Frühstück die Schulaufsätze.',
       fr: 'Grand-maman relit les dissertations pendant le petit-déjeuner.',
-      'fr-ca': 'Grand-maman corrige les rédactions pendant le déjeuner.'
+      'fr-ca': 'Grand-maman corrige les rédactions pendant le déjeuner.',
+      la: 'Avia commentationes scholares inter ientaculum recognoscit.'
     }
   },
   {
@@ -487,7 +536,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'lunch (midday meal)',
       de: 'Mittagessen',
       fr: 'déjeuner (repas de midi)',
-      'fr-ca': 'dîner (repas du midi — comme à Sherbrooke !)'
+      'fr-ca': 'dîner (repas du midi — comme à Sherbrooke !)',
+      la: 'prandium (cibus meridianus)'
     },
     exampleValdauran: 'A mièdz-dzòrn, prenem el dinnàr al campus de l’Universitàld.',
     examples: {
@@ -496,7 +546,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'At noon, we eat lunch on the university quad.',
       de: 'Um zwölf Uhr essen wir im Universitätshof zu Mittag.',
       fr: 'À midi, nous prenons le déjeuner sur le campus de l’Université.',
-      'fr-ca': 'À midi, on prend notre dîner dans la cour de l’Université.'
+      'fr-ca': 'À midi, on prend notre dîner dans la cour de l’Université.',
+      la: 'Meridie prandium in area Universitatis sumimus.'
     }
   },
   {
@@ -512,7 +563,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'supper / dinner (evening meal)',
       de: 'Abendessen',
       fr: 'dîner (repas du soir)',
-      'fr-ca': 'souper (repas du soir)'
+      'fr-ca': 'souper (repas du soir)',
+      la: 'cena (epulae vespertinae)'
     },
     exampleValdauran: 'El sopàr familhàld ès prèst a la cozina a dètz-e-uèit oras.',
     examples: {
@@ -521,7 +573,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'Family supper is ready in the kitchen at 6:00 PM.',
       de: 'Das gemeinsame Abendessen steht um achtzehn Uhr in der Küche bereit.',
       fr: 'Le dîner familial est prêt à la cuisine à dix-huit heures.',
-      'fr-ca': 'Le souper en famille est prêt dans la cuisine à dix-huit heures.'
+      'fr-ca': 'Le souper en famille est prêt dans la cuisine à dix-huit heures.',
+      la: 'Cena familiaris hora octava decima in culina parata est.'
     }
   },
   {
@@ -537,7 +590,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'weekend',
       de: 'Wochenende',
       fr: 'week-end / fin de semaine',
-      'fr-ca': 'fin de semaine (jamais « le week-end » chez Grand-maman !)'
+      'fr-ca': 'fin de semaine (jamais « le week-end » chez Grand-maman !)',
+      la: 'exitus hebdomadis (dies Saturni et Solis)'
     },
     exampleValdauran: 'En fin de setmana, l’autobùs C1 circula fins a una ora quaranta-cinc.',
     examples: {
@@ -546,7 +600,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'On weekends, the C1 bus runs until 1:45 AM.',
       de: 'Am Wochenende fährt die Buslinie C1 bis 01:45 Uhr.',
       fr: 'Le week-end, l’autobus C1 circule jusqu’à 01 h 45.',
-      'fr-ca': 'En fin de semaine, l’autobus C1 roule jusqu’à 1 h 45.'
+      'fr-ca': 'En fin de semaine, l’autobus C1 roule jusqu’à 1 h 45.',
+      la: 'Exitu hebdomadis autoraeda C1 usque ad horam 01:45 currit.'
     }
   },
   {
@@ -562,7 +617,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'fall / autumn',
       de: 'Herbst',
       fr: 'automne',
-      'fr-ca': 'automne'
+      'fr-ca': 'automne',
+      la: 'autumnus'
     },
     exampleValdauran: 'En autòn, els bòscs d’avèts dauran tota la vald.',
     examples: {
@@ -571,7 +627,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'In the fall, the larch forests turn the whole valley gold.',
       de: 'Im Herbst färben die Lärchenwälder das ganze Tal golden.',
       fr: 'En automne, les mélèzes dorent toute la vallée.',
-      'fr-ca': 'À l’automne, les forêts de mélèzes dorent toute la vallée.'
+      'fr-ca': 'À l’automne, les forêts de mélèzes dorent toute la vallée.',
+      la: 'Autumno silvae laricum totam vallem colore aureo vestiunt.'
     }
   },
   {
@@ -587,7 +644,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'Monday',
       de: 'Montag',
       fr: 'lundi',
-      'fr-ca': 'lundi'
+      'fr-ca': 'lundi',
+      la: 'dies Lunae'
     },
     exampleValdauran: 'El primièr diluns del mes ès el Diluns Sensa Barreras.',
     examples: {
@@ -596,7 +654,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'The first Monday of the month is Barrier-Free Sensory Monday.',
       de: 'Der erste Montag im Monat ist der Barrierefreie Montag.',
       fr: 'Le premier lundi du mois est le Lundi sans barrières.',
-      'fr-ca': 'Le premier lundi du mois, c’est le Lundi sans barrières.'
+      'fr-ca': 'Le premier lundi du mois, c’est le Lundi sans barrières.',
+      la: 'Primus dies Lunae cuiusque mensis est Dies Lunae Sine Clathris.'
     }
   },
   {
@@ -612,7 +671,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'One, two, three, four, five, six, seven, eight, nine, ten',
       de: 'Eins, zwei, drei, vier, fünf, sechs, sieben, acht, neun, zehn',
       fr: 'Un, deux, trois, quatre, cinq, six, sept, huit, neuf, dix',
-      'fr-ca': 'Un, deux, trois, quatre, cinq, six, sept, huit, neuf, dix'
+      'fr-ca': 'Un, deux, trois, quatre, cinq, six, sept, huit, neuf, dix',
+      la: 'Unus, duo, tres, quattuor, quinque, sex, septem, octo, novem, decem'
     },
     exampleValdauran: 'Quaranta-sièis lanternas scuras e quaranta-dos còfres romans.',
     examples: {
@@ -621,7 +681,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'Forty-six darkened lanterns and forty-two Roman chests.',
       de: 'Sechsundvierzig verdunkelte Laternen und zweiundvierzig römische Truhen.',
       fr: 'Quarante-six lanternes éteintes et quarante-deux coffres romains.',
-      'fr-ca': 'Quarante-six lanternes éteintes pis quarante-deux coffres romains.'
+      'fr-ca': 'Quarante-six lanternes éteintes pis quarante-deux coffres romains.',
+      la: 'Quadraginta sex lucernae obscuratae et quadraginta duae arcae Romanae.'
     }
   },
 
@@ -639,7 +700,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'family / household',
       de: 'Familie / Hausgemeinschaft',
       fr: 'famille / maisonnée',
-      'fr-ca': 'famille / maisonnée'
+      'fr-ca': 'famille / maisonnée',
+      la: 'familia / domus coniuncta'
     },
     exampleValdauran: 'Quatòrze personas, doas maisons, una sola familha.',
     examples: {
@@ -648,7 +710,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'Fourteen people, two houses, one single family.',
       de: 'Vierzehn Menschen, zwei Häuser, eine einzige Familie.',
       fr: 'Quatorze personnes, deux maisons, une seule famille.',
-      'fr-ca': 'Quatorze personnes, deux maisons, une seule famille.'
+      'fr-ca': 'Quatorze personnes, deux maisons, une seule famille.',
+      la: 'Quattuordecim homines, duae domus, una familia.'
     }
   },
   {
@@ -664,7 +727,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'grandmother / Grand-maman',
       de: 'Großmutter / Oma',
       fr: 'grand-mère / mamie',
-      'fr-ca': 'grand-maman'
+      'fr-ca': 'grand-maman',
+      la: 'avia'
     },
     exampleValdauran: 'Tots els uèit enfants apèlan Colette lor Grand-maman.',
     examples: {
@@ -673,7 +737,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'All eight kids call Colette their Grand-maman.',
       de: 'Alle acht Kinder nennen Colette ihre Grand-maman.',
       fr: 'Les huit enfants appellent Colette leur Grand-maman.',
-      'fr-ca': 'Les huit jeunes appellent tous Colette leur Grand-maman.'
+      'fr-ca': 'Les huit jeunes appellent tous Colette leur Grand-maman.',
+      la: 'Omnes octo liberi Colettam aviam suam appellant.'
     }
   },
   {
@@ -689,7 +754,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'cousin (male / female)',
       de: 'Cousin / Cousine',
       fr: 'cousin / cousine',
-      'fr-ca': 'cousin / cousine'
+      'fr-ca': 'cousin / cousine',
+      la: 'consobrinus / consobrina (vel patruelis)'
     },
     exampleValdauran: 'Las tres cosinas de Benedìt velhan sus el cada dzòrn.',
     examples: {
@@ -698,7 +764,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'Benedìt’s three female cousins watch out for him every day.',
       de: 'Benedìts drei Cousinen stehen ihm jeden Tag zur Seite.',
       fr: 'Les trois cousines de Benedìt veillent sur lui chaque jour.',
-      'fr-ca': 'Les trois cousines à Benedìt veillent sur lui chaque jour.'
+      'fr-ca': 'Les trois cousines à Benedìt veillent sur lui chaque jour.',
+      la: 'Tres consobrinae Benedicti cotidie eum custodiunt.'
     }
   },
   {
@@ -714,7 +781,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'uncle',
       de: 'Onkel',
       fr: 'oncle',
-      'fr-ca': 'mononcle / oncle'
+      'fr-ca': 'mononcle / oncle',
+      la: 'avunculus (frater matris) / patruus (frater patris)'
     },
     exampleValdauran: 'Els tres oncles agìsson conjuntamènt e solidariamènt.',
     examples: {
@@ -723,7 +791,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'The three uncles act jointly and severally as guardians.',
       de: 'Die drei Onkel handeln gemeinsam und einzeln als Vormünder.',
       fr: 'Les trois oncles agissent conjointement et solidairement.',
-      'fr-ca': 'Les trois oncles agissent conjointement et solidairement.'
+      'fr-ca': 'Les trois oncles agissent conjointement et solidairement.',
+      la: 'Tres avunculi coniunctim et in solidum tutelam gerunt.'
     }
   },
   {
@@ -739,7 +808,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'sweater',
       de: 'Wollpullover',
       fr: 'pull / tricot de laine',
-      'fr-ca': 'chandail de laine (le mot que Mme Garnier encerclait en rouge !)'
+      'fr-ca': 'chandail de laine (le mot que Mme Garnier encerclait en rouge !)',
+      la: 'tunica lanea densa'
     },
     exampleValdauran: 'Pòrta un tricòt de lana cauda sus la terrassa del castèld.',
     examples: {
@@ -748,7 +818,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'Wear a warm wool sweater out on the castle terrace.',
       de: 'Trag auf der Burgterrasse einen warmen Wollpullover.',
       fr: 'Porte un pull de laine bien chaud sur la terrasse du château.',
-      'fr-ca': 'Mets un chandail de laine chaud sur la terrasse du château.'
+      'fr-ca': 'Mets un chandail de laine chaud sur la terrasse du château.',
+      la: 'Indue tunicam laneam calidam in solario castelli.'
     }
   },
   {
@@ -764,7 +835,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'family residence / four-storey home',
       de: 'Familienwohnhaus (viergeschossiger Kalksteinbau)',
       fr: 'résidence familiale (à quatre niveaux)',
-      'fr-ca': 'résidence familiale (à quatre étages en pierre)'
+      'fr-ca': 'résidence familiale (à quatre étages en pierre)',
+      la: 'domus familiaris (quattuor tabulatorum ex lapide)'
     },
     exampleValdauran: 'La residéncia familhàlda a dos sossòls religàlds al castèld.',
     examples: {
@@ -773,7 +845,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'The family residence has two basement levels connected right to the castle.',
       de: 'Das Familienwohnhaus besitzt zwei direkt mit der Burg verbundene Untergeschosse.',
       fr: 'La résidence familiale compte deux sous-sols reliés directement au château.',
-      'fr-ca': 'La résidence familiale a deux sous-sols reliés direct au château.'
+      'fr-ca': 'La résidence familiale a deux sous-sols reliés direct au château.',
+      la: 'Domus familiaris duo tabulata subterranea cum castello coniuncta habet.'
     }
   },
 
@@ -791,7 +864,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'elevator',
       de: 'Aufzug / Fahrstuhl',
       fr: 'ascenseur',
-      'fr-ca': 'ascenseur'
+      'fr-ca': 'ascenseur',
+      la: 'pegma scansorium (machina elevatoria)'
     },
     exampleValdauran: 'L’ascensuor d’alumini puja dètz-e-uèit mètres sensa tocàr la piera.',
     examples: {
@@ -800,7 +874,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'The aluminum elevator rises 18 metres without touching the medieval stone.',
       de: 'Der Aluminiumaufzug steigt 18 Meter empor, ohne den mittelalterlichen Stein zu berühren.',
       fr: 'L’ascenseur en aluminium monte de 18 mètres sans toucher la pierre médiévale.',
-      'fr-ca': 'L’ascenseur en aluminium monte de 18 mètres sans toucher une seule pierre.'
+      'fr-ca': 'L’ascenseur en aluminium monte de 18 mètres sans toucher une seule pierre.',
+      la: 'Pegma scansorium octodecim metra surgit nullo saxo mediaevali perforato.'
     }
   },
   {
@@ -816,7 +891,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'train station',
       de: 'Bahnhof',
       fr: 'gare ferroviaire',
-      'fr-ca': 'gare de train'
+      'fr-ca': 'gare de train',
+      la: 'statio ferriviaria'
     },
     exampleValdauran: 'Gara de Pieralta-Vald ès a sièis minùts del castèld en autobùs C1.',
     examples: {
@@ -825,7 +901,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'Pieralta-Vald Station is six minutes from the castle on the C1 bus.',
       de: 'Der Bahnhof Pieralta-Vald liegt sechs Busminuten mit der Linie C1 von der Burg entfernt.',
       fr: 'La gare de Pieralta-Vald est à six minutes du château par l’autobus C1.',
-      'fr-ca': 'La gare de Pieralta-Vald est à six minutes du château avec l’autobus C1.'
+      'fr-ca': 'La gare de Pieralta-Vald est à six minutes du château avec l’autobus C1.',
+      la: 'Statio Pieralta-Vald sex minutis ab arce autoraeda C1 distat.'
     }
   },
   {
@@ -841,7 +918,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'subway / metro',
       de: 'U-Bahn (Metrò M1 / M2)',
       fr: 'métro automatique',
-      'fr-ca': 'métro'
+      'fr-ca': 'métro',
+      la: 'ferrivia subterranea urbana (Metrò)'
     },
     exampleValdauran: 'El Metrò M1 mena a l’Universitàld Nacionàld en cinc minùts.',
     examples: {
@@ -850,7 +928,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'Metrò Line M1 reaches the National University in five minutes.',
       de: 'Die U-Bahn-Linie M1 erreicht die Nationale Universität in fünf Minuten.',
       fr: 'Le Metrò M1 rejoint l’Université nationale en cinq minutes.',
-      'fr-ca': 'Le Metrò M1 amène à l’Université nationale en cinq minutes.'
+      'fr-ca': 'Le Metrò M1 amène à l’Université nationale en cinq minutes.',
+      la: 'Ferrivia subterranea M1 quinque minutis ad Universitatem Nationalem pervenit.'
     }
   },
   {
@@ -866,7 +945,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'fare-free / no fare required',
       de: 'fahrscheinfrei / kostenlos (ohne Drehkreuze)',
       fr: 'gratuit / libre accès sans portillons',
-      'fr-ca': 'gratuit / passage gratuit sans tourniquets'
+      'fr-ca': 'gratuit / passage gratuit sans tourniquets',
+      la: 'gratuitus / sine pretio et sine clathris'
     },
     exampleValdauran: 'Tot el malhùm TPV ès cent per cent gratuìt cada dzòrn.',
     examples: {
@@ -875,7 +955,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'The entire TPV transit system is 100% fare-free every day.',
       de: 'Das gesamte TPV-Verkehrsnetz ist an jedem Tag zu 100 % fahrscheinfrei.',
       fr: 'Tout le réseau TPV est cent pour cent gratuit chaque jour.',
-      'fr-ca': 'Tout le réseau TPV est cent pour cent gratuit à tous les jours.'
+      'fr-ca': 'Tout le réseau TPV est cent pour cent gratuit à tous les jours.',
+      la: 'Omnis cursus publicus TPV singulis diebus omnino gratuitus patet.'
     }
   },
   {
@@ -891,7 +972,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'remote tourist parking lot / parkade (€25 fee)',
       de: 'gebührenpflichtiger Außenparkplatz (25 € Schutzgebühr)',
       fr: 'parking de dissuasion en vallée (tarif 25 €)',
-      'fr-ca': 'stationnement éloigné en vallée (tarif dissuasif de 25 €)'
+      'fr-ca': 'stationnement éloigné en vallée (tarif dissuasif de 25 €)',
+      la: 'area stationis vehiculorum in valle (€25 portorium)'
     },
     exampleValdauran: 'Laissàtz l’auto: el parcatge còsta vint-e-cinc èuros, mas el tren ès gratuìt.',
     examples: {
@@ -900,7 +982,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'Leave the car behind: the parking lot costs €25, while the train is free.',
       de: 'Lassen Sie das Auto stehen: Der Parkplatz kostet 25 €, die Bahn ist kostenlos.',
       fr: 'Laissez la voiture : le parking coûte 25 €, alors que le train est gratuit.',
-      'fr-ca': 'Laissez l’char : le stationnement coûte 25 €, tandis que l’train est gratuit.'
+      'fr-ca': 'Laissez l’char : le stationnement coûte 25 €, tandis que l’train est gratuit.',
+      la: 'Relinque autocinetum: statio €25 constat, tramen vero gratuitum est.'
     }
   },
   {
@@ -916,7 +999,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'transport truck / semi-trailer (TIR)',
       de: 'Fernlastzug / Lkw (TIR)',
       fr: 'poids lourd / camion de fret (TIR)',
-      'fr-ca': 'gros camion lourd / semi-remorque (TIR)'
+      'fr-ca': 'gros camion lourd / semi-remorque (TIR)',
+      la: 'carrus onerarius magnus (TIR)'
     },
     exampleValdauran: 'Tres camiòns TIR activèron els portàlds de radiaciòn el vint-e-sèt d’abrìld.',
     examples: {
@@ -925,7 +1009,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'Three TIR transport trucks tripped the radiation portals on April 27, 1986.',
       de: 'Drei TIR-Lastzüge lösten am 27. April 1986 die Strahlungsmessportale aus.',
       fr: 'Trois poids lourds TIR ont déclenché les portiques de radiation le 27 avril 1986.',
-      'fr-ca': 'Trois gros camions TIR ont fait sonner les portiques de radiation le 27 avril 1986.'
+      'fr-ca': 'Trois gros camions TIR ont fait sonner les portiques de radiation le 27 avril 1986.',
+      la: 'Tres carri onerarii TIR die XXVII mensis Aprilis portas radiationis excitaverunt.'
     }
   },
   {
@@ -941,7 +1026,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'lineup',
       de: 'Warteschlange',
       fr: 'file d’attente',
-      'fr-ca': 'file d’attente / ligne'
+      'fr-ca': 'file d’attente / ligne',
+      la: 'ordo exspectantium'
     },
     exampleValdauran: 'Sensa torniquèts, i a zèro fila d’espèra a Puont-Aurel Central.',
     examples: {
@@ -950,7 +1036,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'With no faregates, there is zero lineup at Puont-Aurel Central.',
       de: 'Ohne Drehkreuze gibt es in Puont-Aurel Central keinerlei Warteschlange.',
       fr: 'Sans portillons, il n’y a aucune file d’attente à Puont-Aurel Central.',
-      'fr-ca': 'Sans tourniquets, y’a aucune file d’attente à Puont-Aurel Central.'
+      'fr-ca': 'Sans tourniquets, y’a aucune file d’attente à Puont-Aurel Central.',
+      la: 'Nullis clathris oppositis, nullus ordo exspectantium apud Puont-Aurel Central stat.'
     }
   },
   {
@@ -966,7 +1053,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'level-boarding platform (550 mm)',
       de: 'stufenfreier Niederflurbahnsteig (550 mm)',
       fr: 'quai de plain-pied sans marche (550 mm)',
-      'fr-ca': 'quai à niveau sans aucune marche (550 mm)'
+      'fr-ca': 'quai à niveau sans aucune marche (550 mm)',
+      la: 'crepido aequata sine gradibus (550 mm)'
     },
     exampleValdauran: 'Dos fautuèlhs rodants entran costàld a costàld pel quai a nivèld.',
     examples: {
@@ -975,7 +1063,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'Two wheelchairs roll aboard side by side from the level platform.',
       de: 'Zwei Rollstühle rollen nebeneinander stufenlos vom Bahnsteig in den Zug.',
       fr: 'Deux fauteuils roulants montent côte à côte depuis le quai de plain-pied.',
-      'fr-ca': 'Deux fauteuils roulants embarquent côte à côte direct du quai à niveau.'
+      'fr-ca': 'Deux fauteuils roulants embarquent côte à côte direct du quai à niveau.',
+      la: 'Duae sellae rotatae pariter per crepidinem aequatam intrant.'
     }
   },
 
@@ -993,7 +1082,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'castle / fortress',
       de: 'Burg / Festung',
       fr: 'château fort / forteresse',
-      'fr-ca': 'château fort / forteresse'
+      'fr-ca': 'château fort / forteresse',
+      la: 'castellum / arx munita'
     },
     exampleValdauran: 'Castèld de Pieralta ès el castèld mièlhs conservàld d’Euròpa.',
     examples: {
@@ -1002,7 +1092,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'Castèld de Pieralta is the best-preserved castle in Europe.',
       de: 'Castèld de Pieralta ist die am besten erhaltene Burg Europas.',
       fr: 'Castèld de Pieralta est le château le mieux préservé d’Europe.',
-      'fr-ca': 'Castèld de Pieralta est le château le mieux préservé d’Europe.'
+      'fr-ca': 'Castèld de Pieralta est le château le mieux préservé d’Europe.',
+      la: 'Castèld de Pieralta est castellum omnium in Europa integerrime servatum.'
     }
   },
   {
@@ -1018,7 +1109,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'Main Barbican Gatehouse',
       de: 'Haupttor (Westliche Barbakane)',
       fr: 'Porte principale (Barbacane ouest)',
-      'fr-ca': 'Porte principale (Barbacane ouest)'
+      'fr-ca': 'Porte principale (Barbacane ouest)',
+      la: 'Porta Principalis (Propugnaculum occidentale)'
     },
     exampleValdauran: 'L’autobùs C1 arriba davant Puorta Principàld a uèit oras trenta.',
     examples: {
@@ -1027,7 +1119,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'The C1 bus serves the Main Gatehouse starting at 8:30 AM.',
       de: 'Der Bus C1 hält ab 08:30 Uhr direkt vor der Puorta Principàld.',
       fr: 'L’autobus C1 dessert la Porte principale à partir de 08 h 30.',
-      'fr-ca': 'L’autobus C1 arrête devant la Porte principale à partir de 8 h 30.'
+      'fr-ca': 'L’autobus C1 arrête devant la Porte principale à partir de 8 h 30.',
+      la: 'Autoraeda C1 ab hora 08:30 ante Portam Principalem consistit.'
     }
   },
   {
@@ -1043,7 +1136,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'Rear Orchard Postern Gate (family & staff stop)',
       de: 'Hintere Obstgarten-Schlupfpforte (Bewohner- & Personalhalt)',
       fr: 'Poterne du verger (arrêt résidents & personnel avant 08 h 30)',
-      'fr-ca': 'Poterne du verger (arrêt de la famille pis des boulangers avant 8 h 30)'
+      'fr-ca': 'Poterne du verger (arrêt de la famille pis des boulangers avant 8 h 30)',
+      la: 'Postica Pomarii (statio domestica ante horam 08:30)'
     },
     exampleValdauran: 'Abans uèit oras trenta, la linia C1 s’arrèsta a Castèld Postèrna.',
     examples: {
@@ -1052,7 +1146,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'Before 8:30 AM, Route C1 stops at the rear Postern Gate.',
       de: 'Vor 08:30 Uhr hält die Linie C1 an der hinteren Castèld Postèrna.',
       fr: 'Avant 08 h 30, la ligne C1 dessert uniquement Castèld Postèrna.',
-      'fr-ca': 'Avant 8 h 30, la ligne C1 arrête juste à Castèld Postèrna.'
+      'fr-ca': 'Avant 8 h 30, la ligne C1 arrête juste à Castèld Postèrna.',
+      la: 'Ante horam 08:30 linea C1 ad Posticam Castelli tantum consistit.'
     }
   },
   {
@@ -1068,7 +1163,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'Great Keep / 11th-century stone keep',
       de: 'Großer Bergfried (romanischer Hauptturm)',
       fr: 'Grand Donjon roman du XIe siècle',
-      'fr-ca': 'Grand Donjon roman du XIe siècle'
+      'fr-ca': 'Grand Donjon roman du XIe siècle',
+      la: 'Turris Magna (arx primaria saeculi XI)'
     },
     exampleValdauran: 'La Sala de las Cartas de 1274 se tròba al pè de Tor Granda.',
     examples: {
@@ -1077,7 +1173,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'The 1274 Charter Hall is on the ground floor of the Great Keep.',
       de: 'Die Urkundenhalle von 1274 liegt im Erdgeschoss der Tor Granda.',
       fr: 'La Salle des Chartes de 1274 se situe au rez-de-chaussée de Tor Granda.',
-      'fr-ca': 'La Salle des Chartes de 1274 se trouve au rez-de-chaussée de Tor Granda.'
+      'fr-ca': 'La Salle des Chartes de 1274 se trouve au rez-de-chaussée de Tor Granda.',
+      la: 'Aula Chartarum anni MCCLXXIV in imo tabulato Turris Magnae sita est.'
     }
   },
   {
@@ -1093,7 +1190,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'The Treasury Gallery (75-cm seated-eye-level display cases)',
       de: 'Die Schatzkammer-Galerie (75-cm-Sitzaugenhöhe-Vitrinen)',
       fr: 'La Galerie du Trésor (vitrines inclinées à 75 cm)',
-      'fr-ca': 'La Galerie du Trésor (vitrines à 75 cm à hauteur de fauteuil)'
+      'fr-ca': 'La Galerie du Trésor (vitrines à 75 cm à hauteur de fauteuil)',
+      la: 'Pinacotheca Thesauri (thecae vitreae 75 cm ad oculos sedentium)'
     },
     exampleValdauran: 'Cada vitrina de La Galaria del Tesòr ès fixada a setanta-cinc centimètres.',
     examples: {
@@ -1102,7 +1200,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'Every display case in the Treasury Gallery is set at 75 centimetres.',
       de: 'Jede Vitrine der Schatzkammer ist auf 75 Zentimeter Höhe ausgerichtet.',
       fr: 'Chaque vitrine de la Galerie du Trésor est placée à 75 centimètres.',
-      'fr-ca': 'Chaque vitrine d’la Galerie du Trésor est installée à 75 centimètres.'
+      'fr-ca': 'Chaque vitrine d’la Galerie du Trésor est installée à 75 centimètres.',
+      la: 'Quaeque theca vitrea in Pinacotheca Thesauri ad septuaginta quinque centimetra statuitur.'
     }
   },
   {
@@ -1118,7 +1217,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'flashlight',
       de: 'Taschenlampe / Prüflampe',
       fr: 'lampe de poche',
-      'fr-ca': 'lampe de poche / flashlight'
+      'fr-ca': 'lampe de poche / flashlight',
+      la: 'lucerna manualis'
     },
     exampleValdauran: 'Màster Caspar prèsta una lanterna de man per veire la piera romana.',
     examples: {
@@ -1127,7 +1227,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'Master Caspar lends a flashlight to inspect the Roman stonework.',
       de: 'Meister Caspar reicht eine Taschenlampe, um das römische Mauerwerk zu prüfen.',
       fr: 'Maître Caspar prête une lampe de poche pour observer la pierre romaine.',
-      'fr-ca': 'Maître Caspar prête une lampe de poche pour regarder la pierre romaine.'
+      'fr-ca': 'Maître Caspar prête une lampe de poche pour regarder la pierre romaine.',
+      la: 'Magister Caspar lucernam manualem commodat ad opus quadratum Romanum inspiciendum.'
     }
   },
   {
@@ -1143,7 +1244,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'master stonemason',
       de: 'Steinmetzmeister',
       fr: 'maître tailleur de pierre',
-      'fr-ca': 'maître tailleur de pierre'
+      'fr-ca': 'maître tailleur de pierre',
+      la: 'faber lapidarius / magister structor'
     },
     exampleValdauran: 'Mateu Ròca èra picapieras, coma son rèire-nebòd Caspar.',
     examples: {
@@ -1152,7 +1254,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'Mateu Ròca was a stonemason, just like his great-grandnephew Caspar.',
       de: 'Mateu Ròca war Steinmetz, genau wie sein Urgroßneffe Caspar.',
       fr: 'Mateu Ròca était tailleur de pierre, tout comme Caspar.',
-      'fr-ca': 'Mateu Ròca était tailleur de pierre, exactement comme Caspar.'
+      'fr-ca': 'Mateu Ròca était tailleur de pierre, exactement comme Caspar.',
+      la: 'Matthaeus Ròca faber lapidarius fuit, sicut Caspar pronepos eius.'
     }
   },
 
@@ -1170,7 +1273,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'Constitutional Republic (since 1888)',
       de: 'Verfassungsrepublik (seit 1888)',
       fr: 'République constitutionnelle (depuis 1888)',
-      'fr-ca': 'République constitutionnelle (depuis 1888)'
+      'fr-ca': 'République constitutionnelle (depuis 1888)',
+      la: 'Res Publica Constitutionalis (ab anno MDCCCLXXXVIII)'
     },
     exampleValdauran: 'Valdaura aboliguèt la monarquia e fondèt una Republica Constitucionàld en 1888.',
     examples: {
@@ -1179,7 +1283,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'Valdaura abolished monarchy and founded a Constitutional Republic in 1888.',
       de: 'Valdauren schaffte die Monarchie ab und gründete 1888 eine Verfassungsrepublik.',
       fr: 'La Valdaure a aboli la monarchie et fondé une République constitutionnelle en 1888.',
-      'fr-ca': 'La Valdaure a aboli la monarchie pis fondé une République constitutionnelle en 1888.'
+      'fr-ca': 'La Valdaure a aboli la monarchie pis fondé une République constitutionnelle en 1888.',
+      la: 'Valdaura regnum sustulit et Rem Publicam Constitutionalem anno MDCCCLXXXVIII condidit.'
     }
   },
   {
@@ -1195,7 +1300,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'human dignity (Article 7 charter guarantee)',
       de: 'Menschenwürde (Verfassungsgarantie nach Artikel 7)',
       fr: 'dignité humaine (garantie par l’Article 7)',
-      'fr-ca': 'dignité humaine (protégée par l’Article 7 d’la Charte)'
+      'fr-ca': 'dignité humaine (protégée par l’Article 7 d’la Charte)',
+      la: 'dignitas humana (Capite VII Constitutionis munita)'
     },
     exampleValdauran: 'L’Article Sèt protegìs la dignitàld umana sensa cap d’immunitàld.',
     examples: {
@@ -1204,7 +1310,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'Article Seven protects human dignity with zero sovereign immunity.',
       de: 'Artikel Sieben schützt die Menschenwürde ohne jede Amtsimmunität.',
       fr: 'L’Article Sept protège la dignité humaine sans aucune immunité d’État.',
-      'fr-ca': 'L’Article Sept protège la dignité humaine sans aucune immunité.'
+      'fr-ca': 'L’Article Sept protège la dignité humaine sans aucune immunité.',
+      la: 'Caput Septimum dignitatem humanam sine ulla magistratuum immunitate tuetur.'
     }
   },
   {
@@ -1220,7 +1327,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'Count (sole ceremonial sanctuary title in the Republic)',
       de: 'Graf (einziger zeremonieller Zufluchtstitel der Republik)',
       fr: 'Comte (unique titre cérémoniel civique de la République)',
-      'fr-ca': 'Comte (seul titre cérémoniel gardé en remerciement au sanctuaire)'
+      'fr-ca': 'Comte (seul titre cérémoniel gardé en remerciement au sanctuaire)',
+      la: 'Comes (unicus titulus honorarius civilis Rei Publicae)'
     },
     exampleValdauran: 'Cuont Benedìt Pier de Valbrun garda la puorta del santuari.',
     examples: {
@@ -1229,7 +1337,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'Count Benedìt Pier de Valbrun guards the sanctuary gate.',
       de: 'Graf Benedìt Pier de Valbrun hütet das Tor der Zufluchtsburg.',
       fr: 'Le Comte Benedìt Pier de Valbrun veille sur la porte du sanctuaire.',
-      'fr-ca': 'Le Comte Benedìt Pier de Valbrun garde la porte du sanctuaire.'
+      'fr-ca': 'Le Comte Benedìt Pier de Valbrun garde la porte du sanctuaire.',
+      la: 'Comes Benedictus Petrus de Valbrun portam perfugii custodit.'
     }
   },
   {
@@ -1245,7 +1354,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'Valdauran Escùd ("Shield" — 1889–2001 pre-Euro currency)',
       de: 'Valdaurer Schild (₠ — Währung von 1889 bis 2001 vor dem Euro)',
       fr: 'Écu valdauran (₠ — monnaie nationale de 1889 à 2001 avant l’euro)',
-      'fr-ca': 'Écu valdauran (₠ — monnaie d’avant l’euro, de 1889 à 2001)'
+      'fr-ca': 'Écu valdauran (₠ — monnaie d’avant l’euro, de 1889 à 2001)',
+      la: 'Scutum Valdauranum (₠ — moneta Rei Publicae 1889–2001 ante Euronem)'
     },
     exampleValdauran: 'Cap persona viva figurava sus els bilhèts de l’Escùd Valdauràn.',
     examples: {
@@ -1254,7 +1364,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'No living person ever appeared on Valdauran Escùd banknotes.',
       de: 'Keine lebende Person durfte je auf Banknoten des Valdaurer Schilds abgebildet werden.',
       fr: 'Aucune personne vivante ne figurait sur les billets de l’Écu valdauran.',
-      'fr-ca': 'Aucune personne vivante avait l’droit d’être sur les billets d’Écu valdauran.'
+      'fr-ca': 'Aucune personne vivante avait l’droit d’être sur les billets d’Écu valdauran.',
+      la: 'Nulla persona viva umquam in chartis Scuti Valdaurani depicta est.'
     }
   },
   {
@@ -1270,7 +1381,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'National University (tuition-free UNV)',
       de: 'Nationale Universität (gebührenfreie UNV)',
       fr: 'Université nationale (enseignement gratuit UNV)',
-      'fr-ca': 'Université nationale (études universitaires sans frais de scolarité)'
+      'fr-ca': 'Université nationale (études universitaires sans frais de scolarité)',
+      la: 'Universitas Nationalis (academia publica gratuita UNV)'
     },
     exampleValdauran: 'Els estudis a l’Universitàld Nacionàld sòn gratuìts.',
     examples: {
@@ -1279,7 +1391,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'University tuition at the National University is completely free.',
       de: 'Das Studium an der Nationalen Universität ist vollständig gebührenfrei.',
       fr: 'Les études à l’Université nationale sont entièrement gratuites.',
-      'fr-ca': 'Les études à l’Université nationale coûtent zéro frais de scolarité.'
+      'fr-ca': 'Les études à l’Université nationale coûtent zéro frais de scolarité.',
+      la: 'Studia apud Universitatem Nationalem omnino gratuita sunt.'
     }
   },
   {
@@ -1295,7 +1408,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'International High School (Grades 10–12 / IB)',
       de: 'Internationales Gymnasium (viersprachig)',
       fr: 'Lycée international quadrilingue',
-      'fr-ca': 'École secondaire / Lycée international quadrilingue'
+      'fr-ca': 'École secondaire / Lycée international quadrilingue',
+      la: 'Lyceum Internationale (schola superior quattuor linguarum)'
     },
     exampleValdauran: 'Maude pren el Metrò M1 fins al Liceu Internacionàld.',
     examples: {
@@ -1304,7 +1418,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'Maude rides Metrò Line M1 to the International High School.',
       de: 'Maude fährt mit der Metrò M1 bis zum Internationalen Gymnasium.',
       fr: 'Maude prend le Metrò M1 jusqu’au Lycée international.',
-      'fr-ca': 'Maude prend le Metrò M1 jusqu’au Lycée international.'
+      'fr-ca': 'Maude prend le Metrò M1 jusqu’au Lycée international.',
+      la: 'Mauda ferrivia subterranea M1 ad Lyceum Internationale vehitur.'
     }
   },
 
@@ -1322,7 +1437,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'hot chocolate',
       de: 'heiße Trinkschokolade',
       fr: 'chocolat chaud',
-      'fr-ca': 'chocolat chaud'
+      'fr-ca': 'chocolat chaud',
+      la: 'potio chocolatae calidae'
     },
     exampleValdauran: 'El Salon del Forn servìs chocolàt caud fresc cada matìn.',
     examples: {
@@ -1331,7 +1447,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'The Bakehouse Tea Room serves fresh hot chocolate every morning.',
       de: 'Die Backstuben-Teestube serviert jeden Morgen frische Trinkschokolade.',
       fr: 'Le Salon du Fournil sert du chocolat chaud frais chaque matin.',
-      'fr-ca': 'Le Salon du Fournil sert du chocolat chaud frais chaque matin.'
+      'fr-ca': 'Le Salon du Fournil sert du chocolat chaud frais chaque matin.',
+      la: ' Oecus Pistrini potionem chocolatae calidae recentem omni mane praebet.'
     }
   },
   {
@@ -1347,7 +1464,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'warm non-alcoholic spiced apple cider',
       de: 'warmer alkoholfreier Gewürzapfelmost',
       fr: 'cidre doux chaud aux épices sans alcool',
-      'fr-ca': 'cidre de pomme chaud aux épices sans alcool'
+      'fr-ca': 'cidre de pomme chaud aux épices sans alcool',
+      la: 'mustum malorum calidum aromatibus conditum sine temeto'
     },
     exampleValdauran: 'El Diluns Sensa Barreras, servèm solamènt cidre caud sensa alcòl.',
     examples: {
@@ -1356,7 +1474,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'On Barrier-Free Mondays, we serve strictly alcohol-free warm spiced cider.',
       de: 'An Barrierefreien Montagen schenken wir ausschließlich alkoholfreien Gewürzapfelmost aus.',
       fr: 'Lors des Lundis sans barrières, nous servons exclusivement du cidre chaud sans alcool.',
-      'fr-ca': 'Les Lundis sans barrières, on sert rien que du cidre chaud sans une goutte d’alcool.'
+      'fr-ca': 'Les Lundis sans barrières, on sert rien que du cidre chaud sans une goutte d’alcool.',
+      la: 'Diebus Lunae Sine Clathris solum mustum malorum calidum sine temeto praebemus.'
     }
   },
   {
@@ -1372,7 +1491,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'freshly baked cookies / maple galettes',
       de: 'ofenfrisches Gebäck / Kekse',
       fr: 'biscuits / galettes du fournil',
-      'fr-ca': 'galettes fraîchement sorties du four'
+      'fr-ca': 'galettes fraîchement sorties du four',
+      la: 'crustula furni recentia'
     },
     exampleValdauran: 'Las galetas del forn e l’estrudèl de poma sòn cuèits a sièis oras.',
     examples: {
@@ -1381,7 +1501,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'The bakery galettes and apple strudel are baked fresh at 6:00 AM.',
       de: 'Das Backstubengebäck und der Apfelstrudel werden um sechs Uhr frisch gebacken.',
       fr: 'Les biscuits du fournil et le strudel aux pommes sont cuits à six heures.',
-      'fr-ca': 'Les galettes du fournil pis l’strudel aux pommes sont cuits frais à six heures.'
+      'fr-ca': 'Les galettes du fournil pis l’strudel aux pommes sont cuits frais à six heures.',
+      la: 'Crustula furni et placenta malorum hora sexta matutina recens coquuntur.'
     }
   },
   {
@@ -1397,7 +1518,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'warm drink / hot beverage',
       de: 'Heißgetränk',
       fr: 'boisson chaude',
-      'fr-ca': 'breuvage chaud'
+      'fr-ca': 'breuvage chaud',
+      la: 'potio calida'
     },
     exampleValdauran: 'Cada visitàire del Diluns Sensa Barreras recèp un beure caud gratuìt.',
     examples: {
@@ -1406,7 +1528,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'Every Barrier-Free Monday guest receives a free warm beverage.',
       de: 'Jeder Gast am Barrierefreien Montag erhält ein kostenloses Heißgetränk.',
       fr: 'Chaque visiteur du Lundi sans barrières reçoit une boisson chaude offerte.',
-      'fr-ca': 'Chaque visiteur du Lundi sans barrières reçoit un breuvage chaud gratuit.'
+      'fr-ca': 'Chaque visiteur du Lundi sans barrières reçoit un breuvage chaud gratuit.',
+      la: 'Quisque hospes Diei Lunae Sine Clathris potionem calidam gratuitam accipit.'
     }
   },
 
@@ -1424,7 +1547,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'accessible washroom',
       de: 'barrierefreie Toiletten / Sanitärraum',
       fr: 'toilettes accessibles sans marche',
-      'fr-ca': 'salle de bain / toilettes accessibles sans marche'
+      'fr-ca': 'salle de bain / toilettes accessibles sans marche',
+      la: 'latrinae sine gradibus aptatae'
     },
     exampleValdauran: 'Las toaletas adaptadas an dos mètres d’espaci per viràr.',
     examples: {
@@ -1433,7 +1557,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'The accessible washrooms feature a full two-metre wheelchair turning space.',
       de: 'Die barrierefreien Toiletten bieten zwei Meter Wendefläche für Rollstühle.',
       fr: 'Les toilettes accessibles offrent deux mètres d’aire de rotation.',
-      'fr-ca': 'La salle de bain accessible a deux mètres d’espace pour virer en fauteuil.'
+      'fr-ca': 'La salle de bain accessible a deux mètres d’espace pour virer en fauteuil.',
+      la: 'Latrinae aptatae spatium duorum metrorum sellae rotatae convertendae habent.'
     }
   },
   {
@@ -1449,7 +1574,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'wheelchair',
       de: 'Rollstuhl',
       fr: 'fauteuil roulant',
-      'fr-ca': 'fauteuil roulant'
+      'fr-ca': 'fauteuil roulant',
+      la: 'sella rotata'
     },
     exampleValdauran: 'En aquèst castèld, els fautuèlhs rodants pujan fins a la biblioteca.',
     examples: {
@@ -1458,7 +1584,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'In this castle, wheelchairs ride right up to the Renaissance Library.',
       de: 'In dieser Burg fahren Rollstühle bis hinauf in die Renaissance-Bibliothek.',
       fr: 'Dans ce château, les fauteuils roulants montent jusqu’à la bibliothèque.',
-      'fr-ca': 'Dans c’te château-là, les fauteuils roulants montent jusqu’à la bibliothèque.'
+      'fr-ca': 'Dans c’te château-là, les fauteuils roulants montent jusqu’à la bibliothèque.',
+      la: 'In hoc castello sellae rotatae usque ad ipsam bibliothecam ascendunt.'
     }
   },
   {
@@ -1474,7 +1601,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': '100% smoke-free (strictly no tobacco smoke)',
       de: '100 % rauchfrei (Rauchverbot im gesamten Innen- und Außenbereich)',
       fr: '100 % sans tabac (interdiction de fumer partout)',
-      'fr-ca': '100 % sans fumée (zéro tabac à l’intérieur comme dehors)'
+      'fr-ca': '100 % sans fumée (zéro tabac à l’intérieur comme dehors)',
+      la: 'omnino sine fumo nicotiano (aer purus)'
     },
     exampleValdauran: 'Per la Llei de l’Aire Net de setembre 2003, el fum ès interdìt pertòt.',
     examples: {
@@ -1483,7 +1611,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'Under the September 2003 Clean Air Act, indoor public spaces are smoke-free nationwide.',
       de: 'Nach dem Gesetz über reine Luft vom September 2003 gilt landesweit Rauchverbot.',
       fr: 'Selon la Loi sur l’air pur de septembre 2003, il est interdit de fumer dans les lieux publics.',
-      'fr-ca': 'Depuis la Loi sur l’air pur de septembre 2003, la fumée est interdite dans tous les lieux publics.'
+      'fr-ca': 'Depuis la Loi sur l’air pur de septembre 2003, la fumée est interdite dans tous les lieux publics.',
+      la: 'Lege Aeris Puri mensis Septembris MMIII fumus nicotianus ubique interdicitur.'
     }
   },
   {
@@ -1499,7 +1628,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'National Hospital (universal public healthcare)',
       de: 'Nationalkrankenhaus (allgemeine gebührenfreie Gesundheitsversorgung)',
       fr: 'Hôpital national (couverture santé universelle à 0 €)',
-      'fr-ca': 'Hôpital national (soins universels sans aucuns frais)'
+      'fr-ca': 'Hôpital national (soins universels sans aucuns frais)',
+      la: 'Valetudinarium Nationale (medicina publica universalis gratuita)'
     },
     exampleValdauran: 'L’Ospitàld Nacionàld ès a doas estaziòns sus la linia Metrò M2.',
     examples: {
@@ -1508,7 +1638,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'The National Hospital is two stops along Metrò Line M2.',
       de: 'Das Nationalkrankenhaus liegt zwei Stationen entlang der Metrò M2.',
       fr: 'L’Hôpital national se trouve à deux stations sur la ligne Metrò M2.',
-      'fr-ca': 'L’Hôpital national est à deux stations sur la ligne Metrò M2.'
+      'fr-ca': 'L’Hôpital national est à deux stations sur la ligne Metrò M2.',
+      la: 'Valetudinarium Nationale duabus stationibus in linea Metrò M2 distat.'
     }
   },
   {
@@ -1524,7 +1655,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'Golden Star Children’s Wish Foundation (Geneva)',
       de: 'Stiftung Goldstern (Genfer Kinderwunsch-Netzwerk)',
       fr: 'Fondation Étoile d’Or (voeux d’enfants malades, Genève)',
-      'fr-ca': 'Fondation Étoile d’Or (voeux d’enfants gravement malades, Genève)'
+      'fr-ca': 'Fondation Étoile d’Or (voeux d’enfants gravement malades, Genève)',
+      la: 'Collegium Stellae Aureae (vota puerorum graviter aegrotantium, Genavae)'
     },
     exampleValdauran: 'Per un enfant de la Fondaziòn Estèla d’Aur, el castèld s’òbra cada dzòrn de l’an.',
     examples: {
@@ -1533,7 +1665,8 @@ export const LEARNER_DICTIONARY_ENTRIES = [
       'en-ca': 'For a Golden Star Foundation wish child, the castle opens 365 days a year.',
       de: 'Für ein Wunschkind der Stiftung Goldstern öffnet die Burg an allen 365 Tagen im Jahr.',
       fr: 'Pour un enfant de la Fondation Étoile d’Or, le château ouvre 365 jours par an.',
-      'fr-ca': 'Pour un enfant d’la Fondation Étoile d’Or, le château ouvre 365 jours par année.'
+      'fr-ca': 'Pour un enfant d’la Fondation Étoile d’Or, le château ouvre 365 jours par année.',
+      la: 'Puero a Collegio Stellae Aureae commendato castellum omnibus anni diebus patet.'
     }
   }
 ];
@@ -1551,7 +1684,8 @@ export const VALDAURAN_QUIZ_ITEMS = [
       'en-ca': '1. Using Rules 1, 2, and 6 (drop -um, -LL -> -LD, final-stress grave accent), what does Latin "Castellum" become in Valdauràn?',
       de: '1. Wie entwickelt sich lateinisch „Castellum“ nach den Regeln 1, 2 und 6 (-um entfällt, -LL -> -LD, Gravis auf betonter Endsilbe) im Valdaurischen?',
       fr: '1. En appliquant les règles 1, 2 et 6 (chute de -um, -LL -> -LD, accent grave final), comment le latin « Castellum » devient-il en valdauran ?',
-      'fr-ca': '1. Avec les règles 1, 2 et 6 (-um tombe, -LL -> -LD, accent grave sur la finale), qu’est-ce que le latin « Castellum » donne en valdauran ?'
+      'fr-ca': '1. Avec les règles 1, 2 et 6 (-um tombe, -LL -> -LD, accent grave sur la finale), qu’est-ce que le latin « Castellum » donne en valdauran ?',
+      la: '1. Secundum Regulas I, II et VI (-um cadit, -LL- in -LD induratur, accentus gravis in ultima), quid fit ex voce Latina Romana « Castellum » in sermone Valdaurano?'
     },
     options: ['Castello', 'Castèld', 'Château'],
     correctIndex: 1,
@@ -1562,7 +1696,8 @@ export const VALDAURAN_QUIZ_ITEMS = [
       'en-ca': 'Castellum -> Castell- (R1) -> Casteld (R2: -LL -> -LD) -> Castèld (R6: final-stress grave accent).',
       de: 'Castellum -> Castell- (R1) -> Casteld (R2: -LL -> -LD) -> Castèld (R6: Gravis auf der betonten Endsilbe).',
       fr: 'Castellum -> Castell- (R1) -> Casteld (R2 : -LL -> -LD) -> Castèld (R6 : accent grave obligatoire).',
-      'fr-ca': 'Castellum -> Castell- (R1) -> Casteld (R2 : -LL -> -LD) -> Castèld (R6 : accent grave obligatoire).'
+      'fr-ca': 'Castellum -> Castell- (R1) -> Casteld (R2 : -LL -> -LD) -> Castèld (R6 : accent grave obligatoire).',
+      la: 'Castellum -> Castell- (R1) -> Casteld (R2: -LL -> -LD) -> Castèld (R6: accentus gravis in syllaba ultima).'
     }
   },
   {
@@ -1574,7 +1709,8 @@ export const VALDAURAN_QUIZ_ITEMS = [
       'en-ca': '2. Under Rule 3 (-CT- shifts to -IT) plus Rule 6, what is Ben’s Valdauràn name from Latin "Benedictus"?',
       de: '2. Wie wird lateinisch „Benedictus“ durch Regel 3 (-CT- -> -IT) und Regel 6 zum valdaurischen Namen des Grafen?',
       fr: '2. Selon la Règle 3 (-CT- -> -IT) et la Règle 6, que devient le latin « Benedictus » en valdauran ?',
-      'fr-ca': '2. Selon la Règle 3 (-CT- -> -IT) pis la Règle 6, comment « Benedictus » devient le prénom valdauran de Ben ?'
+      'fr-ca': '2. Selon la Règle 3 (-CT- -> -IT) pis la Règle 6, comment « Benedictus » devient le prénom valdauran de Ben ?',
+      la: '2. Secundum Regulam III (-CT- in -IT mollitur) et Regulam VI, quomodo nomen Latinum « Benedictus » in nomen Comitis Valdauranum mutatur?'
     },
     options: ['Benedìt', 'Benedicto', 'Benoît'],
     correctIndex: 0,
@@ -1585,7 +1721,8 @@ export const VALDAURAN_QUIZ_ITEMS = [
       'en-ca': 'Benedictus -> Benedict- (R1) -> Benedit (R3: -CT- -> -IT) -> Benedìt (R6 grave accent), matching Noctem -> Noit!',
       de: 'Benedictus -> Benedict- (R1) -> Benedit (R3: -CT- -> -IT) -> Benedìt (R6), genau wie Noctem -> Noit!',
       fr: 'Benedictus -> Benedict- (R1) -> Benedit (R3 : -CT- -> -IT) -> Benedìt (R6), exactement comme Noctem -> Noit !',
-      'fr-ca': 'Benedictus -> Benedict- (R1) -> Benedit (R3 : -CT- -> -IT) -> Benedìt (R6), pareil comme Noctem -> Noit !'
+      'fr-ca': 'Benedictus -> Benedict- (R1) -> Benedit (R3 : -CT- -> -IT) -> Benedìt (R6), pareil comme Noctem -> Noit !',
+      la: 'Benedictus -> Benedict- (R1) -> Benedit (R3: -CT- -> -IT) -> Benedìt (R6), eodem modo quo Noctem -> Noit!'
     }
   },
   {
@@ -1597,7 +1734,8 @@ export const VALDAURAN_QUIZ_ITEMS = [
       'en-ca': '3. When looking for the step-free "elevator" at Puont-Aurel Central, which Rule 4 (O -> UO) Valdauràn word is posted on the signs?',
       de: '3. Welches valdaurische Wort (Regel 4: betontes O -> UO) steht am Bahnhof Puont-Aurel Central für den stufenfreien „Aufzug“?',
       fr: '3. Quel mot valdauran formé par la Règle 4 (O tonique -> UO) désigne un « ascenseur » sur les panneaux TPV ?',
-      'fr-ca': '3. Quel mot valdauran formé par la Règle 4 (O -> UO) désigne un « ascenseur » dans les gares TPV ?'
+      'fr-ca': '3. Quel mot valdauran formé par la Règle 4 (O -> UO) désigne un « ascenseur » dans les gares TPV ?',
+      la: '3. Quae vox Valdaurana Regula IV (Ŏ -> UO) ex stirpe « Ascensorem » ducta pegma scansorium in stationibus TPV significat?'
     },
     options: ['Ascensuor', 'Elevatòr', ' Escalier'],
     correctIndex: 0,
@@ -1608,7 +1746,8 @@ export const VALDAURAN_QUIZ_ITEMS = [
       'en-ca': 'Latin Ascensorem -> Ascensor (R1) -> Ascensuor (R4: stressed O -> UO, matching Porta -> Puorta and Comes -> Cuont).',
       de: 'Lateinisch Ascensorem -> Ascensor (R1) -> Ascensuor (R4: betontes O -> UO, wie Porta -> Puorta und Comes -> Cuont).',
       fr: 'Du latin Ascensorem -> Ascensor (R1) -> Ascensuor (R4 : O tonique -> UO, comme Porta -> Puorta et Comes -> Cuont).',
-      'fr-ca': 'Du latin Ascensorem -> Ascensor (R1) -> Ascensuor (R4 : O tonique -> UO, comme Porta -> Puorta pis Comes -> Cuont).'
+      'fr-ca': 'Du latin Ascensorem -> Ascensor (R1) -> Ascensuor (R4 : O tonique -> UO, comme Porta -> Puorta pis Comes -> Cuont).',
+      la: 'Ex Latino Ascensorem -> Ascensor (R1) -> Ascensuor (R4: Ŏ -> UO, sicut Porta -> Puorta et Comes -> Cuont).'
     }
   },
   {
@@ -1620,7 +1759,8 @@ export const VALDAURAN_QUIZ_ITEMS = [
       'en-ca': '4. Which clues let Ben and his cousins clock immediately that the two inspectors were from Sherbrooke (fr-CA) rather than Paris (fr-FR)?',
       de: '4. Woran erkannte Graf Benedìt sofort, dass die beiden Inspektoren Québec-Französisch aus Sherbrooke (fr-CA) statt Pariser Französisch sprachen?',
       fr: '4. Quels indices ont révélé immédiatement au Comte Benedìt que les deux inspecteurs parlaient le français québécois de Sherbrooke (fr-CA) et non le français de Paris ?',
-      'fr-ca': '4. Quels indices ont permis à Ben de pogner tout de suite que les deux inspecteurs parlaient le français de Sherbrooke (fr-CA) plutôt que celui de Paris ?'
+      'fr-ca': '4. Quels indices ont permis à Ben de pogner tout de suite que les deux inspecteurs parlaient le français de Sherbrooke (fr-CA) plutôt que celui de Paris ?',
+      la: '4. Quibus notis phoneticis Comes Benedictus statim agnovit duos inspectores Francogallice modo urbis Sherbrooke (fr-CA), non Lutetiae (fr-FR), loqui?'
     },
     options: [
       '« Le week-end, nous prenons le déjeuner avec un pull. »',
@@ -1635,7 +1775,8 @@ export const VALDAURAN_QUIZ_ITEMS = [
       'en-ca': 'Laurentian ts/dz affrication before i/u, dropping "il(s)" to "y", and Eastern Townships staples like "faque", "centre d’achats", and "en fin de semaine" are pure Sherbrooke fr-CA!',
       de: 'Die laurentische Affrizierung ts/dz vor i und u, „y“ statt „ils“ sowie „faque“, „centre d’achats“ und „fin de semaine“ sind typisches Québec-Französisch aus der Estrie!',
       fr: 'L’affrication laurentienne ts/dz devant i et u, la réduction de « ils » en « y », « faque », « centre d’achats » et « fin de semaine » signent immédiatement le français de l’Estrie !',
-      'fr-ca': 'L’affrication en ts/dz devant i et u, « y comprennent pas », « faque », « centre d’achats » pis « en fin de semaine », c’est 100 % la musique de Sherbrooke !'
+      'fr-ca': 'L’affrication en ts/dz devant i et u, « y comprennent pas », « faque », « centre d’achats » pis « en fin de semaine », c’est 100 % la musique de Sherbrooke !',
+      la: 'Affricatio Laurentiana ts/dz ante vocales i et u, syncope pronominis in « y », ac dictiones « faque » et « fin de semaine » sermonem provinciae Quebecensis declarant!'
     }
   }
 ];

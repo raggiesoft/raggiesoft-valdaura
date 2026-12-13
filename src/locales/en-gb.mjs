@@ -270,6 +270,13 @@ export const EN_GB = {
     frenchSidebarBody:
       'While government statutes in {capitalCity} historically used European civil-code French (fr-FR), thousands of Royal Canadian Air Force and Army families rotating through Valdaura Joint NATO Air Base—plus Cuont Benedìt’s own lifelong Sherbrooke, Québec family circle—made Canadian French (fr-CA) warmly celebrated across the valley. Click between the French Tricolore and Québec Fleurdelisé flags in our header to compare!',
     dictTitle: 'Instant Searchable Quadrilingual Lexicon',
-    dictPlaceholder: 'Filter by Valdauràn, Latin, English, German, or French (e.g. Castèld, lift, shield, Aufzug)...'
+    dictPlaceholder: 'Filter by Valdauràn, Latin, English, German, or French (e.g. Castèld, lift, shield, Aufzug)...',
+    desktopEyebrow: 'Institut Nacionàld de la Lengua Valdaurana · Official Desktop Publication',
+    desktopTitle: 'Lexicòn Valdauràn for Windows',
+    desktopBody:
+      'Study offline across nine languages — translating between Valdauràn, US/UK/Canadian English, German, European and Québécois French, Czech across Puorta d’Orient, and Classical Roman Latin. Starts with a compact web setup and adds extra language packs, spoken prosody cues, and the illustrated User Guide on demand in one click.',
+    desktopBadge: 'Nine-Language Desktop Edition · Preview 0.1',
+    desktopCtaWeb: 'Download for Windows',
+    desktopCtaOffline: 'Full Offline Installer'
   }
 };

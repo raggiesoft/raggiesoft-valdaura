@@ -272,6 +272,13 @@ export const X_VALDAURAN = {
     frenchSidebarBody:
       'Mentre que els tèxtes administratìus de {capitalCity} emplegavan tradicionalamènt el francés europèu (fr-FR), las familhas de las Fòrzas Armadas Canadjanas de la Base Aèria OTAN — e la pròpria familha de Sherbrooke (Quebèc) de Cuont Benedìt — an fàch del francés canadjàn (fr-CA) una vòtz estimada dins tota la vald. Comparàtz las doas bandieras dins l’entèsta !',
     dictTitle: 'Diccionari Quadrilingüe de Recèrca Immediata',
-    dictPlaceholder: 'Filtràr en valdauràn, latìn, anglés, alemànd o francés (ex. Castèld, ascensuor, Escùd)...'
+    dictPlaceholder: 'Filtràr en valdauràn, latìn, anglés, alemànd o francés (ex. Castèld, ascensuor, Escùd)...',
+    desktopEyebrow: 'Institut Nacionàld de la Lengua Valdaurana · Publicaziòn Oficialda d’Ordenaduor',
+    desktopTitle: 'Lexicòn Valdauràn per Windows',
+    desktopBody:
+      'Estudiàtz fòra linha en nòu lenguas — entre el valdauràn, l’anglés (US, UK, CA), l’alemànd, el francés d’Euròpa e de Sherbrooke, el chèc de Puorta d’Orient e el latìn romàn classìc. Comença amb un instaladuor leugièr e apond els paquèts de lenguas, l’àudio e el guida d’utilizaduor a la demanda en un sol clic.',
+    desktopBadge: 'Ediziòn de Burèu en Nòu Lenguas · Apercebùd 0.1',
+    desktopCtaWeb: 'Telecargàr per Windows',
+    desktopCtaOffline: 'Instaladuor Complèt Fòra Linha'
   }
 };
