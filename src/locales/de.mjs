@@ -214,21 +214,21 @@ export const DE = {
     seoTitle: 'Kostenlose TPV-Bahnen, Grenzabfertigung & Autostrada A1',
     seoDesc:
       '100 % fahrscheinfrei mit TPV-Regionalzügen, automatischer Metrò und Burgbus C1 sowie EuroBahn-Hochgeschwindigkeitszügen und BohemiaRail.',
-    eyebrow: 'Transpuorts Publìcs de Valdaura (TPV) · 100 % Fahrscheinfrei & Stufenlos',
-    title: 'Ohne Drehkreuze vom Frankfurter Flughafen bis zum Burgtor',
+    eyebrow: 'Transpuorts Publìcs de Valdaura (TPV) · TPV-Netz 100 % Fahrscheinfrei',
+    title: 'Stufenfreie Fernzüge ins Land — 100 % Freifahrt auf allen TPV-Linien',
     lead:
-      'Valdauren besitzt bewusst keinen Verkehrsflughafen. Hohe Pkw-Steuern (*Impòst d’Automòbild*) und Transitgebühren für den Schwerlastverkehr finanzieren landesweit 100 % kostenlose, {platformHeightMm} ebenerdige Elektrozüge, automatische Metrò-Linien und Niederflurbusse für Einwohner wie Gäste.',
+      'Valdauren besitzt bewusst keinen Verkehrsflughafen. Hohe Pkw-Steuern (*Impòst d’Automòbild*) und Lkw-Transitvignetten finanzieren die 100 % kostenlose Nutzung ({tpvDomesticFareEur}, ohne Drehkreuze) sämtlicher TPV-Verkehre — TPV Regio, Metrò und Niederflurbusse — während grenzüberschreitende Fernzüge ins Land zum regulären Bahntarif verkehren.',
     corridorTitle: 'West-Ost-Hauptstrecke & internationale Bahnverträge',
     corridors: [
       {
-        badge: 'EuroBahn (EB) · EuroExpress (EX)',
+        badge: 'EuroBahn (EB) · EuroExpress (EX) · Regulärer Fernverkehrstarif',
         heading: 'Schengen-Hochgeschwindigkeitsachse ({euroExpressSpeedKmh})',
-        body: 'Mit dem gläsernen Aufzug direkt unter dem Frankfurter Flughafen zum Fernbahnhof (oder ab München) fahren Sie umsteigefrei und ohne Grenzkontrolle durch Bayern nach Valdauren — mit Halt ausschließlich in Gara de Camp-Aurel / Base Aèria und Endstation {centralStation}.'
+        body: 'Mit dem gläsernen Aufzug unter dem Frankfurter Flughafen zum Fernbahnhof (oder ab München) fahren Sie mit regulärer EuroBahn-Fahrkarte umsteigefrei durch Bayern bis Gara de Camp-Aurel und {centralStation} — wo sämtliche TPV-Anschlüsse ins Tal und zur Burg 0,00 € kosten.'
       },
       {
-        badge: 'BohemiaRail (BR) · EuroRapid (ER)',
+        badge: 'BohemiaRail (BR) · EuroRapid (ER) · Regulärer Fernverkehrstarif',
         heading: 'Gegenseitige Bahn-Vorabkontrolle mit Tschechien ({euroRapidSpeedKmh} ohne Grenzhalt)',
-        body: 'Seit der Unterzeichnung des EU-Beitrittsvertrags im April 2003 fertigen tschechische Grenzbeamte Reisende am verglasten Bahnsteig 1 in {centralStation} vorab ab (und valdaurische Beamte in Prag und Pilsen) — sodass EuroRapid-Züge mit {euroRapidSpeedKmh} ohne Halt am einstigen Grenzkäfig von Svatý Brod vorbeigleiten.'
+        body: 'Seit dem EU-Beitrittsvertrag vom April 2003 fertigen tschechische Grenzbeamte Reisende mit BohemiaRail-Ticket am verglasten Bahnsteig 1 in {centralStation} vorab ab (und valdaurische Beamte in Prag und Pilsen) — sodass EuroRapid-Züge mit {euroRapidSpeedKmh} ohne Halt an Svatý Brod vorbeigleiten.'
       },
       {
         badge: 'TPV Regio (R1–R3) & TPV Metrò (M1/M2)',

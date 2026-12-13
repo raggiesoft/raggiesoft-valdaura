@@ -205,9 +205,9 @@
     
     <section class="hero-civic" aria-labelledby="transit-heading">
       <div>
-        <span class="eyebrow-badge">Transpuorts Publìcs de Valdaura (TPV) · 100% Fare-Free &amp; Step-Free</span>
-        <h1 id="transit-heading" class="hero-title">Zero Turnstiles From Frankfurt Airport to the Castle Gate</h1>
-        <p class="hero-lead">Valdaura operates no civilian commercial airport—and never misses it. Steep private car ownership taxes (*Impòst d’Automòbild*) and international heavy-freight vignettes cross-subsidise 100% fare-free, 550 mm level-boarding electric rail, automated Metrò, and kneeling bus travel for every resident and visitor.</p>
+        <span class="eyebrow-badge">Transpuorts Publìcs de Valdaura (TPV) · 100% Fare-Free TPV Network</span>
+        <h1 id="transit-heading" class="hero-title">Step-Free International Rail In — 100% Fare-Free Across All TPV Services</h1>
+        <p class="hero-lead">Valdaura operates no civilian commercial airport—and never misses it. Steep private car ownership taxes (*Impòst d’Automòbild*) and heavy-freight highway vignettes fund 100% fare-free travel (€0, zero turnstiles) across every domestic TPV service—TPV Regio trains, automated Metrò, and kneeling buses—while cross-border international carriers into the Republic charge standard rail fares.</p>
         <div class="cta-row">
           <a class="btn-gold" href="https://pieralta.raggiesoft.com/en-ca/visit">Visit Castèld de Pieralta</a>
         </div>
@@ -219,13 +219,23 @@
     </section>
 
     <section class="section-block" aria-labelledby="tpv-planner-heading">
-      <div class="compiler-sandbox" data-tpv-planner>
+      <div
+        class="compiler-sandbox"
+        data-tpv-planner
+        data-fare-label-tpv="TPV rail, Metrò &amp; shuttle fare"
+        data-fare-label-intl="International rail + TPV fare"
+        data-fare-free="€0.00 (100% TPV Fare-Free)"
+        data-fare-frankfurt="€38.00 EuroBahn + €0.00 TPV"
+        data-fare-plzen="€19.00 BohemiaRail + €0.00 TPV"
+        data-fare-both-intl="€57.00 (EuroBahn €38 + BohemiaRail €19)"
+        data-fare-same="€0.00 (Same Station)"
+      >
         <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.4rem;">
-          <span class="section-kicker" style="margin:0;">TPV Clockface Trip Planner · Zero Faregates</span>
+          <span class="section-kicker" style="margin:0;">TPV Clockface Trip Planner · Zero TPV Faregates</span>
           <span class="exhibit-stamp">Fictional Timetable Simulation · Ocean View Archives (The Keys to Pieralta)</span>
         </div>
         <h2 id="tpv-planner-heading" class="section-title" style="margin-bottom:0.35rem;">Plan Your Step-Free Rail, Metrò &amp; Shuttle Trip</h2>
-        <p class="section-lead">Pick any departure and arrival station across Valdaura to inspect exact clockface travel times, guaranteed 4-minute dual-wheelchair transfers, amber LED headcodes, and €0.00 transit vs. €25.00 remote parking.</p>
+        <p class="section-lead">Pick any departure and arrival station across Valdaura (or international gateways) to inspect exact clockface travel times, guaranteed 4-minute dual-wheelchair transfers, amber LED headcodes, and realistic fares: all TPV services ride €0.00 fare-free (vs. €25.00 remote parking), while international trains into Valdaura charge regular carrier fares.</p>
 
         <div class="preset-chips-row" role="group" aria-label="Preset TPV journeys">
           <button type="button" class="preset-chip" data-tpv-preset="pieralta:unv">University Run (Castle → UNV · 39 min)</button>
@@ -252,8 +262,8 @@
               <strong id="tpv-out-minutes" class="stat-value">39 min</strong>
             </div>
             <div class="stat-card">
-              <span class="stat-label">Domestic TPV transit fare</span>
-              <strong id="tpv-out-fare" class="stat-value">€0.00 (TPV Gratuìt)</strong>
+              <span id="tpv-out-fare-label" class="stat-label">TPV rail, Metrò &amp; shuttle fare</span>
+              <strong id="tpv-out-fare" class="stat-value">€0.00 (100% TPV Fare-Free)</strong>
             </div>
             <div class="stat-card">
               <span class="stat-label">Remote valley parking fee</span>
@@ -261,10 +271,11 @@
             </div>
           </div>
           <div id="tpv-out-legs" class="tpv-legs-list">
-            <div class="tpv-leg-item"><span class="led-headcode">C1 | CASTÈLD DE PIERALTA | GARA DE PIERALTA-VALD</span><span>07:38–07:45 (7 min) + 4 min level island-platform transfer</span></div>
-            <div class="tpv-leg-item"><span class="led-headcode">R1 | GARA DE PIERALTA-VALD | PUONT-AUREL CENTRAL</span><span>07:49–08:08 (19 min · 550 mm level boarding) + 4 min glass lift</span></div>
-            <div class="tpv-leg-item"><span class="led-headcode">M1 | PUONT-AUREL CENTRAL | UNIVERSITÀLD NACIONÀLD</span><span>08:12–08:17 (5 min · automated platform screen doors)</span></div>
+            <div class="tpv-leg-item"><span class="led-headcode">C1 | CASTÈLD DE PIERALTA | GARA DE PIERALTA-VALD</span><span>07:38–07:45 (7 min · €0.00 TPV) + 4 min level island-platform transfer</span></div>
+            <div class="tpv-leg-item"><span class="led-headcode">R1 | GARA DE PIERALTA-VALD | PUONT-AUREL CENTRAL</span><span>07:49–08:08 (19 min · €0.00 TPV · 550 mm level boarding) + 4 min glass lift</span></div>
+            <div class="tpv-leg-item"><span class="led-headcode">M1 | PUONT-AUREL CENTRAL | UNIVERSITÀLD NACIONÀLD</span><span>08:12–08:17 (5 min · €0.00 TPV · automated platform screen doors)</span></div>
           </div>
+          <p class="tpv-access-footer" style="margin-bottom:0.45rem;">Fare boundary: Fare-free transit (€0.00, zero faregates) applies specifically to TPV services—TPV Regio R1–R3 trains, Metrò M1/M2, and TPV buses including Route C1. Cross-border international services into Valdaura (EuroBahn from Frankfurt/Munich and BohemiaRail from Plzeň/Prague) charge standard carrier tickets to Camp-Aurel or Puont-Aurel Central, where every onward TPV connection is €0.00.</p>
           <p class="tpv-access-footer">100% step-free · 550 mm level platforms · Dual-wheelchair bays · 100% smoke-free</p>
         </div>
       </div>
@@ -279,17 +290,17 @@
         <article class="civic-card">
           <div class="civic-card-body">
             <span class="led-headcode">EX | FRANKFURT FLUGHAFEN -&gt; PUONT-AUREL CENTRAL</span>
-            <span class="section-kicker" style="margin-top:0.25rem;">EuroBahn (EB) · EuroExpress (EX)</span>
+            <span class="section-kicker" style="margin-top:0.25rem;">EuroBahn (EB) · EuroExpress (EX) · Standard International Fare</span>
             <h3 class="civic-card-title">Western Schengen High-Speed Link (250 km/h)</h3>
-            <p>Take the glass elevator beneath Frankfurt Airport straight to Frankfurt Flughafen Fernbahnhof (or board in Munich) and ride one-seat EuroExpress trains across Bavaria into Valdaura with zero border stops—calling strictly at Gara de Camp-Aurel / Base Aèria (outside Valdaura Joint NATO Air Base Gate 1) and terminating at Puont-Aurel Central.</p>
+            <p>Take the glass elevator beneath Frankfurt Airport straight to Frankfurt Flughafen Fernbahnhof (or board in Munich) and ride one-seat EuroExpress trains across Bavaria into Valdaura on a standard EuroBahn cross-border ticket with zero border stops—calling strictly at Gara de Camp-Aurel / Base Aèria (outside Valdaura Joint NATO Air Base Gate 1) and terminating at Puont-Aurel Central, where every onward TPV connection is €0.00.</p>
           </div>
         </article>
         <article class="civic-card">
           <div class="civic-card-body">
             <span class="led-headcode">ER | PUONT-AUREL CENTRAL Q1 -&gt; PRAHA HL.N.</span>
-            <span class="section-kicker" style="margin-top:0.25rem;">BohemiaRail (BR) · EuroRapid (ER)</span>
+            <span class="section-kicker" style="margin-top:0.25rem;">BohemiaRail (BR) · EuroRapid (ER) · Standard International Fare</span>
             <h3 class="civic-card-title">Reciprocal Czech Rail Preclearance (120 km/h Non-Stop Border Glide)</h3>
-            <p>Following the April 2003 EU Accession Treaty signing, detached Czech border officers preclear eastbound passengers inside glazed Platform 1 at Puont-Aurel Central (and Valdauran officers preclear westbound riders in Prague and Plzeň)—allowing sealed EuroRapid trains to glide non-stop at 120 km/h right past the old Cold War rail cage at Svatý Brod until Czechia joins Schengen.</p>
+            <p>Following the April 2003 EU Accession Treaty signing, detached Czech border officers preclear ticketed eastbound passengers inside glazed Platform 1 at Puont-Aurel Central (and Valdauran officers preclear westbound riders in Prague and Plzeň)—allowing sealed EuroRapid trains to glide non-stop at 120 km/h right past the old Cold War rail cage at Svatý Brod until Czechia joins Schengen.</p>
           </div>
         </article>
         <article class="civic-card">
@@ -339,7 +350,7 @@
     </div>
   </footer>
 
-  <script src="/assets/client.c50a728770.js" defer></script>
+  <script src="/assets/client.c96fe33b06.js" defer></script>
   <script src="https://assets.raggiesoft.com/common/js/raggiesoft-network.js?v=20261212" defer></script>
 </body>
 </html>

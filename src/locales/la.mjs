@@ -227,21 +227,21 @@ export const LA = {
     seoTitle: 'Vectura Gratuita TPV, Praecustodia Ferriviaria et Via A1',
     seoDesc:
       'Utere traminibus TPV 100% gratuitis, Metrò automatica, et autoraeda C1 ad arcem, una cum traminibus EuroBahn et BohemiaRail.',
-    eyebrow: 'Transpuorts Publìcs de Valdaura (TPV) · Omnino Gratuita et Sine Gradibus',
-    title: 'Nulli Clathri a Portu Francofurtensi Usque ad Portam Castelli',
+    eyebrow: 'Transpuorts Publìcs de Valdaura (TPV) · Cursus TPV Omnino Gratuiti',
+    title: 'Tramina Externa Sine Gradibus — Vectura TPV Intus Omnino Gratuita',
     lead:
-      'Valdaura nullum aeroportum civilem mercatorium habet nec desiderat. Tributa gravia autocinetorum privatorum (*Impòst d’Automòbild*) et vectigalia carrorum onerariorum tramina electrica crepidinum {platformHeightMm}, Metrò automaticam, et autoraedas demissiles omnibus civibus hospitibusque gratis sustinent.',
+      'Valdaura nullum aeroportum civilem mercatorium habet nec desiderat. Tributa autocinetorum privatorum (*Impòst d’Automòbild*) et vectigalia plaustrorum omnia ministeria publica TPV ({tpvDomesticFareEur}, sine clathris) gratis sustinent, dum tramina societatum externarum in Rem Publicam ingredientia pretium solitum exigunt.',
     corridorTitle: 'Spina Ferriviaria ab Occidente ad Orientem et Foedera Finium',
     corridors: [
       {
-        badge: 'EuroBahn (EB) · EuroExpress (EX)',
+        badge: 'EuroBahn (EB) · EuroExpress (EX) · Tessera Externa Solita',
         heading: 'Nexus Celer Occidentalis Spatii Schengen ({euroExpressSpeedKmh})',
-        body: 'Descende pegmate vitreo sub Aeroportu Francofurtensi ad stationem Fernbahnhof (aut conscende Monachi) et tramine EuroExpress per Baiovariam sine mora finium in Valdauram vehere — ad Gara de Camp-Aurel et caput {centralStation}.'
+        body: 'Descende pegmate vitreo sub Aeroportu Francofurtensi ad stationem Fernbahnhof (aut conscende Monachi) tessera EuroBahn ordinaria instructus et per Baiovariam sine mora finium ad Gara de Camp-Aurel et caput {centralStation} vehere — unde omnes transitus TPV €0,00 patent.'
       },
       {
-        badge: 'BohemiaRail (BR) · EuroRapid (ER)',
+        badge: 'BohemiaRail (BR) · EuroRapid (ER) · Tessera Externa Solita',
         heading: 'Praecustodia Ferriviaria Mutua Bohemica ({euroRapidSpeedKmh} Sine Mora)',
-        body: 'Post foedus accessionis Europaeae mense Aprili MMIII ictum, custodes finium Bohemici vectores orientem petentes in Crepidine Vitrea I stationis {centralStation} ante discessum inspiciunt (sicut Valdaurani Pragae et Pilsnae) — quo tramina EuroRapid {euroRapidSpeedKmh} veterem caveam ferream Svatý Brod sine sistendo praetervehuntur.'
+        body: 'Post foedus accessionis Europaeae mense Aprili MMIII ictum, custodes finium Bohemici vectores tessera BohemiaRail munitos in Crepidine Vitrea I stationis {centralStation} ante discessum inspiciunt (sicut Valdaurani Pragae et Pilsnae) — quo tramina EuroRapid {euroRapidSpeedKmh} Svatý Brod sine sistendo praetervehuntur.'
       },
       {
         badge: 'TPV Regio (R1–R3) & TPV Metrò (M1/M2)',

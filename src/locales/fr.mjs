@@ -213,21 +213,21 @@ export const FR_FR = {
     seoTitle: 'Transports gratuits TPV, précontrôle & Autostrada A1',
     seoDesc:
       'Voyagez à 0 € à bord des trains TPV, du Metrò automatique et de la navette C1 du château, avec EuroBahn à grande vitesse et BohemiaRail.',
-    eyebrow: 'Transpuorts Publìcs de Valdaura (TPV) · 100 % Gratuits & Sans Marches',
-    title: 'Zéro portillon de l’aéroport de Francfort jusqu’aux portes du château',
+    eyebrow: 'Transpuorts Publìcs de Valdaura (TPV) · Réseau TPV 100 % Gratuit',
+    title: 'Trains internationaux sans marches — 100 % gratuit sur tout le réseau TPV',
     lead:
-      'La Valdaure n’exploite aucun aéroport commercial civil. Une fiscalité élevée sur l’automobile individuelle (*Impòst d’Automòbild*) et les vignettes poids lourds financent des trains électriques à accès de plain-pied ({platformHeightMm}), un Metrò automatique et des bus surbaissés 100 % gratuits pour habitants et visiteurs.',
+      'La Valdaure n’exploite aucun aéroport commercial civil. La fiscalité sur l’automobile individuelle (*Impòst d’Automòbild*) et les vignettes poids lourds financent la gratuité intégrale ({tpvDomesticFareEur}, zéro portillon) sur l’ensemble des services TPV — trains Regio, Metrò automatique et bus surbaissés — tandis que les liaisons internationales vers la République conservent leur tarification ferroviaire habituelle.',
     corridorTitle: 'Dorsale ferroviaire Ouest–Est & traités internationaux',
     corridors: [
       {
-        badge: 'EuroBahn (EB) · EuroExpress (EX)',
+        badge: 'EuroBahn (EB) · EuroExpress (EX) · Tarif international régulier',
         heading: 'Liaison Schengen à grande vitesse ({euroExpressSpeedKmh})',
-        body: 'Prenez l’ascenseur vitré sous l’aéroport de Francfort jusqu’à Frankfurt Flughafen Fernbahnhof (ou montez à Munich) pour un trajet direct sans contrôle frontalier à travers la Bavière — avec arrêt exclusif à Gara de Camp-Aurel / Base Aèria et terminus à {centralStation}.'
+        body: 'Prenez l’ascenseur vitré sous l’aéroport de Francfort jusqu’à Frankfurt Flughafen Fernbahnhof (ou montez à Munich) avec un billet EuroBahn standard pour un trajet direct sans contrôle frontalier jusqu’à Gara de Camp-Aurel et {centralStation}, où toutes vos correspondances TPV sont à 0,00 €.'
       },
       {
-        badge: 'BohemiaRail (BR) · EuroRapid (ER)',
+        badge: 'BohemiaRail (BR) · EuroRapid (ER) · Tarif international régulier',
         heading: 'Précontrôle ferroviaire réciproque avec la Tchéquie ({euroRapidSpeedKmh} sans arrêt)',
-        body: 'Depuis le traité d’adhésion à l’UE d’avril 2003, des officiers tchèques effectuent le précontrôle au Quai 1 vitré de {centralStation} (et leurs homologues valdaurans à Prague et Plzeň), permettant aux trains EuroRapid de franchir sans arrêt à {euroRapidSpeedKmh} l’ancienne cage grillagée de Svatý Brod.'
+        body: 'Depuis le traité d’adhésion à l’UE d’avril 2003, des officiers tchèques précontrôlent les voyageurs munis d’un billet BohemiaRail au Quai 1 vitré de {centralStation} (et leurs homologues valdaurans à Prague et Plzeň), permettant aux trains EuroRapid de franchir sans arrêt à {euroRapidSpeedKmh} Svatý Brod.'
       },
       {
         badge: 'TPV Regio (R1–R3) & TPV Metrò (M1/M2)',

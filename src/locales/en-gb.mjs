@@ -213,21 +213,21 @@ export const EN_GB = {
     seoTitle: 'TPV Fare-Free Transit, Rail Preclearance & Autostrada A1',
     seoDesc:
       'Ride 100% fare-free TPV trains, automated Metrò, and Route C1 castle buses, plus EuroBahn high-speed expresses and BohemiaRail preclearance.',
-    eyebrow: 'Transpuorts Publìcs de Valdaura (TPV) · 100% Fare-Free & Step-Free',
-    title: 'Zero Turnstiles From Frankfurt Airport to the Castle Gate',
+    eyebrow: 'Transpuorts Publìcs de Valdaura (TPV) · 100% Fare-Free TPV Network',
+    title: 'Step-Free International Rail In — 100% Fare-Free Across All TPV Services',
     lead:
-      'Valdaura operates no civilian commercial airport—and never misses it. Steep private car ownership taxes (*Impòst d’Automòbild*) and international heavy-freight vignettes cross-subsidise 100% fare-free, {platformHeightMm} level-boarding electric rail, automated Metrò, and kneeling bus travel for every resident and visitor.',
+      'Valdaura operates no civilian commercial airport—and never misses it. Steep private car ownership taxes (*Impòst d’Automòbild*) and heavy-freight highway vignettes fund 100% fare-free travel ({tpvDomesticFareEur}, zero turnstiles) across every domestic TPV service—TPV Regio trains, automated Metrò, and kneeling buses—while cross-border international carriers into the Republic charge standard rail fares.',
     corridorTitle: 'West-to-East Valley Rail Spine & International Treaties',
     corridors: [
       {
-        badge: 'EuroBahn (EB) · EuroExpress (EX)',
+        badge: 'EuroBahn (EB) · EuroExpress (EX) · Standard International Fare',
         heading: 'Western Schengen High-Speed Link ({euroExpressSpeedKmh})',
-        body: 'Take the glass lift beneath Frankfurt Airport straight to Frankfurt Flughafen Fernbahnhof (or board in Munich) and ride one-seat EuroExpress trains across Bavaria into Valdaura with zero border stops—calling strictly at Gara de Camp-Aurel / Base Aèria (outside Valdaura Joint NATO Air Base Gate 1) and terminating at {centralStation}.'
+        body: 'Take the glass lift beneath Frankfurt Airport straight to Frankfurt Flughafen Fernbahnhof (or board in Munich) and ride one-seat EuroExpress trains across Bavaria into Valdaura on a standard EuroBahn cross-border ticket with zero border stops—calling strictly at Gara de Camp-Aurel / Base Aèria (outside Valdaura Joint NATO Air Base Gate 1) and terminating at {centralStation}, where every onward TPV connection is €0.00.'
       },
       {
-        badge: 'BohemiaRail (BR) · EuroRapid (ER)',
+        badge: 'BohemiaRail (BR) · EuroRapid (ER) · Standard International Fare',
         heading: 'Reciprocal Czech Rail Preclearance ({euroRapidSpeedKmh} Non-Stop Border Glide)',
-        body: 'Following the April 2003 EU Accession Treaty signing, detached Czech border officers preclear eastbound passengers inside glazed Platform 1 at {centralStation} (and Valdauran officers preclear westbound riders in Prague and Plzeň)—allowing sealed EuroRapid trains to glide non-stop at {euroRapidSpeedKmh} right past the old Cold War rail cage at Svatý Brod until Czechia joins Schengen.'
+        body: 'Following the April 2003 EU Accession Treaty signing, detached Czech border officers preclear ticketed eastbound passengers inside glazed Platform 1 at {centralStation} (and Valdauran officers preclear westbound riders in Prague and Plzeň)—allowing sealed EuroRapid trains to glide non-stop at {euroRapidSpeedKmh} right past the old Cold War rail cage at Svatý Brod until Czechia joins Schengen.'
       },
       {
         badge: 'TPV Regio (R1–R3) & TPV Metrò (M1/M2)',

@@ -778,7 +778,17 @@ function renderTransitPage(t, urlPrefix = '', localeCode = 'en-gb') {
     </section>
 
     <section class="section-block" aria-labelledby="tpv-planner-heading">
-      <div class="compiler-sandbox" data-tpv-planner>
+      <div
+        class="compiler-sandbox"
+        data-tpv-planner
+        data-fare-label-tpv="${escapeHtml(planUi.fareLabel)}"
+        data-fare-label-intl="${escapeHtml(planUi.intlFareLabel)}"
+        data-fare-free="${escapeHtml(planUi.fareFreeValue)}"
+        data-fare-frankfurt="${escapeHtml(planUi.fareFrankfurtValue)}"
+        data-fare-plzen="${escapeHtml(planUi.farePlzenValue)}"
+        data-fare-both-intl="${escapeHtml(planUi.fareBothIntlValue)}"
+        data-fare-same="${escapeHtml(planUi.fareSameStationValue)}"
+      >
         <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.4rem;">
           <span class="section-kicker" style="margin:0;">${escapeHtml(planUi.badge)}</span>
           <span class="exhibit-stamp">${escapeHtml(planUi.exhibitStamp)}</span>
@@ -811,8 +821,8 @@ function renderTransitPage(t, urlPrefix = '', localeCode = 'en-gb') {
               <strong id="tpv-out-minutes" class="stat-value">39 min</strong>
             </div>
             <div class="stat-card">
-              <span class="stat-label">${escapeHtml(planUi.fareLabel)}</span>
-              <strong id="tpv-out-fare" class="stat-value">€0.00 (TPV Gratuìt)</strong>
+              <span id="tpv-out-fare-label" class="stat-label">${escapeHtml(planUi.fareLabel)}</span>
+              <strong id="tpv-out-fare" class="stat-value">${escapeHtml(planUi.fareFreeValue)}</strong>
             </div>
             <div class="stat-card">
               <span class="stat-label">${escapeHtml(planUi.carCompareLabel)}</span>
@@ -820,10 +830,11 @@ function renderTransitPage(t, urlPrefix = '', localeCode = 'en-gb') {
             </div>
           </div>
           <div id="tpv-out-legs" class="tpv-legs-list">
-            <div class="tpv-leg-item"><span class="led-headcode">C1 | CASTÈLD DE PIERALTA | GARA DE PIERALTA-VALD</span><span>07:38–07:45 (7 min) + 4 min level island-platform transfer</span></div>
-            <div class="tpv-leg-item"><span class="led-headcode">R1 | GARA DE PIERALTA-VALD | PUONT-AUREL CENTRAL</span><span>07:49–08:08 (19 min · 550 mm level boarding) + 4 min glass lift</span></div>
-            <div class="tpv-leg-item"><span class="led-headcode">M1 | PUONT-AUREL CENTRAL | UNIVERSITÀLD NACIONÀLD</span><span>08:12–08:17 (5 min · automated platform screen doors)</span></div>
+            <div class="tpv-leg-item"><span class="led-headcode">C1 | CASTÈLD DE PIERALTA | GARA DE PIERALTA-VALD</span><span>07:38–07:45 (7 min · €0.00 TPV) + 4 min level island-platform transfer</span></div>
+            <div class="tpv-leg-item"><span class="led-headcode">R1 | GARA DE PIERALTA-VALD | PUONT-AUREL CENTRAL</span><span>07:49–08:08 (19 min · €0.00 TPV · 550 mm level boarding) + 4 min glass lift</span></div>
+            <div class="tpv-leg-item"><span class="led-headcode">M1 | PUONT-AUREL CENTRAL | UNIVERSITÀLD NACIONÀLD</span><span>08:12–08:17 (5 min · €0.00 TPV · automated platform screen doors)</span></div>
           </div>
+          <p class="tpv-access-footer" style="margin-bottom:0.45rem;">${escapeHtml(planUi.farePolicyNote)}</p>
           <p class="tpv-access-footer">${escapeHtml(planUi.accessNote)}</p>
         </div>
       </div>

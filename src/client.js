@@ -1491,21 +1491,30 @@
     var toSel = document.getElementById('tpv-to-select');
     var outMin = document.getElementById('tpv-out-minutes');
     var outFare = document.getElementById('tpv-out-fare');
+    var outFareLabel = document.getElementById('tpv-out-fare-label');
     var outLegs = document.getElementById('tpv-out-legs');
     var presets = box.querySelectorAll('[data-tpv-preset]');
     if (!fromSel || !toSel || !outMin || !outFare || !outLegs) return;
 
+    var labelTpv = box.getAttribute('data-fare-label-tpv') || 'TPV fare';
+    var labelIntl = box.getAttribute('data-fare-label-intl') || 'Cross-border + TPV fare';
+    var txtFree = box.getAttribute('data-fare-free') || '€0.00 (100% TPV Fare-Free)';
+    var txtFrankfurt = box.getAttribute('data-fare-frankfurt') || '€38.00 EuroBahn + €0.00 TPV';
+    var txtPlzen = box.getAttribute('data-fare-plzen') || '€19.00 BohemiaRail + €0.00 TPV';
+    var txtBothIntl = box.getAttribute('data-fare-both-intl') || '€57.00 (EuroBahn €38 + BohemiaRail €19)';
+    var txtSame = box.getAttribute('data-fare-same') || '€0.00 (Same Station)';
+
     var HUB_MINUTES = {
-      frankfurt: { min: 155, led: 'EX 117 | FRANKFURT FLUGHAFEN | PUONT-AUREL CENTRAL', intl: '€38.00 EuroBahn Cross-Border (Domestic TPV €0.00)' },
-      'camp-aurel': { min: 10, led: 'R1 | GARA DE CAMP-AUREL (NATO) | PUONT-AUREL CENTRAL', intl: null },
-      'puont-aurel': { min: 0, led: 'HUB | PUONT-AUREL CENTRAL | ZERO TURNSTILES', intl: null },
-      unv: { min: 5, led: 'M1 | PUONT-AUREL CENTRAL | UNIVERSITÀLD NACIONÀLD', metro: true },
-      liceu: { min: 7, led: 'M1 | PUONT-AUREL CENTRAL | LICEU INTERNACIONÀLD', metro: true },
-      ospitald: { min: 6, led: 'M2 | PUONT-AUREL CENTRAL | OSPITÀLD NACIONÀLD', metro: true },
-      'pieralta-vald': { min: 19, led: 'R1 | PUONT-AUREL CENTRAL | GARA DE PIERALTA-VALD', intl: null },
-      pieralta: { min: 30, led: 'C1 | CASTÈLD DE PIERALTA | PUORTA PRINCIPÀLD', viaVald: true },
-      'checkpoint-delta': { min: 23, led: 'R1 | GARA DE PIERÀLTA-VALD | PUORTA D’ORIENT', eastVald: true },
-      plzen: { min: 78, led: 'ER 204 | PUONT-AUREL Q1 | PLZEŇ HL.N.', intl: '€19.00 BohemiaRail Precleared (Domestic TPV €0.00)' }
+      frankfurt: { min: 155, led: 'EX 117 | FRANKFURT FLUGHAFEN | PUONT-AUREL CENTRAL', intlKey: 'frankfurt', legTag: 'EuroBahn cross-border carrier ticket (€38.00)' },
+      'camp-aurel': { min: 10, led: 'R1 | GARA DE CAMP-AUREL (NATO) | PUONT-AUREL CENTRAL', intlKey: null, legTag: '€0.00 TPV fare-free' },
+      'puont-aurel': { min: 0, led: 'HUB | PUONT-AUREL CENTRAL | ZERO TPV TURNSTILES', intlKey: null, legTag: '€0.00 TPV fare-free' },
+      unv: { min: 5, led: 'M1 | PUONT-AUREL CENTRAL | UNIVERSITÀLD NACIONÀLD', metro: true, legTag: '€0.00 TPV fare-free' },
+      liceu: { min: 7, led: 'M1 | PUONT-AUREL CENTRAL | LICEU INTERNACIONÀLD', metro: true, legTag: '€0.00 TPV fare-free' },
+      ospitald: { min: 6, led: 'M2 | PUONT-AUREL CENTRAL | OSPITÀLD NACIONÀLD', metro: true, legTag: '€0.00 TPV fare-free' },
+      'pieralta-vald': { min: 19, led: 'R1 | PUONT-AUREL CENTRAL | GARA DE PIERALTA-VALD', intlKey: null, legTag: '€0.00 TPV fare-free' },
+      pieralta: { min: 30, led: 'C1 | CASTÈLD DE PIERALTA | PUORTA PRINCIPÀLD', viaVald: true, legTag: '€0.00 TPV fare-free' },
+      'checkpoint-delta': { min: 23, led: 'R1 | GARA DE PIERALTA-VALD | PUORTA D’ORIENT', eastVald: true, legTag: '€0.00 TPV fare-free' },
+      plzen: { min: 78, led: 'ER 204 | PUONT-AUREL Q1 | PLZEŇ HL.N.', intlKey: 'plzen', legTag: 'BohemiaRail precleared carrier ticket (€19.00)' }
     };
 
     function computeRoute() {
@@ -1514,7 +1523,8 @@
 
       if (a === b) {
         outMin.textContent = '0 min';
-        outFare.textContent = '€0.00 (Same Station)';
+        if (outFareLabel) outFareLabel.textContent = labelTpv;
+        outFare.textContent = txtSame;
         outLegs.innerHTML =
           '<div class="tpv-leg-item"><span class="led-headcode">TPV | QUAI A NIVÈLD 550 MM</span><span>Origin and destination are the same step-free station.</span></div>';
         return;
@@ -1522,23 +1532,24 @@
 
       var legs = [];
       var total = 0;
-      var fareText = '€0.00 (100% TPV Gratuìt)';
+      var fareText = txtFree;
+      var hasIntl = false;
 
       if ((a === 'pieralta' && b === 'pieralta-vald') || (b === 'pieralta' && a === 'pieralta-vald')) {
         total = 7;
         legs.push({
           led: 'C1 | CASTÈLD DE PIERALTA | GARA DE PIERALTA-VALD',
-          note: '7 min electric-hybrid kneeling shuttle · zero stairs onto covered island platform'
+          note: '7 min electric-hybrid kneeling shuttle · €0.00 TPV fare-free'
         });
       } else if ((a === 'pieralta' && b === 'checkpoint-delta') || (b === 'pieralta' && a === 'checkpoint-delta')) {
         total = 15;
         legs.push({
           led: 'C1 | CASTÈLD DE PIERALTA | GARA DE PIERALTA-VALD',
-          note: '7 min ridge descent + 4 min level cross-platform transfer'
+          note: '7 min ridge descent (€0.00 TPV) + 4 min level cross-platform transfer'
         });
         legs.push({
           led: 'R1 | GARA DE PIERALTA-VALD | PUORTA D’ORIENT',
-          note: '4 min valley rail hop (1.5 km east to Checkpoint Delta Museum)'
+          note: '4 min valley rail hop (€0.00 TPV · 1.5 km east to Checkpoint Delta Museum)'
         });
       } else {
         var infoA = HUB_MINUTES[a] || HUB_MINUTES['puont-aurel'];
@@ -1547,17 +1558,17 @@
         if (a === 'pieralta') {
           legs.push({
             led: 'C1 | CASTÈLD DE PIERALTA | GARA DE PIERALTA-VALD',
-            note: '7 min kneeling shuttle + 4 min guaranteed level island-platform cushion'
+            note: '7 min kneeling shuttle (€0.00 TPV) + 4 min level island-platform cushion'
           });
           legs.push({
             led: 'R1 | GARA DE PIERALTA-VALD | PUONT-AUREL CENTRAL',
-            note: '19 min regional electric train (120–140 km/h · 550 mm level boarding)'
+            note: '19 min regional electric train (€0.00 TPV · 550 mm level boarding)'
           });
           total += 30;
         } else if (a !== 'puont-aurel') {
           legs.push({
             led: infoA.led,
-            note: infoA.min + ' min step-free run into Puont-Aurel Central'
+            note: infoA.min + ' min step-free run into Puont-Aurel Central · ' + infoA.legTag
           });
           total += infoA.min;
         }
@@ -1569,25 +1580,34 @@
         if (b === 'pieralta') {
           legs.push({
             led: 'R1 | PUONT-AUREL CENTRAL | GARA DE PIERALTA-VALD',
-            note: '19 min regional electric train + 4 min level island-platform transfer'
+            note: '19 min regional electric train (€0.00 TPV) + 4 min level island-platform transfer'
           });
           legs.push({
             led: 'C1 | CASTÈLD DE PIERALTA | PUORTA PRINCIPÀLD',
-            note: '7 min kneeling ridge shuttle (or Castèld Postèrna before 08:30)'
+            note: '7 min kneeling ridge shuttle (€0.00 TPV · or Castèld Postèrna before 08:30)'
           });
           total += 30;
         } else if (b !== 'puont-aurel') {
           legs.push({
             led: infoB.led,
-            note: infoB.min + ' min step-free arrival leg (zero faregates)'
+            note: infoB.min + ' min step-free arrival leg · ' + infoB.legTag
           });
           total += infoB.min;
         }
 
-        if (infoA.intl) fareText = infoA.intl;
-        else if (infoB.intl) fareText = infoB.intl;
+        if (infoA.intlKey && infoB.intlKey) {
+          hasIntl = true;
+          fareText = txtBothIntl;
+        } else if (infoA.intlKey === 'frankfurt' || infoB.intlKey === 'frankfurt') {
+          hasIntl = true;
+          fareText = txtFrankfurt;
+        } else if (infoA.intlKey === 'plzen' || infoB.intlKey === 'plzen') {
+          hasIntl = true;
+          fareText = txtPlzen;
+        }
       }
 
+      if (outFareLabel) outFareLabel.textContent = hasIntl ? labelIntl : labelTpv;
       outMin.textContent = total + ' min';
       outFare.textContent = fareText;
       outLegs.innerHTML = legs

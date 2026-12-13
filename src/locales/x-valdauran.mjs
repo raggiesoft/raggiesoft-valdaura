@@ -215,21 +215,21 @@ export const X_VALDAURAN = {
     seoTitle: 'Transpuorts Gratuìts TPV, Precontròtle Ferroviari e Autostrada A1',
     seoDesc:
       'Viatjàtz a 0 € sus els trens TPV Regio, el Metrò automatìc e l’autobùs C1 del castèld, amb EuroBahn EX e precontròtle BohemiaRail.',
-    eyebrow: 'Transpuorts Publìcs de Valdaura (TPV) · 100 % Gratuìts e Sensa Escalèrs',
-    title: 'Zèro Torniquèts Dempuèi l’Aeropuort de Francfòrt Fins a la Puorta del Castèld',
+    eyebrow: 'Transpuorts Publìcs de Valdaura (TPV) · Resèu TPV 100 % Gratuìt',
+    title: 'Trens Internacionàlds Sensa Escalièrs — 100 % Gratuìt Sus Tots els Servicis TPV',
     lead:
-      'Valdaura non possedìs cap aeropuort comerciàld civìld. L’impòst elevàld sus las veituras privadas (*Impòst d’Automòbild*) e las vinhetas de transit TIR finanzion un resèu 100 % gratuìt e accessible a {platformHeightMm} per cada abitànt e visitaire.',
+      'Valdaura non possedìs cap aeropuort comerciàld civìld. L’impòst elevàld sus las veituras privadas (*Impòst d’Automòbild*) e las vinhetas de transit TIR finanzion la gratuitàld totàlda ({tpvDomesticFareEur}, zèro torniquèts) sus tots els servicis nacionàlds TPV, mentre qu’els trens internacionàlds entrant al paìs aplicon lor tarifa comerciala normala.',
     corridorTitle: 'Assa Ferroviària Oèst–Èst e Tractàlds Internacionàlds',
     corridors: [
       {
-        badge: 'EuroBahn (EB) · EuroExpress (EX)',
+        badge: 'EuroBahn (EB) · EuroExpress (EX) · Bilhèt Internacionàld',
         heading: 'Ligam Schengen d’Auta Velocitad ({euroExpressSpeedKmh})',
-        body: 'Prenètz l’ascensuor de veire jos l’Aeropuort de Francfòrt (Frankfurt Flughafen Fernbahnhof) o montàtz a Munìc per un viatge dirècte sensa contròtle de fruntiera — amb arrèst unicamènt a Gara de Camp-Aurel / Base Aèria e terminus a {centralStation}.'
+        body: 'Prenètz l’ascensuor de veire jos l’Aeropuort de Francfòrt (Frankfurt Flughafen Fernbahnhof) o montàtz a Munìc amb un bilhèt EuroBahn abituàld per un viatge dirècte sensa contròtle de fruntiera — amb arrèst a Gara de Camp-Aurel e terminus a {centralStation}, ont totas las correspondéncias TPV sòn a €0,00.'
       },
       {
-        badge: 'BohemiaRail (BR) · EuroRapid (ER)',
+        badge: 'BohemiaRail (BR) · EuroRapid (ER) · Bilhèt Internacionàld',
         heading: 'Precontròtle Recipròc amb Chequia ({euroRapidSpeedKmh} Sensa Arrèst)',
-        body: 'Après el Tractàld d’Adesiòn a l’UE d’abrìld de 2003, el Quai 1 vitràld de {centralStation} e l’estaziòn de Praga asseguron el precontròtle doanèr recipròc : els trens EuroRapid travèrson l’anciàna gàbia de Svatý Brod a {euroRapidSpeedKmh} sensa s’arrestàr.'
+        body: 'Après el Tractàld d’Adesiòn a l’UE d’abrìld de 2003, el Quai 1 vitràld de {centralStation} e l’estaziòn de Praga asseguron el precontròtle dels viatjaduors munìts d’un bilhèt BohemiaRail : els trens EuroRapid travèrson l’anciàna gàbia de Svatý Brod a {euroRapidSpeedKmh} sensa s’arrestàr.'
       },
       {
         badge: 'TPV Regio (R1–R3) e TPV Metrò (M1/M2)',
