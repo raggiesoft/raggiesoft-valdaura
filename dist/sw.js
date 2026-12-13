@@ -10,10 +10,10 @@
  *   conjugate verbs, and run the 6-rule Latin compiler completely offline.
  * ============================================================================
  */
-var CACHE_NAME = "rs-valdaura-lexicon-0b7e79-a3dd95";
+var CACHE_NAME = "rs-valdaura-lexicon-v2-0b7e79-c50a72";
 var PRECACHE_URLS = [
   "/assets/styles.0b7e79dfdb.css",
-  "/assets/client.a3dd954166.js",
+  "/assets/client.c50a728770.js",
   "/assets/lexicon-emblem.svg",
   "/assets/lexicon-icon-192.png",
   "/assets/lexicon-icon-512.png",

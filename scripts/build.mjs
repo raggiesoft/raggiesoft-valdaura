@@ -350,6 +350,16 @@ function buildLocalizedHref(urlPrefix, routeSlug) {
   return routeSlug === '/' ? urlPrefix : `${urlPrefix}${routeSlug}`;
 }
 
+/**
+ * Builds a localized cross-portal URL to `pieralta.raggiesoft.com` (or back to
+ * `valdaura.raggiesoft.com`) carrying the active explicit `/<locale>` prefix so
+ * visitors never drop their chosen language when crossing between portals.
+ */
+function buildSisterHref(sisterOrigin, urlPrefix, routeSlug = '/') {
+  const pathPart = buildLocalizedHref(urlPrefix, routeSlug);
+  return pathPart === '/' ? sisterOrigin : `${sisterOrigin}${pathPart}`;
+}
+
 function resolveLexiconLangKey(localeCode) {
   if (localeCode === 'la') return 'la';
   if (localeCode === 'de') return 'de';
@@ -419,7 +429,7 @@ function renderHomePage(t, urlPrefix) {
         <div class="cta-row">
           <a class="btn-gold" href="${escapeHtml(buildLocalizedHref(urlPrefix, '/history'))}">${escapeHtml(t.home.ctaExploreHistory)}</a>
           <a class="btn-outline-light" href="${escapeHtml(buildLocalizedHref(urlPrefix, '/learn'))}">${escapeHtml(t.home.ctaLearnLanguage)}</a>
-          <a class="btn-outline-light" href="${escapeHtml(ORIGINS.pieralta)}">${escapeHtml(t.home.ctaCastlePortal)}</a>
+          <a class="btn-outline-light" href="${escapeHtml(buildSisterHref(ORIGINS.pieralta, urlPrefix, '/'))}">${escapeHtml(t.home.ctaCastlePortal)}</a>
         </div>
       </div>
       <figure class="hero-frame">
@@ -456,7 +466,7 @@ function renderHomePage(t, urlPrefix) {
           <h2 id="novel-companion-heading" class="section-title" style="margin-bottom:0.4rem;">The Keys to Pieralta</h2>
           <p style="color:var(--ink-secondary);margin:0 0 1rem;">${escapeHtml(t.meta.footerSummary)}</p>
           <div class="cta-row">
-            <a class="btn-azure" href="${escapeHtml(ORIGINS.pieralta)}">${escapeHtml(t.nav.castleCta)}</a>
+            <a class="btn-azure" href="${escapeHtml(buildSisterHref(ORIGINS.pieralta, urlPrefix, '/'))}">${escapeHtml(t.nav.castleCta)}</a>
             <a class="btn-surface" href="${escapeHtml(ORIGINS.books)}/pieralta">${escapeHtml(t.nav.bookCta)}</a>
           </div>
         </div>
@@ -464,7 +474,7 @@ function renderHomePage(t, urlPrefix) {
     </section>`;
 }
 
-function renderHistoryPage(t, localeCode = 'en-gb') {
+function renderHistoryPage(t, urlPrefix = '', localeCode = 'en-gb') {
   const convUi = CURRENCY_CONVERTER_UI[localeCode] || CURRENCY_CONVERTER_UI['en-gb'];
   const banknotesHtml = ESCUD_BANKNOTES.map(
     (b) => `
@@ -548,7 +558,7 @@ function renderHistoryPage(t, localeCode = 'en-gb') {
           <img src="${escapeHtml(IMAGES.checkpoint2003)}" width="1200" height="675" loading="lazy" alt="Checkpoint Delta 2003 Preserved Border Memorial Museum" />
           <figcaption class="civic-card-body">
             <span class="section-kicker">2003 · Preserved Civic Memorial</span>
-            <strong class="civic-card-title"><a href="${escapeHtml(ORIGINS.pieralta)}/checkpoint-delta">Checkpoint Delta Museum &amp; Preserve</a></strong>
+            <strong class="civic-card-title"><a href="${escapeHtml(buildSisterHref(ORIGINS.pieralta, urlPrefix, '/checkpoint-delta'))}">Checkpoint Delta Museum &amp; Preserve</a></strong>
           </figcaption>
         </figure>
       </div>
@@ -720,7 +730,7 @@ function renderGovernmentPage(t, localeCode = 'en-gb') {
     </section>`;
 }
 
-function renderTransitPage(t, localeCode = 'en-gb') {
+function renderTransitPage(t, urlPrefix = '', localeCode = 'en-gb') {
   const planUi = TPV_PLANNER_UI[localeCode] || TPV_PLANNER_UI['en-gb'];
   const stationOptionsFromHtml = TPV_STATIONS.map(
     (s) =>
@@ -758,7 +768,7 @@ function renderTransitPage(t, localeCode = 'en-gb') {
         <h1 id="transit-heading" class="hero-title">${escapeHtml(t.transit.title)}</h1>
         <p class="hero-lead">${escapeHtml(t.transit.lead)}</p>
         <div class="cta-row">
-          <a class="btn-gold" href="${escapeHtml(ORIGINS.pieralta)}/visit">${escapeHtml(t.nav.castleCta)}</a>
+          <a class="btn-gold" href="${escapeHtml(buildSisterHref(ORIGINS.pieralta, urlPrefix, '/visit'))}">${escapeHtml(t.nav.castleCta)}</a>
         </div>
       </div>
       <figure class="hero-frame">
@@ -1675,14 +1685,14 @@ function renderDocumentShell({
     })
     .join('');
 
+  const effectiveSlug = routeSlug || '/';
+  const explicitLocaleCode = indexable && urlPrefix ? localeDef.code : '';
+  const bareRouteSlug = indexable && !urlPrefix ? routeSlug : '';
+
   const flagPillsHtml = LOCALE_DEFINITIONS.map((def) => {
-    const targetPrefix = def.code === 'x-valdauran' && urlPrefix === '' ? '' : def.urlPrefix;
-    const targetHref =
-      def.code === 'x-valdauran' && urlPrefix !== '/x-valdauran'
-        ? buildLocalizedHref('/x-valdauran', routeSlug)
-        : buildLocalizedHref(targetPrefix, routeSlug);
+    const targetHref = buildLocalizedHref(def.urlPrefix, effectiveSlug);
     const isCurrent = localeDef.code === def.code;
-    return `<a class="flag-pill" href="${escapeHtml(targetHref)}" lang="${escapeHtml(def.htmlLang)}" title="${escapeHtml(def.nativeName)}" aria-label="${escapeHtml(def.nativeName)}"${isCurrent ? ' aria-current="true"' : ''}>${FLAG_SVGS[def.code]}<span class="flag-pill-name">${escapeHtml(def.nativeName)}</span><span class="flag-pill-code">${escapeHtml(def.shortCode)}</span></a>`;
+    return `<a class="flag-pill" data-set-locale="${escapeHtml(def.code)}" href="${escapeHtml(targetHref)}" lang="${escapeHtml(def.htmlLang)}" title="${escapeHtml(def.nativeName)}" aria-label="${escapeHtml(def.nativeName)}"${isCurrent ? ' aria-current="true"' : ''}>${FLAG_SVGS[def.code]}<span class="flag-pill-name">${escapeHtml(def.nativeName)}</span><span class="flag-pill-code">${escapeHtml(def.shortCode)}</span></a>`;
   }).join('');
 
   const switchBannerHtml = showSwitchBanner
@@ -1694,7 +1704,7 @@ function renderDocumentShell({
         ${LOCALE_DEFINITIONS.filter((d) => d.code !== 'x-valdauran')
           .map(
             (d) =>
-              `<a class="switch-flag-chip" data-switch-locale="${escapeHtml(d.code)}" href="${escapeHtml(buildLocalizedHref(d.urlPrefix, routeSlug))}" lang="${escapeHtml(d.htmlLang)}">${FLAG_SVGS[d.code]}<span>${escapeHtml(d.nativeName)}</span></a>`
+              `<a class="switch-flag-chip" data-switch-locale="${escapeHtml(d.code)}" data-set-locale="${escapeHtml(d.code)}" href="${escapeHtml(buildLocalizedHref(d.urlPrefix, effectiveSlug))}" lang="${escapeHtml(d.htmlLang)}">${FLAG_SVGS[d.code]}<span>${escapeHtml(d.nativeName)}</span></a>`
           )
           .join('')}
       </div>
@@ -1703,7 +1713,7 @@ function renderDocumentShell({
     : '';
 
   return `<!DOCTYPE html>
-<html lang="${escapeHtml(localeDef.htmlLang)}"${translateAttrs} data-lamp-mode="auto">
+<html lang="${escapeHtml(localeDef.htmlLang)}"${translateAttrs} data-lamp-mode="auto" data-site-locale="${escapeHtml(explicitLocaleCode)}">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />${googleNoTranslateMeta}
@@ -1734,12 +1744,70 @@ function renderDocumentShell({
 
   <script>
     (function () {
+      var LOCALE_KEY = 'rs_valdaura_locale';
+      var VALID = { 'x-valdauran': 1, 'en-gb': 1, 'en-us': 1, 'en-ca': 1, de: 1, fr: 1, 'fr-ca': 1, la: 1 };
+      var EXPLICIT = ${JSON.stringify(explicitLocaleCode)};
+      var BARE_SLUG = ${JSON.stringify(bareRouteSlug)};
+
+      function readCookieLocale() {
+        try {
+          var parts = (document.cookie || '').split(';');
+          for (var i = 0; i < parts.length; i++) {
+            var kv = parts[i].trim();
+            if (kv.indexOf(LOCALE_KEY + '=') === 0) {
+              var val = decodeURIComponent(kv.slice(LOCALE_KEY.length + 1)).toLowerCase();
+              if (VALID[val]) return val;
+            }
+          }
+        } catch (e) {}
+        return '';
+      }
+
+      function readSavedLocale() {
+        var fromCookie = readCookieLocale();
+        if (fromCookie) return fromCookie;
+        try {
+          var fromStorage = (window.localStorage.getItem(LOCALE_KEY) || '').toLowerCase();
+          if (VALID[fromStorage]) return fromStorage;
+        } catch (e) {}
+        return '';
+      }
+
+      function writeSavedLocale(code) {
+        if (!VALID[code]) return;
+        try {
+          var host = (window.location.hostname || '').toLowerCase();
+          var isShared = host === 'raggiesoft.com' || host.slice(-15) === '.raggiesoft.com';
+          var dom = isShared ? '; Domain=.raggiesoft.com' : '';
+          var sec = window.location.protocol === 'https:' ? '; Secure' : '';
+          document.cookie = LOCALE_KEY + '=' + encodeURIComponent(code) + dom + '; Path=/; Max-Age=31536000; SameSite=Lax' + sec;
+        } catch (e) {}
+        try {
+          window.localStorage.setItem(LOCALE_KEY, code);
+        } catch (e2) {}
+      }
+
       try {
         var m = window.localStorage.getItem('rs_valdaura_lamp_mode');
         if (m === 'light' || m === 'dark') {
           document.documentElement.setAttribute('data-lamp-mode', m);
         }
-      } catch (e) {}
+      } catch (e3) {}
+
+      if (EXPLICIT) {
+        writeSavedLocale(EXPLICIT);
+      } else if (BARE_SLUG) {
+        var saved = readSavedLocale();
+        if (saved) {
+          writeSavedLocale(saved);
+          if (saved !== 'x-valdauran') {
+            var destPath = '/' + saved + (BARE_SLUG === '/' ? '' : BARE_SLUG);
+            if (window.location.pathname !== destPath) {
+              window.location.replace(destPath + (window.location.search || '') + (window.location.hash || ''));
+            }
+          }
+        }
+      }
     })();
   </script>
 
@@ -1760,8 +1828,8 @@ function renderDocumentShell({
       <span class="rs-network-label">RaggieSoft Network:</span>
       <ul class="rs-network-links">
         <li><a href="https://raggiesoft.com">🌐 Hub</a></li>
-        <li><a href="https://valdaura.raggiesoft.com" aria-current="page" class="is-active">🏔️ Valdaura</a></li>
-        <li><a href="https://pieralta.raggiesoft.com">🏰 Pieralta</a></li>
+        <li><a href="${escapeHtml(buildSisterHref(ORIGINS.valdaura, urlPrefix, '/'))}" aria-current="page" class="is-active">🏔️ Valdaura</a></li>
+        <li><a href="${escapeHtml(buildSisterHref(ORIGINS.pieralta, urlPrefix, '/'))}">🏰 Pieralta</a></li>
         <li><a href="https://books.raggiesoft.com">📚 Books</a></li>
         <li><a href="https://lore.raggiesoft.com">📖 Lore</a></li>
         <li><a href="https://updates.raggiesoft.com">📰 Updates</a></li>
@@ -1857,7 +1925,7 @@ function renderDocumentShell({
         <li><a href="${escapeHtml(buildLocalizedHref(urlPrefix, '/transit'))}">${escapeHtml(bodyLocale.nav.transit)}</a></li>
         <li><a href="${escapeHtml(buildLocalizedHref(urlPrefix, '/learn'))}">${escapeHtml(bodyLocale.nav.learn)}</a></li>
         <li><a href="${escapeHtml(buildLocalizedHref(urlPrefix, '/learn/lexicon'))}">Lexicòn Valdauràn</a></li>
-        <li><a href="${escapeHtml(ORIGINS.pieralta)}">${escapeHtml(bodyLocale.nav.castleCta)}</a></li>
+        <li><a href="${escapeHtml(buildSisterHref(ORIGINS.pieralta, urlPrefix, '/'))}">${escapeHtml(bodyLocale.nav.castleCta)}</a></li>
         <li><a href="${escapeHtml(ORIGINS.books)}/pieralta">${escapeHtml(bodyLocale.nav.bookCta)}</a></li>
         <li><a href="https://raggiesoft.com">RaggieSoft Home</a></li>
         <li><a href="https://raggiesoft.com/about/privacy">Privacy Policy</a></li>
@@ -1944,7 +2012,7 @@ function buildSite() {
       sectionKey: 'history',
       ogImage: IMAGES.ogCheckpoint,
       ogImageAlt: 'Historical Memory & Five Currency Eras of Republica de Valdaura',
-      renderFn: (t, _prefix, code) => renderHistoryPage(t, code)
+      renderFn: (t, prefix, code) => renderHistoryPage(t, prefix, code)
     },
     {
       slug: '/government',
@@ -1958,7 +2026,7 @@ function buildSite() {
       sectionKey: 'transit',
       ogImage: IMAGES.ogHome,
       ogImageAlt: '100% Fare-Free TPV Rail, Automated Metrò & Route C1 Castle Shuttle',
-      renderFn: (t, _prefix, code) => renderTransitPage(t, code)
+      renderFn: (t, prefix, code) => renderTransitPage(t, prefix, code)
     },
     {
       slug: '/learn',
@@ -2140,7 +2208,7 @@ function buildSite() {
   }
 
   // Emit Offline-First Service Worker (`dist/sw.js`)
-  const cacheVersion = `rs-valdaura-lexicon-${cssHash.slice(0, 6)}-${jsHash.slice(0, 6)}`;
+  const cacheVersion = `rs-valdaura-lexicon-v2-${cssHash.slice(0, 6)}-${jsHash.slice(0, 6)}`;
   const precacheAssets = [
     cssHref,
     jsHref,
