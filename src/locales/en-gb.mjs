@@ -271,12 +271,35 @@ export const EN_GB = {
       'While government statutes in {capitalCity} historically used European civil-code French (fr-FR), thousands of Royal Canadian Air Force and Army families rotating through Valdaura Joint NATO Air Base—plus Cuont Benedìt’s own lifelong Sherbrooke, Québec family circle—made Canadian French (fr-CA) warmly celebrated across the valley. Click between the French Tricolore and Québec Fleurdelisé flags in our header to compare!',
     dictTitle: 'Instant Searchable Quadrilingual Lexicon',
     dictPlaceholder: 'Filter by Valdauràn, Latin, English, German, or French (e.g. Castèld, lift, shield, Aufzug)...',
-    desktopEyebrow: 'Institut Nacionàld de la Lengua Valdaurana · Official Desktop Publication',
-    desktopTitle: 'Lexicòn Valdauràn for Windows',
+    desktopEyebrow: 'Institut Nacionàld de la Lengua Valdaurana · Multiplatform Reference Suite',
+    desktopTitle: 'Lexicòn Valdauràn — Web App, Windows, Mac, iPhone, iPad & Vision',
     desktopBody:
-      'Study offline across nine languages — translating between Valdauràn, US/UK/Canadian English, German, European and Québécois French, Czech across Puorta d’Orient, and Classical Roman Latin. Starts with a compact web setup and adds extra language packs, spoken prosody cues, and the illustrated User Guide on demand in one click.',
-    desktopBadge: 'Nine-Language Desktop Edition · Preview 0.1',
+      'Translate across all nine languages (459 headwords, 72 language pairs, IPA pronunciation, verb conjugations, and live 6-rule Latin derivation) anywhere — right in your browser with full offline support at /learn/lexicon, on Windows, or natively across Mac, iPhone, iPad, and Apple Vision Pro.',
+    desktopBadge: 'Nine-Language Suite · 459 Headwords · Offline Ready',
+    pwaLaunchCta: 'Open Full Lexicòn Web App',
     desktopCtaWeb: 'Download for Windows',
     desktopCtaOffline: 'Full Offline Installer'
+  },
+  lexiconPwa: {
+    seoTitle: 'Lexicòn Valdauràn — 9-Language Dictionary & Offline App',
+    seoDesc:
+      'Translate 459 words across Valdauràn, US/UK/CA English, German, European & Québec French, Czech, and Roman Latin with IPA, verbs, and offline mode.',
+    eyebrow: 'Institut Nacionàld de la Lengua Valdaurana · Official Reference Publication',
+    title: 'Lexicòn Valdauràn',
+    lead:
+      'Nine-language bidirectional translation studio, six-rule Roman Latin sound-law compiler, word-by-word sentence glosser, and eight-verb conjugation reference — built to run smoothly online or offline across Web, Windows, Mac, iPhone, iPad, and Apple Vision Pro.',
+    backToLearn: '← Back to Language Academy',
+    offlineReadyBadge: 'Offline-Capable Web App · 459 Headwords × 9 Languages',
+    pwaCardTitle: 'Installable Offline Web App (Any Device)',
+    pwaCardBody:
+      'Add Lexicòn Valdauràn to your Home Screen, Dock, or Desktop directly from this browser page. Once visited, all 459 nine-language entries, verb tables, and sound laws remain available even on mountain rail tunnels without a signal.',
+    winCardTitle: 'Lexicòn Valdauràn for Windows',
+    winCardBody:
+      'Native Windows desktop studio featuring instant keyboard navigation, nine modular language packs, spoken pronunciation cues, word-by-word sentence glossing, and an illustrated offline manual.',
+    appleCardTitle: 'Lexicòn Valdauràn for Mac, iPhone, iPad & Apple Vision Pro',
+    appleCardBody:
+      'Universal native SwiftUI companion designed for macOS, iOS, iPadOS, and spatial computing on visionOS — clearly presented as an Ocean View Archives constructed-language and nine-language literary study companion (signed Apple distribution arriving upon Apple Developer enrolment).',
+    ovaMetadataNote:
+      'Ocean View Archives Literary Metadata: Republica de Valdaura, Castèld de Pieralta, and the Institut Nacionàld de la Lengua Valdaurana are fictional worldbuilding creations from the novel The Keys to Pieralta by Michael P. Ragsdale. All English (US/UK/CA), German, French (Europe/Québec), Czech, and Classical Roman Latin translations are authentic real-world language study entries.'
   }
 };

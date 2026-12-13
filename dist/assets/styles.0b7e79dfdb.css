@@ -1603,6 +1603,301 @@
     font-size: 0.88rem;
     color: var(--ink-primary);
   }
+
+  /* ==========================================================================
+   * LEXICÒN VALDAURÀN 9×9 OFFLINE PWA STUDIO (`/learn/lexicon`)
+   * ========================================================================== */
+  .pwa-app-shell {
+    background: var(--bg-surface);
+    border: 2px solid var(--border-strong);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-card);
+  }
+
+  .pwa-masthead {
+    background: linear-gradient(135deg, #0b1f3a 0%, #153c70 65%, #1d3557 100%);
+    color: #f8fafc;
+    padding: 1.5rem 1.65rem;
+    border-bottom: 2px solid rgba(240, 180, 41, 0.65);
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+  }
+
+  .pwa-masthead-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+  }
+
+  .pwa-title-row {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    flex-wrap: wrap;
+  }
+
+  .pwa-app-emblem {
+    width: 3.1rem;
+    height: 3.1rem;
+    border-radius: 0.85rem;
+    border: 2px solid rgba(240, 180, 41, 0.8);
+    flex-shrink: 0;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.35);
+  }
+
+  .pwa-tabs-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    padding: 0.85rem 1.35rem;
+    background: var(--bg-elevated);
+    border-bottom: 1px solid var(--border-strong);
+  }
+
+  .pwa-tab-btn {
+    appearance: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    min-height: 2.55rem;
+    padding: 0.45rem 0.95rem;
+    border-radius: var(--radius-sm);
+    background: var(--bg-surface);
+    color: var(--ink-primary);
+    border: 1px solid var(--border-strong);
+    font-family: inherit;
+    font-size: 0.86rem;
+    font-weight: 700;
+    cursor: pointer;
+  }
+
+  .pwa-tab-btn:hover {
+    border-color: var(--accent-azure);
+  }
+
+  .pwa-tab-btn[aria-selected="true"] {
+    background: var(--accent-azure);
+    color: var(--accent-azure-ink);
+    border-color: var(--accent-azure);
+  }
+
+  .pwa-workspace-panel {
+    padding: 1.45rem;
+  }
+
+  @media (max-width: 767.98px) {
+    .pwa-masthead {
+      padding: 1.15rem;
+    }
+    .pwa-tabs-bar {
+      padding: 0.65rem 0.95rem;
+    }
+    .pwa-workspace-panel {
+      padding: 1.05rem;
+    }
+  }
+
+  /* 9×9 Any-to-Any Language Pair Selector Row */
+  .pwa-pair-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+    align-items: end;
+    margin-bottom: 1rem;
+  }
+
+  @media (min-width: 720px) {
+    .pwa-pair-grid {
+      grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    }
+  }
+
+  .pwa-swap-btn {
+    min-height: 2.75rem;
+    min-width: 2.85rem;
+    padding: 0.45rem 0.9rem;
+    font-weight: 800;
+  }
+
+  /* A–Z Alphabet Index Strip */
+  .dict-az-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.28rem;
+    margin: 0.75rem 0;
+  }
+
+  .dict-az-btn {
+    appearance: none;
+    min-width: 2.05rem;
+    min-height: 2.05rem;
+    padding: 0.2rem 0.45rem;
+    border-radius: 0.4rem;
+    border: 1px solid var(--border-strong);
+    background: var(--bg-elevated);
+    color: var(--ink-primary);
+    font-family: var(--font-mono);
+    font-size: 0.76rem;
+    font-weight: 800;
+    cursor: pointer;
+  }
+
+  .dict-az-btn:hover {
+    border-color: var(--accent-azure);
+  }
+
+  .dict-az-btn[aria-pressed="true"] {
+    background: var(--accent-azure);
+    color: var(--accent-azure-ink);
+    border-color: var(--accent-azure);
+  }
+
+  /* IPA, Gender, Plural & Action Toolbar inside Dictionary Cards */
+  .dict-meta-pills {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.35rem;
+    margin-top: 0.25rem;
+  }
+
+  .dict-ipa-badge {
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    padding: 0.1rem 0.48rem;
+    border-radius: 0.35rem;
+    background: var(--bg-elevated);
+    color: var(--ink-secondary);
+    border: 1px solid var(--border-subtle);
+  }
+
+  .dict-card-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+    flex-shrink: 0;
+  }
+
+  .dict-save-btn[aria-pressed="true"] {
+    background: var(--accent-gold-soft);
+    color: var(--ink-primary);
+    border-color: var(--accent-gold);
+  }
+
+  /* Expandable 9-Language Side-by-Side Matrix inside Each Entry Card */
+  .dict-nine-details {
+    border-top: 1px dashed var(--border-subtle);
+    padding-top: 0.5rem;
+    font-size: 0.8rem;
+  }
+
+  .dict-nine-details summary {
+    cursor: pointer;
+    font-weight: 700;
+    color: var(--accent-azure);
+    padding: 0.2rem 0;
+  }
+
+  .dict-nine-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+    gap: 0.4rem;
+    margin-top: 0.5rem;
+  }
+
+  .dict-nine-cell {
+    background: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-radius: 0.38rem;
+    padding: 0.35rem 0.55rem;
+  }
+
+  .dict-nine-code {
+    display: block;
+    font-family: var(--font-mono);
+    font-size: 0.68rem;
+    font-weight: 800;
+    color: var(--ink-muted);
+    text-transform: uppercase;
+  }
+
+  .dict-nine-val {
+    font-weight: 700;
+    color: var(--ink-primary);
+  }
+
+  /* Zero-Result Fuzzy Suggestions & Live 6-Rule Fallback Panel */
+  .dict-fallback-panel {
+    background: var(--bg-elevated);
+    border: 1px solid var(--border-strong);
+    border-left: 4px solid var(--accent-gold);
+    border-radius: var(--radius-md);
+    padding: 1.1rem 1.25rem;
+    margin: 0.85rem 0;
+  }
+
+  /* Word-by-Word Sentence Glosser Tokens */
+  .glosser-tokens-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(185px, 1fr));
+    gap: 0.75rem;
+    margin-top: 1rem;
+  }
+
+  .glosser-token-card {
+    background: var(--bg-elevated);
+    border: 1px solid var(--border-strong);
+    border-top: 3px solid var(--accent-azure);
+    border-radius: var(--radius-sm);
+    padding: 0.75rem 0.85rem;
+  }
+
+  .glosser-surface {
+    font-family: var(--font-serif);
+    font-size: 1.15rem;
+    font-weight: 800;
+    color: var(--ink-primary);
+    display: block;
+  }
+
+  .glosser-meaning {
+    font-size: 0.88rem;
+    font-weight: 700;
+    color: var(--accent-azure);
+    display: block;
+    margin: 0.18rem 0;
+  }
+
+  .glosser-etym {
+    font-family: var(--font-mono);
+    font-size: 0.73rem;
+    color: var(--ink-muted);
+    display: block;
+  }
+
+  /* Verb Conjugation Selector & 4-Tense Paradigm Grid */
+  .verb-pills-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    margin-bottom: 1.15rem;
+  }
+
+  .verb-tenses-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  @media (min-width: 780px) {
+    .verb-tenses-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
 }
 
 /* ============================================================================

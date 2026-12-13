@@ -285,12 +285,35 @@ export const LA = {
       'In hoc portali Lingua Latina Romana classica (Pronuntiatio Restituta saeculi primi a.Chr.n. – secundi p.Chr.n., minime Latina ecclesiastica) adhibetur, eadem ratione qua chartae Romanae in La Biblioteca de Pieralta apud {capitalCity} leguntur. Praeterea, propter familias Canadenses apud castra NATO et propinquos Comitis Benedicti ex urbe Sherbrooke, tam Francogallica Europaea (fr-FR) quam Canadensis (fr-CA) summo honore coluntur.',
     dictTitle: 'Index Etymologicus Quattuor Linguarum et Stirpium Latinarum',
     dictPlaceholder: 'Quaere voce Valdaurana, Latina Romana, Anglica, Germanica, vel Francogallica (e.g. Castellum, Scutum, Comes)...',
-    desktopEyebrow: 'Institut Nacionàld de la Lengua Valdaurana · Editio Publica Computatralis',
-    desktopTitle: 'Lexicòn Valdauràn ad Systema Windows',
+    desktopEyebrow: 'Institut Nacionàld de la Lengua Valdaurana · Thesaurus Omnium Instrumentorum',
+    desktopTitle: 'Lexicòn Valdauràn — Instrumentum Web, Windows, Mac, iPhone & iPad',
     desktopBody:
-      'Stude sine nexu interretiali per novem linguas — vertens inter sermonem Valdauranum, Anglicum (US, UK, CA), Germanicum, Francogallicum Europaeum et Quebecensem, Bohemicum trans Puorta d’Orient, atque Linguam Latinam Romanam Classicam. Ab institutione brevi incipit ac fasciculos linguarum additicios, sonos pronuntiationis, et librum manualem illustratum uno ictu adsciscit.',
-    desktopBadge: 'Editio Computatralis Novem Linguarum · Specimen 0.1',
+      'Verte inter omnes novem linguas (459 lemmata, 72 paria linguarum, notas IPA, coniugationes verborum, et sex leges sonorum) tam in navigatro sine nexu interretiali apud /learn/lexicon quam in Windows, Mac, iPhone, iPad, et Apple Vision Pro.',
+    desktopBadge: 'Editio Novem Linguarum · CDLVIX Lemmata · Sine Interreti',
+    pwaLaunchCta: 'Aperi Instrumentum Web Lexicòn',
     desktopCtaWeb: 'Deprome ad Windows',
     desktopCtaOffline: 'Institutio Plena Sine Interreti'
+  },
+  lexiconPwa: {
+    seoTitle: 'Lexicòn Valdauràn — Lexicon IX Linguarum et Grammatica',
+    seoDesc:
+      'Verte CDLVIX vocabula inter Valdauranam, Latinam Romanam, Anglicam, Germanicam, Francogallicam, et Bohemicam cum tabulis verborum.',
+    eyebrow: 'Institut Nacionàld de la Lengua Valdaurana · Editio Philologica',
+    title: 'Lexicòn Valdauràn',
+    lead:
+      'Thesaurus novem linguarum mutuus, compilatrum sex legum phoneticarum ex Lingua Latina Romana, explanatio sententiarum verbum pro verbo, et tabulae octo verborum — tam cum interreti quam sine nexu operans.',
+    backToLearn: '← Redi ad Scholam Linguae',
+    offlineReadyBadge: 'Instrumentum Sine Interreti · CDLVIX Lemmata × IX Linguae',
+    pwaCardTitle: 'Instrumentum Web Instituendum (Omnia Genera)',
+    pwaCardBody:
+      'Adde Lexicòn Valdauràn tabulae domesticae vel mensae computatrali directe ex navigatro. Semel apertum, omnia 459 lemmata et paradigmata verborum etiam sine nexu retiali praesto manent.',
+    winCardTitle: 'Lexicòn Valdauràn ad Windows',
+    winCardBody:
+      'Programma nativum Windows cum novem fasciculis linguarum, vocis pronuntiatione, analysi sententiarum, et libro manuali illustrato.',
+    appleCardTitle: 'Lexicòn Valdauràn ad Mac, iPhone, iPad & Apple Vision Pro',
+    appleCardBody:
+      'Programma universale SwiftUI ad macOS, iOS, iPadOS, et visionOS compositum — aperte inscriptum ut comes studiorum philologicorum et fabulae Ocean View Archives.',
+    ovaMetadataNote:
+      'Nota Litteraria (Ocean View Archives): Republica de Valdaura, Castèld de Pieralta, et Institut Nacionàld sunt res fictae ex fabula The Keys to Pieralta a Michaele P. Ragsdale scripta. Omnes autem voces Latinae Romanae, Anglicae, Germanicae, Francogallicae, et Bohemicae ad verum usum grammaticum compositae sunt.'
   }
 };

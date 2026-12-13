@@ -2,26 +2,30 @@
  * @license MIT
  * ============================================================================
  * READ-ALONG TEACHING OVERVIEW: src/client.js
- * Property: https://valdaura.raggiesoft.com (Republica de Valdaura Civic Portal)
+ * Property: https://valdaura.raggiesoft.com (`/learn` & `/learn/lexicon` PWA)
  * ============================================================================
- * PLAIN-ENGLISH PURPOSE (PROGRESSIVE ENHANCEMENT IN THE BROWSER):
- *   Every single page across all 7 languages on `valdaura.raggiesoft.com` is
- *   pre-rendered as static HTML5 first—so search engines, social-media cards,
- *   and screen readers work immediately even if JavaScript is disabled.
+ * PLAIN-ENGLISH PURPOSE (PROGRESSIVE ENHANCEMENT & OFFLINE PWA ENGINE):
+ *   Every page across all 8 website locales on `valdaura.raggiesoft.com` is
+ *   pre-rendered as static HTML5 first—so search engines, social share cards,
+ *   and assistive readers work immediately even before JavaScript runs.
  *
- *   Once the browser loads, this lightweight script enhances four features:
+ *   Once loaded in the browser, this script powers:
  *     1. Daylight / Auto / Evening Lamp Switcher (`data-lamp-mode`).
- *     2. Smart Browser-Language Recommendation on the `Valdauràn` Switch Banner:
- *        Checks `navigator.languages` (e.g. `fr-CA`, `en-CA`, `en-US`, `de-DE`,
- *        `fr-FR`, `en-GB`) and highlights the visitor's closest flag button
- *        with a subtle "Recommended" badge—without ever hijacking or auto-
- *        redirecting away from the native `Valdauràn` landing experience!
- *     3. Live 6-Rule Vulgar Latin -> Valdauràn Sound-Shift Compiler on `/learn`.
- *     4. Click-to-Hear Traveller's Phrasebook (`autoplay: false`) & Instant
- *        Quadrilingual Lexicon Filter on `/learn`.
- *     5. Accessible Desktop Flag Language Picker Popover (`[data-locale-picker]`)
- *        with `aria-expanded`, `Escape` focus return, and outside-click dismiss
- *        (rendering inline as a 2-column touch grid inside mobile drawers).
+ *     2. Browser-Language Recommendation on the native `Valdauràn` banner.
+ *     3. Accessible Desktop Flag Language Picker Popover (`[data-locale-picker]`).
+ *     4. Live 6-Rule Vulgar Latin -> Valdauràn Sound-Shift Compiler.
+ *     5. Comprehensive 459-Entry, 9-Language Dictionary Engine on both `/learn`
+ *        and `/learn/lexicon` — featuring accent-folded & plural/alias-aware
+ *        search ("sister" and "sisters" both match `Sorèlda`), relevance
+ *        ranking, Levenshtein fuzzy "Closest matches" suggestions, live 6-rule
+ *        Latin fallback, ★ Saved Words, and click-to-hear pronunciation
+ *        (`autoplay: false`) across all 9 languages.
+ *     6. Standalone `/learn/lexicon` 5-Workspace Offline PWA Studio:
+ *        - Any-to-Any `9 × 9` (`72`-pair) From/Swap/To translation
+ *        - Word-by-Word Valdauràn Sentence Glosser
+ *        - Interactive 8-Verb Conjugation Explorer
+ *        - Offline Service Worker (`/sw.js`) & `beforeinstallprompt` installer
+ *     7. TPV Fare-Free Journey Planner (`/transit`) & Currency Converter (`/history`).
  * ============================================================================
  */
 (function () {
@@ -30,6 +34,107 @@
   document.documentElement.setAttribute('data-js-ready', 'true');
 
   var LAMP_STORAGE_KEY = 'rs_valdaura_lamp_mode';
+  var SAVED_WORDS_KEY = 'rs_valdaura_saved_words_v1';
+
+  var SPEECH_LANG_MAP = {
+    'x-valdauran': 'it-IT',
+    'en-us': 'en-US',
+    'en-gb': 'en-GB',
+    'en-ca': 'en-CA',
+    de: 'de-DE',
+    fr: 'fr-FR',
+    'fr-ca': 'fr-CA',
+    cs: 'cs-CZ',
+    la: 'it-IT'
+  };
+
+  /* --------------------------------------------------------------------------
+   * SHARED STRING & DIACRITIC HELPERS (ACCENT-FOLDED & FUZZY SEARCH)
+   * -------------------------------------------------------------------------- */
+  function escapeHtmlText(val) {
+    return String(val == null ? '' : val)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
+  }
+
+  function foldSearchText(raw) {
+    var str = String(raw || '').toLowerCase();
+    if (typeof str.normalize === 'function') {
+      str = str.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    }
+    return str
+      .replace(/œ/g, 'oe')
+      .replace(/æ/g, 'ae')
+      .replace(/ß/g, 'ss')
+      .replace(/[’‘`']/g, "'")
+      .trim();
+  }
+
+  function levenshteinDistance(a, b) {
+    if (a === b) return 0;
+    if (!a.length) return b.length;
+    if (!b.length) return a.length;
+    if (Math.abs(a.length - b.length) > 4) return 99;
+    var prev = [];
+    var curr = [];
+    var i;
+    var j;
+    for (j = 0; j <= b.length; j++) prev[j] = j;
+    for (i = 1; i <= a.length; i++) {
+      curr[0] = i;
+      for (j = 1; j <= b.length; j++) {
+        var cost = a.charAt(i - 1) === b.charAt(j - 1) ? 0 : 1;
+        curr[j] = Math.min(curr[j - 1] + 1, prev[j] + 1, prev[j - 1] + cost);
+      }
+      var tmp = prev;
+      prev = curr;
+      curr = tmp;
+    }
+    return prev[b.length];
+  }
+
+  function loadSavedWordIds() {
+    try {
+      var raw = window.localStorage.getItem(SAVED_WORDS_KEY);
+      if (!raw) return {};
+      var arr = JSON.parse(raw);
+      var map = {};
+      if (Array.isArray(arr)) {
+        for (var i = 0; i < arr.length; i++) {
+          if (arr[i]) map[String(arr[i])] = true;
+        }
+      }
+      return map;
+    } catch (e) {
+      return {};
+    }
+  }
+
+  function persistSavedWordIds(map) {
+    try {
+      var list = Object.keys(map).filter(function (k) {
+        return !!map[k];
+      });
+      window.localStorage.setItem(SAVED_WORDS_KEY, JSON.stringify(list));
+    } catch (e) {
+      /* Ignore storage restrictions in private browsing modes. */
+    }
+  }
+
+  function speakTextInLanguage(text, langCode) {
+    var phrase = String(text || '').trim();
+    if (!phrase || !('speechSynthesis' in window) || typeof window.SpeechSynthesisUtterance !== 'function') {
+      return;
+    }
+    window.speechSynthesis.cancel();
+    var utter = new window.SpeechSynthesisUtterance(phrase);
+    utter.lang = SPEECH_LANG_MAP[langCode] || 'it-IT';
+    utter.rate = langCode === 'x-valdauran' || langCode === 'la' ? 0.9 : 0.95;
+    window.speechSynthesis.speak(utter);
+  }
 
   /* --------------------------------------------------------------------------
    * 1. DAYLIGHT / AUTO / EVENING THEME SWITCHER
@@ -91,6 +196,7 @@
       if (tag === 'fr-ca' || tag.indexOf('fr-ca') === 0) return 'fr-ca';
       if (tag.indexOf('fr') === 0) return 'fr';
       if (tag.indexOf('de') === 0) return 'de';
+      if (tag.indexOf('cs') === 0) return 'cs';
       if (tag === 'la' || tag.indexOf('la-') === 0) return 'la';
       if (tag === 'en-ca' || tag.indexOf('en-ca') === 0) return 'en-ca';
       if (tag === 'en-us' || tag.indexOf('en-us') === 0) return 'en-us';
@@ -104,6 +210,7 @@
     if (!banner) return;
 
     var preferred = detectPreferredLocaleCode();
+    if (preferred === 'cs') preferred = 'en-gb';
     var recommendedLabel = banner.getAttribute('data-recommended-text') || 'Recommended';
     var chip = banner.querySelector('[data-switch-locale="' + preferred + '"]');
     if (!chip) return;
@@ -116,7 +223,7 @@
   }
 
   /* --------------------------------------------------------------------------
-   * 3. LIVE 6-RULE VULGAR LATIN -> VALDAURÀN COMPILER SANDBOX (`/learn`)
+   * 3. LIVE 6-RULE VULGAR LATIN -> VALDAURÀN COMPILER SANDBOX
    * -------------------------------------------------------------------------- */
   var CANONICAL_PRESETS = {
     castellum: {
@@ -158,6 +265,11 @@
       output: 'Cuont',
       phonetic: 'KWONT',
       steps: ['Comes / Comitem', 'Comt- (R1)', 'Cuont (R4: O -> UO)']
+    },
+    sororella: {
+      output: 'Sorèlda',
+      phonetic: 'soh-RÈL-dah',
+      steps: ['Sororella', 'Sorella (haplology)', 'Sorèlda (R2: -LL- -> -LD)']
     }
   };
 
@@ -268,26 +380,23 @@
   }
 
   /* --------------------------------------------------------------------------
-   * 4. CLICK-TO-HEAR PHRASEBOOK (`autoplay: false`) & LEXICON SEARCH FILTER
+   * 4. DELEGATED CLICK-TO-HEAR SPEECH (`autoplay: false`) & LEXICON FILTER
    * -------------------------------------------------------------------------- */
-  function initPhrasebookAudio() {
-    var buttons = document.querySelectorAll('[data-speak-valdauran]');
-    if (!buttons.length) return;
-
-    for (var i = 0; i < buttons.length; i++) {
-      buttons[i].addEventListener('click', function (ev) {
-        var phrase = ev.currentTarget.getAttribute('data-speak-valdauran') || '';
-        if (!phrase || !('speechSynthesis' in window) || typeof window.SpeechSynthesisUtterance !== 'function') {
-          return;
-        }
-        window.speechSynthesis.cancel();
-        var utter = new window.SpeechSynthesisUtterance(phrase);
-        /* Alpine Romance phonetic cadence closest to spoken Valdauràn */
-        utter.lang = 'it-IT';
-        utter.rate = 0.9;
-        window.speechSynthesis.speak(utter);
-      });
-    }
+  function initDelegatedSpeech() {
+    document.addEventListener('click', function (ev) {
+      var speakVaBtn = ev.target.closest ? ev.target.closest('[data-speak-valdauran]') : null;
+      if (speakVaBtn) {
+        speakTextInLanguage(speakVaBtn.getAttribute('data-speak-valdauran') || '', 'x-valdauran');
+        return;
+      }
+      var speakAnyBtn = ev.target.closest ? ev.target.closest('[data-speak-text]') : null;
+      if (speakAnyBtn) {
+        speakTextInLanguage(
+          speakAnyBtn.getAttribute('data-speak-text') || '',
+          speakAnyBtn.getAttribute('data-speak-lang') || 'x-valdauran'
+        );
+      }
+    });
   }
 
   function initLexiconSearch() {
@@ -298,10 +407,10 @@
     if (!searchInput || !rows.length) return;
 
     searchInput.addEventListener('input', function () {
-      var q = String(searchInput.value || '').trim().toLowerCase();
+      var q = foldSearchText(searchInput.value || '');
       var shown = 0;
       for (var i = 0; i < rows.length; i++) {
-        var hay = (rows[i].getAttribute('data-lexicon-haystack') || '').toLowerCase();
+        var hay = foldSearchText(rows[i].getAttribute('data-lexicon-haystack') || '');
         var visible = !q || hay.indexOf(q) !== -1;
         rows[i].classList.toggle('hidden', !visible);
         if (visible) shown++;
@@ -350,19 +459,314 @@
   }
 
   /* --------------------------------------------------------------------------
-   * 6. MULTILINGUAL LEARNER'S TRANSLATION DICTIONARY & QUIZ (`/learn`)
+   * 6. UNIFIED 459-ENTRY, 9-LANGUAGE CORPUS LOADER & RANKED SEARCH ENGINE
+   * -------------------------------------------------------------------------- */
+  var cachedCorpus = null;
+
+  function getEmbeddedCorpus() {
+    if (cachedCorpus) return cachedCorpus;
+    var el = document.getElementById('lexicon-corpus-json');
+    if (!el) return null;
+    try {
+      var parsed = JSON.parse(el.textContent || '{}');
+      var entries = parsed.entries || [];
+      for (var i = 0; i < entries.length; i++) {
+        var e = entries[i];
+        e._foldedByLang = {};
+        e._aliasesByLang = {};
+        var allBag = [e.valdauran, e.plural || '', e.latin || '', e.exampleValdauran || ''];
+        var meanings = e.meanings || {};
+        e._foldedByLang['x-valdauran'] = foldSearchText(e.valdauran);
+        var vaAliases = (e.aliases && e.aliases['x-valdauran']) || [];
+        e._aliasesByLang['x-valdauran'] = vaAliases.map(foldSearchText);
+        if (e.plural) {
+          e._aliasesByLang['x-valdauran'].push(foldSearchText(e.plural));
+        }
+
+        var langCodes = Object.keys(meanings);
+        for (var k = 0; k < langCodes.length; k++) {
+          var lc = langCodes[k];
+          e._foldedByLang[lc] = foldSearchText(meanings[lc]);
+          allBag.push(meanings[lc]);
+          if (e.examples && e.examples[lc]) allBag.push(e.examples[lc]);
+          var rawAliases = (e.aliases && e.aliases[lc]) || [];
+          var foldedAliases = [];
+          for (var a = 0; a < rawAliases.length; a++) {
+            foldedAliases.push(foldSearchText(rawAliases[a]));
+            allBag.push(rawAliases[a]);
+          }
+          e._aliasesByLang[lc] = foldedAliases;
+        }
+        e._foldedAll = foldSearchText(allBag.join(' '));
+      }
+      cachedCorpus = parsed;
+      return cachedCorpus;
+    } catch (err) {
+      return null;
+    }
+  }
+
+  function getEntryTerm(entry, langCode) {
+    if (langCode === 'x-valdauran') return entry.valdauran;
+    return (entry.meanings && (entry.meanings[langCode] || entry.meanings['en-us'])) || entry.valdauran;
+  }
+
+  function getEntryExample(entry, langCode) {
+    if (langCode === 'x-valdauran') return entry.exampleValdauran;
+    return (entry.examples && (entry.examples[langCode] || entry.examples['en-us'])) || entry.exampleValdauran;
+  }
+
+  /**
+   * Scores an entry against a folded query across `fromLang`, `toLang`, and all
+   * aliases/plurals so exact headwords ("sister") always rank above partial
+   * substrings ("stepsister" or example sentences).
+   */
+  function scoreEntryMatch(entry, foldedQuery, fromLang, toLang) {
+    if (!foldedQuery) return 1;
+    var fromTerm = entry._foldedByLang[fromLang] || '';
+    var toTerm = entry._foldedByLang[toLang] || '';
+    var fromAliases = entry._aliasesByLang[fromLang] || [];
+    var toAliases = entry._aliasesByLang[toLang] || [];
+    var i;
+
+    if (fromTerm === foldedQuery) return 100;
+    for (i = 0; i < fromAliases.length; i++) {
+      if (fromAliases[i] === foldedQuery) return 96;
+    }
+    if (toTerm === foldedQuery) return 92;
+    for (i = 0; i < toAliases.length; i++) {
+      if (toAliases[i] === foldedQuery) return 88;
+    }
+    if (fromTerm.indexOf(foldedQuery) === 0) return 80;
+    for (i = 0; i < fromAliases.length; i++) {
+      if (fromAliases[i].indexOf(foldedQuery) === 0) return 75;
+    }
+    if (toTerm.indexOf(foldedQuery) === 0) return 70;
+    if (fromTerm.indexOf(foldedQuery) !== -1) return 60;
+    if (toTerm.indexOf(foldedQuery) !== -1) return 55;
+    if (entry._foldedAll.indexOf(foldedQuery) !== -1) return 35;
+    return 0;
+  }
+
+  function suggestClosestEntries(entries, rawQuery, fromLang, toLang) {
+    var q = foldSearchText(rawQuery);
+    if (!q || q.length < 2) return [];
+    var scored = [];
+    for (var i = 0; i < entries.length; i++) {
+      var e = entries[i];
+      var candidates = [e._foldedByLang[fromLang] || '', e._foldedByLang[toLang] || '']
+        .concat(e._aliasesByLang[fromLang] || [])
+        .concat(e._aliasesByLang[toLang] || []);
+      var bestDist = 99;
+      for (var c = 0; c < candidates.length; c++) {
+        var token = candidates[c];
+        if (!token) continue;
+        var parts = token.split(/[\/,;()]+/);
+        for (var p = 0; p < parts.length; p++) {
+          var clean = parts[p].trim();
+          if (!clean) continue;
+          var d = levenshteinDistance(q, clean);
+          if (d < bestDist) bestDist = d;
+        }
+      }
+      var maxAllowed = q.length <= 4 ? 1 : q.length <= 7 ? 2 : 3;
+      if (bestDist <= maxAllowed) {
+        scored.push({ entry: e, dist: bestDist });
+      }
+    }
+    scored.sort(function (a, b) {
+      return a.dist - b.dist;
+    });
+    return scored.slice(0, 6).map(function (item) {
+      return item.entry;
+    });
+  }
+
+  function buildDictionaryCardHtml(entry, fromLang, toLang, ui, languages, savedMap, showNineMatrix) {
+    var primaryTerm = getEntryTerm(entry, fromLang);
+    var secondaryTerm = getEntryTerm(entry, toLang);
+    var catLabel = (ui.categories && ui.categories[entry.cat]) || entry.cat;
+    var isSaved = !!savedMap[entry.id];
+
+    var primaryLangAttrs =
+      fromLang === 'x-valdauran' ? ' lang="x-valdauran" translate="no"' : '';
+    var secondaryLangAttrs =
+      toLang === 'x-valdauran' ? ' lang="x-valdauran" translate="no"' : '';
+
+    var exTopLang = fromLang === 'x-valdauran' ? 'x-valdauran' : toLang === 'x-valdauran' ? 'x-valdauran' : fromLang;
+    var exBottomLang = exTopLang === fromLang ? toLang : fromLang;
+    var exTopText = getEntryExample(entry, exTopLang);
+    var exBottomText = getEntryExample(entry, exBottomLang);
+
+    var pluralChip = entry.plural
+      ? '<span class="dict-ipa-badge">' +
+        escapeHtmlText(ui.pluralLabel || 'pl.') +
+        ' ' +
+        escapeHtmlText(entry.plural) +
+        '</span>'
+      : '';
+
+    var matrixHtml = '';
+    if (showNineMatrix && Array.isArray(languages)) {
+      var cells = '';
+      for (var l = 0; l < languages.length; l++) {
+        var langObj = languages[l];
+        var term = getEntryTerm(entry, langObj.code);
+        cells +=
+          '<div class="dict-nine-cell"><span class="dict-nine-code">' +
+          escapeHtmlText(langObj.shortCode) +
+          '</span><span class="dict-nine-val"' +
+          (langObj.code === 'x-valdauran' ? ' lang="x-valdauran" translate="no"' : '') +
+          '>' +
+          escapeHtmlText(term) +
+          '</span></div>';
+      }
+      matrixHtml =
+        '<details class="dict-nine-details"><summary>' +
+        escapeHtmlText(ui.allNineMatrixLabel || 'All 9 languages') +
+        '</summary><div class="dict-nine-grid">' +
+        cells +
+        '</div></details>';
+    }
+
+    return (
+      '<article class="dict-entry-card" data-entry-id="' +
+      escapeHtmlText(entry.id) +
+      '">' +
+      '<div class="dict-card-header">' +
+      '<div>' +
+      '<span class="dict-cat-tag">' +
+      escapeHtmlText(catLabel) +
+      ' · ' +
+      escapeHtmlText(entry.pos) +
+      '</span>' +
+      '<h3 class="dict-primary-term"' +
+      primaryLangAttrs +
+      '>' +
+      escapeHtmlText(primaryTerm) +
+      '</h3>' +
+      '<p class="dict-secondary-term"' +
+      secondaryLangAttrs +
+      '>' +
+      escapeHtmlText(secondaryTerm) +
+      '</p>' +
+      '<div class="dict-meta-pills">' +
+      '<span class="compiled-phonetic">[' +
+      escapeHtmlText(entry.phonetic) +
+      ']</span>' +
+      (entry.ipa ? '<span class="dict-ipa-badge">' + escapeHtmlText(entry.ipa) + '</span>' : '') +
+      pluralChip +
+      '</div>' +
+      '</div>' +
+      '<div class="dict-card-actions">' +
+      '<button type="button" class="btn-surface dict-speak-btn" data-speak-text="' +
+      escapeHtmlText(entry.valdauran) +
+      '" data-speak-lang="x-valdauran">' +
+      escapeHtmlText(ui.hearWord || 'Listen') +
+      '</button>' +
+      (toLang !== 'x-valdauran' && fromLang !== 'x-valdauran'
+        ? '<button type="button" class="btn-surface dict-speak-btn" data-speak-text="' +
+          escapeHtmlText(secondaryTerm) +
+          '" data-speak-lang="' +
+          escapeHtmlText(toLang) +
+          '">🔊 ' +
+          escapeHtmlText(toLang.toUpperCase()) +
+          '</button>'
+        : '') +
+      '<button type="button" class="btn-surface dict-speak-btn dict-save-btn" data-toggle-save="' +
+      escapeHtmlText(entry.id) +
+      '" aria-pressed="' +
+      (isSaved ? 'true' : 'false') +
+      '" title="' +
+      escapeHtmlText(ui.saveWord || 'Save') +
+      '">' +
+      (isSaved ? '★' : '☆') +
+      '</button>' +
+      '</div>' +
+      '</div>' +
+      '<p class="dict-latin-line"><strong>' +
+      escapeHtmlText(ui.latinRootLabel || 'Latin root:') +
+      '</strong> <span>' +
+      escapeHtmlText(entry.latin) +
+      '</span></p>' +
+      '<div class="dict-example-box">' +
+      '<p class="dict-ex-va"' +
+      (exTopLang === 'x-valdauran' ? ' lang="x-valdauran" translate="no"' : '') +
+      '>' +
+      escapeHtmlText(exTopText) +
+      '</p>' +
+      '<p class="dict-ex-loc"' +
+      (exBottomLang === 'x-valdauran' ? ' lang="x-valdauran" translate="no"' : '') +
+      '>' +
+      escapeHtmlText(exBottomText) +
+      '</p>' +
+      '</div>' +
+      matrixHtml +
+      '</article>'
+    );
+  }
+
+  function buildZeroResultFallbackHtml(entries, rawQuery, fromLang, toLang, ui) {
+    var suggestions = suggestClosestEntries(entries, rawQuery, fromLang, toLang);
+    var compiled = compileCustomLatinWord(rawQuery);
+    var html = '<div class="dict-fallback-panel">';
+    if (suggestions.length) {
+      html +=
+        '<p style="margin:0 0 0.55rem;font-weight:700;">' +
+        escapeHtmlText(ui.didYouMeanLabel || 'Closest dictionary matches:') +
+        '</p><div class="preset-chips-row" style="margin:0 0 0.85rem;">';
+      for (var i = 0; i < suggestions.length; i++) {
+        var sTerm = getEntryTerm(suggestions[i], fromLang);
+        var tTerm = getEntryTerm(suggestions[i], toLang);
+        html +=
+          '<button type="button" class="preset-chip" data-suggest-query="' +
+          escapeHtmlText(sTerm.split('/')[0].trim()) +
+          '">' +
+          escapeHtmlText(sTerm) +
+          ' → ' +
+          escapeHtmlText(tTerm) +
+          '</button>';
+      }
+      html += '</div>';
+    }
+    if (compiled) {
+      html +=
+        '<p style="margin:0 0 0.35rem;font-weight:700;">' +
+        escapeHtmlText(ui.latinFallbackLabel || 'Live 6-Rule Latin Root Derivation:') +
+        '</p>' +
+        '<p style="margin:0;font-family:var(--font-mono);font-size:0.86rem;">' +
+        escapeHtmlText(rawQuery) +
+        ' → <strong lang="x-valdauran" translate="no">' +
+        escapeHtmlText(compiled.output) +
+        '</strong> [' +
+        escapeHtmlText(compiled.phonetic) +
+        '] (' +
+        escapeHtmlText(compiled.steps.join(' → ')) +
+        ')</p>';
+    }
+    html += '</div>';
+    return html;
+  }
+
+  /* --------------------------------------------------------------------------
+   * 7. `/learn` EMBEDDED 459-ENTRY LEARNER DICTIONARY & 8-QUESTION QUIZ
    * -------------------------------------------------------------------------- */
   function initLearnerDictionary() {
     var root = document.querySelector('[data-learner-dict]');
     if (!root) return;
+
+    var corpus = getEmbeddedCorpus();
+    if (!corpus || !corpus.entries) return;
 
     var langButtons = root.querySelectorAll('[data-dict-lang]');
     var dirButtons = root.querySelectorAll('[data-dict-dir]');
     var catButtons = root.querySelectorAll('[data-dict-cat]');
     var searchInput = document.getElementById('learner-dict-search');
     var countEl = document.getElementById('learner-dict-count');
-    var cards = root.querySelectorAll('[data-dict-card]');
-    var countSuffix = root.getAttribute('data-count-suffix') || 'entries shown';
+    var gridEl = root.querySelector('[data-dict-grid]');
+    var moreWrap = root.querySelector('[data-dict-more-wrap]');
+    var moreBtn = root.querySelector('[data-dict-more-btn]');
+    var countSuffix = root.getAttribute('data-count-suffix') || 'entries matched';
 
     var activeLang = root.getAttribute('data-default-source') || 'en-us';
     if (root.getAttribute('data-auto-detect') === 'true') {
@@ -371,92 +775,514 @@
     }
     var activeDir = 'to-va';
     var activeCat = 'all';
+    var pageLimit = 24;
+    var savedMap = loadSavedWordIds();
 
-    function renderDictionaryState() {
-      var query = searchInput ? String(searchInput.value || '').trim().toLowerCase() : '';
-      var shown = 0;
+    function renderEmbeddedDictionary() {
+      var rawQuery = searchInput ? String(searchInput.value || '').trim() : '';
+      var foldedQuery = foldSearchText(rawQuery);
+      var fromLang = activeDir === 'to-va' ? activeLang : 'x-valdauran';
+      var toLang = activeDir === 'to-va' ? 'x-valdauran' : activeLang;
 
       for (var lb = 0; lb < langButtons.length; lb++) {
-        var lMatch = langButtons[lb].getAttribute('data-dict-lang') === activeLang;
-        langButtons[lb].setAttribute('aria-pressed', lMatch ? 'true' : 'false');
+        langButtons[lb].setAttribute(
+          'aria-pressed',
+          langButtons[lb].getAttribute('data-dict-lang') === activeLang ? 'true' : 'false'
+        );
       }
       for (var db = 0; db < dirButtons.length; db++) {
-        var dMatch = dirButtons[db].getAttribute('data-dict-dir') === activeDir;
-        dirButtons[db].setAttribute('aria-pressed', dMatch ? 'true' : 'false');
+        dirButtons[db].setAttribute(
+          'aria-pressed',
+          dirButtons[db].getAttribute('data-dict-dir') === activeDir ? 'true' : 'false'
+        );
       }
       for (var cb = 0; cb < catButtons.length; cb++) {
-        var cMatch = catButtons[cb].getAttribute('data-dict-cat') === activeCat;
-        catButtons[cb].setAttribute('aria-pressed', cMatch ? 'true' : 'false');
+        catButtons[cb].setAttribute(
+          'aria-pressed',
+          catButtons[cb].getAttribute('data-dict-cat') === activeCat ? 'true' : 'false'
+        );
       }
 
-      for (var i = 0; i < cards.length; i++) {
-        var card = cards[i];
-        var cat = card.getAttribute('data-dict-entry-cat') || '';
-        var vaTerm = card.getAttribute('data-valdauran') || '';
-        var locMeaning = card.getAttribute('data-m-' + activeLang) || card.getAttribute('data-m-en-us') || '';
-        var locExample = card.getAttribute('data-ex-' + activeLang) || card.getAttribute('data-ex-en-us') || '';
-        var hay = (card.getAttribute('data-dict-haystack') || '').toLowerCase();
-
-        var primaryEl = card.querySelector('[data-dict-primary]');
-        var secondaryEl = card.querySelector('[data-dict-secondary]');
-        var exEl = card.querySelector('[data-dict-example]');
-
-        if (primaryEl && secondaryEl) {
-          if (activeDir === 'to-va') {
-            primaryEl.textContent = locMeaning;
-            primaryEl.removeAttribute('lang');
-            primaryEl.removeAttribute('translate');
-            secondaryEl.textContent = vaTerm;
-            secondaryEl.setAttribute('lang', 'x-valdauran');
-            secondaryEl.setAttribute('translate', 'no');
-          } else {
-            primaryEl.textContent = vaTerm;
-            primaryEl.setAttribute('lang', 'x-valdauran');
-            primaryEl.setAttribute('translate', 'no');
-            secondaryEl.textContent = locMeaning;
-            secondaryEl.removeAttribute('lang');
-            secondaryEl.removeAttribute('translate');
-          }
+      var matches = [];
+      for (var i = 0; i < corpus.entries.length; i++) {
+        var entry = corpus.entries[i];
+        if (activeCat === 'saved') {
+          if (!savedMap[entry.id]) continue;
+        } else if (activeCat !== 'all' && entry.cat !== activeCat) {
+          continue;
         }
-        if (exEl) {
-          exEl.textContent = locExample;
+        var score = scoreEntryMatch(entry, foldedQuery, fromLang, toLang);
+        if (score > 0) {
+          matches.push({ entry: entry, score: score });
         }
+      }
 
-        var catOk = activeCat === 'all' || cat === activeCat;
-        var searchOk = !query || hay.indexOf(query) !== -1;
-        var vis = catOk && searchOk;
-        card.classList.toggle('hidden', !vis);
-        if (vis) shown++;
+      if (foldedQuery) {
+        matches.sort(function (a, b) {
+          return b.score - a.score;
+        });
       }
 
       if (countEl) {
-        countEl.textContent = shown + ' ' + countSuffix;
+        countEl.textContent = matches.length + ' ' + countSuffix;
+      }
+
+      if (gridEl) {
+        if (!matches.length && rawQuery) {
+          gridEl.innerHTML = buildZeroResultFallbackHtml(corpus.entries, rawQuery, fromLang, toLang, corpus.ui);
+        } else {
+          var slice = matches.slice(0, pageLimit);
+          var out = '';
+          for (var s = 0; s < slice.length; s++) {
+            out += buildDictionaryCardHtml(
+              slice[s].entry,
+              fromLang,
+              toLang,
+              corpus.ui,
+              corpus.languages,
+              savedMap,
+              false
+            );
+          }
+          gridEl.innerHTML = out;
+        }
+      }
+
+      if (moreWrap) {
+        moreWrap.classList.toggle('hidden', matches.length <= pageLimit);
       }
     }
 
     for (var l = 0; l < langButtons.length; l++) {
       langButtons[l].addEventListener('click', function (ev) {
         activeLang = ev.currentTarget.getAttribute('data-dict-lang') || 'en-us';
-        renderDictionaryState();
+        pageLimit = 24;
+        renderEmbeddedDictionary();
       });
     }
     for (var d = 0; d < dirButtons.length; d++) {
       dirButtons[d].addEventListener('click', function (ev) {
         activeDir = ev.currentTarget.getAttribute('data-dict-dir') || 'to-va';
-        renderDictionaryState();
+        pageLimit = 24;
+        renderEmbeddedDictionary();
       });
     }
     for (var c = 0; c < catButtons.length; c++) {
       catButtons[c].addEventListener('click', function (ev) {
         activeCat = ev.currentTarget.getAttribute('data-dict-cat') || 'all';
-        renderDictionaryState();
+        pageLimit = 24;
+        renderEmbeddedDictionary();
       });
     }
     if (searchInput) {
-      searchInput.addEventListener('input', renderDictionaryState);
+      searchInput.addEventListener('input', function () {
+        pageLimit = 36;
+        renderEmbeddedDictionary();
+      });
+    }
+    if (moreBtn) {
+      moreBtn.addEventListener('click', function () {
+        pageLimit += 36;
+        renderEmbeddedDictionary();
+      });
+    }
+    root.addEventListener('click', function (ev) {
+      var saveBtn = ev.target.closest ? ev.target.closest('[data-toggle-save]') : null;
+      if (saveBtn) {
+        var id = saveBtn.getAttribute('data-toggle-save');
+        savedMap[id] = !savedMap[id];
+        persistSavedWordIds(savedMap);
+        renderEmbeddedDictionary();
+        return;
+      }
+      var sugBtn = ev.target.closest ? ev.target.closest('[data-suggest-query]') : null;
+      if (sugBtn && searchInput) {
+        searchInput.value = sugBtn.getAttribute('data-suggest-query') || '';
+        renderEmbeddedDictionary();
+      }
+    });
+
+    renderEmbeddedDictionary();
+  }
+
+  /* --------------------------------------------------------------------------
+   * 8. `/learn/lexicon` 9×9 STANDALONE OFFLINE PWA STUDIO
+   * -------------------------------------------------------------------------- */
+  function initLexiconPwaStudio() {
+    var pwaRoot = document.querySelector('[data-lexicon-pwa]');
+    if (!pwaRoot) return;
+
+    var corpus = getEmbeddedCorpus();
+    if (!corpus || !corpus.entries) return;
+
+    /* Workspace Tabs */
+    var tabButtons = pwaRoot.querySelectorAll('[data-pwa-tab]');
+    var tabPanels = pwaRoot.querySelectorAll('[data-pwa-panel]');
+
+    function activateTab(tabId) {
+      for (var i = 0; i < tabButtons.length; i++) {
+        var active = tabButtons[i].getAttribute('data-pwa-tab') === tabId;
+        tabButtons[i].setAttribute('aria-selected', active ? 'true' : 'false');
+      }
+      for (var p = 0; p < tabPanels.length; p++) {
+        var match = tabPanels[p].getAttribute('data-pwa-panel') === tabId;
+        tabPanels[p].classList.toggle('hidden', !match);
+      }
     }
 
-    renderDictionaryState();
+    for (var t = 0; t < tabButtons.length; t++) {
+      tabButtons[t].addEventListener('click', function (ev) {
+        activateTab(ev.currentTarget.getAttribute('data-pwa-tab') || 'dictionary');
+      });
+    }
+
+    /* 9×9 Dictionary Controls */
+    var fromSel = document.getElementById('pwa-from-lang');
+    var toSel = document.getElementById('pwa-to-lang');
+    var swapBtn = document.getElementById('pwa-swap-langs');
+    var searchInput = document.getElementById('pwa-dict-search');
+    var catButtons = pwaRoot.querySelectorAll('[data-pwa-cat]');
+    var azButtons = pwaRoot.querySelectorAll('[data-pwa-letter]');
+    var countEl = document.getElementById('pwa-dict-count');
+    var gridEl = document.getElementById('pwa-dict-grid');
+    var moreWrap = document.getElementById('pwa-more-wrap');
+    var moreBtn = document.getElementById('pwa-more-btn');
+
+    var activeCat = 'all';
+    var activeLetter = 'all';
+    var pageLimit = 36;
+    var savedMap = loadSavedWordIds();
+
+    /* Honour URL query parameters (`?q=sister&from=en-us&to=x-valdauran&tab=grammar`) */
+    try {
+      var params = new window.URLSearchParams(window.location.search || '');
+      if (params.get('from') && fromSel) fromSel.value = params.get('from');
+      if (params.get('to') && toSel) toSel.value = params.get('to');
+      if (params.get('q') && searchInput) searchInput.value = params.get('q');
+      if (params.get('tab')) activateTab(params.get('tab'));
+    } catch (e) {
+      /* Safe fallback if URLSearchParams unavailable */
+    }
+
+    function renderPwaDictionary() {
+      if (!fromSel || !toSel || !gridEl) return;
+      var fromLang = fromSel.value || 'en-us';
+      var toLang = toSel.value || 'x-valdauran';
+      var rawQuery = searchInput ? String(searchInput.value || '').trim() : '';
+      var foldedQuery = foldSearchText(rawQuery);
+
+      for (var cb = 0; cb < catButtons.length; cb++) {
+        catButtons[cb].setAttribute(
+          'aria-pressed',
+          catButtons[cb].getAttribute('data-pwa-cat') === activeCat ? 'true' : 'false'
+        );
+      }
+      for (var ab = 0; ab < azButtons.length; ab++) {
+        azButtons[ab].setAttribute(
+          'aria-pressed',
+          azButtons[ab].getAttribute('data-pwa-letter') === activeLetter ? 'true' : 'false'
+        );
+      }
+
+      var matches = [];
+      for (var i = 0; i < corpus.entries.length; i++) {
+        var entry = corpus.entries[i];
+        if (activeCat === 'saved') {
+          if (!savedMap[entry.id]) continue;
+        } else if (activeCat !== 'all' && entry.cat !== activeCat) {
+          continue;
+        }
+
+        if (activeLetter !== 'all') {
+          var headFolded = foldSearchText(getEntryTerm(entry, fromLang)).replace(/^[^a-z0-9]+/, '');
+          if (!headFolded || headFolded.charAt(0).toUpperCase() !== activeLetter) {
+            continue;
+          }
+        }
+
+        var score = scoreEntryMatch(entry, foldedQuery, fromLang, toLang);
+        if (score > 0) {
+          matches.push({ entry: entry, score: score });
+        }
+      }
+
+      if (foldedQuery) {
+        matches.sort(function (a, b) {
+          return b.score - a.score;
+        });
+      } else {
+        matches.sort(function (a, b) {
+          var termA = foldSearchText(getEntryTerm(a.entry, fromLang));
+          var termB = foldSearchText(getEntryTerm(b.entry, fromLang));
+          return termA < termB ? -1 : termA > termB ? 1 : 0;
+        });
+      }
+
+      if (countEl) {
+        countEl.textContent = matches.length + ' ' + (corpus.ui.countSuffix || 'entries matched');
+      }
+
+      if (!matches.length && rawQuery) {
+        gridEl.innerHTML = buildZeroResultFallbackHtml(corpus.entries, rawQuery, fromLang, toLang, corpus.ui);
+      } else {
+        var slice = matches.slice(0, pageLimit);
+        var html = '';
+        for (var s = 0; s < slice.length; s++) {
+          html += buildDictionaryCardHtml(
+            slice[s].entry,
+            fromLang,
+            toLang,
+            corpus.ui,
+            corpus.languages,
+            savedMap,
+            true
+          );
+        }
+        gridEl.innerHTML = html;
+      }
+
+      if (moreWrap) {
+        moreWrap.classList.toggle('hidden', matches.length <= pageLimit);
+      }
+    }
+
+    if (fromSel) {
+      fromSel.addEventListener('change', function () {
+        if (toSel && fromSel.value === toSel.value) {
+          toSel.value = fromSel.value === 'x-valdauran' ? 'en-us' : 'x-valdauran';
+        }
+        renderPwaDictionary();
+      });
+    }
+    if (toSel) {
+      toSel.addEventListener('change', function () {
+        if (fromSel && toSel.value === fromSel.value) {
+          fromSel.value = toSel.value === 'x-valdauran' ? 'en-us' : 'x-valdauran';
+        }
+        renderPwaDictionary();
+      });
+    }
+    if (swapBtn && fromSel && toSel) {
+      swapBtn.addEventListener('click', function () {
+        var tmp = fromSel.value;
+        fromSel.value = toSel.value;
+        toSel.value = tmp;
+        renderPwaDictionary();
+      });
+    }
+    if (searchInput) {
+      searchInput.addEventListener('input', function () {
+        pageLimit = 36;
+        renderPwaDictionary();
+      });
+    }
+    for (var c = 0; c < catButtons.length; c++) {
+      catButtons[c].addEventListener('click', function (ev) {
+        activeCat = ev.currentTarget.getAttribute('data-pwa-cat') || 'all';
+        pageLimit = 36;
+        renderPwaDictionary();
+      });
+    }
+    for (var a = 0; a < azButtons.length; a++) {
+      azButtons[a].addEventListener('click', function (ev) {
+        activeLetter = ev.currentTarget.getAttribute('data-pwa-letter') || 'all';
+        pageLimit = 36;
+        renderPwaDictionary();
+      });
+    }
+    if (moreBtn) {
+      moreBtn.addEventListener('click', function () {
+        pageLimit += 48;
+        renderPwaDictionary();
+      });
+    }
+
+    pwaRoot.addEventListener('click', function (ev) {
+      var saveBtn = ev.target.closest ? ev.target.closest('[data-toggle-save]') : null;
+      if (saveBtn) {
+        var id = saveBtn.getAttribute('data-toggle-save');
+        savedMap[id] = !savedMap[id];
+        persistSavedWordIds(savedMap);
+        renderPwaDictionary();
+        return;
+      }
+      var sugBtn = ev.target.closest ? ev.target.closest('[data-suggest-query]') : null;
+      if (sugBtn && searchInput) {
+        searchInput.value = sugBtn.getAttribute('data-suggest-query') || '';
+        renderPwaDictionary();
+      }
+    });
+
+    /* Word-by-Word Valdauràn Sentence Glosser */
+    var glosserInput = document.getElementById('pwa-glosser-input');
+    var glosserBtn = document.getElementById('pwa-glosser-btn');
+    var glosserOut = document.getElementById('pwa-glosser-output');
+    var glosserPresets = pwaRoot.querySelectorAll('[data-glosser-preset]');
+
+    /* Build fast Valdauràn word/inflection lookup map once */
+    var vaLookup = {};
+    for (var idx = 0; idx < corpus.entries.length; idx++) {
+      var ent = corpus.entries[idx];
+      var vaWords = [ent.valdauran, ent.plural || ''].concat((ent.aliases && ent.aliases['x-valdauran']) || []);
+      for (var vw = 0; vw < vaWords.length; vw++) {
+        var key = foldSearchText(vaWords[vw]);
+        if (key && !vaLookup[key]) {
+          vaLookup[key] = {
+            entry: ent,
+            note: ent.latin
+          };
+        }
+      }
+    }
+    /* Index conjugated verb forms from the 8 paradigms too! */
+    var paradigms = corpus.verbParadigms || [];
+    for (var vp = 0; vp < paradigms.length; vp++) {
+      var par = paradigms[vp];
+      var tenseNames = Object.keys(par.tenses || {});
+      for (var tn = 0; tn < tenseNames.length; tn++) {
+        var tName = tenseNames[tn];
+        var forms = par.tenses[tName] || [];
+        for (var f = 0; f < forms.length; f++) {
+          var fk = foldSearchText(forms[f]);
+          if (fk && !vaLookup[fk]) {
+            vaLookup[fk] = {
+              verb: par,
+              note: par.infinitive + ' (' + tName + ' · ' + par.latinEtymon + ')'
+            };
+          }
+          var lastTok = foldSearchText(String(forms[f]).split(' ').pop());
+          if (lastTok && !vaLookup[lastTok]) {
+            vaLookup[lastTok] = {
+              verb: par,
+              note: par.infinitive + ' (' + tName + ' · ' + par.latinEtymon + ')'
+            };
+          }
+        }
+      }
+    }
+
+    function runSentenceGlosser() {
+      if (!glosserInput || !glosserOut) return;
+      var glossLang =
+        toSel && toSel.value !== 'x-valdauran'
+          ? toSel.value
+          : fromSel && fromSel.value !== 'x-valdauran'
+            ? fromSel.value
+            : 'en-us';
+      var raw = String(glosserInput.value || '').trim();
+      if (!raw) {
+        glosserOut.innerHTML = '';
+        return;
+      }
+      /* Split clitics like `l'ascensuor` or `d'ambra` cleanly into separate tokens */
+      var rawTokens = raw
+        .replace(/[«»"“”„.,!?;:()[\]]/g, ' ')
+        .replace(/\b([ldLD])[’']/g, '$1’ ')
+        .split(/\s+/)
+        .filter(Boolean);
+
+      var cards = '';
+      for (var r = 0; r < rawTokens.length; r++) {
+        var tok = rawTokens[r];
+        var folded = foldSearchText(tok.replace(/’$/, ''));
+        var hit = vaLookup[folded];
+        if (!hit && folded.length > 3 && folded.slice(-1) === 's') {
+          hit = vaLookup[folded.slice(0, -1)];
+        }
+        var meaningText = '—';
+        var etymText = 'Proper noun / alpine stem';
+        if (folded === 'l' || folded === 'el' || folded === 'la' || folded === 'els' || folded === 'las') {
+          meaningText = glossLang === 'de' ? 'der / die / das' : glossLang.indexOf('fr') === 0 ? 'le / la / les' : 'the';
+          etymText = 'Definite article (Ille / Illa)';
+        } else if (folded === 'd' || folded === 'de' || folded === 'del' || folded === 'dels') {
+          meaningText = glossLang === 'de' ? 'von / aus' : glossLang.indexOf('fr') === 0 ? 'de / du' : 'of / from';
+          etymText = 'Preposition (De)';
+        } else if (hit && hit.entry) {
+          meaningText = getEntryTerm(hit.entry, glossLang);
+          etymText = hit.entry.pos + ' · ' + hit.note;
+        } else if (hit && hit.verb) {
+          meaningText = (hit.verb.glosses && (hit.verb.glosses[glossLang] || hit.verb.glosses['en-us'])) || hit.verb.infinitive;
+          etymText = 'v. · ' + hit.note;
+        }
+
+        cards +=
+          '<article class="glosser-token-card">' +
+          '<strong class="glosser-surface" lang="x-valdauran" translate="no">' +
+          escapeHtmlText(tok) +
+          '</strong>' +
+          '<span class="glosser-meaning">' +
+          escapeHtmlText(meaningText) +
+          '</span>' +
+          '<span class="glosser-etym">' +
+          escapeHtmlText(etymText) +
+          '</span>' +
+          '</article>';
+      }
+      glosserOut.innerHTML = cards;
+    }
+
+    if (glosserBtn) {
+      glosserBtn.addEventListener('click', runSentenceGlosser);
+    }
+    for (var gp = 0; gp < glosserPresets.length; gp++) {
+      glosserPresets[gp].addEventListener('click', function (ev) {
+        if (glosserInput) {
+          glosserInput.value = ev.currentTarget.getAttribute('data-glosser-preset') || '';
+          runSentenceGlosser();
+        }
+      });
+    }
+
+    /* Verb Conjugation Selector */
+    var verbButtons = pwaRoot.querySelectorAll('[data-verb-select]');
+    var verbTables = pwaRoot.querySelectorAll('[data-verb-panel]');
+    for (var vb = 0; vb < verbButtons.length; vb++) {
+      verbButtons[vb].addEventListener('click', function (ev) {
+        var targetId = ev.currentTarget.getAttribute('data-verb-select');
+        for (var b = 0; b < verbButtons.length; b++) {
+          verbButtons[b].setAttribute(
+            'aria-pressed',
+            verbButtons[b].getAttribute('data-verb-select') === targetId ? 'true' : 'false'
+          );
+        }
+        for (var p = 0; p < verbTables.length; p++) {
+          verbTables[p].classList.toggle('hidden', verbTables[p].getAttribute('data-verb-panel') !== targetId);
+        }
+      });
+    }
+
+    /* PWA `beforeinstallprompt` & Service Worker Registration */
+    var deferredInstallPrompt = null;
+    var installBtns = document.querySelectorAll('[data-pwa-install-btn]');
+
+    window.addEventListener('beforeinstallprompt', function (ev) {
+      ev.preventDefault();
+      deferredInstallPrompt = ev;
+      for (var i = 0; i < installBtns.length; i++) {
+        installBtns[i].classList.remove('hidden');
+      }
+    });
+
+    for (var ib = 0; ib < installBtns.length; ib++) {
+      installBtns[ib].addEventListener('click', function () {
+        if (!deferredInstallPrompt) return;
+        deferredInstallPrompt.prompt();
+        deferredInstallPrompt = null;
+      });
+    }
+
+    renderPwaDictionary();
+    runSentenceGlosser();
+  }
+
+  function initServiceWorker() {
+    if ('serviceWorker' in navigator && (window.location.pathname.indexOf('/learn') !== -1)) {
+      window.addEventListener('load', function () {
+        navigator.serviceWorker.register('/sw.js').catch(function () {
+          /* Safe no-op on file:// previews */
+        });
+      });
+    }
   }
 
   function initValdauranQuiz() {
@@ -492,7 +1318,7 @@
   }
 
   /* --------------------------------------------------------------------------
-   * 7. TPV FARE-FREE TAKTFAHRPLAN JOURNEY PLANNER (`/transit`)
+   * 9. TPV FARE-FREE TAKTFAHRPLAN JOURNEY PLANNER (`/transit`)
    * -------------------------------------------------------------------------- */
   function initTpvJourneyPlanner() {
     var box = document.querySelector('[data-tpv-planner]');
@@ -506,7 +1332,6 @@
     var presets = box.querySelectorAll('[data-tpv-preset]');
     if (!fromSel || !toSel || !outMin || !outFare || !outLegs) return;
 
-    /* Canonical travel times along the west-to-east Golden Valley spine relative to Puont-Aurel Central */
     var HUB_MINUTES = {
       frankfurt: { min: 155, led: 'EX 117 | FRANKFURT FLUGHAFEN | PUONT-AUREL CENTRAL', intl: '€38.00 EuroBahn Cross-Border (Domestic TPV €0.00)' },
       'camp-aurel': { min: 10, led: 'R1 | GARA DE CAMP-AUREL (NATO) | PUONT-AUREL CENTRAL', intl: null },
@@ -536,7 +1361,6 @@
       var total = 0;
       var fareText = '€0.00 (100% TPV Gratuìt)';
 
-      /* Exact canonical shortcuts along the eastern Pieralta ridge & valley */
       if ((a === 'pieralta' && b === 'pieralta-vald') || (b === 'pieralta' && a === 'pieralta-vald')) {
         total = 7;
         legs.push({
@@ -576,7 +1400,7 @@
         }
 
         if (a !== 'puont-aurel' && b !== 'puont-aurel') {
-          total += 4; /* Guaranteed 4-minute zero-turnstile glass-lift / cross-platform cushion */
+          total += 4;
         }
 
         if (b === 'pieralta') {
@@ -607,9 +1431,9 @@
         .map(function (l) {
           return (
             '<div class="tpv-leg-item"><span class="led-headcode">' +
-            l.led.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;') +
+            escapeHtmlText(l.led) +
             '</span><span>' +
-            l.note.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;') +
+            escapeHtmlText(l.note) +
             '</span></div>'
           );
         })
@@ -630,7 +1454,7 @@
   }
 
   /* --------------------------------------------------------------------------
-   * 8. HISTORICAL CURRENCY CONVERTER (`/history`: `€` / `₠` / `℔` Scrip)
+   * 10. HISTORICAL CURRENCY CONVERTER (`/history`: `€` / `₠` / `℔` Scrip)
    * -------------------------------------------------------------------------- */
   function initCurrencyConverter() {
     var box = document.querySelector('[data-currency-converter]');
@@ -678,10 +1502,12 @@
   initLocalePicker();
   initBrowserSwitchBanner();
   initLanguageCompiler();
-  initPhrasebookAudio();
+  initDelegatedSpeech();
   initLexiconSearch();
   initLearnerDictionary();
+  initLexiconPwaStudio();
   initValdauranQuiz();
   initTpvJourneyPlanner();
   initCurrencyConverter();
+  initServiceWorker();
 })();

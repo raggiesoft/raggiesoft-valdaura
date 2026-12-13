@@ -271,12 +271,35 @@ export const FR_FR = {
       'Si les textes législatifs de {capitalCity} employaient historiquement le français juridique européen (fr-FR), des milliers de familles des Forces armées canadiennes en poste à la Base aérienne OTAN de Valdaure — ainsi que le cercle familial de Sherbrooke (Québec) de Cuont Benedìt — ont fait du français canadien (fr-CA) une voix familière et célébrée dans toute la vallée. Comparez le Tricolore et le Fleurdelisé dans l’en-tête !',
     dictTitle: 'Lexique quadrilingue à recherche instantanée',
     dictPlaceholder: 'Filtrer en valdauran, latin, français, anglais ou allemand (ex. Castèld, ascenseur, écu)...',
-    desktopEyebrow: 'Institut Nacionàld de la Lengua Valdaurana · Publication officielle pour ordinateur',
-    desktopTitle: 'Lexicòn Valdauràn pour Windows',
+    desktopEyebrow: 'Institut Nacionàld de la Lengua Valdaurana · Suite de Référence Multiplateforme',
+    desktopTitle: 'Lexicòn Valdauràn — Application Web, Windows, Mac, iPhone & iPad',
     desktopBody:
-      'Traduisez hors connexion entre neuf langues — valdauran, anglais (US, UK, Canada), allemand, français d’Europe et du Québec, tchèque par Puorta d’Orient et latin romain classique. Démarre avec un installateur léger et ajoute à la demande les modules linguistiques supplémentaires, les repères sonores et le guide illustré en un seul clic.',
-    desktopBadge: 'Édition de bureau en neuf langues · Aperçu 0.1',
+      'Traduisez entre neuf langues (459 entrées, 72 paires linguistiques, API, conjugaison et compilateur latin à 6 règles) partout — directement dans votre navigateur hors connexion sur /learn/lexicon, sous Windows ou nativement sur Mac, iPhone, iPad et Apple Vision Pro.',
+    desktopBadge: 'Suite en Neuf Langues · 459 Entrées · Mode Hors Connexion',
+    pwaLaunchCta: 'Ouvrir l’Application Web Lexicòn',
     desktopCtaWeb: 'Télécharger pour Windows',
     desktopCtaOffline: 'Installateur complet hors connexion'
+  },
+  lexiconPwa: {
+    seoTitle: 'Lexicòn Valdauràn — Dictionnaire 9 Langues & Mode Hors Ligne',
+    seoDesc:
+      'Traduisez 459 mots entre valdauran, français (Europe/Québec), anglais (US/UK/CA), allemand, tchèque et latin romain avec conjugaison et API.',
+    eyebrow: 'Institut Nacionàld de la Lengua Valdaurana · Publication de Référence',
+    title: 'Lexicòn Valdauràn',
+    lead:
+      'Studio de traduction bidirectionnelle en neuf langues, compilateur phonétique à six règles depuis le latin romain, analyseur de phrases mot à mot et tables de conjugaison — fonctionnant en ligne comme hors connexion sur le Web, Windows, Mac, iPhone, iPad et Apple Vision Pro.',
+    backToLearn: '← Retour à l’Académie',
+    offlineReadyBadge: 'Application Web Hors Connexion · 459 Entrées × 9 Langues',
+    pwaCardTitle: 'Application Web Installable (Tous Appareils)',
+    pwaCardBody:
+      'Ajoutez Lexicòn Valdauràn à votre écran d’accueil, votre Dock ou votre bureau en un clic. Une fois ouverte, l’intégralité des 459 entrées, des tables verbales et des règles phonétiques reste accessible même sous un tunnel alpin sans réseau.',
+    winCardTitle: 'Lexicòn Valdauràn pour Windows',
+    winCardBody:
+      'Application de bureau native pour Windows offrant une navigation rapide au clavier, neuf modules linguistiques, la lecture vocale, l’analyse mot à mot et un guide illustré hors connexion.',
+    appleCardTitle: 'Lexicòn Valdauràn pour Mac, iPhone, iPad & Apple Vision Pro',
+    appleCardBody:
+      'Compagnon universel natif SwiftUI conçu pour macOS, iOS, iPadOS et visionOS — présenté clairement comme compagnon d’étude linguistique et littéraire Ocean View Archives (distribution signée prévue dès l’inscription au programme Apple Developer).',
+    ovaMetadataNote:
+      'Métadonnées littéraires Ocean View Archives : la Republica de Valdaura, Castèld de Pieralta et l’Institut Nacionàld de la Lengua Valdaurana appartiennent à l’univers de fiction du roman The Keys to Pieralta de Michael P. Ragsdale. Toutes les traductions en français (Europe et Québec), anglais (US/UK/CA), allemand, tchèque et latin classique sont d’authentiques références d’étude.'
   }
 };

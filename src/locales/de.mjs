@@ -272,12 +272,35 @@ export const DE = {
       'Während Gesetzestexte in {capitalCity} traditionell in europäischem Französisch (fr-FR) verfasst wurden, machten Tausende kanadische Streitkräftefamilien auf der Valdaura Joint NATO Air Base — sowie Cuont Benedìts eigener Familienkreis aus Sherbrooke (Québec) — das kanadische Französisch (fr-CA) im ganzen Tal heimisch. Vergleichen Sie beide Flaggen oben in der Kopfleiste!',
     dictTitle: 'Viersprachiges Sofort-Wörterbuch',
     dictPlaceholder: 'Filtern nach Valdauràn, Latein, Deutsch, Englisch oder Französisch (z. B. Castèld, Aufzug, Schild)...',
-    desktopEyebrow: 'Institut Nacionàld de la Lengua Valdaurana · Offizielle Desktop-Ausgabe',
-    desktopTitle: 'Lexicòn Valdauràn für Windows',
+    desktopEyebrow: 'Institut Nacionàld de la Lengua Valdaurana · Plattformübergreifendes Wörterbuch',
+    desktopTitle: 'Lexicòn Valdauràn — Web-App, Windows, Mac, iPhone, iPad & Vision',
     desktopBody:
-      'Übersetzen Sie auch ohne Internetverbindung zwischen neun Sprachen — darunter Valdauràn, Englisch (US, UK, Kanada), Deutsch, europäisches und Québec-Französisch, Tschechisch über Puorta d’Orient sowie klassisches römisches Latein. Startet mit einem schlanken Web-Installationsprogramm und lädt weitere Sprachpakete, Ausspracheklänge und das Benutzerhandbuch bei Bedarf mit einem Klick nach.',
-    desktopBadge: 'Neunsprachige Desktop-Ausgabe · Vorschau 0.1',
+      'Übersetzen Sie jederzeit zwischen allen neun Sprachen (459 Stichwörter, 72 Sprachpaare, IPA-Lautschrift, Verbtabellen und 6-Regeln-Compiler) — direkt im Browser mit Offline-Modus unter /learn/lexicon, unter Windows oder nativ auf Mac, iPhone, iPad und Apple Vision Pro.',
+    desktopBadge: 'Neun-Sprachen-Ausgabe · 459 Stichwörter · Offlinefähig',
+    pwaLaunchCta: 'Vollständige Lexicòn-Web-App öffnen',
     desktopCtaWeb: 'Für Windows herunterladen',
     desktopCtaOffline: 'Vollständiges Offline-Installationsprogramm'
+  },
+  lexiconPwa: {
+    seoTitle: 'Lexicòn Valdauràn — 9-Sprachen-Wörterbuch & Offline-App',
+    seoDesc:
+      'Übersetzen Sie 459 Wörter zwischen Valdauràn, Deutsch, Englisch (US/UK/CA), Französisch (EU/Québec), Tschechisch und Latein mit Verbtabellen.',
+    eyebrow: 'Institut Nacionàld de la Lengua Valdaurana · Amtliche Nachschlageausgabe',
+    title: 'Lexicòn Valdauràn',
+    lead:
+      'Neunsprachiges Übersetzungsstudio, Lautcompiler nach sechs Gesetzen aus dem römischen Latein, Wort-für-Wort-Satzanalyse und Konjugationstabellen — online wie offline nutzbar im Browser, unter Windows sowie auf Mac, iPhone, iPad und Apple Vision Pro.',
+    backToLearn: '← Zurück zur Sprachakademie',
+    offlineReadyBadge: 'Offlinefähige Web-App · 459 Stichwörter × 9 Sprachen',
+    pwaCardTitle: 'Installierbare Offline-Web-App (Alle Geräte)',
+    pwaCardBody:
+      'Fügen Sie Lexicòn Valdauràn direkt aus dem Browser Ihrem Startbildschirm, Dock oder Schreibtisch hinzu. Nach dem ersten Aufruf stehen alle 459 Einträge und Verbtabellen auch ohne Mobilfunknetz im Bahntunnel bereit.',
+    winCardTitle: 'Lexicòn Valdauràn für Windows',
+    winCardBody:
+      'Eigenständige Windows-Anwendung mit schneller Tastaturbedienung, neun modularen Sprachpaketen, Sprachausgabe, Satzanalyse und illustriertem Handbuch.',
+    appleCardTitle: 'Lexicòn Valdauràn für Mac, iPhone, iPad & Apple Vision Pro',
+    appleCardBody:
+      'Universelle native SwiftUI-Begleit-App für macOS, iOS, iPadOS und visionOS — klar ausgewiesen als konstruiertes Sprach- und Literatur-Lernwerkzeug der Ocean View Archives (signierte Apple-Verteilung folgt mit dem Beitritt zum Apple Developer Program).',
+    ovaMetadataNote:
+      'Literarischer Hinweis (Ocean View Archives): Republica de Valdaura, Castèld de Pieralta und das Institut Nacionàld de la Lengua Valdaurana sind fiktive Schöpfungen aus dem Roman The Keys to Pieralta von Michael P. Ragsdale. Alle Übersetzungen für Deutsch, Englisch, Französisch, Tschechisch und klassisches Latein entsprechen realen Sprachstandards.'
   }
 };
