@@ -42,10 +42,26 @@ import { FACTS, IMAGES, ORIGINS } from '../src/data/facts.mjs';
 import {
   COMPILER_RULES,
   PHRASEBOOK_ENTRIES,
-  VALDAURAN_LEXICON
+  VALDAURAN_LEXICON,
+  validateValdauranStrings
 } from '../src/data/valdauran-compiler.mjs';
 import {
+  CURRENCY_CONVERTER_UI,
+  ESCUD_BANKNOTES,
+  GAZETTE_STATUTES,
+  GAZETTE_UI,
+  TPV_PLANNER_UI,
+  TPV_STATIONS
+} from '../src/data/civic-exhibits.mjs';
+import {
+  DICTIONARY_UI_TEXT,
+  LEARNER_DICTIONARY_ENTRIES,
+  LEARNER_SOURCE_LANGUAGES,
+  VALDAURAN_QUIZ_ITEMS
+} from '../src/data/learner-dictionary.mjs';
+import {
   FLAG_SVGS,
+  flattenLocaleTree,
   LOCALE_DEFINITIONS,
   LOCALES_BY_CODE
 } from '../src/locales/index.mjs';
@@ -243,7 +259,20 @@ function renderHomePage(t, urlPrefix) {
     </section>`;
 }
 
-function renderHistoryPage(t) {
+function renderHistoryPage(t, localeCode = 'en-gb') {
+  const convUi = CURRENCY_CONVERTER_UI[localeCode] || CURRENCY_CONVERTER_UI['en-gb'];
+  const banknotesHtml = ESCUD_BANKNOTES.map(
+    (b) => `
+      <article class="banknote-card">
+        <div class="banknote-top">
+          <strong class="banknote-denom">${escapeHtml(b.denom)}</strong>
+          <span class="banknote-parity">≈ ${escapeHtml(b.euroEquiv)}</span>
+        </div>
+        <p class="banknote-motif-va" lang="x-valdauran" translate="no">${escapeHtml(b.motifValdauran)}</p>
+        <p class="banknote-motif-loc">${escapeHtml(b.motifs[localeCode] || b.motifs['en-gb'])}</p>
+      </article>`
+  ).join('');
+
   const erasHtml = t.history.eras
     .map(
       (era) => `
@@ -328,10 +357,81 @@ function renderHistoryPage(t) {
       <div class="cards-grid-2">
         ${currenciesHtml}
       </div>
+    </section>
+
+    <section class="section-block" aria-labelledby="converter-heading">
+      <div class="compiler-sandbox" data-currency-converter>
+        <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.4rem;">
+          <span class="section-kicker" style="margin:0;">${escapeHtml(convUi.badge)}</span>
+          <span class="exhibit-stamp">${escapeHtml(convUi.exhibitStamp)}</span>
+        </div>
+        <h2 id="converter-heading" class="section-title" style="margin-bottom:0.35rem;">${escapeHtml(convUi.title)}</h2>
+        <p class="section-lead" style="margin-bottom:1.1rem;">${escapeHtml(convUi.lead)}</p>
+
+        <div class="compiler-form-row">
+          <div class="compiler-field">
+            <label for="currency-amount-input">${escapeHtml(convUi.amountLabel)}</label>
+            <input id="currency-amount-input" class="compiler-input" type="number" min="0" step="0.01" value="50" />
+          </div>
+          <div class="compiler-field">
+            <label for="currency-unit-select">${escapeHtml(convUi.unitLabel)}</label>
+            <select id="currency-unit-select" class="compiler-input">
+              <option value="esc" selected>${escapeHtml(convUi.unitEsc)}</option>
+              <option value="eur">${escapeHtml(convUi.unitEur)}</option>
+              <option value="scrip">${escapeHtml(convUi.unitScrip)}</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="stats-grid" aria-live="polite" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin-bottom:1rem;">
+          <div class="stat-card">
+            <span class="stat-label">${escapeHtml(convUi.outEurLabel)}</span>
+            <strong id="currency-out-eur" class="stat-value">€25.56</strong>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">${escapeHtml(convUi.outEscLabel)}</span>
+            <strong id="currency-out-esc" class="stat-value">₠50.00</strong>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">${escapeHtml(convUi.outDemLabel)}</span>
+            <strong id="currency-out-dem" class="stat-value">50.00 DEM</strong>
+          </div>
+        </div>
+
+        <div id="currency-scrip-alert" class="civic-callout is-crimson hidden" data-scrip-msg="${escapeHtml(convUi.scripWarning)}" style="margin-bottom:1.1rem;">
+          <p style="margin:0;font-weight:700;color:var(--ink-primary);">${escapeHtml(convUi.scripWarning)}</p>
+        </div>
+
+        <h3 class="civic-card-title" style="font-size:1.1rem;margin:1.15rem 0 0.75rem;">${escapeHtml(convUi.banknotesTitle)}</h3>
+        <div class="banknotes-grid">
+          ${banknotesHtml}
+        </div>
+      </div>
     </section>`;
 }
 
-function renderGovernmentPage(t) {
+function renderGovernmentPage(t, localeCode = 'en-gb') {
+  const gazUi = GAZETTE_UI[localeCode] || GAZETTE_UI['en-gb'];
+  const gazetteHtml = GAZETTE_STATUTES.map(
+    (st) => `
+      <article class="gazette-card">
+        <div class="gazette-card-meta">
+          <span class="led-headcode">${escapeHtml(st.citation)} · ${escapeHtml(st.year)}</span>
+          <span class="exhibit-stamp">${escapeHtml(gazUi.stamp)}</span>
+        </div>
+        <h3 class="civic-card-title">${escapeHtml(st.valdauranTitle)}</h3>
+        <div class="gazette-parallel-grid">
+          <div class="gazette-col is-origin" lang="x-valdauran" translate="no">
+            <span class="stat-label">Valdauràn (Originàld)</span>
+            <p>${escapeHtml(st.valdauranClause)}</p>
+          </div>
+          <div class="gazette-col">
+            <span class="stat-label">${escapeHtml(localeCode === 'x-valdauran' ? 'Nòta d’Archìu' : localeCode.toUpperCase())}</span>
+            <p>${escapeHtml(st.translations[localeCode] || st.translations['en-gb'])}</p>
+          </div>
+        </div>
+      </article>`
+  ).join('');
   const branchesHtml = t.government.branches
     .map(
       (b) => `
@@ -401,10 +501,30 @@ function renderGovernmentPage(t) {
       <div class="cards-grid-3">
         ${servicesHtml}
       </div>
+    </section>
+
+    <section class="section-block" aria-labelledby="gazette-heading">
+      <div class="section-header">
+        <span class="section-kicker">${escapeHtml(gazUi.eyebrow)}</span>
+        <h2 id="gazette-heading" class="section-title">${escapeHtml(gazUi.title)}</h2>
+        <p class="section-lead">${escapeHtml(gazUi.lead)}</p>
+      </div>
+      <div class="gazette-stack">
+        ${gazetteHtml}
+      </div>
     </section>`;
 }
 
-function renderTransitPage(t) {
+function renderTransitPage(t, localeCode = 'en-gb') {
+  const planUi = TPV_PLANNER_UI[localeCode] || TPV_PLANNER_UI['en-gb'];
+  const stationOptionsFromHtml = TPV_STATIONS.map(
+    (s) =>
+      `<option value="${escapeHtml(s.id)}"${s.id === 'pieralta' ? ' selected' : ''}>${escapeHtml(s.code)}</option>`
+  ).join('');
+  const stationOptionsToHtml = TPV_STATIONS.map(
+    (s) =>
+      `<option value="${escapeHtml(s.id)}"${s.id === 'unv' ? ' selected' : ''}>${escapeHtml(s.code)}</option>`
+  ).join('');
   const headcodes = [
     'EX | FRANKFURT FLUGHAFEN -> PUONT-AUREL CENTRAL',
     'ER | PUONT-AUREL CENTRAL Q1 -> PRAHA HL.N.',
@@ -440,6 +560,58 @@ function renderTransitPage(t) {
         <img src="${escapeHtml(IMAGES.puontAurelCentral)}" width="1200" height="675" fetchpriority="high" alt="Puont-Aurel Central — Zero-Turnstile Step-Free Concourse" />
         <figcaption>${escapeHtml(FACTS.centralStation)} — ${escapeHtml(FACTS.platformHeightMm)} level boarding &amp; glass platform lifts.</figcaption>
       </figure>
+    </section>
+
+    <section class="section-block" aria-labelledby="tpv-planner-heading">
+      <div class="compiler-sandbox" data-tpv-planner>
+        <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.4rem;">
+          <span class="section-kicker" style="margin:0;">${escapeHtml(planUi.badge)}</span>
+          <span class="exhibit-stamp">${escapeHtml(planUi.exhibitStamp)}</span>
+        </div>
+        <h2 id="tpv-planner-heading" class="section-title" style="margin-bottom:0.35rem;">${escapeHtml(planUi.title)}</h2>
+        <p class="section-lead">${escapeHtml(planUi.lead)}</p>
+
+        <div class="preset-chips-row" role="group" aria-label="Preset TPV journeys">
+          <button type="button" class="preset-chip" data-tpv-preset="pieralta:unv">${escapeHtml(planUi.presetMorning)}</button>
+          <button type="button" class="preset-chip" data-tpv-preset="pieralta:liceu">${escapeHtml(planUi.presetLiceu)}</button>
+          <button type="button" class="preset-chip" data-tpv-preset="pieralta:checkpoint-delta">${escapeHtml(planUi.presetMuseum)}</button>
+          <button type="button" class="preset-chip" data-tpv-preset="frankfurt:pieralta">${escapeHtml(planUi.presetFrankfurt)}</button>
+        </div>
+
+        <div class="compiler-form-row">
+          <div class="compiler-field">
+            <label for="tpv-from-select">${escapeHtml(planUi.fromLabel)}</label>
+            <select id="tpv-from-select" class="compiler-input">${stationOptionsFromHtml}</select>
+          </div>
+          <div class="compiler-field">
+            <label for="tpv-to-select">${escapeHtml(planUi.toLabel)}</label>
+            <select id="tpv-to-select" class="compiler-input">${stationOptionsToHtml}</select>
+          </div>
+        </div>
+
+        <div class="tpv-result-panel" aria-live="polite">
+          <div class="stats-grid" style="grid-template-columns:repeat(auto-fit,minmax(190px,1fr));margin-bottom:1rem;">
+            <div class="stat-card">
+              <span class="stat-label">${escapeHtml(planUi.totalTimeLabel)}</span>
+              <strong id="tpv-out-minutes" class="stat-value">39 min</strong>
+            </div>
+            <div class="stat-card">
+              <span class="stat-label">${escapeHtml(planUi.fareLabel)}</span>
+              <strong id="tpv-out-fare" class="stat-value">€0.00 (TPV Gratuìt)</strong>
+            </div>
+            <div class="stat-card">
+              <span class="stat-label">${escapeHtml(planUi.carCompareLabel)}</span>
+              <strong class="stat-value">€25.00 / dia</strong>
+            </div>
+          </div>
+          <div id="tpv-out-legs" class="tpv-legs-list">
+            <div class="tpv-leg-item"><span class="led-headcode">C1 | CASTÈLD DE PIERALTA | GARA DE PIERALTA-VALD</span><span>07:38–07:45 (7 min) + 4 min level island-platform transfer</span></div>
+            <div class="tpv-leg-item"><span class="led-headcode">R1 | GARA DE PIERALTA-VALD | PUONT-AUREL CENTRAL</span><span>07:49–08:08 (19 min · 550 mm level boarding) + 4 min glass lift</span></div>
+            <div class="tpv-leg-item"><span class="led-headcode">M1 | PUONT-AUREL CENTRAL | UNIVERSITÀLD NACIONÀLD</span><span>08:12–08:17 (5 min · automated platform screen doors)</span></div>
+          </div>
+          <p class="tpv-access-footer">${escapeHtml(planUi.accessNote)}</p>
+        </div>
+      </div>
     </section>
 
     <section class="section-block" aria-labelledby="corridors-heading">
@@ -502,6 +674,75 @@ function renderLearnPage(t, localeCode) {
       </tr>`;
   }).join('');
 
+  const dictUi = DICTIONARY_UI_TEXT[localeCode] || DICTIONARY_UI_TEXT['en-gb'];
+  const defaultSourceLang =
+    localeCode === 'x-valdauran'
+      ? 'en-us'
+      : LEARNER_SOURCE_LANGUAGES.some((l) => l.code === localeCode)
+        ? localeCode
+        : 'en-gb';
+
+  const sourceLangButtonsHtml = LEARNER_SOURCE_LANGUAGES.map((lang) => {
+    const active = lang.code === defaultSourceLang;
+    return `<button type="button" class="dict-lang-pill" data-dict-lang="${escapeHtml(lang.code)}" aria-pressed="${active ? 'true' : 'false'}">${FLAG_SVGS[lang.code]}<span>${escapeHtml(lang.label)}</span></button>`;
+  }).join('');
+
+  const categoryKeys = Object.keys(dictUi.categories);
+  const categoryPillsHtml = [
+    `<button type="button" class="dict-topic-pill" data-dict-cat="all" aria-pressed="true">${escapeHtml(dictUi.categoryAll)} (${LEARNER_DICTIONARY_ENTRIES.length})</button>`,
+    ...categoryKeys.map((catKey) => {
+      const count = LEARNER_DICTIONARY_ENTRIES.filter((e) => e.cat === catKey).length;
+      return `<button type="button" class="dict-topic-pill" data-dict-cat="${escapeHtml(catKey)}" aria-pressed="false">${escapeHtml(dictUi.categories[catKey])} (${count})</button>`;
+    })
+  ].join('');
+
+  const learnerCardsHtml = LEARNER_DICTIONARY_ENTRIES.map((entry) => {
+    const allMeaningsSearch = Object.values(entry.meanings).join(' ');
+    const allExamplesSearch = Object.values(entry.examples).join(' ');
+    const haystack = `${entry.valdauran} ${entry.phonetic} ${entry.latin} ${allMeaningsSearch} ${entry.exampleValdauran} ${allExamplesSearch}`;
+    const langAttrs = LEARNER_SOURCE_LANGUAGES.map(
+      (l) =>
+        `data-m-${l.code}="${escapeHtml(entry.meanings[l.code])}" data-ex-${l.code}="${escapeHtml(entry.examples[l.code])}"`
+    ).join(' ');
+
+    return `
+      <article class="dict-entry-card" data-dict-card data-dict-entry-cat="${escapeHtml(entry.cat)}" data-dict-haystack="${escapeHtml(haystack)}" data-valdauran="${escapeHtml(entry.valdauran)}" ${langAttrs}>
+        <div class="dict-card-header">
+          <div>
+            <span class="dict-cat-tag">${escapeHtml(dictUi.categories[entry.cat] || entry.cat)} · ${escapeHtml(entry.pos)}</span>
+            <h3 class="dict-primary-term" data-dict-primary>${escapeHtml(entry.meanings[defaultSourceLang])}</h3>
+            <p class="dict-secondary-term" data-dict-secondary lang="x-valdauran" translate="no">${escapeHtml(entry.valdauran)}</p>
+            <span class="compiled-phonetic">[${escapeHtml(entry.phonetic)}]</span>
+          </div>
+          <button type="button" class="btn-surface dict-speak-btn" data-speak-valdauran="${escapeHtml(entry.valdauran)}">${escapeHtml(dictUi.hearWord)}</button>
+        </div>
+        <p class="dict-latin-line"><strong>${escapeHtml(dictUi.latinRootLabel)}</strong> <span>${escapeHtml(entry.latin)}</span></p>
+        <div class="dict-example-box">
+          <p class="dict-ex-va" lang="x-valdauran" translate="no">${escapeHtml(entry.exampleValdauran)}</p>
+          <p class="dict-ex-loc" data-dict-example>${escapeHtml(entry.examples[defaultSourceLang])}</p>
+        </div>
+      </article>`;
+  }).join('');
+
+  const quizCardsHtml = VALDAURAN_QUIZ_ITEMS.map((q, qIdx) => {
+    const optsHtml = q.options
+      .map(
+        (opt, oIdx) => `
+          <button type="button" class="quiz-opt-btn" data-quiz-opt="${oIdx}" aria-pressed="false">${escapeHtml(opt)}</button>`
+      )
+      .join('');
+    return `
+      <article class="civic-card" data-quiz-card data-quiz-correct="${q.correctIndex}" data-quiz-ok="${escapeHtml(dictUi.quizCorrect)}" data-quiz-retry="${escapeHtml(dictUi.quizTryAgain)}" data-quiz-explain="${escapeHtml(q.explanations[localeCode] || q.explanations['en-gb'])}">
+        <div class="civic-card-body">
+          <h3 class="civic-card-title" style="font-size:1.05rem;">${escapeHtml(q.prompts[localeCode] || q.prompts['en-gb'])}</h3>
+          <div class="quiz-options-stack" role="group" aria-label="Question ${qIdx + 1}">
+            ${optsHtml}
+          </div>
+          <p class="quiz-feedback hidden" data-quiz-feedback aria-live="polite"></p>
+        </div>
+      </article>`;
+  }).join('');
+
   return `
     <section class="hero-civic" aria-labelledby="learn-heading">
       <div>
@@ -513,6 +754,47 @@ function renderLearnPage(t, localeCode) {
         <img src="${escapeHtml(IMAGES.renaissanceLibrary)}" width="1200" height="675" fetchpriority="high" alt="15,000-Volume Renaissance Archive Library at Castèld de Pieralta" />
         <figcaption>La Biblioteca de Pieralta — seven centuries of Valdauràn, Latin, German, and French charters.</figcaption>
       </figure>
+    </section>
+
+    <section class="section-block" aria-labelledby="learner-dict-heading">
+      <div class="compiler-sandbox" id="learner-dictionary" data-learner-dict data-default-source="${escapeHtml(defaultSourceLang)}" data-auto-detect="${localeCode === 'x-valdauran' ? 'true' : 'false'}" data-count-suffix="${escapeHtml(dictUi.countSuffix)}">
+        <span class="section-kicker">${escapeHtml(dictUi.eyebrow)}</span>
+        <h2 id="learner-dict-heading" class="section-title" style="margin-bottom:0.35rem;">${escapeHtml(dictUi.title)}</h2>
+        <p class="section-lead" style="margin-bottom:1.1rem;">${escapeHtml(dictUi.lead)}</p>
+
+        <div class="dict-controls-bar">
+          <div>
+            <span class="stat-label" style="margin-bottom:0.35rem;">${escapeHtml(dictUi.iSpeakLabel)}</span>
+            <div class="dict-lang-bar" role="group" aria-label="${escapeHtml(dictUi.iSpeakLabel)}">
+              ${sourceLangButtonsHtml}
+            </div>
+          </div>
+          <div>
+            <span class="stat-label" style="margin-bottom:0.35rem;">${escapeHtml(dictUi.directionLabel)}</span>
+            <div class="dict-lang-bar" role="group" aria-label="${escapeHtml(dictUi.directionLabel)}">
+              <button type="button" class="dict-dir-pill" data-dict-dir="to-va" aria-pressed="true">${escapeHtml(dictUi.dirToValdauran)}</button>
+              <button type="button" class="dict-dir-pill" data-dict-dir="from-va" aria-pressed="false">${escapeHtml(dictUi.dirFromValdauran)}</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="compiler-form-row" style="margin-top:0.95rem;margin-bottom:0.85rem;">
+          <div class="compiler-field">
+            <label for="learner-dict-search">${escapeHtml(dictUi.searchLabel)}</label>
+            <input id="learner-dict-search" class="compiler-input" type="search" placeholder="${escapeHtml(dictUi.searchPlaceholder)}" autocomplete="off" />
+          </div>
+        </div>
+
+        <div class="dict-topics-row" role="group" aria-label="Dictionary categories">
+          ${categoryPillsHtml}
+        </div>
+
+        <p id="learner-dict-count" class="dict-count-line" aria-live="polite">${LEARNER_DICTIONARY_ENTRIES.length} ${escapeHtml(dictUi.countSuffix)}</p>
+
+        <div class="dict-cards-grid">
+          ${learnerCardsHtml}
+        </div>
+      </div>
     </section>
 
     <section class="section-block" aria-labelledby="compiler-heading">
@@ -602,6 +884,17 @@ function renderLearnPage(t, localeCode) {
             ${lexiconRowsHtml}
           </tbody>
         </table>
+      </div>
+    </section>
+
+    <section class="section-block" aria-labelledby="quiz-heading">
+      <div class="section-header">
+        <span class="section-kicker">${escapeHtml(dictUi.quizEyebrow)}</span>
+        <h2 id="quiz-heading" class="section-title">${escapeHtml(dictUi.quizTitle)}</h2>
+        <p class="section-lead">${escapeHtml(dictUi.quizLead)}</p>
+      </div>
+      <div class="cards-grid-2">
+        ${quizCardsHtml}
       </div>
     </section>`;
 }
@@ -957,21 +1250,21 @@ function buildSite() {
       sectionKey: 'history',
       ogImage: IMAGES.ogCheckpoint,
       ogImageAlt: 'Historical Memory & Five Currency Eras of Republica de Valdaura',
-      renderFn: (t) => renderHistoryPage(t)
+      renderFn: (t, _prefix, code) => renderHistoryPage(t, code)
     },
     {
       slug: '/government',
       sectionKey: 'government',
       ogImage: IMAGES.ogHome,
       ogImageAlt: 'Democratic Institutions, Article 7 Human Dignity & Cuont Benedìt Pier de Valbrun',
-      renderFn: (t) => renderGovernmentPage(t)
+      renderFn: (t, _prefix, code) => renderGovernmentPage(t, code)
     },
     {
       slug: '/transit',
       sectionKey: 'transit',
       ogImage: IMAGES.ogHome,
       ogImageAlt: '100% Fare-Free TPV Rail, Automated Metrò & Route C1 Castle Shuttle',
-      renderFn: (t) => renderTransitPage(t)
+      renderFn: (t, _prefix, code) => renderTransitPage(t, code)
     },
     {
       slug: '/learn',
@@ -981,6 +1274,28 @@ function buildSite() {
       renderFn: (t, _prefix, code) => renderLearnPage(t, code)
     }
   ];
+
+  // Validate all x-valdauran strings inside our new dictionary & civic exhibits modules!
+  validateValdauranStrings(
+    flattenLocaleTree({
+      dictUi: DICTIONARY_UI_TEXT['x-valdauran'],
+      entries: LEARNER_DICTIONARY_ENTRIES.map((e) => ({
+        v: e.valdauran,
+        ex: e.exampleValdauran
+      })),
+      quiz: VALDAURAN_QUIZ_ITEMS.map((q) => ({
+        p: q.prompts['x-valdauran'],
+        e: q.explanations['x-valdauran']
+      })),
+      tpv: TPV_PLANNER_UI['x-valdauran'],
+      curr: CURRENCY_CONVERTER_UI['x-valdauran'],
+      gazUi: GAZETTE_UI['x-valdauran'],
+      gaz: GAZETTE_STATUTES.map((g) => ({
+        t: g.valdauranTitle,
+        c: g.valdauranClause
+      }))
+    })
+  );
 
   const sitemapUrls = [];
 

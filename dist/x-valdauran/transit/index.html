@@ -48,7 +48,7 @@
   </script>
 
   <link rel="stylesheet" href="https://assets.raggiesoft.com/common/css/raggiesoft-network.css?v=20261212" />
-  <link rel="stylesheet" href="/assets/styles.ea2a148c2d.css" />
+  <link rel="stylesheet" href="/assets/styles.fbe30dec5a.css" />
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Transpuorts Gratuìts TPV, Precontròtle Ferroviari e…","url":"https://valdaura.raggiesoft.com/x-valdauran/transit","inLanguage":"x-valdauran"}</script>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-P9RG9JVYB6"></script>
   <script>
@@ -168,6 +168,58 @@
       </figure>
     </section>
 
+    <section class="section-block" aria-labelledby="tpv-planner-heading">
+      <div class="compiler-sandbox" data-tpv-planner>
+        <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.4rem;">
+          <span class="section-kicker" style="margin:0;">Planificaduor d’Itinerari TPV · Orari Cadenciàld</span>
+          <span class="exhibit-stamp"> Simulaziòn d’orari literari · Ocean View Archives (The Keys to Pieralta)</span>
+        </div>
+        <h2 id="tpv-planner-heading" class="section-title" style="margin-bottom:0.35rem;">Calculàr Vòstre Trajècte Sensa Escalièrs</h2>
+        <p class="section-lead">Causissètz una estaziòn de partènza e d’arribada per veire el temps de viatge, las correspondéncias garantidas a 550 mm, els panèls LED e la comparaziòn entre tren gratuìt (€0,00) e parcatge (€25,00).</p>
+
+        <div class="preset-chips-row" role="group" aria-label="Preset TPV journeys">
+          <button type="button" class="preset-chip" data-tpv-preset="pieralta:unv">Trajècte Escolàr del Cuont (Castèld → UNV · 39 min)</button>
+          <button type="button" class="preset-chip" data-tpv-preset="pieralta:liceu">Trajècte de Maude (Castèld → Liceu · 41 min)</button>
+          <button type="button" class="preset-chip" data-tpv-preset="pieralta:checkpoint-delta">Castèld → Musèu Checkpoint Delta (14 min)</button>
+          <button type="button" class="preset-chip" data-tpv-preset="frankfurt:pieralta">Frankfurt Aeropòrt → Castèld de Pieralta</button>
+        </div>
+
+        <div class="compiler-form-row">
+          <div class="compiler-field">
+            <label for="tpv-from-select">Partènza</label>
+            <select id="tpv-from-select" class="compiler-input"><option value="pieralta" selected>Castèld de Pieralta (Puorta Principàld / Postèrna)</option><option value="pieralta-vald">Gara de Pieralta-Vald (Valley Rail Hub)</option><option value="checkpoint-delta">Gara de Puorta d’Orient (Checkpoint Delta Museum)</option><option value="puont-aurel">Puont-Aurel Central (National Hub)</option><option value="unv">Universitàld Nacionàld (Metrò M1)</option><option value="liceu">Liceu Internacionàld (Metrò M1)</option><option value="ospitald">Ospitàld Nacionàld (Metrò M2)</option><option value="camp-aurel">Gara de Camp-Aurel / NATO Gate 1</option><option value="frankfurt">Frankfurt (Main) Flughafen Fernbahnhof (DE)</option><option value="plzen">Plzeň hlavní nádraží via Platform 1 Preclearance (CZ)</option></select>
+          </div>
+          <div class="compiler-field">
+            <label for="tpv-to-select">Destinaziòn</label>
+            <select id="tpv-to-select" class="compiler-input"><option value="pieralta">Castèld de Pieralta (Puorta Principàld / Postèrna)</option><option value="pieralta-vald">Gara de Pieralta-Vald (Valley Rail Hub)</option><option value="checkpoint-delta">Gara de Puorta d’Orient (Checkpoint Delta Museum)</option><option value="puont-aurel">Puont-Aurel Central (National Hub)</option><option value="unv" selected>Universitàld Nacionàld (Metrò M1)</option><option value="liceu">Liceu Internacionàld (Metrò M1)</option><option value="ospitald">Ospitàld Nacionàld (Metrò M2)</option><option value="camp-aurel">Gara de Camp-Aurel / NATO Gate 1</option><option value="frankfurt">Frankfurt (Main) Flughafen Fernbahnhof (DE)</option><option value="plzen">Plzeň hlavní nádraží via Platform 1 Preclearance (CZ)</option></select>
+          </div>
+        </div>
+
+        <div class="tpv-result-panel" aria-live="polite">
+          <div class="stats-grid" style="grid-template-columns:repeat(auto-fit,minmax(190px,1fr));margin-bottom:1rem;">
+            <div class="stat-card">
+              <span class="stat-label">Temps totàld pòrta a pòrta</span>
+              <strong id="tpv-out-minutes" class="stat-value">39 min</strong>
+            </div>
+            <div class="stat-card">
+              <span class="stat-label">Tarifa TPV nacionala</span>
+              <strong id="tpv-out-fare" class="stat-value">€0.00 (TPV Gratuìt)</strong>
+            </div>
+            <div class="stat-card">
+              <span class="stat-label">Parcatge auto en vald</span>
+              <strong class="stat-value">€25.00 / dia</strong>
+            </div>
+          </div>
+          <div id="tpv-out-legs" class="tpv-legs-list">
+            <div class="tpv-leg-item"><span class="led-headcode">C1 | CASTÈLD DE PIERALTA | GARA DE PIERALTA-VALD</span><span>07:38–07:45 (7 min) + 4 min level island-platform transfer</span></div>
+            <div class="tpv-leg-item"><span class="led-headcode">R1 | GARA DE PIERALTA-VALD | PUONT-AUREL CENTRAL</span><span>07:49–08:08 (19 min · 550 mm level boarding) + 4 min glass lift</span></div>
+            <div class="tpv-leg-item"><span class="led-headcode">M1 | PUONT-AUREL CENTRAL | UNIVERSITÀLD NACIONÀLD</span><span>08:12–08:17 (5 min · automated platform screen doors)</span></div>
+          </div>
+          <p class="tpv-access-footer">100 % sensa escalièrs · Quais a 550 mm · Espacis dobles per fautuèlhs rodants · Fum interdìt</p>
+        </div>
+      </div>
+    </section>
+
     <section class="section-block" aria-labelledby="corridors-heading">
       <div class="section-header">
         <h2 id="corridors-heading" class="section-title">Assa Ferroviària Oèst–Èst e Tractàlds Internacionàlds</h2>
@@ -236,7 +288,7 @@
     </div>
   </footer>
 
-  <script src="/assets/client.752f008d15.js" defer></script>
+  <script src="/assets/client.6431850e31.js" defer></script>
   <script src="https://assets.raggiesoft.com/common/js/raggiesoft-network.js?v=20261212" defer></script>
 </body>
 </html>

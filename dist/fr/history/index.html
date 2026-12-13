@@ -47,7 +47,7 @@
   </script>
 
   <link rel="stylesheet" href="https://assets.raggiesoft.com/common/css/raggiesoft-network.css?v=20261212" />
-  <link rel="stylesheet" href="/assets/styles.ea2a148c2d.css" />
+  <link rel="stylesheet" href="/assets/styles.fbe30dec5a.css" />
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Histoire & Monnaie de la Valdaure (1869–2003)","url":"https://valdaura.raggiesoft.com/fr/history","inLanguage":"fr-FR"}</script>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-P9RG9JVYB6"></script>
   <script>
@@ -287,6 +287,96 @@
         </article>
       </div>
     </section>
+
+    <section class="section-block" aria-labelledby="converter-heading">
+      <div class="compiler-sandbox" data-currency-converter>
+        <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.4rem;">
+          <span class="section-kicker" style="margin:0;">Convertisseur monétaire historique · 1889–2003</span>
+          <span class="exhibit-stamp">Cabinet numismatique fictif · Ocean View Archives</span>
+        </div>
+        <h2 id="converter-heading" class="section-title" style="margin-bottom:0.35rem;">Convertisseur Euro (€) ↔ Écu valdauran (₠) &amp; Bons du Directoire (℔)</h2>
+        <p class="section-lead" style="margin-bottom:1.1rem;">Convertissez toute somme selon la parité officielle Bundesbank (1,00 € = 1,95583 ₠, ancré à 1:1 sur le Deutsche Mark), explorez les cinq billets « Cap Persona Viva » et constatez pourquoi les bons fermés de la dictature (℔) valent 0,00 €.</p>
+
+        <div class="compiler-form-row">
+          <div class="compiler-field">
+            <label for="currency-amount-input">Montant à convertir</label>
+            <input id="currency-amount-input" class="compiler-input" type="number" min="0" step="0.01" value="50" />
+          </div>
+          <div class="compiler-field">
+            <label for="currency-unit-select">Devise de départ</label>
+            <select id="currency-unit-select" class="compiler-input">
+              <option value="esc" selected>Écu valdauran / Escùd (₠ · 1889–2001, parité 1:1 DEM)</option>
+              <option value="eur">Euro moderne (€ · fiduciaire depuis le 1er janv. 2002)</option>
+              <option value="scrip">Bons del Directori (℔ · bons captifs 1869–1888)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="stats-grid" aria-live="polite" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin-bottom:1rem;">
+          <div class="stat-card">
+            <span class="stat-label">Valeur en Euros (€)</span>
+            <strong id="currency-out-eur" class="stat-value">€25.56</strong>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">Valeur en Écus valdaurans (₠)</span>
+            <strong id="currency-out-esc" class="stat-value">₠50.00</strong>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">Parité Deutsche Mark (DEM)</span>
+            <strong id="currency-out-dem" class="stat-value">50.00 DEM</strong>
+          </div>
+        </div>
+
+        <div id="currency-scrip-alert" class="civic-callout is-crimson hidden" data-scrip-msg="VALEUR 0,00 € — Bon de travail captif non convertible, annulé en mai 1888 (exposé dans la Vitrine n° 14 de la Galerie du Trésor)." style="margin-bottom:1.1rem;">
+          <p style="margin:0;font-weight:700;color:var(--ink-primary);">VALEUR 0,00 € — Bon de travail captif non convertible, annulé en mai 1888 (exposé dans la Vitrine n° 14 de la Galerie du Trésor).</p>
+        </div>
+
+        <h3 class="civic-card-title" style="font-size:1.1rem;margin:1.15rem 0 0.75rem;">Série de billets 1889–2001 (« Cap Persona Viva » — Zéro portrait de dirigeant vivant)</h3>
+        <div class="banknotes-grid">
+          
+      <article class="banknote-card">
+        <div class="banknote-top">
+          <strong class="banknote-denom">₠5</strong>
+          <span class="banknote-parity">≈ €2.56</span>
+        </div>
+        <p class="banknote-motif-va" lang="x-valdauran" translate="no">Viaducte Ferroviari de la Gòrja Alpina (1884)</p>
+        <p class="banknote-motif-loc">Viaduc ferroviaire des gorges alpines · Gris ardoise</p>
+      </article>
+      <article class="banknote-card">
+        <div class="banknote-top">
+          <strong class="banknote-denom">₠10</strong>
+          <span class="banknote-parity">≈ €5.11</span>
+        </div>
+        <p class="banknote-motif-va" lang="x-valdauran" translate="no">Forn Comunàld e Garbas de Blàld d’Aur</p>
+        <p class="banknote-motif-loc">Fournil du troc de blé de minuit 1887 · Ambre doré</p>
+      </article>
+      <article class="banknote-card">
+        <div class="banknote-top">
+          <strong class="banknote-denom">₠20</strong>
+          <span class="banknote-parity">≈ €10.23</span>
+        </div>
+        <p class="banknote-motif-va" lang="x-valdauran" translate="no">Las Quaranta-Sièis Lanternas Scuras (1890)</p>
+        <p class="banknote-motif-loc">Mémorial des 46 Lanternes de bronze éteintes · Cramoisi</p>
+      </article>
+      <article class="banknote-card">
+        <div class="banknote-top">
+          <strong class="banknote-denom">₠50</strong>
+          <span class="banknote-parity">≈ €25.56</span>
+        </div>
+        <p class="banknote-motif-va" lang="x-valdauran" translate="no">Castèld de Pieralta — Espècimen #0001</p>
+        <p class="banknote-motif-loc">Forteresse-sanctuaire Castèld de Pieralta (Spécimen #0001) · Émeraude</p>
+      </article>
+      <article class="banknote-card">
+        <div class="banknote-top">
+          <strong class="banknote-denom">₠100</strong>
+          <span class="banknote-parity">≈ €51.13</span>
+        </div>
+        <p class="banknote-motif-va" lang="x-valdauran" translate="no">Puont-Aurel e l’Estèla de la Libertàld (1888)</p>
+        <p class="banknote-motif-loc">Pont romain de Puont-Aurel &amp; Étoile de la Liberté · Azur &amp; Or</p>
+      </article>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
@@ -315,7 +405,7 @@
     </div>
   </footer>
 
-  <script src="/assets/client.752f008d15.js" defer></script>
+  <script src="/assets/client.6431850e31.js" defer></script>
   <script src="https://assets.raggiesoft.com/common/js/raggiesoft-network.js?v=20261212" defer></script>
 </body>
 </html>

@@ -43,4 +43,4 @@ assertCompleteKeyParity(LOCALES_BY_CODE);
 // Gate 2: Verify `x-valdauran` obeys all 6 deterministic sound-shift & grave-accent laws.
 validateValdauranStrings(flattenLocaleTree(X_VALDAURAN));
 
-export { FLAG_SVGS, LOCALE_DEFINITIONS };
+export { FLAG_SVGS, flattenLocaleTree, LOCALE_DEFINITIONS };

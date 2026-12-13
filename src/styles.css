@@ -1264,6 +1264,345 @@
     border-radius: var(--radius-sm);
     border: 1px solid var(--border-strong);
   }
+
+  /* ==========================================================================
+   * MULTILINGUAL LEARNER'S DICTIONARY, QUIZ, TPV PLANNER, CURRENCY & GAZETTE
+   * ========================================================================== */
+  .exhibit-stamp {
+    display: inline-block;
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 0.18rem 0.58rem;
+    border-radius: 999px;
+    background: var(--bg-elevated);
+    color: var(--ink-muted);
+    border: 1px solid var(--border-strong);
+  }
+
+  .dict-controls-bar {
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+  }
+
+  .dict-lang-bar,
+  .dict-topics-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.42rem;
+  }
+
+  .dict-lang-pill,
+  .dict-dir-pill,
+  .dict-topic-pill {
+    appearance: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    min-height: 2.35rem;
+    padding: 0.34rem 0.72rem;
+    border-radius: 999px;
+    background: var(--bg-elevated);
+    color: var(--ink-primary);
+    border: 1px solid var(--border-strong);
+    font-family: inherit;
+    font-size: 0.8rem;
+    font-weight: 700;
+    cursor: pointer;
+  }
+
+  .dict-lang-pill:hover,
+  .dict-dir-pill:hover,
+  .dict-topic-pill:hover {
+    border-color: var(--accent-azure);
+  }
+
+  .dict-lang-pill[aria-pressed="true"],
+  .dict-dir-pill[aria-pressed="true"],
+  .dict-topic-pill[aria-pressed="true"] {
+    background: var(--accent-azure);
+    color: var(--accent-azure-ink);
+    border-color: var(--accent-azure);
+  }
+
+  .dict-count-line {
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--ink-muted);
+    margin: 0.85rem 0;
+  }
+
+  .dict-cards-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  @media (min-width: 760px) {
+    .dict-cards-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  .dict-entry-card {
+    background: var(--bg-canvas);
+    border: 1px solid var(--border-subtle);
+    border-top: 3px solid var(--accent-azure);
+    border-radius: var(--radius-md);
+    padding: 1.05rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+
+  .dict-card-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 0.75rem;
+  }
+
+  .dict-cat-tag {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--accent-gold);
+    margin-bottom: 0.18rem;
+  }
+
+  .dict-primary-term {
+    font-family: var(--font-serif);
+    font-size: 1.18rem;
+    line-height: 1.25;
+    margin: 0 0 0.2rem;
+    color: var(--ink-primary);
+  }
+
+  .dict-secondary-term {
+    font-family: var(--font-serif);
+    font-size: 1.06rem;
+    font-weight: 800;
+    margin: 0 0 0.12rem;
+    color: var(--accent-azure);
+  }
+
+  .dict-speak-btn {
+    min-height: 2.15rem;
+    padding: 0.28rem 0.68rem;
+    font-size: 0.78rem;
+    flex-shrink: 0;
+  }
+
+  .dict-latin-line {
+    margin: 0;
+    font-family: var(--font-mono);
+    font-size: 0.77rem;
+    color: var(--ink-muted);
+  }
+
+  .dict-example-box {
+    background: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-left: 3px solid var(--accent-gold);
+    border-radius: var(--radius-sm);
+    padding: 0.62rem 0.78rem;
+    margin-top: auto;
+  }
+
+  .dict-ex-va {
+    margin: 0 0 0.2rem;
+    font-weight: 700;
+    font-size: 0.86rem;
+    color: var(--ink-primary);
+  }
+
+  .dict-ex-loc {
+    margin: 0;
+    font-size: 0.83rem;
+    color: var(--ink-secondary);
+  }
+
+  /* Interactive Ear-Training Quiz Cards */
+  .quiz-options-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+    margin-top: 0.35rem;
+  }
+
+  .quiz-opt-btn {
+    appearance: none;
+    text-align: left;
+    min-height: 2.55rem;
+    padding: 0.5rem 0.8rem;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border-strong);
+    background: var(--bg-elevated);
+    color: var(--ink-primary);
+    font-family: inherit;
+    font-size: 0.86rem;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  .quiz-opt-btn:hover {
+    border-color: var(--accent-azure);
+  }
+
+  .quiz-opt-btn.is-correct {
+    background: var(--accent-azure);
+    color: var(--accent-azure-ink);
+    border-color: var(--accent-azure);
+  }
+
+  .quiz-opt-btn.is-wrong {
+    background: var(--accent-crimson-soft);
+    color: var(--ink-primary);
+    border-color: var(--accent-crimson);
+  }
+
+  .quiz-feedback {
+    margin: 0.45rem 0 0;
+    padding: 0.55rem 0.75rem;
+    border-radius: var(--radius-sm);
+    background: var(--bg-elevated);
+    border-left: 3px solid var(--accent-azure);
+    font-size: 0.83rem;
+    color: var(--ink-primary);
+  }
+
+  /* TPV Journey Planner Result Legs */
+  .tpv-legs-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+  }
+
+  .tpv-leg-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+    padding: 0.7rem 0.85rem;
+    border-radius: var(--radius-sm);
+    background: var(--bg-elevated);
+    border: 1px solid var(--border-subtle);
+    font-size: 0.86rem;
+    color: var(--ink-secondary);
+  }
+
+  .tpv-access-footer {
+    margin: 0.85rem 0 0;
+    font-family: var(--font-mono);
+    font-size: 0.77rem;
+    color: var(--ink-muted);
+  }
+
+  /* 1889–2001 Escùd Banknotes Grid */
+  .banknotes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+    gap: 0.75rem;
+  }
+
+  .banknote-card {
+    background: var(--bg-elevated);
+    border: 1px solid var(--border-strong);
+    border-left: 4px solid var(--accent-gold);
+    border-radius: var(--radius-sm);
+    padding: 0.8rem 0.9rem;
+  }
+
+  .banknote-top {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    margin-bottom: 0.3rem;
+  }
+
+  .banknote-denom {
+    font-family: var(--font-serif);
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: var(--ink-primary);
+  }
+
+  .banknote-parity {
+    font-family: var(--font-mono);
+    font-size: 0.76rem;
+    font-weight: 700;
+    color: var(--ink-muted);
+  }
+
+  .banknote-motif-va {
+    margin: 0 0 0.2rem;
+    font-size: 0.83rem;
+    font-weight: 700;
+    color: var(--ink-primary);
+  }
+
+  .banknote-motif-loc {
+    margin: 0;
+    font-size: 0.78rem;
+    color: var(--ink-secondary);
+  }
+
+  /* Bilingual Constitutional Gazette Cards */
+  .gazette-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+  }
+
+  .gazette-card {
+    background: var(--bg-surface);
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius-md);
+    padding: 1.3rem;
+    box-shadow: var(--shadow-card);
+  }
+
+  .gazette-card-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 0.65rem;
+  }
+
+  .gazette-parallel-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.9rem;
+    margin-top: 0.75rem;
+  }
+
+  @media (min-width: 780px) {
+    .gazette-parallel-grid {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+
+  .gazette-col {
+    background: var(--bg-elevated);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-sm);
+    padding: 0.85rem 1rem;
+  }
+
+  .gazette-col.is-origin {
+    border-left: 4px solid var(--accent-gold);
+  }
+
+  .gazette-col p {
+    margin: 0.35rem 0 0;
+    font-size: 0.88rem;
+    color: var(--ink-primary);
+  }
 }
 
 /* ============================================================================

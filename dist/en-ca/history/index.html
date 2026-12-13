@@ -47,7 +47,7 @@
   </script>
 
   <link rel="stylesheet" href="https://assets.raggiesoft.com/common/css/raggiesoft-network.css?v=20261212" />
-  <link rel="stylesheet" href="/assets/styles.ea2a148c2d.css" />
+  <link rel="stylesheet" href="/assets/styles.fbe30dec5a.css" />
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"History & Currency of Valdaura (1869–2003)","url":"https://valdaura.raggiesoft.com/en-ca/history","inLanguage":"en-CA"}</script>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-P9RG9JVYB6"></script>
   <script>
@@ -287,6 +287,96 @@
         </article>
       </div>
     </section>
+
+    <section class="section-block" aria-labelledby="converter-heading">
+      <div class="compiler-sandbox" data-currency-converter>
+        <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.4rem;">
+          <span class="section-kicker" style="margin:0;">Historical Currency Converter · 1889–2003</span>
+          <span class="exhibit-stamp">Fictional Numismatic Exhibit · Ocean View Archives</span>
+        </div>
+        <h2 id="converter-heading" class="section-title" style="margin-bottom:0.35rem;">Euro (€) ↔ Valdauran Escùd (₠) &amp; Dictatorship Scrip (℔) Converter</h2>
+        <p class="section-lead" style="margin-bottom:1.1rem;">Convert amounts between the Euro and the 1889–2001 Valdauran Escùd (locked 1:1 to the West German Deutsche Mark at €1.00 = ₠1.95583), inspect all five &quot;Cap Persona Viva&quot; banknotes, and test why 1869–1888 Directorate scrip returns €0.00.</p>
+
+        <div class="compiler-form-row">
+          <div class="compiler-field">
+            <label for="currency-amount-input">Enter amount</label>
+            <input id="currency-amount-input" class="compiler-input" type="number" min="0" step="0.01" value="50" />
+          </div>
+          <div class="compiler-field">
+            <label for="currency-unit-select">Source currency</label>
+            <select id="currency-unit-select" class="compiler-input">
+              <option value="esc" selected>Valdauran Escùd (₠ · 1889–2001 sound money, 1:1 DEM)</option>
+              <option value="eur">Modern Euro (€ · adopted Jan 1, 2002)</option>
+              <option value="scrip">Directorate Scrip (℔ · 1869–1888 closed-loop voucher)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="stats-grid" aria-live="polite" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin-bottom:1rem;">
+          <div class="stat-card">
+            <span class="stat-label">Value in Euros (€)</span>
+            <strong id="currency-out-eur" class="stat-value">€25.56</strong>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">Value in Valdauran Escùds (₠)</span>
+            <strong id="currency-out-esc" class="stat-value">₠50.00</strong>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">Deutsche Mark Parity (DEM)</span>
+            <strong id="currency-out-dem" class="stat-value">50.00 DEM</strong>
+          </div>
+        </div>
+
+        <div id="currency-scrip-alert" class="civic-callout is-crimson hidden" data-scrip-msg="VALUE €0.00 — Non-convertible closed-loop regime voucher, nullified May 1888 (preserved in Treasury Vitrine #14)." style="margin-bottom:1.1rem;">
+          <p style="margin:0;font-weight:700;color:var(--ink-primary);">VALUE €0.00 — Non-convertible closed-loop regime voucher, nullified May 1888 (preserved in Treasury Vitrine #14).</p>
+        </div>
+
+        <h3 class="civic-card-title" style="font-size:1.1rem;margin:1.15rem 0 0.75rem;">1889–2001 Escùd Banknote Series (&quot;Cap Persona Viva&quot; — Zero Living Portraits)</h3>
+        <div class="banknotes-grid">
+          
+      <article class="banknote-card">
+        <div class="banknote-top">
+          <strong class="banknote-denom">₠5</strong>
+          <span class="banknote-parity">≈ €2.56</span>
+        </div>
+        <p class="banknote-motif-va" lang="x-valdauran" translate="no">Viaducte Ferroviari de la Gòrja Alpina (1884)</p>
+        <p class="banknote-motif-loc">Alpine Gorge Stone Rail Viaduct · Slate Blue-Grey</p>
+      </article>
+      <article class="banknote-card">
+        <div class="banknote-top">
+          <strong class="banknote-denom">₠10</strong>
+          <span class="banknote-parity">≈ €5.11</span>
+        </div>
+        <p class="banknote-motif-va" lang="x-valdauran" translate="no">Forn Comunàld e Garbas de Blàld d’Aur</p>
+        <p class="banknote-motif-loc">1887 Midnight Wheat-Barter Bakehouse · Warm Amber</p>
+      </article>
+      <article class="banknote-card">
+        <div class="banknote-top">
+          <strong class="banknote-denom">₠20</strong>
+          <span class="banknote-parity">≈ €10.23</span>
+        </div>
+        <p class="banknote-motif-va" lang="x-valdauran" translate="no">Las Quaranta-Sièis Lanternas Scuras (1890)</p>
+        <p class="banknote-motif-loc">Memorial of the 46 Darkened Bronze Lanterns · Crimson</p>
+      </article>
+      <article class="banknote-card">
+        <div class="banknote-top">
+          <strong class="banknote-denom">₠50</strong>
+          <span class="banknote-parity">≈ €25.56</span>
+        </div>
+        <p class="banknote-motif-va" lang="x-valdauran" translate="no">Castèld de Pieralta — Espècimen #0001</p>
+        <p class="banknote-motif-loc">Castèld de Pieralta Sanctuary Towers (Specimen #0001) · Pine Emerald</p>
+      </article>
+      <article class="banknote-card">
+        <div class="banknote-top">
+          <strong class="banknote-denom">₠100</strong>
+          <span class="banknote-parity">≈ €51.13</span>
+        </div>
+        <p class="banknote-motif-va" lang="x-valdauran" translate="no">Puont-Aurel e l’Estèla de la Libertàld (1888)</p>
+        <p class="banknote-motif-loc">Roman Bridge of Puont-Aurel &amp; Star of Liberty · Civic Azure &amp; Gold</p>
+      </article>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
@@ -315,7 +405,7 @@
     </div>
   </footer>
 
-  <script src="/assets/client.752f008d15.js" defer></script>
+  <script src="/assets/client.6431850e31.js" defer></script>
   <script src="https://assets.raggiesoft.com/common/js/raggiesoft-network.js?v=20261212" defer></script>
 </body>
 </html>

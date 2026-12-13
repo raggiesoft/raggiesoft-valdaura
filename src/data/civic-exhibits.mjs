@@ -1,0 +1,458 @@
+/**
+ * @license MIT
+ * ============================================================================
+ * READ-ALONG TEACHING OVERVIEW: src/data/civic-exhibits.mjs
+ * Property: https://valdaura.raggiesoft.com (`/transit`, `/history`, `/government`)
+ * ============================================================================
+ * PLAIN-ENGLISH PURPOSE:
+ *   Powers three authentic interactive civic utilities across all 7 languages
+ *   on `valdaura.raggiesoft.com`, each grounded transparently as an *Ocean View
+ *   Archives* literary exhibit without breaking in-universe immersion:
+ *     1. `/transit` — TPV Fare-Free Journey & Clockface (`Taktfahrplan`) Planner
+ *     2. `/history` — 5-Era Currency Converter (`€` / `DEM` / `₠` / `℔` Scrip) &
+ *        *Cap Persona Viva* Banknote Showcase
+ *     3. `/government` — Parallel Bilingual Constitutional Gazette Reader
+ *        (*El Butletìn Constitucionàld*)
+ * ============================================================================
+ */
+
+// ----------------------------------------------------------------------------
+// 1. TPV FARE-FREE JOURNEY & TAKTFAHRPLAN PLANNER (`/transit`)
+// ----------------------------------------------------------------------------
+export const TPV_STATIONS = [
+  { id: 'pieralta', code: 'Castèld de Pieralta (Puorta Principàld / Postèrna)', zone: 'domestic' },
+  { id: 'pieralta-vald', code: 'Gara de Pieralta-Vald (Valley Rail Hub)', zone: 'domestic' },
+  { id: 'checkpoint-delta', code: 'Gara de Puorta d’Orient (Checkpoint Delta Museum)', zone: 'domestic' },
+  { id: 'puont-aurel', code: 'Puont-Aurel Central (National Hub)', zone: 'domestic' },
+  { id: 'unv', code: 'Universitàld Nacionàld (Metrò M1)', zone: 'domestic' },
+  { id: 'liceu', code: 'Liceu Internacionàld (Metrò M1)', zone: 'domestic' },
+  { id: 'ospitald', code: 'Ospitàld Nacionàld (Metrò M2)', zone: 'domestic' },
+  { id: 'camp-aurel', code: 'Gara de Camp-Aurel / NATO Gate 1', zone: 'domestic' },
+  { id: 'frankfurt', code: 'Frankfurt (Main) Flughafen Fernbahnhof (DE)', zone: 'intl-west' },
+  { id: 'plzen', code: 'Plzeň hlavní nádraží via Platform 1 Preclearance (CZ)', zone: 'intl-east' }
+];
+
+export const TPV_PLANNER_UI = {
+  'x-valdauran': {
+    badge: 'Planificaduor d’Itinerari TPV · Orari Cadenciàld',
+    title: 'Calculàr Vòstre Trajècte Sensa Escalièrs',
+    lead: 'Causissètz una estaziòn de partènza e d’arribada per veire el temps de viatge, las correspondéncias garantidas a 550 mm, els panèls LED e la comparaziòn entre tren gratuìt (€0,00) e parcatge (€25,00).',
+    fromLabel: 'Partènza',
+    toLabel: 'Destinaziòn',
+    presetMorning: 'Trajècte Escolàr del Cuont (Castèld → UNV · 39 min)',
+    presetLiceu: 'Trajècte de Maude (Castèld → Liceu · 41 min)',
+    presetMuseum: 'Castèld → Musèu Checkpoint Delta (14 min)',
+    presetFrankfurt: 'Frankfurt Aeropòrt → Castèld de Pieralta',
+    totalTimeLabel: 'Temps totàld pòrta a pòrta',
+    fareLabel: 'Tarifa TPV nacionala',
+    carCompareLabel: 'Parcatge auto en vald',
+    accessNote: '100 % sensa escalièrs · Quais a 550 mm · Espacis dobles per fautuèlhs rodants · Fum interdìt',
+    exhibitStamp: ' Simulaziòn d’orari literari · Ocean View Archives (The Keys to Pieralta)'
+  },
+  'en-gb': {
+    badge: 'TPV Clockface Journey Planner · Zero Ticket Barriers',
+    title: 'Plan Your Step-Free Valley & Capital Journey',
+    lead: 'Choose any origin and destination across the Republic (or cross-border rail gateways) to view exact Taktfahrplan travel minutes, 550 mm level-boarding wheelchair transfers, amber LED headcodes, and €0.00 rail vs. €25.00 car-park tariffs.',
+    fromLabel: 'Origin Station',
+    toLabel: 'Destination Station',
+    presetMorning: 'Count’s Morning Run (Castle → UNV · 39 min)',
+    presetLiceu: 'Maude’s School Run (Castle → International Lycée · 41 min)',
+    presetMuseum: 'Castle → Checkpoint Delta Museum (14 min)',
+    presetFrankfurt: 'Frankfurt Airport → Castèld de Pieralta',
+    totalTimeLabel: 'Total door-to-door time',
+    fareLabel: 'Domestic TPV rail & bus fare',
+    carCompareLabel: 'Remote valley car-park tariff',
+    accessNote: '100% step-free · 550 mm level boarding · Dual-wheelchair bays · 100% smoke-free',
+    exhibitStamp: 'Fictional Timetable Simulation · Ocean View Archives (The Keys to Pieralta)'
+  },
+  'en-us': {
+    badge: 'TPV Clockface Trip Planner · Zero Turnstiles',
+    title: 'Plan Your Step-Free Train, Subway & Shuttle Ride',
+    lead: 'Select any origin and destination across Valdaura (or international rail gateways) to see exact clockface travel minutes, guaranteed 4-minute dual-wheelchair transfer cushions, amber LED signs, and €0.00 transit vs. €25.00 tourist parking.',
+    fromLabel: 'Departure Stop',
+    toLabel: 'Destination Stop',
+    presetMorning: 'Ben & Cousins’ College Run (Castle → UNV · 39 min)',
+    presetLiceu: 'Maude’s High School Run (Castle → Lycée · 41 min)',
+    presetMuseum: 'Castle → Checkpoint Delta Museum (14 min)',
+    presetFrankfurt: 'Frankfurt Airport → Castèld de Pieralta',
+    totalTimeLabel: 'Total door-to-door travel time',
+    fareLabel: 'Domestic TPV train, subway & bus fare',
+    carCompareLabel: 'Remote valley parking-lot fee',
+    accessNote: '100% step-free · 550 mm level platforms · Dual-wheelchair bays · 100% smoke-free',
+    exhibitStamp: 'Fictional Timetable Simulation · Ocean View Archives (The Keys to Pieralta)'
+  },
+  'en-ca': {
+    badge: 'TPV Clockface Trip Planner · Zero Faregates',
+    title: 'Plan Your Step-Free Rail, Metrò & Shuttle Trip',
+    lead: 'Pick any departure and arrival station across Valdaura to inspect exact clockface travel times, guaranteed 4-minute dual-wheelchair transfers, amber LED headcodes, and €0.00 transit vs. €25.00 remote parking.',
+    fromLabel: 'Departure Station',
+    toLabel: 'Arrival Station',
+    presetMorning: 'University Run (Castle → UNV · 39 min)',
+    presetLiceu: 'Maude’s Lycée Run (Castle → International Lycée · 41 min)',
+    presetMuseum: 'Castle → Checkpoint Delta Museum (14 min)',
+    presetFrankfurt: 'Frankfurt Airport → Castèld de Pieralta',
+    totalTimeLabel: 'Total door-to-door time',
+    fareLabel: 'Domestic TPV transit fare',
+    carCompareLabel: 'Remote valley parking fee',
+    accessNote: '100% step-free · 550 mm level platforms · Dual-wheelchair bays · 100% smoke-free',
+    exhibitStamp: 'Fictional Timetable Simulation · Ocean View Archives (The Keys to Pieralta)'
+  },
+  de: {
+    badge: 'TPV-Taktfahrplan-Rechner · Ohne Drehkreuze',
+    title: 'Stufenfreie Verbindung in Tal & Hauptstadt berechnen',
+    lead: 'Wählen Sie Start- und Zielbahnhof, um die genaue Fahrzeit im Schweizer Taktfahrplan, garantierte 4-Minuten-Umstiege auf 550 mm Bahnsteighöhe, LED-Zugzielanzeiger sowie den Vergleich 0,00 € Freifahrt vs. 25,00 € Außenparkplatz zu sehen.',
+    fromLabel: 'Startbahnhof',
+    toLabel: 'Zielbahnhof',
+    presetMorning: 'Universitätsfahrt (Burg → UNV · 39 Min.)',
+    presetLiceu: 'Maudes Schulweg (Burg → Internationales Gymnasium · 41 Min.)',
+    presetMuseum: 'Burg → Museum Checkpoint Delta (14 Min.)',
+    presetFrankfurt: 'Frankfurt Flughafen → Castèld de Pieralta',
+    totalTimeLabel: 'Gesamtreisezeit Tür zu Tür',
+    fareLabel: 'Inlandstarif TPV (Bahn, Metrò & Bus)',
+    carCompareLabel: 'Pkw-Schutzgebühr Außenparkplatz',
+    accessNote: '100 % stufenfrei · 550 mm Niederflur · Doppel-Rollstuhlplätze · 100 % rauchfrei',
+    exhibitStamp: 'Literarische Fahrplansimulation · Ocean View Archives (The Keys to Pieralta)'
+  },
+  fr: {
+    badge: 'Calculateur d’itinéraire cadencé TPV · Zéro portillon',
+    title: 'Calculer votre trajet sans marche dans la République',
+    lead: 'Sélectionnez une gare de départ et d’arrivée pour afficher les minutes exactes de trajet cadencé, les correspondances garanties de plain-pied (550 mm), les girouettes LED ambrées et le comparatif 0,00 € train gratuit contre 25,00 € parking.',
+    fromLabel: 'Gare de départ',
+    toLabel: 'Gare d’arrivée',
+    presetMorning: 'Trajet universitaire (Château → UNV · 39 min)',
+    presetLiceu: 'Trajet de Maude (Château → Lycée international · 41 min)',
+    presetMuseum: 'Château → Musée Checkpoint Delta (14 min)',
+    presetFrankfurt: 'Francfort Aéroport → Castèld de Pieralta',
+    totalTimeLabel: 'Durée totale porte-à-porte',
+    fareLabel: 'Tarif intérieur TPV (train, métro & bus)',
+    carCompareLabel: 'Parking de dissuasion en vallée',
+    accessNote: '100 % sans marche · Quais 550 mm · Espaces doubles fauteuils · 100 % sans tabac',
+    exhibitStamp: 'Simulation horaire littéraire · Ocean View Archives (The Keys to Pieralta)'
+  },
+  'fr-ca': {
+    badge: 'Planificateur de trajet cadencé TPV · Zéro tourniquet',
+    title: 'Planifier votre trajet sans marches en train, métro et autobus',
+    lead: 'Choisissez votre point de départ et d’arrivée pour voir le temps exact porte-à-porte, les correspondances garanties de 4 minutes à niveau (550 mm), les afficheurs LED ambrés et le comparatif 0,00 € transport gratuit contre 25,00 € de stationnement.',
+    fromLabel: 'Point de départ',
+    toLabel: 'Destination',
+    presetMorning: 'Trajet d’université (Château → UNV · 39 min)',
+    presetLiceu: 'Trajet de Maude (Château → Lycée international · 41 min)',
+    presetMuseum: 'Château → Musée Checkpoint Delta (14 min)',
+    presetFrankfurt: 'Aéroport de Francfort → Castèld de Pieralta',
+    totalTimeLabel: 'Temps total porte-à-porte',
+    fareLabel: 'Tarif national TPV (train, métro & autobus)',
+    carCompareLabel: 'Stationnement dissuasif en vallée',
+    accessNote: '100 % sans marches · Quais à 550 mm · Baies doubles fauteuils · 100 % sans fumée',
+    exhibitStamp: 'Simulation d’horaire littéraire · Ocean View Archives (The Keys to Pieralta)'
+  }
+};
+
+// ----------------------------------------------------------------------------
+// 2. INTERACTIVE 5-ERA CURRENCY CONVERTER & BANKNOTE ARCHIVE (`/history`)
+// ----------------------------------------------------------------------------
+export const CURRENCY_CONVERTER_UI = {
+  'x-valdauran': {
+    badge: 'Convertiduor Monetari Istorìc · 1889–2003',
+    title: 'Convertiduor Euro (€) ↔ Escùd Valdauràn (₠) e Bons del Directori (℔)',
+    lead: 'Verificàtz la paritàld fixa oficiala amb la Bundesbank e l’èuro (€1,00 = ₠1,95583), esploràtz els cinc bilhèts « Cap Persona Viva » de 1889–2001, e vejatz perqué els Bons del Directori (℔) de la dictatura valon exactamènt €0,00.',
+    amountLabel: 'Montant a convertìr',
+    unitLabel: 'Moneda de partènza',
+    unitEur: 'Èuro modèrn (€ · dempuèi el 1èr de genièr 2002)',
+    unitEsc: 'Escùd Valdauràn (₠ · 1889–2001, 1:1 DEM)',
+    unitScrip: 'Bons del Directori (℔ · scrip de la dictatura 1869–1888)',
+    outEurLabel: 'Valòr en Èuros (€)',
+    outEscLabel: 'Valòr en Escùds Valdauràns (₠)',
+    outDemLabel: 'Equivalènt Deutsche Mark (DEM)',
+    scripWarning: 'VALÒR €0,00 — Bon de trabalh barràld non convertible, anullàld en mai de 1888 (conservàld dins el Còfre #14 coma avertimènt civìc).',
+    banknotesTitle: 'Sèria de Bilhèts de l’Escùd Valdauràn (Règla « Cap Persona Viva »)',
+    exhibitStamp: ' Gabinèt Numismatìc Fictìu · Ocean View Archives'
+  },
+  'en-gb': {
+    badge: 'Historical Monetary Converter · 1889–2003',
+    title: 'Euro (€) ↔ Valdauran Escùd (₠) & Dictatorship Scrip (℔) Calculator',
+    lead: 'Convert between modern Euros and the pre-2002 Valdauran Escùd ("The Shield", locked 1:1 with the West German Deutsche Mark at €1.00 = ₠1.95583), inspect the five "Cap Persona Viva" banknotes, or test why 1869–1888 Directorate scrip (℔) converts to €0.00.',
+    amountLabel: 'Amount to convert',
+    unitLabel: 'Source currency',
+    unitEur: 'Modern Euro (€ · circulating since 1 Jan 2002)',
+    unitEsc: 'Valdauran Escùd (₠ · 1889–2001 sound money, 1:1 DEM)',
+    unitScrip: 'Directorate Labor Scrip (℔ · 1869–1888 closed-loop voucher)',
+    outEurLabel: 'Value in Euros (€)',
+    outEscLabel: 'Value in Valdauran Escùds (₠)',
+    outDemLabel: 'West German Deutsche Mark Parity (DEM)',
+    scripWarning: 'VALUE €0.00 — Non-convertible closed-loop regime voucher, nullified May 1888 (preserved in Roman Vault Chest #14 alongside the midnight wheat-barter ledger).',
+    banknotesTitle: '1889–2001 Escùd Banknote Series ("Cap Persona Viva" — Zero Living Portraits)',
+    exhibitStamp: 'Fictional Numismatic Exhibit · Ocean View Archives'
+  },
+  'en-us': {
+    badge: 'Historical Currency Converter · 1889–2003',
+    title: 'Euro (€) ↔ Valdauran Escùd (₠) & Dictatorship Scrip (℔) Converter',
+    lead: 'Convert any sum between modern Euros and the pre-2002 Valdauran Escùd ("The Shield", pegged 1:1 to the West German Mark at €1.00 = ₠1.95583), explore the five zero-living-portrait banknotes, or test why 1869–1888 Directorate scrip (℔) equals €0.00.',
+    amountLabel: 'Enter amount',
+    unitLabel: 'Starting currency',
+    unitEur: 'Modern Euro (€ · cash adopted Jan 1, 2002)',
+    unitEsc: 'Valdauran Escùd (₠ · 1889–2001 sound currency, 1:1 DEM)',
+    unitScrip: 'General Directorate Scrip (℔ · 1869–1888 closed-loop voucher)',
+    outEurLabel: 'Value in Euros (€)',
+    outEscLabel: 'Value in Valdauran Escùds (₠)',
+    outDemLabel: 'Deutsche Mark Parity (DEM)',
+    scripWarning: 'VALUE €0.00 — Non-convertible closed-loop forced-labor voucher, nullified May 1888 (exhibited in Treasury Vitrine #14 as a permanent warning against tyranny).',
+    banknotesTitle: '1889–2001 Escùd Banknote Series ("Cap Persona Viva" — Zero Living Portraits)',
+    exhibitStamp: 'Fictional Numismatic Exhibit · Ocean View Archives'
+  },
+  'en-ca': {
+    badge: 'Historical Currency Converter · 1889–2003',
+    title: 'Euro (€) ↔ Valdauran Escùd (₠) & Dictatorship Scrip (℔) Converter',
+    lead: 'Convert amounts between the Euro and the 1889–2001 Valdauran Escùd (locked 1:1 to the West German Deutsche Mark at €1.00 = ₠1.95583), inspect all five "Cap Persona Viva" banknotes, and test why 1869–1888 Directorate scrip returns €0.00.',
+    amountLabel: 'Enter amount',
+    unitLabel: 'Source currency',
+    unitEur: 'Modern Euro (€ · adopted Jan 1, 2002)',
+    unitEsc: 'Valdauran Escùd (₠ · 1889–2001 sound money, 1:1 DEM)',
+    unitScrip: 'Directorate Scrip (℔ · 1869–1888 closed-loop voucher)',
+    outEurLabel: 'Value in Euros (€)',
+    outEscLabel: 'Value in Valdauran Escùds (₠)',
+    outDemLabel: 'Deutsche Mark Parity (DEM)',
+    scripWarning: 'VALUE €0.00 — Non-convertible closed-loop regime voucher, nullified May 1888 (preserved in Treasury Vitrine #14).',
+    banknotesTitle: '1889–2001 Escùd Banknote Series ("Cap Persona Viva" — Zero Living Portraits)',
+    exhibitStamp: 'Fictional Numismatic Exhibit · Ocean View Archives'
+  },
+  de: {
+    badge: 'Historischer Währungsrechner · 1889–2003',
+    title: 'Euro (€) ↔ Valdaurer Schild (₠) & Direktorats-Scrip (℔)',
+    lead: 'Rechnen Sie Beträge zum amtlichen Bundesbank-Festkurs (1,00 € = 1,95583 ₠ bzw. 1:1 zur Deutschen Mark) um, betrachten Sie die fünf „Cap Persona Viva“-Banknoten und prüfen Sie, warum die Zwangsbons der Diktatur (℔) exakt 0,00 € wert sind.',
+    amountLabel: 'Betrag eingeben',
+    unitLabel: 'Ausgangswährung',
+    unitEur: 'Euro (€ · Bargeldeinführung 1. Jan. 2002)',
+    unitEsc: 'Valdaurer Schild / Escùd (₠ · 1889–2001, 1:1 zur DM)',
+    unitScrip: 'Bons del Directori (℔ · Diktatur-Bezugsscheine 1869–1888)',
+    outEurLabel: 'Wert in Euro (€)',
+    outEscLabel: 'Wert in Valdaurer Schild (₠)',
+    outDemLabel: 'Parität Deutsche Mark (DEM)',
+    scripWarning: 'WERT 0,00 € — Nicht konvertierbarer Zwangsbon der Diktatur, im Mai 1888 für ungültig erklärt (ausgestellt in Schatzkammer-Vitrine Nr. 14).',
+    banknotesTitle: 'Banknotenserie 1889–2001 („Cap Persona Viva“ — Kein lebendes Staatsoberhaupt)',
+    exhibitStamp: 'Fiktives Münzkabinett · Ocean View Archives'
+  },
+  fr: {
+    badge: 'Convertisseur monétaire historique · 1889–2003',
+    title: 'Convertisseur Euro (€) ↔ Écu valdauran (₠) & Bons du Directoire (℔)',
+    lead: 'Convertissez toute somme selon la parité officielle Bundesbank (1,00 € = 1,95583 ₠, ancré à 1:1 sur le Deutsche Mark), explorez les cinq billets « Cap Persona Viva » et constatez pourquoi les bons fermés de la dictature (℔) valent 0,00 €.',
+    amountLabel: 'Montant à convertir',
+    unitLabel: 'Devise de départ',
+    unitEur: 'Euro moderne (€ · fiduciaire depuis le 1er janv. 2002)',
+    unitEsc: 'Écu valdauran / Escùd (₠ · 1889–2001, parité 1:1 DEM)',
+    unitScrip: 'Bons del Directori (℔ · bons captifs 1869–1888)',
+    outEurLabel: 'Valeur en Euros (€)',
+    outEscLabel: 'Valeur en Écus valdaurans (₠)',
+    outDemLabel: 'Parité Deutsche Mark (DEM)',
+    scripWarning: 'VALEUR 0,00 € — Bon de travail captif non convertible, annulé en mai 1888 (exposé dans la Vitrine n° 14 de la Galerie du Trésor).',
+    banknotesTitle: 'Série de billets 1889–2001 (« Cap Persona Viva » — Zéro portrait de dirigeant vivant)',
+    exhibitStamp: 'Cabinet numismatique fictif · Ocean View Archives'
+  },
+  'fr-ca': {
+    badge: 'Convertisseur monétaire historique · 1889–2003',
+    title: 'Convertisseur Euro (€) ↔ Écu valdauran (₠) & Scrip de la dictature (℔)',
+    lead: 'Convertissez n’importe quel montant au taux fixe officiel (1,00 € = 1,95583 ₠, arrimé 1 pour 1 au mark ouest-allemand), découvrez les cinq coupures « Cap Persona Viva » et voyez pourquoi le papier-scrip du Directoire (℔) vaut exactement 0,00 €.',
+    amountLabel: 'Montant à convertir',
+    unitLabel: 'Monnaie de départ',
+    unitEur: 'Euro moderne (€ · billets depuis le 1er janv. 2002)',
+    unitEsc: 'Écu valdauran / Escùd (₠ · 1889–2001, parité 1:1 DEM)',
+    unitScrip: 'Bons del Directori (℔ · papier-scrip fermé 1869–1888)',
+    outEurLabel: 'Valeur en Euros (€)',
+    outEscLabel: 'Valeur en Écus valdaurans (₠)',
+    outDemLabel: 'Parité Deutsche Mark (DEM)',
+    scripWarning: 'VALEUR 0,00 € — Papier-scrip non convertible en circuit fermé, annulé en mai 1888 (conservé dans le Coffre n° 14 avec le registre de troc de blé de minuit).',
+    banknotesTitle: 'Coupures de 1889–2001 (« Cap Persona Viva » — Aucune personne vivante sur l’argent)',
+    exhibitStamp: 'Exposition numismatique fictive · Ocean View Archives'
+  }
+};
+
+export const ESCUD_BANKNOTES = [
+  {
+    denom: '₠5',
+    euroEquiv: '€2.56',
+    motifValdauran: 'Viaducte Ferroviari de la Gòrja Alpina (1884)',
+    motifs: {
+      'x-valdauran': 'Viaducte Ferroviari de la Gòrja Alpina · Gris-Ardesa',
+      'en-gb': 'Alpine Gorge Stone Rail Viaduct · Slate Blue-Grey',
+      'en-us': 'Alpine Gorge Stone Rail Viaduct · Slate Blue-Gray',
+      'en-ca': 'Alpine Gorge Stone Rail Viaduct · Slate Blue-Grey',
+      de: 'Eisenbahnviadukt der Alpenschlucht · Schieferblau',
+      fr: 'Viaduc ferroviaire des gorges alpines · Gris ardoise',
+      'fr-ca': 'Viaduc ferroviaire des gorges alpines · Gris ardoise'
+    }
+  },
+  {
+    denom: '₠10',
+    euroEquiv: '€5.11',
+    motifValdauran: 'Forn Comunàld e Garbas de Blàld d’Aur',
+    motifs: {
+      'x-valdauran': 'Forn Comunàld e Blàld de Troc de 1887 · Ambra',
+      'en-gb': '1887 Midnight Wheat-Barter Bakehouse · Warm Amber',
+      'en-us': '1887 Midnight Wheat-Barter Bakehouse · Warm Amber',
+      'en-ca': '1887 Midnight Wheat-Barter Bakehouse · Warm Amber',
+      de: 'Mitternachts-Backstube des Weizentauschs 1887 · Bernstein',
+      fr: 'Fournil du troc de blé de minuit 1887 · Ambre doré',
+      'fr-ca': 'Fournil du troc de blé de minuit 1887 · Ambre doré'
+    }
+  },
+  {
+    denom: '₠20',
+    euroEquiv: '€10.23',
+    motifValdauran: 'Las Quaranta-Sièis Lanternas Scuras (1890)',
+    motifs: {
+      'x-valdauran': 'El Memoriàld de las 46 Lanternas Scuras · Carmesì',
+      'en-gb': 'Memorial of the 46 Darkened Bronze Lanterns · Crimson',
+      'en-us': 'Memorial of the 46 Darkened Bronze Lanterns · Crimson',
+      'en-ca': 'Memorial of the 46 Darkened Bronze Lanterns · Crimson',
+      de: 'Ehrenmal der 46 Verdunkelten Bronzelaternen · Karmesinrot',
+      fr: 'Mémorial des 46 Lanternes de bronze éteintes · Cramoisi',
+      'fr-ca': 'Mémorial des 46 Lanternes de bronze éteintes · Cramoisi'
+    }
+  },
+  {
+    denom: '₠50',
+    euroEquiv: '€25.56',
+    motifValdauran: 'Castèld de Pieralta — Espècimen #0001',
+    motifs: {
+      'x-valdauran': 'Castèld de Pieralta e las Doas Tors (Espècimen #0001) · Esmerauda',
+      'en-gb': 'Castèld de Pieralta Sanctuary Towers (Specimen #0001) · Pine Emerald',
+      'en-us': 'Castèld de Pieralta Sanctuary Towers (Specimen #0001) · Pine Emerald',
+      'en-ca': 'Castèld de Pieralta Sanctuary Towers (Specimen #0001) · Pine Emerald',
+      de: 'Zufluchtsburg Castèld de Pieralta (Muster #0001) · Tannengrün',
+      fr: 'Forteresse-sanctuaire Castèld de Pieralta (Spécimen #0001) · Émeraude',
+      'fr-ca': 'Forteresse-sanctuaire Castèld de Pieralta (Spécimen #0001) · Émeraude'
+    }
+  },
+  {
+    denom: '₠100',
+    euroEquiv: '€51.13',
+    motifValdauran: 'Puont-Aurel e l’Estèla de la Libertàld (1888)',
+    motifs: {
+      'x-valdauran': 'Puont Roman d’Aurel e Estèla de la Libertàld · Blau-Azur e Aur',
+      'en-gb': 'Roman Bridge of Puont-Aurel & Star of Liberty · Civic Azure & Gold',
+      'en-us': 'Roman Bridge of Puont-Aurel & Star of Liberty · Civic Azure & Gold',
+      'en-ca': 'Roman Bridge of Puont-Aurel & Star of Liberty · Civic Azure & Gold',
+      de: 'Römerbrücke von Puont-Aurel & Freiheitsstern · Azurblau & Gold',
+      fr: 'Pont romain de Puont-Aurel & Étoile de la Liberté · Azur & Or',
+      'fr-ca': 'Pont romain de Puont-Aurel & Étoile de la Liberté · Azur & Or'
+    }
+  }
+];
+
+// ----------------------------------------------------------------------------
+// 3. BILINGUAL CONSTITUTIONAL GAZETTE READER (`/government`)
+// ----------------------------------------------------------------------------
+export const GAZETTE_UI = {
+  'x-valdauran': {
+    eyebrow: 'El Butletìn Constitucionàld · Tèxtes Fondamentàlds Bilingües',
+    title: 'Carta de la Dignitàld Umana e Lleis de la Republica',
+    lead: 'Legissètz els quatre tèxtes constitucionàlds claus en valdauràn originàld còsta a còsta amb vòstra lenga.',
+    stamp: 'Exibiciòn Constitucionàlda Literària · Ocean View Archives (Ficciòn)'
+  },
+  'en-gb': {
+    eyebrow: 'Official Constitutional Gazette · Parallel Bilingual Texts',
+    title: 'Foundational Statutes of Republica de Valdaura',
+    lead: 'Read the Republic’s four signature constitutional statutes in original Valdauràn side by side with English.',
+    stamp: 'Literary Constitutional Exhibit · Ocean View Archives (Work of Fiction)'
+  },
+  'en-us': {
+    eyebrow: 'Official Constitutional Gazette · Parallel Bilingual Texts',
+    title: 'Foundational Statutes of Republica de Valdaura',
+    lead: 'Inspect the Republic’s four signature statutes in original Valdauràn side by side with American English.',
+    stamp: 'Literary Constitutional Exhibit · Ocean View Archives (Work of Fiction)'
+  },
+  'en-ca': {
+    eyebrow: 'Official Constitutional Gazette · Parallel Bilingual Texts',
+    title: 'Foundational Statutes of Republica de Valdaura',
+    lead: 'Read the Republic’s four foundational constitutional acts in original Valdauràn alongside Canadian English.',
+    stamp: 'Literary Constitutional Exhibit · Ocean View Archives (Work of Fiction)'
+  },
+  de: {
+    eyebrow: 'Verfassungsgesetzblatt · Zweisprachige Originaltexte',
+    title: 'Grundgesetze der Republik Valdauren im Wortlaut',
+    lead: 'Lesen Sie die vier prägenden Verfassungsartikel im valdaurischen Originaltext parallel zur deutschen Fassung.',
+    stamp: 'Literarisches Verfassungsexponat · Ocean View Archives (Fiktion)'
+  },
+  fr: {
+    eyebrow: 'Journal constitutionnel · Textes bilingues parallèles',
+    title: 'Lois fondamentales de la République de Valdaure',
+    lead: 'Consultez les quatre textes constitutionnels emblématiques en valdauran original côte à côte avec le français.',
+    stamp: 'Pièce constitutionnelle littéraire · Ocean View Archives (Œuvre de fiction)'
+  },
+  'fr-ca': {
+    eyebrow: 'Journal constitutionnel · Textes bilingues côte à côte',
+    title: 'Chartes et lois fondamentales de la République de Valdaure',
+    lead: 'Lisez les quatre textes constitutionnels phares en valdauran original juste à côté de leur version française.',
+    stamp: 'Document constitutionnel littéraire · Ocean View Archives (Œuvre de fiction)'
+  }
+};
+
+export const GAZETTE_STATUTES = [
+  {
+    id: 'art-7',
+    year: '1888',
+    citation: 'Carta Constitucionàld · Art. 7',
+    valdauranTitle: 'Article Sèt — Dignitàld Inviolabla e Santuari Comtàld',
+    valdauranClause:
+      '« Cap agent de l’Estàld ni cap visitàire pùblic pòt menspresàr, escarneìr o discriminàr una persona en razòn de son andicàp fisìc o cognitìu. Tota violaziòn comporta destituziòn immediata sensa immunitàld e multa civìca de €500 versada integralmènt al Fonds del Diluns Sensa Barreras. En memòria dels 214 enfants salvàlds, la Republica abolìs tota corona reiala mas consèrva el tìtol civìc unìc de Cuont de Valbrun. »',
+    translations: {
+      'x-valdauran': 'Tèxte originàld inscrich sus el bronze de Puorta Principàld e de la Còrt Suprema de Puont-Aurel (Mai de 1888).',
+      'en-gb': '“No officer of the State nor any public visitor may demean, mock, or discriminate against any person by reason of physical or cognitive disability. Every violation carries immediate dismissal without sovereign immunity and a €500 civil fine paid wholly into the Barrier-Free Monday Sanctuary Fund. In gratitude for the 214 sheltered children, the Republic abolishes all royal crowns while preserving the sole civic title of Count of Valbrun.”',
+      'en-us': '“No officer of the State nor any public visitor may demean, mock, or discriminate against any person on account of physical or cognitive disability. Every violation carries immediate termination with zero government immunity and a €500 civil fine wired 100% into the Barrier-Free Monday Sanctuary Fund. In gratitude for the 214 sheltered children, the Republic abolishes all royal crowns while preserving the sole civic title of Count of Valbrun.”',
+      'en-ca': '“No officer of the State nor any public visitor may demean, mock, or discriminate against any person because of physical or cognitive disability. Every violation carries immediate dismissal without sovereign immunity and a €500 civil fine dedicated wholly to the Barrier-Free Monday Sanctuary Fund. Honoring the 214 sheltered children, the Republic abolishes all royal crowns while preserving the sole civic title of Count of Valbrun.”',
+      de: '„Kein Staatsbeamter und kein Besucher darf einen Menschen wegen einer körperlichen oder geistigen Behinderung herabwürdigen oder benachteiligen. Jeder Verstoß zieht die sofortige Entlassung ohne Amtsimmunität sowie ein Bußgeld von 500 € zugunsten des Fonds für den Barrierefreien Montag nach sich. Zum Dank für die 214 geretteten Kinder schafft die Republik alle Königskronen ab und bewahrt einzig den bürgerlichen Ehrentitel des Grafen von Valbrun.“',
+      fr: '« Aucun agent de l’État ni aucun visiteur ne peut mépriser, railler ou discriminer une personne en raison de son handicap physique ou cognitif. Toute violation entraîne la révocation immédiate sans immunité souveraine ainsi qu’une amende civile de 500 € intégralement versée au Fonds du Lundi sans barrières. En mémoire des 214 enfants sauvés, la République abolit toute couronne royale mais conserve l’unique titre civique de Comte de Valbrun. »',
+      'fr-ca': '« Aucun agent de l’État ni aucun visiteur peut rabaisser, niaiser ou discriminer une personne à cause de son handicap physique ou cognitif. Chaque violation entraîne le renvoi immédiat sans aucune immunité d’État pis une amende civile de 500 € versée à 100 % au Fonds du Lundi sans barrières. En mémoire des 214 enfants protégés dans les caves, la République abolit toute royauté mais garde le seul titre civique de Comte de Valbrun. »'
+    }
+  },
+  {
+    id: 'coinage-1889',
+    year: '1889',
+    citation: 'Llei Monetaria · Art. 2',
+    valdauranTitle: 'Cap Persona Viva — Llei de l’Escùd Valdauràn',
+    valdauranClause:
+      '« Tota emissiòn de bons de trabalh barràlds (scrip) ès interdita per sempre. Sus las monedas e els bilhèts de la Republica figuraràn solamènt els ponts, las montanhas e el santuari de Pieralta — cap persona viva, cap monarca e cap cap de govèrn. »',
+    translations: {
+      'x-valdauran': 'Adoptàld per el Parlamènt de Puont-Aurel après l’anullaziòn dels Bons del Directori (℔).',
+      'en-gb': '“All issuance of non-convertible closed-loop labour vouchers (scrip) is prohibited forever. Coins and banknotes of the Republic shall bear solely bridges, Alpine peaks, and the sanctuary of Pieralta — never any living person, monarch, or head of government.”',
+      'en-us': '“All issuance of non-convertible closed-loop labor vouchers (scrip) is outlawed forever. Coins and banknotes of the Republic shall depict solely bridges, Alpine peaks, and the sanctuary of Pieralta — never any living person, monarch, or sitting politician.”',
+      'en-ca': '“All issuance of non-convertible closed-loop labour scrip is prohibited forever. Coins and banknotes of the Republic shall depict only bridges, Alpine peaks, and the sanctuary of Pieralta — never any living person, monarch, or head of government.”',
+      de: '„Jede Ausgabe nicht konvertierbarer Zwangsbezugsscheine (Scrip) ist auf Dauer verboten. Münzen und Banknoten der Republik zeigen ausschließlich Brücken, Alpengipfel und die Zufluchtsburg Pieralta — niemals eine lebende Person, einen Monarchen oder einen Regierungschef.“',
+      fr: '« Toute émission de bons de travail captifs non convertibles est interdite à jamais. Les pièces et billets de la République ne porteront que les ponts, les sommets alpins et le sanctuaire de Pieralta — jamais aucune personne vivante, monarque ou chef de gouvernement. »',
+      'fr-ca': '« Toute impression de papier-scrip fermé non convertible est interdite pour toujours. Les pièces pis les billets d’la République montrent rien que les ponts, les montagnes pis le sanctuaire de Pieralta — jamais une personne vivante, un roi ou un politicien au pouvoir. »'
+    }
+  },
+  {
+    id: 'clean-air-2003',
+    year: '2003',
+    citation: 'Llei Nacionàlda · 22 Setembre 2003',
+    valdauranTitle: 'Llei Nacionàlda de l’Aire Net (Vòte 94–2)',
+    valdauranClause:
+      '« Per tal que cada ciutadàn e estudiant menazàld per d’interacciòns medicalas mortàldas pòsca viatjàr e estudiàr en seguretàld, el fum de tabàc ès interdìt en tots els trens e estaziòns TPV, cafès, restaurants, musèus e campus universitaris de la Republica. »',
+    translations: {
+      'x-valdauran': 'Primièra llei nacionàlda d’aire net integral en Euròpa, votada après l’arribada del Cuont Benedìt.',
+      'en-gb': '“So that every citizen and student living with life-threatening medical contraindications may travel and study in safety, tobacco smoke is prohibited across all TPV trains and stations, cafés, restaurants, museums, and university campuses of the Republic.”',
+      'en-us': '“So that every citizen and student with life-threatening medication interactions can ride transit, dine, and attend college safely, tobacco smoking is banned across all TPV trains and stations, cafés, restaurants, museums, and university campuses nationwide.”',
+      'en-ca': '“So that every citizen and student with life-threatening medical interactions may travel, dine, and study safely, tobacco smoking is prohibited across all TPV trains and stations, cafés, restaurants, museums, and university campuses nationwide.”',
+      de: '„Damit jeder Bürger und Studierende mit lebensbedrohlichen Medikamenten-Wechselwirkungen sicher reisen und studieren kann, ist Tabakrauch in sämtlichen TPV-Zügen und -Bahnhöfen, Cafés, Restaurants, Museen und Hochschulen der Republik untersagt.“',
+      fr: '« Afin que chaque citoyen et étudiant exposé à des contre-indications médicales vitales puisse circuler et étudier en sécurité, la fumée de tabac est interdite dans tous les trains et gares TPV, cafés, restaurants, musées et campus universitaires de la République. »',
+      'fr-ca': '« Pour que chaque citoyen pis chaque étudiant qui prend un médicament vital incompatible avec la fumée puisse prendre le train, manger au café pis aller à l’université sans risquer sa vie, le tabac est interdit dans tous les trains, gares, cafés, musées et campus du pays. »'
+    }
+  },
+  {
+    id: 'two-page-rule',
+    year: '1890 / 1990',
+    citation: 'Còdi d’Educaziòn · Art. 14',
+    valdauranTitle: 'La Règla de las Doas Paginas — L’Anatomia de la Tirania',
+    valdauranClause:
+      '« En dètzèna annada e a l’Universitàld Nacionàld, cada estudiant examina sus la pagina esquèrra els decrèts originàlds de las tres tiranias (Directori de 1869, regim nazì 1933–1945 e blòc sovietìc 1917–1991) e sus la pagina drèita els registres de las victimas, completàld pel viatge memoriàld gratuìt en tres etapas: Pieralta, Dachau e Auschwitz-Birkenau. »',
+    translations: {
+      'x-valdauran': 'Finanzàld a 100 % pel budgèt d’educaziòn universàlda sensa cap còst per l’estudiant.',
+      'en-gb': '“In Year 11 (10th Grade) and at the National University, every student examines on the left-hand page the unedited decrees of the three tyrannies (1869 Directorate, 1933–1945 Nazi regime, and 1917–1991 Soviet Bloc) and on the right-hand page the forensic victim ledgers — paired with the 100% state-funded three-stage memorial practicum: Pieralta, Dachau, and Auschwitz-Birkenau.”',
+      'en-us': '“In 10th Grade and at the National University, every student studies on the left-hand page the primary-source decrees of the three tyrannies (1869 Directorate, 1933–1945 Nazi regime, and 1917–1991 Soviet Bloc) and on the right-hand page the forensic victim ledgers — paired with the 100% tuition-free three-stage memorial trip: Pieralta, Dachau, and Auschwitz-Birkenau.”',
+      'en-ca': '“In Grade 10 and at the National University, every student examines on the left-hand page the primary decrees of the three tyrannies (1869 Directorate, 1933–1945 Nazi regime, and 1917–1991 Soviet Bloc) and on the right-hand page the forensic victim ledgers — paired with the 100% publicly funded three-stage memorial practicum: Pieralta, Dachau, and Auschwitz-Birkenau.”',
+      de: '„In der 10. Jahrgangsstufe sowie an der Nationalen Universität studiert jeder Lernende auf der linken Buchseite die Originaldekrete der drei Gewaltherrschaften (Direktorat 1869, NS-Regime 1933–1945, Sowjetblock 1917–1991) und auf der rechten Seite die Opfer- und Überlebendenakten — verbunden mit der zu 100 % staatlich finanzierten dreistufigen Gedenkfahrt: Pieralta, Dachau und Auschwitz-Birkenau.“',
+      fr: '« En classe de seconde et à l’Université nationale, chaque étudiant analyse sur la page de gauche les décrets originaux des trois tyrannies (Directoire de 1869, régime nazi 1933–1945 et bloc soviétique 1917–1991) et sur la page de droite les registres forensiques des victimes — complétés par le voyage mémoriel gratuit en trois étapes : Pieralta, Dachau et Auschwitz-Birkenau. »',
+      'fr-ca': '« En quatrième secondaire (10e année) pis à l’Université nationale, chaque élève étudie sur la page de gauche les décrets originaux des trois tyrannies (Directoire de 1869, régime nazi 1933–1945 et bloc soviétique 1917–1991) et sur la page de droite les registres réels des victimes — avec le voyage de mémoire en trois étapes payé à 100 % par l’éducation publique : Pieralta, Dachau et Auschwitz-Birkenau. »'
+    }
+  }
+];
