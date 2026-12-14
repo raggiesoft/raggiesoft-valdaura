@@ -90,7 +90,7 @@ const localAssetsRoot = path.resolve(projectRoot, '../../../raggiesoft-assets');
 const SITE_ORIGIN = ORIGINS.valdaura;
 const CDN_ORIGIN = ORIGINS.assets;
 const INDEXNOW_KEY = '726167676965736f6674696e6465786e';
-const NETWORK_ASSET_VERSION = '20261214c';
+const NETWORK_ASSET_VERSION = '20261214e';
 const GA_MEASUREMENT_ID = 'G-P9RG9JVYB6';
 const BUILD_ISO_DATE = new Date().toISOString().slice(0, 10);
 
@@ -1615,8 +1615,8 @@ function renderNotFoundPage(t) {
       <div class="cta-row">
         <a class="btn-azure" href="/">${escapeHtml(t.nav.home)}</a>
         <a class="btn-gold" href="/learn/lexicon">Lexicòn Valdauràn</a>
-        <a class="btn-surface" href="/en-gb">English (UK)</a>
-        <a class="btn-surface" href="/en-us">English (US)</a>
+        <a class="btn-surface" href="/?lang=en-us">English (US)</a>
+        <a class="btn-surface" href="/?lang=x-valdauran" lang="x-valdauran" translate="no">Valdauràn</a>
         <a class="btn-surface" href="${escapeHtml(ORIGINS.pieralta)}">${escapeHtml(t.nav.castleCta)}</a>
       </div>
     </section>`;
@@ -1701,26 +1701,30 @@ function renderDocumentShell({
 
   const flagPillsHtml = LOCALE_DEFINITIONS.map((def) => {
     const switchHref = `${effectiveSlug}?lang=${encodeURIComponent(def.code)}`;
-    const isCurrent = localeDef.code === def.code && !showSwitchBanner;
+    const isCurrent = localeDef.code === def.code;
     return `<a class="flag-pill" data-set-locale="${escapeHtml(def.code)}" href="${escapeHtml(switchHref)}" lang="${escapeHtml(def.htmlLang)}" title="${escapeHtml(def.nativeName)}" aria-label="${escapeHtml(def.nativeName)}"${isCurrent ? ' aria-current="true"' : ''}>${FLAG_SVGS[def.code]}<span class="flag-pill-name">${escapeHtml(def.nativeName)}</span><span class="flag-pill-code">${escapeHtml(def.shortCode)}</span></a>`;
   }).join('');
 
-  const switchBannerHtml = showSwitchBanner
-    ? `
-  <aside class="valdauran-switch-banner" data-locale-switch-banner data-recommended-text="★" aria-label="Language switch">
+  const switchBannerHtml =
+    localeDef.code === 'en-us'
+      ? `
+  <aside class="valdauran-switch-banner" aria-label="Worldbuilding language toggle">
     <div class="valdauran-switch-inner">
-      <span><strong>Valdauràn</strong> — ${escapeHtml(bodyLocale.meta.switchBannerLabel)}</span>
+      <span><strong>Worldbuilding Lore Language</strong> — Viewing in English (US). Explore this portal in its constructed Romance language:</span>
       <div class="switch-banner-flags">
-        ${LOCALE_DEFINITIONS.filter((d) => d.code !== 'x-valdauran')
-          .map((d) => {
-            const chipSwitchHref = `${effectiveSlug}?lang=${encodeURIComponent(d.code)}`;
-            return `<a class="switch-flag-chip" data-switch-locale="${escapeHtml(d.code)}" data-set-locale="${escapeHtml(d.code)}" href="${escapeHtml(chipSwitchHref)}" lang="${escapeHtml(d.htmlLang)}">${FLAG_SVGS[d.code]}<span>${escapeHtml(d.nativeName)}</span></a>`;
-          })
-          .join('')}
+        <a class="switch-flag-chip" data-switch-locale="x-valdauran" data-set-locale="x-valdauran" href="${escapeHtml(`${effectiveSlug}?lang=x-valdauran`)}" lang="x-valdauran" translate="no">${FLAG_SVGS['x-valdauran']}<span>View in Valdauràn</span></a>
       </div>
     </div>
   </aside>`
-    : '';
+      : `
+  <aside class="valdauran-switch-banner" aria-label="Worldbuilding language toggle">
+    <div class="valdauran-switch-inner">
+      <span><strong lang="x-valdauran" translate="no">Valdauràn</strong> — Constructed worldbuilding language for <em>The Keys to Pieralta</em>:</span>
+      <div class="switch-banner-flags">
+        <a class="switch-flag-chip" data-switch-locale="en-us" data-set-locale="en-us" href="${escapeHtml(`${effectiveSlug}?lang=en-us`)}" lang="en-US">${FLAG_SVGS['en-us']}<span>Switch to English (US)</span></a>
+      </div>
+    </div>
+  </aside>`;
 
   return `<!DOCTYPE html>
 <html lang="${escapeHtml(localeDef.htmlLang)}"${translateAttrs} data-lamp-mode="auto" data-site-locale="${escapeHtml(explicitLocaleCode)}"${isRootDefaultAttr}>
@@ -1754,19 +1758,20 @@ function renderDocumentShell({
 
   <script>
     (function () {
-      var LOCALE_KEY = 'rs_valdaura_locale';
-      var PORTAL_VALID = { 'x-valdauran': 1, 'en-gb': 1, 'en-us': 1, 'en-ca': 1, de: 1, fr: 1, 'fr-ca': 1, la: 1 };
-      var NETWORK_VALID = { 'x-valdauran': 1, 'en-gb': 1, 'en-us': 1, 'en-ca': 1, de: 1, fr: 1, 'fr-ca': 1, cs: 1, la: 1 };
+      var LOCALE_KEY = 'rs_lore_valdauran';
+      var PORTAL_VALID = { 'en-us': 1, 'x-valdauran': 1 };
+      var NETWORK_VALID = { 'en-us': 1, 'x-valdauran': 1 };
       var EXPLICIT = ${JSON.stringify(explicitLocaleCode)};
       var ROUTE_SLUG = ${JSON.stringify(effectiveSlug)};
       var IS_INDEXABLE = ${JSON.stringify(Boolean(indexable))};
 
       try {
         var curHost = (window.location.hostname || '').toLowerCase();
+        document.cookie = 'rs_valdaura_locale=; Path=/; Max-Age=0; expires=Thu, 01 Jan 1970 00:00:00 GMT';
         if (curHost.slice(-15) === '.raggiesoft.com') {
-          document.cookie = LOCALE_KEY + '=; Path=/; Max-Age=0; expires=Thu, 01 Jan 1970 00:00:00 GMT';
-          document.cookie = LOCALE_KEY + '=; Path=/; Max-Age=0; expires=Thu, 01 Jan 1970 00:00:00 GMT; Secure';
+          document.cookie = 'rs_valdaura_locale=; Domain=.raggiesoft.com; Path=/; Max-Age=0; expires=Thu, 01 Jan 1970 00:00:00 GMT; Secure';
         }
+        window.localStorage.removeItem('rs_valdaura_locale');
       } catch (e0) {}
 
       function readCookieLocale() {
@@ -1796,11 +1801,9 @@ function renderDocumentShell({
       function writeSavedLocale(code) {
         if (!NETWORK_VALID[code]) return;
         try {
-          var host = (window.location.hostname || '').toLowerCase();
-          var isShared = host === 'raggiesoft.com' || host.slice(-15) === '.raggiesoft.com';
-          var dom = isShared ? '; Domain=.raggiesoft.com' : '';
+          /* Host-only cookie (rs_lore_valdauran, no Domain=.raggiesoft.com) */
           var sec = window.location.protocol === 'https:' ? '; Secure' : '';
-          document.cookie = LOCALE_KEY + '=' + encodeURIComponent(code) + dom + '; Path=/; Max-Age=31536000; SameSite=Lax' + sec;
+          document.cookie = LOCALE_KEY + '=' + encodeURIComponent(code) + '; Path=/; Max-Age=31536000; SameSite=Lax' + sec;
         } catch (e) {}
         try {
           window.localStorage.setItem(LOCALE_KEY, code);
@@ -1835,7 +1838,7 @@ function renderDocumentShell({
         if (window.history && typeof window.history.replaceState === 'function') {
           window.history.replaceState(null, '', window.location.pathname + cleanSearch + (window.location.hash || ''));
         }
-        if (IS_INDEXABLE && PORTAL_VALID[requestedLang] && (EXPLICIT !== requestedLang || ${JSON.stringify(Boolean(showSwitchBanner))})) {
+        if (IS_INDEXABLE && PORTAL_VALID[requestedLang] && EXPLICIT !== requestedLang) {
           window.location.reload();
         }
         return;
@@ -1844,7 +1847,7 @@ function renderDocumentShell({
       var saved = readSavedLocale();
       if (saved && NETWORK_VALID[saved]) {
         writeSavedLocale(saved);
-        if (IS_INDEXABLE && PORTAL_VALID[saved] && (EXPLICIT !== saved || (${JSON.stringify(Boolean(showSwitchBanner))} && saved === 'x-valdauran'))) {
+        if (IS_INDEXABLE && PORTAL_VALID[saved] && EXPLICIT !== saved) {
           try {
             var guardKey = 'rs_valdaura_sync_' + saved + '_' + window.location.pathname;
             if (!window.sessionStorage.getItem(guardKey)) {
@@ -2028,17 +2031,17 @@ function buildSite() {
     interpolatedLocales[code] = interpolateFacts(tree, code);
   }
 
-  const enGb = interpolatedLocales['en-gb'];
-  const xValdauranDef = LOCALE_DEFINITIONS.find((d) => d.code === 'x-valdauran');
+  const enUs = interpolatedLocales['en-us'];
+  const enUsDef = LOCALE_DEFINITIONS.find((d) => d.code === 'en-us');
 
   const renderTargets = [
     {
       outPrefix: '',
       isRootDefault: true,
-      localeDef: xValdauranDef,
-      bodyLocale: interpolatedLocales['x-valdauran'],
-      headLocale: enGb,
-      headOgLocale: 'en_GB',
+      localeDef: enUsDef,
+      bodyLocale: enUs,
+      headLocale: enUs,
+      headOgLocale: 'en_US',
       showSwitchBanner: true
     },
     ...LOCALE_DEFINITIONS.map((def) => ({
@@ -2048,7 +2051,7 @@ function buildSite() {
       bodyLocale: interpolatedLocales[def.code],
       headLocale: interpolatedLocales[def.code],
       headOgLocale: def.ogLocale,
-      showSwitchBanner: false
+      showSwitchBanner: true
     }))
   ];
 
@@ -2136,7 +2139,7 @@ function buildSite() {
     id: pwaStartUrl,
     name: 'Lexicòn Valdauràn — 9-Language Reference Dictionary',
     short_name: 'Lexicòn',
-    description: clampMetaText(enGb.lexiconPwa.seoDesc, 155),
+    description: clampMetaText(enUs.lexiconPwa.seoDesc, 155),
     lang: 'en-GB',
     start_url: pwaStartUrl,
     scope: '/',
@@ -2377,16 +2380,16 @@ self.addEventListener('fetch', function (event) {
 `;
   fs.writeFileSync(path.join(distRoot, 'sw.js'), serviceWorkerJs, 'utf8');
 
-  // Build `404.html`
+  // Build `404.html` (`en-US` default)
   const notFoundHtml = renderDocumentShell({
-    localeDef: xValdauranDef,
+    localeDef: enUsDef,
     urlPrefix: '',
     routeSlug: '',
     canonicalPath: '/404.html',
-    bodyLocale: interpolatedLocales['x-valdauran'],
+    bodyLocale: enUs,
     headSeoTitle: '404 — Republica de Valdaura',
     headSeoDesc: 'Page not found on valdaura.raggiesoft.com.',
-    headOgLocale: 'en_GB',
+    headOgLocale: 'en_US',
     ogImage: IMAGES.ogHome,
     ogImageAlt: 'Republica de Valdaura',
     showSwitchBanner: true,
@@ -2395,7 +2398,7 @@ self.addEventListener('fetch', function (event) {
     jsonLdObject: null,
     cssHref,
     jsHref,
-    mainHtml: renderNotFoundPage(interpolatedLocales['x-valdauran'])
+    mainHtml: renderNotFoundPage(enUs)
   });
   auditRenderedHtml(notFoundHtml, '404.html');
   fs.writeFileSync(path.join(distRoot, '404.html'), notFoundHtml, 'utf8');
@@ -2568,7 +2571,7 @@ function startPreviewServer() {
     }
 
     const qLang = (parsedReq.searchParams.get('lang') || '').toLowerCase();
-    const cookieMatch = String(req.headers.cookie || '').match(/(?:^|;\s*)rs_valdaura_locale=([^;]+)/);
+    const cookieMatch = String(req.headers.cookie || '').match(/(?:^|;\s*)rs_lore_valdauran=([^;]+)/);
     const cLang = cookieMatch ? decodeURIComponent(cookieMatch[1]).toLowerCase() : '';
     const activeLoc = LOCALES_BY_CODE[qLang] ? qLang : (LOCALES_BY_CODE[cLang] ? cLang : '');
     const localeBase = activeLoc ? path.join(distRoot, '_locales', activeLoc) : '';

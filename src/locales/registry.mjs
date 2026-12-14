@@ -65,50 +65,6 @@ export const FLAG_SVGS = {
 // ----------------------------------------------------------------------------
 export const LOCALE_DEFINITIONS = [
   {
-    code: 'x-valdauran',
-    shortCode: 'VA',
-    nativeName: 'Valdauràn',
-    htmlLang: 'x-valdauran',
-    hreflang: 'x-default',
-    ogLocale: 'en_GB',
-    urlPrefix: '/x-valdauran',
-    suppressBrowserTranslate: true,
-    officialStatus: 'official'
-  },
-  {
-    code: 'en-gb',
-    shortCode: 'EN-GB',
-    nativeName: 'English (UK)',
-    htmlLang: 'en-GB',
-    hreflang: 'en-GB',
-    ogLocale: 'en_GB',
-    urlPrefix: '/en-gb',
-    suppressBrowserTranslate: false,
-    officialStatus: 'official'
-  },
-  {
-    code: 'de',
-    shortCode: 'DE',
-    nativeName: 'Deutsch',
-    htmlLang: 'de-DE',
-    hreflang: 'de',
-    ogLocale: 'de_DE',
-    urlPrefix: '/de',
-    suppressBrowserTranslate: false,
-    officialStatus: 'official'
-  },
-  {
-    code: 'fr',
-    shortCode: 'FR',
-    nativeName: 'Français',
-    htmlLang: 'fr-FR',
-    hreflang: 'fr-FR',
-    ogLocale: 'fr_FR',
-    urlPrefix: '/fr',
-    suppressBrowserTranslate: false,
-    officialStatus: 'official'
-  },
-  {
     code: 'en-us',
     shortCode: 'EN-US',
     nativeName: 'English (US)',
@@ -117,40 +73,18 @@ export const LOCALE_DEFINITIONS = [
     ogLocale: 'en_US',
     urlPrefix: '/en-us',
     suppressBrowserTranslate: false,
-    officialStatus: 'count-guest'
+    officialStatus: 'primary-default'
   },
   {
-    code: 'en-ca',
-    shortCode: 'EN-CA',
-    nativeName: 'English (CA)',
-    htmlLang: 'en-CA',
-    hreflang: 'en-CA',
-    ogLocale: 'en_CA',
-    urlPrefix: '/en-ca',
-    suppressBrowserTranslate: false,
-    officialStatus: 'count-guest'
-  },
-  {
-    code: 'fr-ca',
-    shortCode: 'FR-CA',
-    nativeName: 'Français (CA)',
-    htmlLang: 'fr-CA',
-    hreflang: 'fr-CA',
-    ogLocale: 'fr_CA',
-    urlPrefix: '/fr-ca',
-    suppressBrowserTranslate: false,
-    officialStatus: 'count-guest'
-  },
-  {
-    code: 'la',
-    shortCode: 'LA',
-    nativeName: 'Latina (Romana)',
-    htmlLang: 'la',
-    hreflang: 'la',
-    ogLocale: 'la_IT',
-    urlPrefix: '/la',
-    suppressBrowserTranslate: false,
-    officialStatus: 'classical-heritage'
+    code: 'x-valdauran',
+    shortCode: 'VA',
+    nativeName: 'Valdauràn',
+    htmlLang: 'x-valdauran',
+    hreflang: 'x-valdauran',
+    ogLocale: 'en_US',
+    urlPrefix: '/x-valdauran',
+    suppressBrowserTranslate: true,
+    officialStatus: 'official-lore'
   }
 ];
 
@@ -307,12 +241,13 @@ export function flattenLocaleTree(node, prefix = '', acc = {}) {
  * immediate error naming any missing or extra translation key!
  */
 export function assertCompleteKeyParity(localesByCode) {
-  const referenceFlat = flattenLocaleTree(localesByCode['en-gb']);
+  const refCode = localesByCode['en-us'] ? 'en-us' : 'en-gb';
+  const referenceFlat = flattenLocaleTree(localesByCode[refCode]);
   const referenceKeys = Object.keys(referenceFlat).sort();
   const errors = [];
 
   for (const [code, tree] of Object.entries(localesByCode)) {
-    if (code === 'en-gb') continue;
+    if (code === refCode) continue;
     const flat = flattenLocaleTree(tree);
     for (const refKey of referenceKeys) {
       if (!(refKey in flat) || String(flat[refKey]).trim() === '') {

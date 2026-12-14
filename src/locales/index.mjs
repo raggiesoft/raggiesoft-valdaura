@@ -29,14 +29,8 @@ import {
 import { X_VALDAURAN } from './x-valdauran.mjs';
 
 export const LOCALES_BY_CODE = {
-  'x-valdauran': X_VALDAURAN,
-  'en-gb': EN_GB,
   'en-us': EN_US,
-  'en-ca': EN_CA,
-  de: DE,
-  fr: FR_FR,
-  'fr-ca': FR_CA,
-  la: LA
+  'x-valdauran': X_VALDAURAN
 };
 
 // Gate 1: Verify every locale has 100% of the keys defined in `en-gb.mjs`.

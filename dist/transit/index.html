@@ -1,26 +1,19 @@
 <!DOCTYPE html>
-<html lang="x-valdauran" translate="no" class="notranslate" data-lamp-mode="auto" data-site-locale="x-valdauran" data-is-root-default="true">
+<html lang="en-US" data-lamp-mode="auto" data-site-locale="en-us" data-is-root-default="true">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="google" content="notranslate" />
   <title>TPV Fare-Free Transit, Rail Preclearance &amp; Autostrada A1</title>
   <meta name="description" content="Ride 100% fare-free TPV trains, automated Metrò, and Route C1 castle buses, plus EuroBahn high-speed expresses and BohemiaRail preclearance." />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://valdaura.raggiesoft.com/transit" />
   <link rel="alternate" hreflang="x-default" href="https://valdaura.raggiesoft.com/transit" />
-  <link rel="alternate" hreflang="x-default" href="https://valdaura.raggiesoft.com/transit?lang=x-valdauran" />
-  <link rel="alternate" hreflang="en-GB" href="https://valdaura.raggiesoft.com/transit?lang=en-gb" />
-  <link rel="alternate" hreflang="de" href="https://valdaura.raggiesoft.com/transit?lang=de" />
-  <link rel="alternate" hreflang="fr-FR" href="https://valdaura.raggiesoft.com/transit?lang=fr" />
   <link rel="alternate" hreflang="en-US" href="https://valdaura.raggiesoft.com/transit?lang=en-us" />
-  <link rel="alternate" hreflang="en-CA" href="https://valdaura.raggiesoft.com/transit?lang=en-ca" />
-  <link rel="alternate" hreflang="fr-CA" href="https://valdaura.raggiesoft.com/transit?lang=fr-ca" />
-  <link rel="alternate" hreflang="la" href="https://valdaura.raggiesoft.com/transit?lang=la" />
+  <link rel="alternate" hreflang="x-valdauran" href="https://valdaura.raggiesoft.com/transit?lang=x-valdauran" />
   <link rel="icon" type="image/svg+xml" href="https://assets.raggiesoft.com/raggiesoft-valdaura/images/valdaura-national-flag.svg" />
 
   <meta property="og:site_name" content="Republica de Valdaura" />
-  <meta property="og:locale" content="en_GB" />
+  <meta property="og:locale" content="en_US" />
   <meta property="og:logo" content="https://assets.raggiesoft.com/common/images/favicons/web-app-manifest-512x512.png" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="TPV Fare-Free Transit, Rail Preclearance &amp; Autostrada A1" />
@@ -40,19 +33,20 @@
 
   <script>
     (function () {
-      var LOCALE_KEY = 'rs_valdaura_locale';
-      var PORTAL_VALID = { 'x-valdauran': 1, 'en-gb': 1, 'en-us': 1, 'en-ca': 1, de: 1, fr: 1, 'fr-ca': 1, la: 1 };
-      var NETWORK_VALID = { 'x-valdauran': 1, 'en-gb': 1, 'en-us': 1, 'en-ca': 1, de: 1, fr: 1, 'fr-ca': 1, cs: 1, la: 1 };
-      var EXPLICIT = "x-valdauran";
+      var LOCALE_KEY = 'rs_lore_valdauran';
+      var PORTAL_VALID = { 'en-us': 1, 'x-valdauran': 1 };
+      var NETWORK_VALID = { 'en-us': 1, 'x-valdauran': 1 };
+      var EXPLICIT = "en-us";
       var ROUTE_SLUG = "/transit";
       var IS_INDEXABLE = true;
 
       try {
         var curHost = (window.location.hostname || '').toLowerCase();
+        document.cookie = 'rs_valdaura_locale=; Path=/; Max-Age=0; expires=Thu, 01 Jan 1970 00:00:00 GMT';
         if (curHost.slice(-15) === '.raggiesoft.com') {
-          document.cookie = LOCALE_KEY + '=; Path=/; Max-Age=0; expires=Thu, 01 Jan 1970 00:00:00 GMT';
-          document.cookie = LOCALE_KEY + '=; Path=/; Max-Age=0; expires=Thu, 01 Jan 1970 00:00:00 GMT; Secure';
+          document.cookie = 'rs_valdaura_locale=; Domain=.raggiesoft.com; Path=/; Max-Age=0; expires=Thu, 01 Jan 1970 00:00:00 GMT; Secure';
         }
+        window.localStorage.removeItem('rs_valdaura_locale');
       } catch (e0) {}
 
       function readCookieLocale() {
@@ -82,11 +76,9 @@
       function writeSavedLocale(code) {
         if (!NETWORK_VALID[code]) return;
         try {
-          var host = (window.location.hostname || '').toLowerCase();
-          var isShared = host === 'raggiesoft.com' || host.slice(-15) === '.raggiesoft.com';
-          var dom = isShared ? '; Domain=.raggiesoft.com' : '';
+          /* Host-only cookie (rs_lore_valdauran, no Domain=.raggiesoft.com) */
           var sec = window.location.protocol === 'https:' ? '; Secure' : '';
-          document.cookie = LOCALE_KEY + '=' + encodeURIComponent(code) + dom + '; Path=/; Max-Age=31536000; SameSite=Lax' + sec;
+          document.cookie = LOCALE_KEY + '=' + encodeURIComponent(code) + '; Path=/; Max-Age=31536000; SameSite=Lax' + sec;
         } catch (e) {}
         try {
           window.localStorage.setItem(LOCALE_KEY, code);
@@ -121,7 +113,7 @@
         if (window.history && typeof window.history.replaceState === 'function') {
           window.history.replaceState(null, '', window.location.pathname + cleanSearch + (window.location.hash || ''));
         }
-        if (IS_INDEXABLE && PORTAL_VALID[requestedLang] && (EXPLICIT !== requestedLang || true)) {
+        if (IS_INDEXABLE && PORTAL_VALID[requestedLang] && EXPLICIT !== requestedLang) {
           window.location.reload();
         }
         return;
@@ -130,7 +122,7 @@
       var saved = readSavedLocale();
       if (saved && NETWORK_VALID[saved]) {
         writeSavedLocale(saved);
-        if (IS_INDEXABLE && PORTAL_VALID[saved] && (EXPLICIT !== saved || (true && saved === 'x-valdauran'))) {
+        if (IS_INDEXABLE && PORTAL_VALID[saved] && EXPLICIT !== saved) {
           try {
             var guardKey = 'rs_valdaura_sync_' + saved + '_' + window.location.pathname;
             if (!window.sessionStorage.getItem(guardKey)) {
@@ -148,9 +140,9 @@
     })();
   </script>
 
-  <link rel="stylesheet" href="https://assets.raggiesoft.com/common/css/raggiesoft-network.css?v=20261214c" />
+  <link rel="stylesheet" href="https://assets.raggiesoft.com/common/css/raggiesoft-network.css?v=20261214e" />
   <link rel="stylesheet" href="/assets/styles.0b7e79dfdb.css" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"TPV Fare-Free Transit, Rail Preclearance & Autostrada A1","url":"https://valdaura.raggiesoft.com/transit","inLanguage":"x-valdauran"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"TPV Fare-Free Transit, Rail Preclearance & Autostrada A1","url":"https://valdaura.raggiesoft.com/transit","inLanguage":"en-US"}</script>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-P9RG9JVYB6"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -177,8 +169,8 @@
 
   <div class="fictional-guardrail-ribbon" role="note">
     <div class="fictional-guardrail-inner">
-      <span><span class="fictional-guardrail-badge">Fiction</span>Portàld de Creaziòn Literària — Republica de Valdaura e Castèld de Pieralta sòn d’entitàlds fictivas del romàn The Keys to Pieralta de Michael Ragsdale (Ocean View Archives), amb referéncias istoricas europèas a fin educativa.</span>
-      <a href="https://books.raggiesoft.com/pieralta">Legìr el Romàn →</a>
+      <span><span class="fictional-guardrail-badge">Fiction</span>Creative Worldbuilding Portal — Republica de Valdaura &amp; Castèld de Pieralta are fictional settings from the Ocean View Archives novel The Keys to Pieralta by Michael Ragsdale (referencing real European history for educational context).</span>
+      <a href="https://books.raggiesoft.com/pieralta">Read the Novel →</a>
     </div>
   </div>
 
@@ -186,7 +178,7 @@
     <div class="header-inner">
       <a class="brand-link" href="/">
         <img class="brand-flag" src="https://assets.raggiesoft.com/raggiesoft-valdaura/images/valdaura-national-flag.svg" width="30" height="20" alt="" aria-hidden="true" />
-        <span class="brand-title">Republica de Valdaura</span>
+        <span class="brand-title">Republic of Valdaura</span>
       </a>
 
       <button
@@ -213,7 +205,7 @@
       <div id="header-navigation-panel" class="header-nav-panel" data-rs-collapsible="true">
         <nav aria-label="Republic navigation">
           <ul class="primary-nav-list">
-            <li><a class="nav-pill" href="/">Acuèld de la Republica</a></li><li><a class="nav-pill" href="/history">Istòria e Moneda</a></li><li><a class="nav-pill" href="/government">Govèrn e Dignitàld</a></li><li><a class="nav-pill" href="/transit" aria-current="page">Trens Gratuìts TPV</a></li><li><a class="nav-pill" href="/learn">Aprèndre el Valdauràn</a></li>
+            <li><a class="nav-pill" href="/">Republic Overview</a></li><li><a class="nav-pill" href="/history">History &amp; Currency</a></li><li><a class="nav-pill" href="/government">Government &amp; Dignity</a></li><li><a class="nav-pill" href="/transit" aria-current="page">Fare-Free TPV Rail</a></li><li><a class="nav-pill" href="/learn">Learn Valdauràn</a></li>
           </ul>
         </nav>
 
@@ -224,30 +216,30 @@
             data-locale-picker-btn
             aria-expanded="false"
             aria-controls="header-locale-menu"
-            aria-label="Language: Valdauràn"
+            aria-label="Language: English (US)"
           >
-            <svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="36" height="8" y="0" fill="#1d4f91"/><rect width="36" height="8" y="8" fill="#f0b429"/><rect width="36" height="8" y="16" fill="#b81d2a"/><path d="M14,8.5 H22 V13 C22,15.5 18,17.2 18,17.2 C18,17.2 14,15.5 14,13 Z" fill="#163c70" stroke="#ffffff" stroke-width="0.9"/><polygon points="15,13.2 16.8,10 18,12 19.3,9.8 21,13.2" fill="#ffffff"/><line x1="15.8" y1="15" x2="20.2" y2="12" stroke="#fbbf24" stroke-width="0.9"/><line x1="20.2" y1="15" x2="15.8" y2="12" stroke="#fbbf24" stroke-width="0.9"/></svg>
-            <span>VA</span>
+            <svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="36" height="24" fill="#ffffff"/><g fill="#b22234"><rect width="36" height="1.85" y="0"/><rect width="36" height="1.85" y="3.7"/><rect width="36" height="1.85" y="7.4"/><rect width="36" height="1.85" y="11.1"/><rect width="36" height="1.85" y="14.8"/><rect width="36" height="1.85" y="18.5"/><rect width="36" height="1.85" y="22.15"/></g><rect width="15.5" height="12.95" fill="#3c3b6e"/><g fill="#ffffff"><circle cx="3" cy="2.6" r="0.75"/><circle cx="6.2" cy="2.6" r="0.75"/><circle cx="9.4" cy="2.6" r="0.75"/><circle cx="12.6" cy="2.6" r="0.75"/><circle cx="4.6" cy="5.2" r="0.75"/><circle cx="7.8" cy="5.2" r="0.75"/><circle cx="11" cy="5.2" r="0.75"/><circle cx="3" cy="7.8" r="0.75"/><circle cx="6.2" cy="7.8" r="0.75"/><circle cx="9.4" cy="7.8" r="0.75"/><circle cx="12.6" cy="7.8" r="0.75"/><circle cx="4.6" cy="10.4" r="0.75"/><circle cx="7.8" cy="10.4" r="0.75"/><circle cx="11" cy="10.4" r="0.75"/></g></svg>
+            <span>EN-US</span>
             <span class="locale-picker-caret" aria-hidden="true">▾</span>
           </button>
           <div id="header-locale-menu" class="locale-flag-bar" role="group" aria-label="Select language">
-            <a class="flag-pill" data-set-locale="x-valdauran" href="/transit?lang=x-valdauran" lang="x-valdauran" title="Valdauràn" aria-label="Valdauràn"><svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="36" height="8" y="0" fill="#1d4f91"/><rect width="36" height="8" y="8" fill="#f0b429"/><rect width="36" height="8" y="16" fill="#b81d2a"/><path d="M14,8.5 H22 V13 C22,15.5 18,17.2 18,17.2 C18,17.2 14,15.5 14,13 Z" fill="#163c70" stroke="#ffffff" stroke-width="0.9"/><polygon points="15,13.2 16.8,10 18,12 19.3,9.8 21,13.2" fill="#ffffff"/><line x1="15.8" y1="15" x2="20.2" y2="12" stroke="#fbbf24" stroke-width="0.9"/><line x1="20.2" y1="15" x2="15.8" y2="12" stroke="#fbbf24" stroke-width="0.9"/></svg><span class="flag-pill-name">Valdauràn</span><span class="flag-pill-code">VA</span></a><a class="flag-pill" data-set-locale="en-gb" href="/transit?lang=en-gb" lang="en-GB" title="English (UK)" aria-label="English (UK)"><svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="36" height="24" fill="#012169"/><path d="M0,0 L36,24 M36,0 L0,24" stroke="#ffffff" stroke-width="4.5"/><path d="M0,0 L36,24 M36,0 L0,24" stroke="#c8102e" stroke-width="2.2"/><path d="M18,0 V24 M0,12 H36" stroke="#ffffff" stroke-width="7.5"/><path d="M18,0 V24 M0,12 H36" stroke="#c8102e" stroke-width="4.5"/></svg><span class="flag-pill-name">English (UK)</span><span class="flag-pill-code">EN-GB</span></a><a class="flag-pill" data-set-locale="de" href="/transit?lang=de" lang="de-DE" title="Deutsch" aria-label="Deutsch"><svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="36" height="8" y="0" fill="#111111"/><rect width="36" height="8" y="8" fill="#dd0000"/><rect width="36" height="8" y="16" fill="#ffce00"/></svg><span class="flag-pill-name">Deutsch</span><span class="flag-pill-code">DE</span></a><a class="flag-pill" data-set-locale="fr" href="/transit?lang=fr" lang="fr-FR" title="Français" aria-label="Français"><svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="12" height="24" x="0" fill="#002395"/><rect width="12" height="24" x="12" fill="#ffffff"/><rect width="12" height="24" x="24" fill="#ed2939"/></svg><span class="flag-pill-name">Français</span><span class="flag-pill-code">FR</span></a><a class="flag-pill" data-set-locale="en-us" href="/transit?lang=en-us" lang="en-US" title="English (US)" aria-label="English (US)"><svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="36" height="24" fill="#ffffff"/><g fill="#b22234"><rect width="36" height="1.85" y="0"/><rect width="36" height="1.85" y="3.7"/><rect width="36" height="1.85" y="7.4"/><rect width="36" height="1.85" y="11.1"/><rect width="36" height="1.85" y="14.8"/><rect width="36" height="1.85" y="18.5"/><rect width="36" height="1.85" y="22.15"/></g><rect width="15.5" height="12.95" fill="#3c3b6e"/><g fill="#ffffff"><circle cx="3" cy="2.6" r="0.75"/><circle cx="6.2" cy="2.6" r="0.75"/><circle cx="9.4" cy="2.6" r="0.75"/><circle cx="12.6" cy="2.6" r="0.75"/><circle cx="4.6" cy="5.2" r="0.75"/><circle cx="7.8" cy="5.2" r="0.75"/><circle cx="11" cy="5.2" r="0.75"/><circle cx="3" cy="7.8" r="0.75"/><circle cx="6.2" cy="7.8" r="0.75"/><circle cx="9.4" cy="7.8" r="0.75"/><circle cx="12.6" cy="7.8" r="0.75"/><circle cx="4.6" cy="10.4" r="0.75"/><circle cx="7.8" cy="10.4" r="0.75"/><circle cx="11" cy="10.4" r="0.75"/></g></svg><span class="flag-pill-name">English (US)</span><span class="flag-pill-code">EN-US</span></a><a class="flag-pill" data-set-locale="en-ca" href="/transit?lang=en-ca" lang="en-CA" title="English (CA)" aria-label="English (CA)"><svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="9" height="24" x="0" fill="#d80621"/><rect width="18" height="24" x="9" fill="#ffffff"/><rect width="9" height="24" x="27" fill="#d80621"/><path d="M18,4.5 L19.4,8.2 L21.4,7.5 L20.5,10.6 L23.5,10.2 L22.6,12 L24.2,13.2 L20.4,14.5 L21,16.2 L18.5,15.8 L18.5,19.5 H17.5 V15.8 L15,16.2 L15.6,14.5 L11.8,13.2 L13.4,12 L12.5,10.2 L15.5,10.6 L14.6,7.5 L16.6,8.2 Z" fill="#d80621"/></svg><span class="flag-pill-name">English (CA)</span><span class="flag-pill-code">EN-CA</span></a><a class="flag-pill" data-set-locale="fr-ca" href="/transit?lang=fr-ca" lang="fr-CA" title="Français (CA)" aria-label="Français (CA)"><svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="9" height="24" x="0" fill="#d80621"/><rect width="18" height="24" x="9" fill="#ffffff"/><rect width="9" height="24" x="27" fill="#d80621"/><path d="M18,4.5 L19.4,8.2 L21.4,7.5 L20.5,10.6 L23.5,10.2 L22.6,12 L24.2,13.2 L20.4,14.5 L21,16.2 L18.5,15.8 L18.5,19.5 H17.5 V15.8 L15,16.2 L15.6,14.5 L11.8,13.2 L13.4,12 L12.5,10.2 L15.5,10.6 L14.6,7.5 L16.6,8.2 Z" fill="#d80621"/></svg><span class="flag-pill-name">Français (CA)</span><span class="flag-pill-code">FR-CA</span></a><a class="flag-pill" data-set-locale="la" href="/transit?lang=la" lang="la" title="Latina (Romana)" aria-label="Latina (Romana)"><svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="36" height="24" fill="#8b1a20"/><rect x="1.5" y="1.5" width="33" height="21" rx="1" fill="none" stroke="#e5b53a" stroke-width="1.3"/><path d="M9.5,18.2 C6.4,15.5 6.4,8.5 9.5,5.8 M26.5,18.2 C29.6,15.5 29.6,8.5 26.5,5.8" fill="none" stroke="#f0c351" stroke-width="1.4" stroke-linecap="round"/><text x="18" y="15.1" text-anchor="middle" fill="#f7d56e" font-family="Georgia,'Times New Roman',serif" font-size="8.4" font-weight="700" letter-spacing="0.7">SPQR</text></svg><span class="flag-pill-name">Latina (Romana)</span><span class="flag-pill-code">LA</span></a>
+            <a class="flag-pill" data-set-locale="en-us" href="/transit?lang=en-us" lang="en-US" title="English (US)" aria-label="English (US)" aria-current="true"><svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="36" height="24" fill="#ffffff"/><g fill="#b22234"><rect width="36" height="1.85" y="0"/><rect width="36" height="1.85" y="3.7"/><rect width="36" height="1.85" y="7.4"/><rect width="36" height="1.85" y="11.1"/><rect width="36" height="1.85" y="14.8"/><rect width="36" height="1.85" y="18.5"/><rect width="36" height="1.85" y="22.15"/></g><rect width="15.5" height="12.95" fill="#3c3b6e"/><g fill="#ffffff"><circle cx="3" cy="2.6" r="0.75"/><circle cx="6.2" cy="2.6" r="0.75"/><circle cx="9.4" cy="2.6" r="0.75"/><circle cx="12.6" cy="2.6" r="0.75"/><circle cx="4.6" cy="5.2" r="0.75"/><circle cx="7.8" cy="5.2" r="0.75"/><circle cx="11" cy="5.2" r="0.75"/><circle cx="3" cy="7.8" r="0.75"/><circle cx="6.2" cy="7.8" r="0.75"/><circle cx="9.4" cy="7.8" r="0.75"/><circle cx="12.6" cy="7.8" r="0.75"/><circle cx="4.6" cy="10.4" r="0.75"/><circle cx="7.8" cy="10.4" r="0.75"/><circle cx="11" cy="10.4" r="0.75"/></g></svg><span class="flag-pill-name">English (US)</span><span class="flag-pill-code">EN-US</span></a><a class="flag-pill" data-set-locale="x-valdauran" href="/transit?lang=x-valdauran" lang="x-valdauran" title="Valdauràn" aria-label="Valdauràn"><svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="36" height="8" y="0" fill="#1d4f91"/><rect width="36" height="8" y="8" fill="#f0b429"/><rect width="36" height="8" y="16" fill="#b81d2a"/><path d="M14,8.5 H22 V13 C22,15.5 18,17.2 18,17.2 C18,17.2 14,15.5 14,13 Z" fill="#163c70" stroke="#ffffff" stroke-width="0.9"/><polygon points="15,13.2 16.8,10 18,12 19.3,9.8 21,13.2" fill="#ffffff"/><line x1="15.8" y1="15" x2="20.2" y2="12" stroke="#fbbf24" stroke-width="0.9"/><line x1="20.2" y1="15" x2="15.8" y2="12" stroke="#fbbf24" stroke-width="0.9"/></svg><span class="flag-pill-name">Valdauràn</span><span class="flag-pill-code">VA</span></a>
           </div>
         </div>
 
         <div class="lamp-switcher" role="group" aria-label="Display lighting">
-          <button type="button" class="lamp-btn" data-lamp-btn="light" aria-pressed="false">Dzòrn</button>
+          <button type="button" class="lamp-btn" data-lamp-btn="light" aria-pressed="false">Daylight</button>
           <button type="button" class="lamp-btn" data-lamp-btn="auto" aria-pressed="true">Auto</button>
-          <button type="button" class="lamp-btn" data-lamp-btn="dark" aria-pressed="false">Noit</button>
+          <button type="button" class="lamp-btn" data-lamp-btn="dark" aria-pressed="false">Evening</button>
         </div>
       </div>
     </div>
   </header>
-  <aside class="valdauran-switch-banner" data-locale-switch-banner data-recommended-text="★" aria-label="Language switch">
+  <aside class="valdauran-switch-banner" aria-label="Worldbuilding language toggle">
     <div class="valdauran-switch-inner">
-      <span><strong>Valdauràn</strong> — Navigàtz en Valdauràn (lengua nacionàlda). Cambiàr en un clic :</span>
+      <span><strong>Worldbuilding Lore Language</strong> — Viewing in English (US). Explore this portal in its constructed Romance language:</span>
       <div class="switch-banner-flags">
-        <a class="switch-flag-chip" data-switch-locale="en-gb" data-set-locale="en-gb" href="/transit?lang=en-gb" lang="en-GB"><svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="36" height="24" fill="#012169"/><path d="M0,0 L36,24 M36,0 L0,24" stroke="#ffffff" stroke-width="4.5"/><path d="M0,0 L36,24 M36,0 L0,24" stroke="#c8102e" stroke-width="2.2"/><path d="M18,0 V24 M0,12 H36" stroke="#ffffff" stroke-width="7.5"/><path d="M18,0 V24 M0,12 H36" stroke="#c8102e" stroke-width="4.5"/></svg><span>English (UK)</span></a><a class="switch-flag-chip" data-switch-locale="de" data-set-locale="de" href="/transit?lang=de" lang="de-DE"><svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="36" height="8" y="0" fill="#111111"/><rect width="36" height="8" y="8" fill="#dd0000"/><rect width="36" height="8" y="16" fill="#ffce00"/></svg><span>Deutsch</span></a><a class="switch-flag-chip" data-switch-locale="fr" data-set-locale="fr" href="/transit?lang=fr" lang="fr-FR"><svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="12" height="24" x="0" fill="#002395"/><rect width="12" height="24" x="12" fill="#ffffff"/><rect width="12" height="24" x="24" fill="#ed2939"/></svg><span>Français</span></a><a class="switch-flag-chip" data-switch-locale="en-us" data-set-locale="en-us" href="/transit?lang=en-us" lang="en-US"><svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="36" height="24" fill="#ffffff"/><g fill="#b22234"><rect width="36" height="1.85" y="0"/><rect width="36" height="1.85" y="3.7"/><rect width="36" height="1.85" y="7.4"/><rect width="36" height="1.85" y="11.1"/><rect width="36" height="1.85" y="14.8"/><rect width="36" height="1.85" y="18.5"/><rect width="36" height="1.85" y="22.15"/></g><rect width="15.5" height="12.95" fill="#3c3b6e"/><g fill="#ffffff"><circle cx="3" cy="2.6" r="0.75"/><circle cx="6.2" cy="2.6" r="0.75"/><circle cx="9.4" cy="2.6" r="0.75"/><circle cx="12.6" cy="2.6" r="0.75"/><circle cx="4.6" cy="5.2" r="0.75"/><circle cx="7.8" cy="5.2" r="0.75"/><circle cx="11" cy="5.2" r="0.75"/><circle cx="3" cy="7.8" r="0.75"/><circle cx="6.2" cy="7.8" r="0.75"/><circle cx="9.4" cy="7.8" r="0.75"/><circle cx="12.6" cy="7.8" r="0.75"/><circle cx="4.6" cy="10.4" r="0.75"/><circle cx="7.8" cy="10.4" r="0.75"/><circle cx="11" cy="10.4" r="0.75"/></g></svg><span>English (US)</span></a><a class="switch-flag-chip" data-switch-locale="en-ca" data-set-locale="en-ca" href="/transit?lang=en-ca" lang="en-CA"><svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="9" height="24" x="0" fill="#d80621"/><rect width="18" height="24" x="9" fill="#ffffff"/><rect width="9" height="24" x="27" fill="#d80621"/><path d="M18,4.5 L19.4,8.2 L21.4,7.5 L20.5,10.6 L23.5,10.2 L22.6,12 L24.2,13.2 L20.4,14.5 L21,16.2 L18.5,15.8 L18.5,19.5 H17.5 V15.8 L15,16.2 L15.6,14.5 L11.8,13.2 L13.4,12 L12.5,10.2 L15.5,10.6 L14.6,7.5 L16.6,8.2 Z" fill="#d80621"/></svg><span>English (CA)</span></a><a class="switch-flag-chip" data-switch-locale="fr-ca" data-set-locale="fr-ca" href="/transit?lang=fr-ca" lang="fr-CA"><svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="9" height="24" x="0" fill="#d80621"/><rect width="18" height="24" x="9" fill="#ffffff"/><rect width="9" height="24" x="27" fill="#d80621"/><path d="M18,4.5 L19.4,8.2 L21.4,7.5 L20.5,10.6 L23.5,10.2 L22.6,12 L24.2,13.2 L20.4,14.5 L21,16.2 L18.5,15.8 L18.5,19.5 H17.5 V15.8 L15,16.2 L15.6,14.5 L11.8,13.2 L13.4,12 L12.5,10.2 L15.5,10.6 L14.6,7.5 L16.6,8.2 Z" fill="#d80621"/></svg><span>Français (CA)</span></a><a class="switch-flag-chip" data-switch-locale="la" data-set-locale="la" href="/transit?lang=la" lang="la"><svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="36" height="24" fill="#8b1a20"/><rect x="1.5" y="1.5" width="33" height="21" rx="1" fill="none" stroke="#e5b53a" stroke-width="1.3"/><path d="M9.5,18.2 C6.4,15.5 6.4,8.5 9.5,5.8 M26.5,18.2 C29.6,15.5 29.6,8.5 26.5,5.8" fill="none" stroke="#f0c351" stroke-width="1.4" stroke-linecap="round"/><text x="18" y="15.1" text-anchor="middle" fill="#f7d56e" font-family="Georgia,'Times New Roman',serif" font-size="8.4" font-weight="700" letter-spacing="0.7">SPQR</text></svg><span>Latina (Romana)</span></a>
+        <a class="switch-flag-chip" data-switch-locale="x-valdauran" data-set-locale="x-valdauran" href="/transit?lang=x-valdauran" lang="x-valdauran" translate="no"><svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="36" height="8" y="0" fill="#1d4f91"/><rect width="36" height="8" y="8" fill="#f0b429"/><rect width="36" height="8" y="16" fill="#b81d2a"/><path d="M14,8.5 H22 V13 C22,15.5 18,17.2 18,17.2 C18,17.2 14,15.5 14,13 Z" fill="#163c70" stroke="#ffffff" stroke-width="0.9"/><polygon points="15,13.2 16.8,10 18,12 19.3,9.8 21,13.2" fill="#ffffff"/><line x1="15.8" y1="15" x2="20.2" y2="12" stroke="#fbbf24" stroke-width="0.9"/><line x1="20.2" y1="15" x2="15.8" y2="12" stroke="#fbbf24" stroke-width="0.9"/></svg><span>View in Valdauràn</span></a>
       </div>
     </div>
   </aside>
@@ -256,11 +248,11 @@
     
     <section class="hero-civic" aria-labelledby="transit-heading">
       <div>
-        <span class="eyebrow-badge">Transpuorts Publìcs de Valdaura (TPV) · Resèu TPV 100 % Gratuìt</span>
-        <h1 id="transit-heading" class="hero-title">Trens Internacionàlds Sensa Escalièrs — 100 % Gratuìt Sus Tots els Servicis TPV</h1>
-        <p class="hero-lead">Valdaura non possedìs cap aeropuort comerciàld civìld. L’impòst elevàld sus las veituras privadas (*Impòst d’Automòbild*) e las vinhetas de transit TIR finanzion la gratuitàld totàlda (€0, zèro torniquèts) sus tots els servicis nacionàlds TPV, mentre qu’els trens internacionàlds entrant al paìs aplicon lor tarifa comerciala normala.</p>
+        <span class="eyebrow-badge">Transpuorts Publìcs de Valdaura (TPV) · 100% Fare-Free TPV Network</span>
+        <h1 id="transit-heading" class="hero-title">Step-Free International Rail In — 100% Fare-Free Across All TPV Services</h1>
+        <p class="hero-lead">Valdaura operates no civilian commercial airport—and never misses it. Steep private car ownership taxes (*Impòst d’Automòbild*) and heavy-freight highway vignettes fund 100% fare-free travel (€0, zero turnstiles) across every domestic TPV service—TPV Regio trains, automated Metrò, and kneeling buses—while cross-border international carriers into the Republic charge standard rail fares.</p>
         <div class="cta-row">
-          <a class="btn-gold" href="https://pieralta.raggiesoft.com/visit">Visitàr Castèld de Pieralta</a>
+          <a class="btn-gold" href="https://pieralta.raggiesoft.com/visit">Visit Castèld de Pieralta</a>
         </div>
       </div>
       <figure class="hero-frame">
@@ -273,35 +265,35 @@
       <div
         class="compiler-sandbox"
         data-tpv-planner
-        data-fare-label-tpv="Tarifa servicis TPV"
-        data-fare-label-intl="Bilhèt internacionàld + TPV"
-        data-fare-free="€0,00 (100 % TPV Gratuìt)"
-        data-fare-frankfurt="€38,00 EuroBahn + €0,00 TPV"
-        data-fare-plzen="€19,00 BohemiaRail + €0,00 TPV"
-        data-fare-both-intl="€57,00 (EuroBahn €38 + BohemiaRail €19)"
-        data-fare-same="€0,00 (Meteissa Estaziòn)"
+        data-fare-label-tpv="TPV train, subway &amp; bus fare"
+        data-fare-label-intl="International ticket + TPV fare"
+        data-fare-free="€0.00 (100% TPV Fare-Free)"
+        data-fare-frankfurt="€38.00 EuroBahn + €0.00 TPV"
+        data-fare-plzen="€19.00 BohemiaRail + €0.00 TPV"
+        data-fare-both-intl="€57.00 (EuroBahn €38 + BohemiaRail €19)"
+        data-fare-same="€0.00 (Same Stop)"
       >
         <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.4rem;">
-          <span class="section-kicker" style="margin:0;">Planificaduor d’Itinerari TPV · Orari Cadenciàld</span>
-          <span class="exhibit-stamp"> Simulaziòn d’orari literari · Ocean View Archives (The Keys to Pieralta)</span>
+          <span class="section-kicker" style="margin:0;">TPV Clockface Trip Planner · Zero TPV Turnstiles</span>
+          <span class="exhibit-stamp">Fictional Timetable Simulation · Ocean View Archives (The Keys to Pieralta)</span>
         </div>
-        <h2 id="tpv-planner-heading" class="section-title" style="margin-bottom:0.35rem;">Calculàr Vòstre Trajècte Sensa Escalièrs</h2>
-        <p class="section-lead">Causissètz una estaziòn de partènza e d’arribada per veire el temps de viatge, las correspondéncias garantidas a 550 mm e las tarifas : tots els servicis nacionàlds TPV sòn a €0,00 (contra €25,00 de parcatge), mentre qu’els trens internacionàlds EuroBahn e BohemiaRail facturon lor bilhèt abituàld.</p>
+        <h2 id="tpv-planner-heading" class="section-title" style="margin-bottom:0.35rem;">Plan Your Step-Free Train, Subway &amp; Shuttle Ride</h2>
+        <p class="section-lead">Select any origin and destination across Valdaura (or international rail gateways) to see exact clockface travel minutes, guaranteed 4-minute dual-wheelchair transfer cushions, amber LED signs, and realistic fares: all TPV trains, subways, and shuttles ride €0.00 fare-free (vs. €25.00 tourist parking), while international services into the country charge regular rail fares.</p>
 
         <div class="preset-chips-row" role="group" aria-label="Preset TPV journeys">
-          <button type="button" class="preset-chip" data-tpv-preset="pieralta:unv">Trajècte Escolàr del Cuont (Castèld → UNV · 39 min)</button>
-          <button type="button" class="preset-chip" data-tpv-preset="pieralta:liceu">Trajècte de Maude (Castèld → Liceu · 41 min)</button>
-          <button type="button" class="preset-chip" data-tpv-preset="pieralta:checkpoint-delta">Castèld → Musèu Checkpoint Delta (14 min)</button>
-          <button type="button" class="preset-chip" data-tpv-preset="frankfurt:pieralta">Frankfurt Aeropòrt → Castèld de Pieralta</button>
+          <button type="button" class="preset-chip" data-tpv-preset="pieralta:unv">Ben &amp; Cousins’ College Run (Castle → UNV · 39 min)</button>
+          <button type="button" class="preset-chip" data-tpv-preset="pieralta:liceu">Maude’s High School Run (Castle → Lycée · 41 min)</button>
+          <button type="button" class="preset-chip" data-tpv-preset="pieralta:checkpoint-delta">Castle → Checkpoint Delta Museum (14 min)</button>
+          <button type="button" class="preset-chip" data-tpv-preset="frankfurt:pieralta">Frankfurt Airport → Castèld de Pieralta</button>
         </div>
 
         <div class="compiler-form-row">
           <div class="compiler-field">
-            <label for="tpv-from-select">Partènza</label>
+            <label for="tpv-from-select">Departure Stop</label>
             <select id="tpv-from-select" class="compiler-input"><option value="pieralta" selected>Castèld de Pieralta (Puorta Principàld / Postèrna)</option><option value="pieralta-vald">Gara de Pieralta-Vald (Valley Rail Hub)</option><option value="checkpoint-delta">Gara de Puorta d’Orient (Checkpoint Delta Museum)</option><option value="puont-aurel">Puont-Aurel Central (National Hub)</option><option value="unv">Universitàld Nacionàld (Metrò M1)</option><option value="liceu">Liceu Internacionàld (Metrò M1)</option><option value="ospitald">Ospitàld Nacionàld (Metrò M2)</option><option value="camp-aurel">Gara de Camp-Aurel / NATO Gate 1</option><option value="frankfurt">Frankfurt (Main) Flughafen Fernbahnhof (DE)</option><option value="plzen">Plzeň hlavní nádraží via Platform 1 Preclearance (CZ)</option></select>
           </div>
           <div class="compiler-field">
-            <label for="tpv-to-select">Destinaziòn</label>
+            <label for="tpv-to-select">Destination Stop</label>
             <select id="tpv-to-select" class="compiler-input"><option value="pieralta">Castèld de Pieralta (Puorta Principàld / Postèrna)</option><option value="pieralta-vald">Gara de Pieralta-Vald (Valley Rail Hub)</option><option value="checkpoint-delta">Gara de Puorta d’Orient (Checkpoint Delta Museum)</option><option value="puont-aurel">Puont-Aurel Central (National Hub)</option><option value="unv" selected>Universitàld Nacionàld (Metrò M1)</option><option value="liceu">Liceu Internacionàld (Metrò M1)</option><option value="ospitald">Ospitàld Nacionàld (Metrò M2)</option><option value="camp-aurel">Gara de Camp-Aurel / NATO Gate 1</option><option value="frankfurt">Frankfurt (Main) Flughafen Fernbahnhof (DE)</option><option value="plzen">Plzeň hlavní nádraží via Platform 1 Preclearance (CZ)</option></select>
           </div>
         </div>
@@ -309,15 +301,15 @@
         <div class="tpv-result-panel" aria-live="polite">
           <div class="stats-grid" style="grid-template-columns:repeat(auto-fit,minmax(190px,1fr));margin-bottom:1rem;">
             <div class="stat-card">
-              <span class="stat-label">Temps totàld pòrta a pòrta</span>
+              <span class="stat-label">Total door-to-door travel time</span>
               <strong id="tpv-out-minutes" class="stat-value">39 min</strong>
             </div>
             <div class="stat-card">
-              <span id="tpv-out-fare-label" class="stat-label">Tarifa servicis TPV</span>
-              <strong id="tpv-out-fare" class="stat-value">€0,00 (100 % TPV Gratuìt)</strong>
+              <span id="tpv-out-fare-label" class="stat-label">TPV train, subway &amp; bus fare</span>
+              <strong id="tpv-out-fare" class="stat-value">€0.00 (100% TPV Fare-Free)</strong>
             </div>
             <div class="stat-card">
-              <span class="stat-label">Parcatge auto en vald</span>
+              <span class="stat-label">Remote valley parking-lot fee</span>
               <strong class="stat-value">€25.00 / dia</strong>
             </div>
           </div>
@@ -326,48 +318,48 @@
             <div class="tpv-leg-item"><span class="led-headcode">R1 | GARA DE PIERALTA-VALD | PUONT-AUREL CENTRAL</span><span>07:49–08:08 (19 min · €0.00 TPV · 550 mm level boarding) + 4 min glass lift</span></div>
             <div class="tpv-leg-item"><span class="led-headcode">M1 | PUONT-AUREL CENTRAL | UNIVERSITÀLD NACIONÀLD</span><span>08:12–08:17 (5 min · €0.00 TPV · automated platform screen doors)</span></div>
           </div>
-          <p class="tpv-access-footer" style="margin-bottom:0.45rem;">Règla tarifària : El finançamènt civìc de Valdaura cobrìs a 100 % els servicis TPV (trens Regio R1–R3, Metrò M1/M2 e navetas Autobùs coma C1 a €0,00 sensa torniquèts). Els trens internacionàlds EuroBahn (Alemanha) e BohemiaRail (Chequia) sòn de linhas comercialas transfrontalièras al tarif normàld fins a Camp-Aurel o Puont-Aurel Central.</p>
-          <p class="tpv-access-footer">100 % sensa escalièrs · Quais a 550 mm · Espacis dobles per fautuèlhs rodants · Fum interdìt</p>
+          <p class="tpv-access-footer" style="margin-bottom:0.45rem;">Why international trains charge fares: Valdaura’s fare-free guarantee (€0.00, zero turnstiles) covers all TPV public transit services—TPV Regio R1–R3 trains, capital Metrò M1/M2, and TPV shuttles like Route C1. International services into and out of the Republic (EuroBahn from Frankfurt/Munich and BohemiaRail from Plzeň/Prague) are commercial cross-border carriers charging regular tickets to Camp-Aurel or Puont-Aurel Central, where onward TPV transfers are free.</p>
+          <p class="tpv-access-footer">100% step-free · 550 mm level platforms · Dual-wheelchair bays · 100% smoke-free</p>
         </div>
       </div>
     </section>
 
     <section class="section-block" aria-labelledby="corridors-heading">
       <div class="section-header">
-        <h2 id="corridors-heading" class="section-title">Assa Ferroviària Oèst–Èst e Tractàlds Internacionàlds</h2>
+        <h2 id="corridors-heading" class="section-title">West-to-East Valley Rail Spine &amp; International Treaties</h2>
       </div>
       <div class="cards-grid-2">
         
         <article class="civic-card">
           <div class="civic-card-body">
             <span class="led-headcode">EX | FRANKFURT FLUGHAFEN -&gt; PUONT-AUREL CENTRAL</span>
-            <span class="section-kicker" style="margin-top:0.25rem;">EuroBahn (EB) · EuroExpress (EX) · Bilhèt Internacionàld</span>
-            <h3 class="civic-card-title">Ligam Schengen d’Auta Velocitad (250 km/h)</h3>
-            <p>Prenètz l’ascensuor de veire jos l’Aeropuort de Francfòrt (Frankfurt Flughafen Fernbahnhof) o montàtz a Munìc amb un bilhèt EuroBahn abituàld per un viatge dirècte sensa contròtle de fruntiera — amb arrèst a Gara de Camp-Aurel e terminus a Puont-Aurel Central, ont totas las correspondéncias TPV sòn a €0,00.</p>
+            <span class="section-kicker" style="margin-top:0.25rem;">EuroBahn (EB) · EuroExpress (EX) · Standard International Fare</span>
+            <h3 class="civic-card-title">Western Schengen High-Speed Link (250 km/h)</h3>
+            <p>Take the glass elevator beneath Frankfurt Airport straight to Frankfurt Flughafen Fernbahnhof (or board in Munich) and ride one-seat EuroExpress trains across Bavaria into Valdaura on a standard EuroBahn cross-border ticket with zero border stops—calling strictly at Gara de Camp-Aurel / Base Aèria (outside Valdaura Joint NATO Air Base Gate 1) and terminating at Puont-Aurel Central, where every onward TPV connection is €0.00.</p>
           </div>
         </article>
         <article class="civic-card">
           <div class="civic-card-body">
             <span class="led-headcode">ER | PUONT-AUREL CENTRAL Q1 -&gt; PRAHA HL.N.</span>
-            <span class="section-kicker" style="margin-top:0.25rem;">BohemiaRail (BR) · EuroRapid (ER) · Bilhèt Internacionàld</span>
-            <h3 class="civic-card-title">Precontròtle Recipròc amb Chequia (120 km/h Sensa Arrèst)</h3>
-            <p>Après el Tractàld d’Adesiòn a l’UE d’abrìld de 2003, el Quai 1 vitràld de Puont-Aurel Central e l’estaziòn de Praga asseguron el precontròtle dels viatjaduors munìts d’un bilhèt BohemiaRail : els trens EuroRapid travèrson l’anciàna gàbia de Svatý Brod a 120 km/h sensa s’arrestàr.</p>
+            <span class="section-kicker" style="margin-top:0.25rem;">BohemiaRail (BR) · EuroRapid (ER) · Standard International Fare</span>
+            <h3 class="civic-card-title">Reciprocal Czech Rail Preclearance (120 km/h Non-Stop Border Glide)</h3>
+            <p>Following the April 2003 EU Accession Treaty signing, detached Czech border officers preclear ticketed eastbound passengers inside glazed Platform 1 at Puont-Aurel Central (and Valdauran officers preclear westbound riders in Prague and Plzeň)—allowing sealed EuroRapid trains to glide non-stop at 120 km/h right past the old Cold War rail cage at Svatý Brod until Czechia joins Schengen.</p>
           </div>
         </article>
         <article class="civic-card">
           <div class="civic-card-body">
             <span class="led-headcode">M1 | PUONT-AUREL CENTRAL -&gt; UNIVERSITÀLD NACIONÀLD</span>
-            <span class="section-kicker" style="margin-top:0.25rem;">TPV Regio (R1–R3) e TPV Metrò (M1/M2)</span>
-            <h3 class="civic-card-title">Trens Cadenciàlds de la Vald e Metrò Automatìc (€0)</h3>
-            <p>La linha R1 religa la fruntiera alemanda, Camp-Aurel, Puont-Aurel Central, Gara de Pieralta-Vald e Gara de Puorta d’Orient cada 15–30 minutas. A la capitàlda, el Metrò M1 e M2 dessert l’UNV, el Liceu e l’Ospitàld Nacionàld cada 3 minutas (39 min puorta a puorta dempuèi el castèld !).</p>
+            <span class="section-kicker" style="margin-top:0.25rem;">TPV Regio (R1–R3) &amp; TPV Metrò (M1/M2)</span>
+            <h3 class="civic-card-title">Clockface Valley Trains &amp; Driverless Capital Metrò (€0 Fare)</h3>
+            <p>TPV Regio R1 links the German border, Camp-Aurel, Puont-Aurel Central, Gara de Pieralta-Vald (castle village), and Gara de Puorta d’Orient (Checkpoint Delta Museum) every 15–30 minutes with dual-wheelchair bays and guaranteed 4-minute cross-platform transfers. In the capital, automated Metrò M1 and M2 run every 3 minutes with glass platform screen doors to UNV, Liceu Internacionàld, and Ospitàld Nacionàld (39 min door-to-door from the castle!).</p>
           </div>
         </article>
         <article class="civic-card">
           <div class="civic-card-body">
             <span class="led-headcode">C1 | CASTÈLD DE PIERALTA | PUORTA PRINCIPÀLD</span>
-            <span class="section-kicker" style="margin-top:0.25rem;">TPV Autobùs Linha C1 e Autostrada A1</span>
-            <h3 class="civic-card-title">Navetas Surbaissadas C1 (05:30–00:45) contra €25 d’Estazionamènt</h3>
-            <p>L’autobùs C1 correspond amb cada tren R1 a Gara de Pieralta-Vald (Puorta Principàld en òras de visita e Castèld Postèrna 365 dzòrns de 05:30–00:45, 01:45 divendres/dissabte). L’Autostrada A1 traversa la vald amb l’Àrea de Servici TPV « Vald-Aurel » en puont de veire dubèrta 24h/24.</p>
+            <span class="section-kicker" style="margin-top:0.25rem;">TPV Autobùs Route C1 &amp; Autostrada A1</span>
+            <h3 class="civic-card-title">Kneeling Castle Shuttles (05:30–00:45) vs. €25 Parking Lot</h3>
+            <p>Low-floor kneeling Route C1 meets every R1 train at Gara de Pieralta-Vald, serving Puorta Principàld during open castle/market hours and Castèld Postèrna 365 days a year (05:30–00:45, until 01:45 Fri/Sat). Meanwhile, six-lane Autostrada A1 (&quot;the Autobahn&quot;) carries no general speed limit on open valley stretches (strictly regulated at tunnels and urban interchanges) and features the 24/7 over-highway glass-bridge service plaza Àrea de Servici TPV « Vald-Aurel ».</p>
           </div>
         </article>
       </div>
@@ -377,31 +369,31 @@
   <footer class="site-footer">
     <div class="footer-inner">
       <div>
-        <strong>Republica de Valdaura (valdaura.raggiesoft.com)</strong> — Portàld civìc oficiàld d’istòria constitucionàlda, de transpuorts gratuìts TPV e d’aprendissatge del valdauràn — proprietat literària sòrre de Castèld de Pieralta e del romàn The Keys to Pieralta.
+        <strong>Republic of Valdaura (valdaura.raggiesoft.com)</strong> — Official civic, constitutional history, fare-free TPV rail, and national language portal of Republica de Valdaura — companion worldbuilding property to Castèld de Pieralta and The Keys to Pieralta.
       </div>
       <div class="count-locale-note">
-        Las ediziòns en anglés nòrd-americàn (EN-US / EN-CA) e francés canadjàn (FR-CA) sòn ofèrtas a la demanda personàlda de Cuont Benedìt Pier de Valbrun.
+        U.S. English (EN-US), Canadian English (EN-CA), and Canadian French (FR-CA) editions are published at the personal request of Virginia Beach–born Cuont Benedìt Pier de Valbrun.
       </div>
       <ul class="footer-links">
-        <li><a href="/">Acuèld de la Republica</a></li>
-        <li><a href="/history">Istòria e Moneda</a></li>
-        <li><a href="/government">Govèrn e Dignitàld</a></li>
-        <li><a href="/transit">Trens Gratuìts TPV</a></li>
-        <li><a href="/learn">Aprèndre el Valdauràn</a></li>
+        <li><a href="/">Republic Overview</a></li>
+        <li><a href="/history">History &amp; Currency</a></li>
+        <li><a href="/government">Government &amp; Dignity</a></li>
+        <li><a href="/transit">Fare-Free TPV Rail</a></li>
+        <li><a href="/learn">Learn Valdauràn</a></li>
         <li><a href="/learn/lexicon">Lexicòn Valdauràn</a></li>
-        <li><a href="https://pieralta.raggiesoft.com">Visitàr Castèld de Pieralta</a></li>
-        <li><a href="https://books.raggiesoft.com/pieralta">Legìr el Romàn</a></li>
+        <li><a href="https://pieralta.raggiesoft.com">Visit Castèld de Pieralta</a></li>
+        <li><a href="https://books.raggiesoft.com/pieralta">Read the Novel</a></li>
         <li><a href="https://raggiesoft.com">RaggieSoft Home</a></li>
         <li><a href="https://raggiesoft.com/about/privacy">Privacy Policy</a></li>
         <li><a href="https://raggiesoft.com/about/terms">Terms of Service</a></li>
       </ul>
       <p class="fictitious-disclaimer">
-        Avìs de Licéncia e d’Entitàlds Fictivas : El còdi fuont ès jos licéncia MIT ; la pròsa, el lexìc valdauràn e las illustraciòns sòn jos licéncia CC BY-SA 4.0. Republica de Valdaura, Castèld de Pieralta, Puont-Aurel, Casa de Valbrun, Cuont Benedìt Pier de Valbrun, Aureliano Vèrn, TPV, EuroBahn, BohemiaRail, Checkpoint Delta e tots els personatges sòn d’òbras de ficziòn creadas per Michael P. Ragsdale. (Commercial licensing via <a href="https://raggiesoft.com/raggiesoft-media/licensing/commercial">RaggieSoft Media</a>.)
+        Licensing &amp; Fictitious Entities Notice: Source code is licensed under the MIT License; narrative prose, conlang lexicon, and original illustrations are licensed under CC BY-SA 4.0. Republica de Valdaura, Castèld de Pieralta, Puont-Aurel, Casa de Valbrun, Cuont Benedìt Pier de Valbrun, First Director Aureliano Vèrn, TPV, EuroBahn, BohemiaRail, Checkpoint Delta, and all characters and agencies are works of fiction created by Michael P. Ragsdale. Real historical eras and memorials are referenced respectfully for civic and educational context. (Commercial licensing via <a href="https://raggiesoft.com/raggiesoft-media/licensing/commercial">RaggieSoft Media</a>.)
       </p>
     </div>
   </footer>
 
-  <script src="/assets/client.8c75c7a87b.js" defer></script>
-  <script src="https://assets.raggiesoft.com/common/js/raggiesoft-network.js?v=20261214c" defer></script>
+  <script src="/assets/client.076ebbb4c2.js" defer></script>
+  <script src="https://assets.raggiesoft.com/common/js/raggiesoft-network.js?v=20261214e" defer></script>
 </body>
 </html>

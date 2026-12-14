@@ -1,26 +1,19 @@
 <!DOCTYPE html>
-<html lang="x-valdauran" translate="no" class="notranslate" data-lamp-mode="auto" data-site-locale="x-valdauran" data-is-root-default="true">
+<html lang="en-US" data-lamp-mode="auto" data-site-locale="en-us" data-is-root-default="true">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="google" content="notranslate" />
   <title>History &amp; Currency of Valdaura (1869–2003)</title>
   <meta name="description" content="From the 1869 dictatorship and 46 darkened lanterns to WWII mined gorges, Cold War Checkpoint Delta, and five eras of Valdauran currency." />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://valdaura.raggiesoft.com/history" />
   <link rel="alternate" hreflang="x-default" href="https://valdaura.raggiesoft.com/history" />
-  <link rel="alternate" hreflang="x-default" href="https://valdaura.raggiesoft.com/history?lang=x-valdauran" />
-  <link rel="alternate" hreflang="en-GB" href="https://valdaura.raggiesoft.com/history?lang=en-gb" />
-  <link rel="alternate" hreflang="de" href="https://valdaura.raggiesoft.com/history?lang=de" />
-  <link rel="alternate" hreflang="fr-FR" href="https://valdaura.raggiesoft.com/history?lang=fr" />
   <link rel="alternate" hreflang="en-US" href="https://valdaura.raggiesoft.com/history?lang=en-us" />
-  <link rel="alternate" hreflang="en-CA" href="https://valdaura.raggiesoft.com/history?lang=en-ca" />
-  <link rel="alternate" hreflang="fr-CA" href="https://valdaura.raggiesoft.com/history?lang=fr-ca" />
-  <link rel="alternate" hreflang="la" href="https://valdaura.raggiesoft.com/history?lang=la" />
+  <link rel="alternate" hreflang="x-valdauran" href="https://valdaura.raggiesoft.com/history?lang=x-valdauran" />
   <link rel="icon" type="image/svg+xml" href="https://assets.raggiesoft.com/raggiesoft-valdaura/images/valdaura-national-flag.svg" />
 
   <meta property="og:site_name" content="Republica de Valdaura" />
-  <meta property="og:locale" content="en_GB" />
+  <meta property="og:locale" content="en_US" />
   <meta property="og:logo" content="https://assets.raggiesoft.com/common/images/favicons/web-app-manifest-512x512.png" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="History &amp; Currency of Valdaura (1869–2003)" />
@@ -40,19 +33,20 @@
 
   <script>
     (function () {
-      var LOCALE_KEY = 'rs_valdaura_locale';
-      var PORTAL_VALID = { 'x-valdauran': 1, 'en-gb': 1, 'en-us': 1, 'en-ca': 1, de: 1, fr: 1, 'fr-ca': 1, la: 1 };
-      var NETWORK_VALID = { 'x-valdauran': 1, 'en-gb': 1, 'en-us': 1, 'en-ca': 1, de: 1, fr: 1, 'fr-ca': 1, cs: 1, la: 1 };
-      var EXPLICIT = "x-valdauran";
+      var LOCALE_KEY = 'rs_lore_valdauran';
+      var PORTAL_VALID = { 'en-us': 1, 'x-valdauran': 1 };
+      var NETWORK_VALID = { 'en-us': 1, 'x-valdauran': 1 };
+      var EXPLICIT = "en-us";
       var ROUTE_SLUG = "/history";
       var IS_INDEXABLE = true;
 
       try {
         var curHost = (window.location.hostname || '').toLowerCase();
+        document.cookie = 'rs_valdaura_locale=; Path=/; Max-Age=0; expires=Thu, 01 Jan 1970 00:00:00 GMT';
         if (curHost.slice(-15) === '.raggiesoft.com') {
-          document.cookie = LOCALE_KEY + '=; Path=/; Max-Age=0; expires=Thu, 01 Jan 1970 00:00:00 GMT';
-          document.cookie = LOCALE_KEY + '=; Path=/; Max-Age=0; expires=Thu, 01 Jan 1970 00:00:00 GMT; Secure';
+          document.cookie = 'rs_valdaura_locale=; Domain=.raggiesoft.com; Path=/; Max-Age=0; expires=Thu, 01 Jan 1970 00:00:00 GMT; Secure';
         }
+        window.localStorage.removeItem('rs_valdaura_locale');
       } catch (e0) {}
 
       function readCookieLocale() {
@@ -82,11 +76,9 @@
       function writeSavedLocale(code) {
         if (!NETWORK_VALID[code]) return;
         try {
-          var host = (window.location.hostname || '').toLowerCase();
-          var isShared = host === 'raggiesoft.com' || host.slice(-15) === '.raggiesoft.com';
-          var dom = isShared ? '; Domain=.raggiesoft.com' : '';
+          /* Host-only cookie (rs_lore_valdauran, no Domain=.raggiesoft.com) */
           var sec = window.location.protocol === 'https:' ? '; Secure' : '';
-          document.cookie = LOCALE_KEY + '=' + encodeURIComponent(code) + dom + '; Path=/; Max-Age=31536000; SameSite=Lax' + sec;
+          document.cookie = LOCALE_KEY + '=' + encodeURIComponent(code) + '; Path=/; Max-Age=31536000; SameSite=Lax' + sec;
         } catch (e) {}
         try {
           window.localStorage.setItem(LOCALE_KEY, code);
@@ -121,7 +113,7 @@
         if (window.history && typeof window.history.replaceState === 'function') {
           window.history.replaceState(null, '', window.location.pathname + cleanSearch + (window.location.hash || ''));
         }
-        if (IS_INDEXABLE && PORTAL_VALID[requestedLang] && (EXPLICIT !== requestedLang || true)) {
+        if (IS_INDEXABLE && PORTAL_VALID[requestedLang] && EXPLICIT !== requestedLang) {
           window.location.reload();
         }
         return;
@@ -130,7 +122,7 @@
       var saved = readSavedLocale();
       if (saved && NETWORK_VALID[saved]) {
         writeSavedLocale(saved);
-        if (IS_INDEXABLE && PORTAL_VALID[saved] && (EXPLICIT !== saved || (true && saved === 'x-valdauran'))) {
+        if (IS_INDEXABLE && PORTAL_VALID[saved] && EXPLICIT !== saved) {
           try {
             var guardKey = 'rs_valdaura_sync_' + saved + '_' + window.location.pathname;
             if (!window.sessionStorage.getItem(guardKey)) {
@@ -148,9 +140,9 @@
     })();
   </script>
 
-  <link rel="stylesheet" href="https://assets.raggiesoft.com/common/css/raggiesoft-network.css?v=20261214c" />
+  <link rel="stylesheet" href="https://assets.raggiesoft.com/common/css/raggiesoft-network.css?v=20261214e" />
   <link rel="stylesheet" href="/assets/styles.0b7e79dfdb.css" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"History & Currency of Valdaura (1869–2003)","url":"https://valdaura.raggiesoft.com/history","inLanguage":"x-valdauran"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"History & Currency of Valdaura (1869–2003)","url":"https://valdaura.raggiesoft.com/history","inLanguage":"en-US"}</script>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-P9RG9JVYB6"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -177,8 +169,8 @@
 
   <div class="fictional-guardrail-ribbon" role="note">
     <div class="fictional-guardrail-inner">
-      <span><span class="fictional-guardrail-badge">Fiction</span>Portàld de Creaziòn Literària — Republica de Valdaura e Castèld de Pieralta sòn d’entitàlds fictivas del romàn The Keys to Pieralta de Michael Ragsdale (Ocean View Archives), amb referéncias istoricas europèas a fin educativa.</span>
-      <a href="https://books.raggiesoft.com/pieralta">Legìr el Romàn →</a>
+      <span><span class="fictional-guardrail-badge">Fiction</span>Creative Worldbuilding Portal — Republica de Valdaura &amp; Castèld de Pieralta are fictional settings from the Ocean View Archives novel The Keys to Pieralta by Michael Ragsdale (referencing real European history for educational context).</span>
+      <a href="https://books.raggiesoft.com/pieralta">Read the Novel →</a>
     </div>
   </div>
 
@@ -186,7 +178,7 @@
     <div class="header-inner">
       <a class="brand-link" href="/">
         <img class="brand-flag" src="https://assets.raggiesoft.com/raggiesoft-valdaura/images/valdaura-national-flag.svg" width="30" height="20" alt="" aria-hidden="true" />
-        <span class="brand-title">Republica de Valdaura</span>
+        <span class="brand-title">Republic of Valdaura</span>
       </a>
 
       <button
@@ -213,7 +205,7 @@
       <div id="header-navigation-panel" class="header-nav-panel" data-rs-collapsible="true">
         <nav aria-label="Republic navigation">
           <ul class="primary-nav-list">
-            <li><a class="nav-pill" href="/">Acuèld de la Republica</a></li><li><a class="nav-pill" href="/history" aria-current="page">Istòria e Moneda</a></li><li><a class="nav-pill" href="/government">Govèrn e Dignitàld</a></li><li><a class="nav-pill" href="/transit">Trens Gratuìts TPV</a></li><li><a class="nav-pill" href="/learn">Aprèndre el Valdauràn</a></li>
+            <li><a class="nav-pill" href="/">Republic Overview</a></li><li><a class="nav-pill" href="/history" aria-current="page">History &amp; Currency</a></li><li><a class="nav-pill" href="/government">Government &amp; Dignity</a></li><li><a class="nav-pill" href="/transit">Fare-Free TPV Rail</a></li><li><a class="nav-pill" href="/learn">Learn Valdauràn</a></li>
           </ul>
         </nav>
 
@@ -224,30 +216,30 @@
             data-locale-picker-btn
             aria-expanded="false"
             aria-controls="header-locale-menu"
-            aria-label="Language: Valdauràn"
+            aria-label="Language: English (US)"
           >
-            <svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="36" height="8" y="0" fill="#1d4f91"/><rect width="36" height="8" y="8" fill="#f0b429"/><rect width="36" height="8" y="16" fill="#b81d2a"/><path d="M14,8.5 H22 V13 C22,15.5 18,17.2 18,17.2 C18,17.2 14,15.5 14,13 Z" fill="#163c70" stroke="#ffffff" stroke-width="0.9"/><polygon points="15,13.2 16.8,10 18,12 19.3,9.8 21,13.2" fill="#ffffff"/><line x1="15.8" y1="15" x2="20.2" y2="12" stroke="#fbbf24" stroke-width="0.9"/><line x1="20.2" y1="15" x2="15.8" y2="12" stroke="#fbbf24" stroke-width="0.9"/></svg>
-            <span>VA</span>
+            <svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="36" height="24" fill="#ffffff"/><g fill="#b22234"><rect width="36" height="1.85" y="0"/><rect width="36" height="1.85" y="3.7"/><rect width="36" height="1.85" y="7.4"/><rect width="36" height="1.85" y="11.1"/><rect width="36" height="1.85" y="14.8"/><rect width="36" height="1.85" y="18.5"/><rect width="36" height="1.85" y="22.15"/></g><rect width="15.5" height="12.95" fill="#3c3b6e"/><g fill="#ffffff"><circle cx="3" cy="2.6" r="0.75"/><circle cx="6.2" cy="2.6" r="0.75"/><circle cx="9.4" cy="2.6" r="0.75"/><circle cx="12.6" cy="2.6" r="0.75"/><circle cx="4.6" cy="5.2" r="0.75"/><circle cx="7.8" cy="5.2" r="0.75"/><circle cx="11" cy="5.2" r="0.75"/><circle cx="3" cy="7.8" r="0.75"/><circle cx="6.2" cy="7.8" r="0.75"/><circle cx="9.4" cy="7.8" r="0.75"/><circle cx="12.6" cy="7.8" r="0.75"/><circle cx="4.6" cy="10.4" r="0.75"/><circle cx="7.8" cy="10.4" r="0.75"/><circle cx="11" cy="10.4" r="0.75"/></g></svg>
+            <span>EN-US</span>
             <span class="locale-picker-caret" aria-hidden="true">▾</span>
           </button>
           <div id="header-locale-menu" class="locale-flag-bar" role="group" aria-label="Select language">
-            <a class="flag-pill" data-set-locale="x-valdauran" href="/history?lang=x-valdauran" lang="x-valdauran" title="Valdauràn" aria-label="Valdauràn"><svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="36" height="8" y="0" fill="#1d4f91"/><rect width="36" height="8" y="8" fill="#f0b429"/><rect width="36" height="8" y="16" fill="#b81d2a"/><path d="M14,8.5 H22 V13 C22,15.5 18,17.2 18,17.2 C18,17.2 14,15.5 14,13 Z" fill="#163c70" stroke="#ffffff" stroke-width="0.9"/><polygon points="15,13.2 16.8,10 18,12 19.3,9.8 21,13.2" fill="#ffffff"/><line x1="15.8" y1="15" x2="20.2" y2="12" stroke="#fbbf24" stroke-width="0.9"/><line x1="20.2" y1="15" x2="15.8" y2="12" stroke="#fbbf24" stroke-width="0.9"/></svg><span class="flag-pill-name">Valdauràn</span><span class="flag-pill-code">VA</span></a><a class="flag-pill" data-set-locale="en-gb" href="/history?lang=en-gb" lang="en-GB" title="English (UK)" aria-label="English (UK)"><svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="36" height="24" fill="#012169"/><path d="M0,0 L36,24 M36,0 L0,24" stroke="#ffffff" stroke-width="4.5"/><path d="M0,0 L36,24 M36,0 L0,24" stroke="#c8102e" stroke-width="2.2"/><path d="M18,0 V24 M0,12 H36" stroke="#ffffff" stroke-width="7.5"/><path d="M18,0 V24 M0,12 H36" stroke="#c8102e" stroke-width="4.5"/></svg><span class="flag-pill-name">English (UK)</span><span class="flag-pill-code">EN-GB</span></a><a class="flag-pill" data-set-locale="de" href="/history?lang=de" lang="de-DE" title="Deutsch" aria-label="Deutsch"><svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="36" height="8" y="0" fill="#111111"/><rect width="36" height="8" y="8" fill="#dd0000"/><rect width="36" height="8" y="16" fill="#ffce00"/></svg><span class="flag-pill-name">Deutsch</span><span class="flag-pill-code">DE</span></a><a class="flag-pill" data-set-locale="fr" href="/history?lang=fr" lang="fr-FR" title="Français" aria-label="Français"><svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="12" height="24" x="0" fill="#002395"/><rect width="12" height="24" x="12" fill="#ffffff"/><rect width="12" height="24" x="24" fill="#ed2939"/></svg><span class="flag-pill-name">Français</span><span class="flag-pill-code">FR</span></a><a class="flag-pill" data-set-locale="en-us" href="/history?lang=en-us" lang="en-US" title="English (US)" aria-label="English (US)"><svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="36" height="24" fill="#ffffff"/><g fill="#b22234"><rect width="36" height="1.85" y="0"/><rect width="36" height="1.85" y="3.7"/><rect width="36" height="1.85" y="7.4"/><rect width="36" height="1.85" y="11.1"/><rect width="36" height="1.85" y="14.8"/><rect width="36" height="1.85" y="18.5"/><rect width="36" height="1.85" y="22.15"/></g><rect width="15.5" height="12.95" fill="#3c3b6e"/><g fill="#ffffff"><circle cx="3" cy="2.6" r="0.75"/><circle cx="6.2" cy="2.6" r="0.75"/><circle cx="9.4" cy="2.6" r="0.75"/><circle cx="12.6" cy="2.6" r="0.75"/><circle cx="4.6" cy="5.2" r="0.75"/><circle cx="7.8" cy="5.2" r="0.75"/><circle cx="11" cy="5.2" r="0.75"/><circle cx="3" cy="7.8" r="0.75"/><circle cx="6.2" cy="7.8" r="0.75"/><circle cx="9.4" cy="7.8" r="0.75"/><circle cx="12.6" cy="7.8" r="0.75"/><circle cx="4.6" cy="10.4" r="0.75"/><circle cx="7.8" cy="10.4" r="0.75"/><circle cx="11" cy="10.4" r="0.75"/></g></svg><span class="flag-pill-name">English (US)</span><span class="flag-pill-code">EN-US</span></a><a class="flag-pill" data-set-locale="en-ca" href="/history?lang=en-ca" lang="en-CA" title="English (CA)" aria-label="English (CA)"><svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="9" height="24" x="0" fill="#d80621"/><rect width="18" height="24" x="9" fill="#ffffff"/><rect width="9" height="24" x="27" fill="#d80621"/><path d="M18,4.5 L19.4,8.2 L21.4,7.5 L20.5,10.6 L23.5,10.2 L22.6,12 L24.2,13.2 L20.4,14.5 L21,16.2 L18.5,15.8 L18.5,19.5 H17.5 V15.8 L15,16.2 L15.6,14.5 L11.8,13.2 L13.4,12 L12.5,10.2 L15.5,10.6 L14.6,7.5 L16.6,8.2 Z" fill="#d80621"/></svg><span class="flag-pill-name">English (CA)</span><span class="flag-pill-code">EN-CA</span></a><a class="flag-pill" data-set-locale="fr-ca" href="/history?lang=fr-ca" lang="fr-CA" title="Français (CA)" aria-label="Français (CA)"><svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="9" height="24" x="0" fill="#d80621"/><rect width="18" height="24" x="9" fill="#ffffff"/><rect width="9" height="24" x="27" fill="#d80621"/><path d="M18,4.5 L19.4,8.2 L21.4,7.5 L20.5,10.6 L23.5,10.2 L22.6,12 L24.2,13.2 L20.4,14.5 L21,16.2 L18.5,15.8 L18.5,19.5 H17.5 V15.8 L15,16.2 L15.6,14.5 L11.8,13.2 L13.4,12 L12.5,10.2 L15.5,10.6 L14.6,7.5 L16.6,8.2 Z" fill="#d80621"/></svg><span class="flag-pill-name">Français (CA)</span><span class="flag-pill-code">FR-CA</span></a><a class="flag-pill" data-set-locale="la" href="/history?lang=la" lang="la" title="Latina (Romana)" aria-label="Latina (Romana)"><svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="36" height="24" fill="#8b1a20"/><rect x="1.5" y="1.5" width="33" height="21" rx="1" fill="none" stroke="#e5b53a" stroke-width="1.3"/><path d="M9.5,18.2 C6.4,15.5 6.4,8.5 9.5,5.8 M26.5,18.2 C29.6,15.5 29.6,8.5 26.5,5.8" fill="none" stroke="#f0c351" stroke-width="1.4" stroke-linecap="round"/><text x="18" y="15.1" text-anchor="middle" fill="#f7d56e" font-family="Georgia,'Times New Roman',serif" font-size="8.4" font-weight="700" letter-spacing="0.7">SPQR</text></svg><span class="flag-pill-name">Latina (Romana)</span><span class="flag-pill-code">LA</span></a>
+            <a class="flag-pill" data-set-locale="en-us" href="/history?lang=en-us" lang="en-US" title="English (US)" aria-label="English (US)" aria-current="true"><svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="36" height="24" fill="#ffffff"/><g fill="#b22234"><rect width="36" height="1.85" y="0"/><rect width="36" height="1.85" y="3.7"/><rect width="36" height="1.85" y="7.4"/><rect width="36" height="1.85" y="11.1"/><rect width="36" height="1.85" y="14.8"/><rect width="36" height="1.85" y="18.5"/><rect width="36" height="1.85" y="22.15"/></g><rect width="15.5" height="12.95" fill="#3c3b6e"/><g fill="#ffffff"><circle cx="3" cy="2.6" r="0.75"/><circle cx="6.2" cy="2.6" r="0.75"/><circle cx="9.4" cy="2.6" r="0.75"/><circle cx="12.6" cy="2.6" r="0.75"/><circle cx="4.6" cy="5.2" r="0.75"/><circle cx="7.8" cy="5.2" r="0.75"/><circle cx="11" cy="5.2" r="0.75"/><circle cx="3" cy="7.8" r="0.75"/><circle cx="6.2" cy="7.8" r="0.75"/><circle cx="9.4" cy="7.8" r="0.75"/><circle cx="12.6" cy="7.8" r="0.75"/><circle cx="4.6" cy="10.4" r="0.75"/><circle cx="7.8" cy="10.4" r="0.75"/><circle cx="11" cy="10.4" r="0.75"/></g></svg><span class="flag-pill-name">English (US)</span><span class="flag-pill-code">EN-US</span></a><a class="flag-pill" data-set-locale="x-valdauran" href="/history?lang=x-valdauran" lang="x-valdauran" title="Valdauràn" aria-label="Valdauràn"><svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="36" height="8" y="0" fill="#1d4f91"/><rect width="36" height="8" y="8" fill="#f0b429"/><rect width="36" height="8" y="16" fill="#b81d2a"/><path d="M14,8.5 H22 V13 C22,15.5 18,17.2 18,17.2 C18,17.2 14,15.5 14,13 Z" fill="#163c70" stroke="#ffffff" stroke-width="0.9"/><polygon points="15,13.2 16.8,10 18,12 19.3,9.8 21,13.2" fill="#ffffff"/><line x1="15.8" y1="15" x2="20.2" y2="12" stroke="#fbbf24" stroke-width="0.9"/><line x1="20.2" y1="15" x2="15.8" y2="12" stroke="#fbbf24" stroke-width="0.9"/></svg><span class="flag-pill-name">Valdauràn</span><span class="flag-pill-code">VA</span></a>
           </div>
         </div>
 
         <div class="lamp-switcher" role="group" aria-label="Display lighting">
-          <button type="button" class="lamp-btn" data-lamp-btn="light" aria-pressed="false">Dzòrn</button>
+          <button type="button" class="lamp-btn" data-lamp-btn="light" aria-pressed="false">Daylight</button>
           <button type="button" class="lamp-btn" data-lamp-btn="auto" aria-pressed="true">Auto</button>
-          <button type="button" class="lamp-btn" data-lamp-btn="dark" aria-pressed="false">Noit</button>
+          <button type="button" class="lamp-btn" data-lamp-btn="dark" aria-pressed="false">Evening</button>
         </div>
       </div>
     </div>
   </header>
-  <aside class="valdauran-switch-banner" data-locale-switch-banner data-recommended-text="★" aria-label="Language switch">
+  <aside class="valdauran-switch-banner" aria-label="Worldbuilding language toggle">
     <div class="valdauran-switch-inner">
-      <span><strong>Valdauràn</strong> — Navigàtz en Valdauràn (lengua nacionàlda). Cambiàr en un clic :</span>
+      <span><strong>Worldbuilding Lore Language</strong> — Viewing in English (US). Explore this portal in its constructed Romance language:</span>
       <div class="switch-banner-flags">
-        <a class="switch-flag-chip" data-switch-locale="en-gb" data-set-locale="en-gb" href="/history?lang=en-gb" lang="en-GB"><svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="36" height="24" fill="#012169"/><path d="M0,0 L36,24 M36,0 L0,24" stroke="#ffffff" stroke-width="4.5"/><path d="M0,0 L36,24 M36,0 L0,24" stroke="#c8102e" stroke-width="2.2"/><path d="M18,0 V24 M0,12 H36" stroke="#ffffff" stroke-width="7.5"/><path d="M18,0 V24 M0,12 H36" stroke="#c8102e" stroke-width="4.5"/></svg><span>English (UK)</span></a><a class="switch-flag-chip" data-switch-locale="de" data-set-locale="de" href="/history?lang=de" lang="de-DE"><svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="36" height="8" y="0" fill="#111111"/><rect width="36" height="8" y="8" fill="#dd0000"/><rect width="36" height="8" y="16" fill="#ffce00"/></svg><span>Deutsch</span></a><a class="switch-flag-chip" data-switch-locale="fr" data-set-locale="fr" href="/history?lang=fr" lang="fr-FR"><svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="12" height="24" x="0" fill="#002395"/><rect width="12" height="24" x="12" fill="#ffffff"/><rect width="12" height="24" x="24" fill="#ed2939"/></svg><span>Français</span></a><a class="switch-flag-chip" data-switch-locale="en-us" data-set-locale="en-us" href="/history?lang=en-us" lang="en-US"><svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="36" height="24" fill="#ffffff"/><g fill="#b22234"><rect width="36" height="1.85" y="0"/><rect width="36" height="1.85" y="3.7"/><rect width="36" height="1.85" y="7.4"/><rect width="36" height="1.85" y="11.1"/><rect width="36" height="1.85" y="14.8"/><rect width="36" height="1.85" y="18.5"/><rect width="36" height="1.85" y="22.15"/></g><rect width="15.5" height="12.95" fill="#3c3b6e"/><g fill="#ffffff"><circle cx="3" cy="2.6" r="0.75"/><circle cx="6.2" cy="2.6" r="0.75"/><circle cx="9.4" cy="2.6" r="0.75"/><circle cx="12.6" cy="2.6" r="0.75"/><circle cx="4.6" cy="5.2" r="0.75"/><circle cx="7.8" cy="5.2" r="0.75"/><circle cx="11" cy="5.2" r="0.75"/><circle cx="3" cy="7.8" r="0.75"/><circle cx="6.2" cy="7.8" r="0.75"/><circle cx="9.4" cy="7.8" r="0.75"/><circle cx="12.6" cy="7.8" r="0.75"/><circle cx="4.6" cy="10.4" r="0.75"/><circle cx="7.8" cy="10.4" r="0.75"/><circle cx="11" cy="10.4" r="0.75"/></g></svg><span>English (US)</span></a><a class="switch-flag-chip" data-switch-locale="en-ca" data-set-locale="en-ca" href="/history?lang=en-ca" lang="en-CA"><svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="9" height="24" x="0" fill="#d80621"/><rect width="18" height="24" x="9" fill="#ffffff"/><rect width="9" height="24" x="27" fill="#d80621"/><path d="M18,4.5 L19.4,8.2 L21.4,7.5 L20.5,10.6 L23.5,10.2 L22.6,12 L24.2,13.2 L20.4,14.5 L21,16.2 L18.5,15.8 L18.5,19.5 H17.5 V15.8 L15,16.2 L15.6,14.5 L11.8,13.2 L13.4,12 L12.5,10.2 L15.5,10.6 L14.6,7.5 L16.6,8.2 Z" fill="#d80621"/></svg><span>English (CA)</span></a><a class="switch-flag-chip" data-switch-locale="fr-ca" data-set-locale="fr-ca" href="/history?lang=fr-ca" lang="fr-CA"><svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="9" height="24" x="0" fill="#d80621"/><rect width="18" height="24" x="9" fill="#ffffff"/><rect width="9" height="24" x="27" fill="#d80621"/><path d="M18,4.5 L19.4,8.2 L21.4,7.5 L20.5,10.6 L23.5,10.2 L22.6,12 L24.2,13.2 L20.4,14.5 L21,16.2 L18.5,15.8 L18.5,19.5 H17.5 V15.8 L15,16.2 L15.6,14.5 L11.8,13.2 L13.4,12 L12.5,10.2 L15.5,10.6 L14.6,7.5 L16.6,8.2 Z" fill="#d80621"/></svg><span>Français (CA)</span></a><a class="switch-flag-chip" data-switch-locale="la" data-set-locale="la" href="/history?lang=la" lang="la"><svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="36" height="24" fill="#8b1a20"/><rect x="1.5" y="1.5" width="33" height="21" rx="1" fill="none" stroke="#e5b53a" stroke-width="1.3"/><path d="M9.5,18.2 C6.4,15.5 6.4,8.5 9.5,5.8 M26.5,18.2 C29.6,15.5 29.6,8.5 26.5,5.8" fill="none" stroke="#f0c351" stroke-width="1.4" stroke-linecap="round"/><text x="18" y="15.1" text-anchor="middle" fill="#f7d56e" font-family="Georgia,'Times New Roman',serif" font-size="8.4" font-weight="700" letter-spacing="0.7">SPQR</text></svg><span>Latina (Romana)</span></a>
+        <a class="switch-flag-chip" data-switch-locale="x-valdauran" data-set-locale="x-valdauran" href="/history?lang=x-valdauran" lang="x-valdauran" translate="no"><svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="36" height="8" y="0" fill="#1d4f91"/><rect width="36" height="8" y="8" fill="#f0b429"/><rect width="36" height="8" y="16" fill="#b81d2a"/><path d="M14,8.5 H22 V13 C22,15.5 18,17.2 18,17.2 C18,17.2 14,15.5 14,13 Z" fill="#163c70" stroke="#ffffff" stroke-width="0.9"/><polygon points="15,13.2 16.8,10 18,12 19.3,9.8 21,13.2" fill="#ffffff"/><line x1="15.8" y1="15" x2="20.2" y2="12" stroke="#fbbf24" stroke-width="0.9"/><line x1="20.2" y1="15" x2="15.8" y2="12" stroke="#fbbf24" stroke-width="0.9"/></svg><span>View in Valdauràn</span></a>
       </div>
     </div>
   </aside>
@@ -256,9 +248,9 @@
     
     <section class="hero-civic" aria-labelledby="history-heading">
       <div>
-        <span class="eyebrow-badge">Archìu de Memòria Istorica e Monetària · Contèxt Educatìv Fictìv</span>
-        <h1 id="history-heading" class="hero-title">Coma una Republica de Montanha Refusèc Tres Epòcas de Tirania</h1>
-        <p class="hero-lead">L’immunitàld democratica de Valdaura nasquèc dins l’espròva : avent subreviscùld a un regìm que reversèc un rei « pel Pòble » per impausàr una policia secrèta e de bons forçàlds sensa valuor, els valdauràns reconeguèron el totalitarisme del siègle XX tre la primièra pagina.</p>
+        <span class="eyebrow-badge">Historical Memory &amp; Monetary Archive · Educational Worldbuilding Context</span>
+        <h1 id="history-heading" class="hero-title">How a Mountain Pass Republic Refused Three Eras of Tyranny</h1>
+        <p class="hero-lead">Valdaura’s democratic immune system was forged the hard way: having survived a domestic regime that abolished a king &quot;for the People&quot; only to rule by secret police and worthless paper scrip, Valdaurans recognised 20th-century totalitarianism on page one.</p>
       </div>
       <figure class="hero-frame">
         <img src="https://assets.raggiesoft.com/raggiesoft-valdaura/images/memoriald-de-las-lanternas-scuras.jpg" width="1200" height="675" fetchpriority="high" alt="El Memoriàld de las Lanternas Scuras — Castèld de Pieralta" />
@@ -267,55 +259,55 @@
     </section>
 
     <div class="civic-callout" role="note">
-      <p style="margin:0;color:var(--ink-secondary);font-size:0.92rem;"><strong>Nòta de Cadràtge Istorìc : Republica de Valdaura, el Primièr Director Aureliano Vèrn, Castèld de Pieralta e Checkpoint Delta sòn de creaziòns fictivas del romàn The Keys to Pieralta, entrelaçadas amb respèt amb l’istòria reàlda d’Euròpa Centràlda.</strong></p>
+      <p style="margin:0;color:var(--ink-secondary);font-size:0.92rem;"><strong>Historical Framing Note: Republica de Valdaura, First Director Aureliano Vèrn, Castèld de Pieralta, and Checkpoint Delta are fictional creations from The Keys to Pieralta, interwoven respectfully with real Central European historical turning points (WWI Red Cross corridors, WWII Axis encirclement, the 1948 Prague coup, April 1986 Chernobyl fallout, and the 1989 fall of the Iron Curtain).</strong></p>
     </div>
 
     <section class="section-block" aria-labelledby="eras-heading">
       <div class="section-header">
-        <h2 id="eras-heading" class="section-title">Sièis Capìtols Decisìus de la Naciòn</h2>
+        <h2 id="eras-heading" class="section-title">Six Defining Historical Chapters</h2>
       </div>
       <div class="cards-grid-2">
         
         <article class="civic-card">
           <div class="civic-card-body">
-            <span class="section-kicker">Avans 1869 -&gt; 1869–1888</span>
-            <h3 class="civic-card-title">1. De la Monarquia Absoluda al Còp d’Estàld del Directori Generàld</h3>
-            <p>Quand els abuses reàlds provoquèron una revòlta a Puont-Aurel en 1869, el demagòg Aureliano Vèrn (« Primièr Director ») confiscèc el podèr via un « Directori Generàld » d’urgéncia — abolissent la coròna, anullant las elezziòns, confiscant l’aur e l’argènt per de bons de papèr e decretant en 1874 el Decrèt Dotze contra els enfants andicapàlds. Darrièr las muralhas privadas (1274) de Castèld de Pieralta, Casa de Valbrun amaguèc 214 enfants dins las cavas romanas.</p>
+            <span class="section-kicker">Pre-1869 -&gt; 1869–1888</span>
+            <h3 class="civic-card-title">1. From Absolute Monarchy to the Beer-Hall Bait-and-Switch</h3>
+            <p>When royal extravagances and bread-price spikes sparked a palace garrison mutiny in Puont-Aurel in 1869, populist orator Aureliano Vèrn (&quot;First Director&quot;) hijacked the uprising via an emergency &quot;General Directorate&quot;—abolishing the crown, cancelling promised elections, confiscating gold and silver coins for closed-loop paper scrip, and enacting 1874 Decree Twelve against disabled children. Behind Castèld de Pieralta’s 1274 private sanctuary walls, Casa de Valbrun and valley midwives hid 214 disabled children in dry Roman cellars.</p>
           </div>
         </article>
         <article class="civic-card">
           <div class="civic-card-body">
-            <span class="section-kicker">Nov 1886 – Abr 1888</span>
-            <h3 class="civic-card-title">2. Las Quaranta-Sièis Lanternas Scuras e la Revoluziòn Democratica de 1888</h3>
-            <p>En novembre de 1886, la policia secrèta arrestèc 46 messatgièrs, levairìs, mètges e picapieras de la vald (sièis casùlds dins el riu postèrna, quaranta mòrts en silenci dins las cèldas de Puont-Aurel) sensa liuràr un sol nom d’enfant. En abrìld de 1888, els soldàlds regulàrs refusèron de bombardàr Castèld de Pieralta, arrestèron els comissaris, liberèron Puont-Aurel amb 10 000 ciutadàns e faguèron sortìr els 214 enfants vius al solèld de prima.</p>
+            <span class="section-kicker">Nov 1886 – Apr 1888</span>
+            <h3 class="civic-card-title">2. The Forty-Six Darkened Lanterns &amp; The 1888 Democratic Revolution</h3>
+            <p>In November 1886, secret police intercepted a winter orchard relay; 46 couriers, doctors, midwives, and stonemasons (six holding the postern ravine, forty in Puont-Aurel prison cells) gave their lives in total silence without betraying a single child. Combined with -18 °C scrip starvation, exposed elite bullion crates bound for Swiss banks, and leaked northern quarry death registers, regular mountain soldiers ordered to shell Castèld de Pieralta in April 1888 mutinied, arrested their commissars, marched with 10,000 citizens to overthrow the Directorate, and brought all 214 children out into the spring sunlight.</p>
           </div>
         </article>
         <article class="civic-card">
           <div class="civic-card-body">
             <span class="section-kicker">1914–1918</span>
-            <h3 class="civic-card-title">3. Neutralitàld Armada e Trens-Ospitàlds de la Crotz Roja</h3>
-            <p>Situada entre Bavièra e Boèmia, la Valdaura democratica dobriguèc els granèrs romàns de Pieralta pendent els ivèrns de fam de 1916–1917 e acuelhèc els trens sanitari del CICR — oficializant el francés e l’anglés al costàld del valdauràn e de l’alemànd après 1918.</p>
+            <h3 class="civic-card-title">3. World War I Armed Neutrality &amp; Red Cross Hospital Trains</h3>
+            <p>Buffered between Bavaria and Habsburg Bohemia, neutral democratic Valdaura opened Pieralta’s Roman grain cellars during the 1916–1917 blockade hunger winters and hosted International Committee of the Red Cross (ICRC) wounded-POW hospital-train exchanges—enshrining French and English alongside Valdauràn and German after November 1918.</p>
           </div>
         </article>
         <article class="civic-card">
           <div class="civic-card-body">
             <span class="section-kicker">1938–1945</span>
-            <h3 class="civic-card-title">4. Segonda Guèrra Mondiàlda (*Els Ans de la Fam e del Fred*) : Gòrjas Minadas e Santuari CICR</h3>
-            <p>Encerclada en 1938–1939, el jove Cuont Aldric segelèc 42 còfres dins la vòuta romana (1938), minèc cada puont e tunèld de gòrja amb dinamita, plantèc de trufas dins las corts per tenìr d’ivèrns a -15 °C en raziòns egàldas, e placèc Castèld de Pieralta jos bandiera del CICR — amagant familhas josievas, resistents e enfants andicapàlds fins a la liberaziòn d’abrìld de 1945 sensa un sol obùs tiràld.</p>
+            <h3 class="civic-card-title">4. World War II (*Els Ans de la Fam e del Fred*): Mined Gorges &amp; Red Cross Roofs</h3>
+            <p>Encircled after 1938–1939, young Cuont Aldric and Pieralta’s master stonemasons sealed 42 heritage chests inside a hidden Roman vault (1938), wired every gorge tunnel and railway bridge with quarry dynamite so an invasion would yield only collapsed granite, plowed castle courtyards into equal-ration potato terraces through -15 °C fuel blockades, and registered Castèld de Pieralta under Geneva ICRC war-orphan protection—secretly sheltering persecuted Jewish families, dissidents, and disabled children two floors below until welcoming U.S. Third Army liberation in April 1945 without a single shell fired.</p>
           </div>
         </article>
         <article class="civic-card">
           <div class="civic-card-body">
             <span class="section-kicker">1948–1989</span>
-            <h3 class="civic-card-title">5. Refùs de Stalin, 89% per l’OTAN e Checkpoint Delta</h3>
-            <p>Vesènt el còp de febrièr de 1948, las minas forçadas de Boèmia e els barbelàlds mortàlds a 1.5 km a l’èst de Castèld de Pieralta, Valdaura votèc a 89% per l’OTAN e velhèc sus Checkpoint Delta (Puorta d’Orient / Brod nad Lesy), el segond mai grand passatge del Ridèld de Fèrre. El 27–28 Apr 1986, els portìcs de radiaziòn de Checkpoint Delta detectèron sus els filtres d’aire dels camiòns TIR las retombadas de Tchernòbil mai d’òras avans el nòrd d’Euròpa, permetent de distribuìr d’iòde e de protegìr las cistèrnas romanas.</p>
+            <h3 class="civic-card-title">5. Saying &quot;Not Here Either&quot; to Stalin, 89% for NATO, &amp; Checkpoint Delta</h3>
+            <p>Witnessing secret-police arrests, uranium slave-labor camps in nearby western Bohemia, and inward-facing shoot-to-kill wire rising 1.5 km east of Castèld de Pieralta after February 1948, Valdaura crushed covert rail-strike plots, outlasted a 1949 winter coal blockade via Allied airlifts at Camp-Aurel, joined NATO (89% national referendum), and stood watch at Checkpoint Delta (Puorta d’Orient / Brod nad Lesy)—Europe’s #2 largest Iron Curtain crossing. On 27–28 Apr 1986, express eastern freight trucks outrunning the wind tripped Checkpoint Delta’s scintillation radiation portals hours ahead of northern Europe, allowing Valdaura to distribute potassium iodide tablets, tarp Roman cisterns, and quietly warn Czech drivers before radioactive rain arrived.</p>
           </div>
         </article>
         <article class="civic-card">
           <div class="civic-card-body">
             <span class="section-kicker">1989–2003</span>
-            <h3 class="civic-card-title">6. La Campana del Santuari, l’Unjòn Europèa e el Musèu de la Fruntiera</h3>
-            <p>En novembre de 1989, la campana de Pieralta sonèc quatre òras seguidas. Uèi membre de l’UE, de Schengen e de l’Èuro, Valdaura consèrva intacta sa plaza oèst de Checkpoint Delta, el pòste OTAN e els portìcs de 1986 al costàld del Musèu Memoriàld de la Fruntiera administràld per la Fundaziòn de Pieralta.</p>
+            <h3 class="civic-card-title">6. The Sanctuary Bell, European Integration, &amp; Preserved Memory</h3>
+            <p>When the barriers opened in November 1989, Pieralta’s Sanctuary Bell rang for four straight hours across the valley. Today Valdaura is a full EU, EEA, Schengen, and Eurozone member—while preserving its historic Western Checkpoint Delta inspection plaza, NATO liaison booth, and 1986 radiation portals intact beside a step-free Cold War Border Memorial Museum operated by the Pieralta Sanctuary Trust.</p>
           </div>
         </article>
       </div>
@@ -342,57 +334,57 @@
 
     <section class="section-block" aria-labelledby="currency-heading">
       <div class="section-header">
-        <h2 id="currency-heading" class="section-title">Cinc Epòcas Monetàrias e la Règla « Cap Persona Viva »</h2>
-        <p class="section-lead">Coma els bilhèts e pèças en Èuro (€) circulon dempuèi el 1 Jan 2002, els anciàns registres en Escùds demòran familiàrs dins tota la vald.</p>
+        <h2 id="currency-heading" class="section-title">Five Eras of Money &amp; The &quot;Zero Living Souls&quot; Rule</h2>
+        <p class="section-lead">Because physical Euro (€) notes and coins entered circulation on 1 Jan 2002, pre-2002 Escùd ledgers remain an everyday sight across the valley.</p>
       </div>
       <div class="cards-grid-2">
         
         <article class="civic-card">
           <div class="civic-card-body">
             <div style="display:flex;align-items:center;gap:0.85rem;">
-              <span class="currency-symbol-badge" aria-label="Sìmbol de la Coròna Reàlda">ℭ</span>
+              <span class="currency-symbol-badge" aria-label="Royal Coròna symbol">ℭ</span>
               <div>
-                <span class="section-kicker" style="margin-bottom:0.1rem;">Monarquia Absoluda (Avans 1869)</span>
+                <span class="section-kicker" style="margin-bottom:0.1rem;">Pre-1869 Absolute Monarchy</span>
                 <h3 class="civic-card-title" style="font-size:1.1rem;">La Coròna Reàlda (ℭ = 60 Sòlds, ſ)</h3>
               </div>
             </div>
-            <p>Pèças d’aur e d’argènt frapadas amb el retràch del monarca.</p>
+            <p>Gold and silver royal coinage stamped with the reigning monarch’s portrait.</p>
           </div>
         </article>
         <article class="civic-card">
           <div class="civic-card-body">
             <div style="display:flex;align-items:center;gap:0.85rem;">
-              <span class="currency-symbol-badge" aria-label="Sìmbol dels Bons del Directori">℔</span>
+              <span class="currency-symbol-badge" aria-label="Directorate Scrip symbol">℔</span>
               <div>
-                <span class="section-kicker" style="margin-bottom:0.1rem;">Directori Generàld (1869–1888)</span>
-                <h3 class="civic-card-title" style="font-size:1.1rem;">Bons del Directori (℔ — Sistèma Doble Predaduor)</h3>
+                <span class="section-kicker" style="margin-bottom:0.1rem;">1869–1888 General Directorate</span>
+                <h3 class="civic-card-title" style="font-size:1.1rem;">Bons del Directori (℔ — Dual-Currency Scrip Racket)</h3>
               </div>
             </div>
-            <p>Après confiscaziòn de l’aur al profièit dels caps del regìm, el pòble recebèc de bons de papèr non convertibles que perdèron tota valuor, mentre que el tròc noctùrn noiriguèc en secrèt els 214 enfants de Pieralta.</p>
+            <p>After confiscating private bullion so regime elites could hoard hard coins for foreign luxuries, the Directorate paid ordinary citizens in non-convertible paper labor vouchers that hyperinflated into stove kindling—while midnight barter quietly fed Pieralta’s 214 hidden children with zero bank trail.</p>
           </div>
         </article>
         <article class="civic-card">
           <div class="civic-card-body">
             <div style="display:flex;align-items:center;gap:0.85rem;">
-              <span class="currency-symbol-badge" aria-label="Sìmbol de l’Escùd Valdauràn">₠</span>
+              <span class="currency-symbol-badge" aria-label="Valdauran Escùd symbol">₠</span>
               <div>
-                <span class="section-kicker" style="margin-bottom:0.1rem;">Republica Constitucionàld (1889–2001)</span>
+                <span class="section-kicker" style="margin-bottom:0.1rem;">1889–2001 Constitutional Republic</span>
                 <h3 class="civic-card-title" style="font-size:1.1rem;">L’Escùd Valdauràn (₠ / VAS = 100 Centèsims, ¢)</h3>
               </div>
             </div>
-            <p>Batejàld « L’Escùd » en onor de Castèld de Pieralta. Jos la Lei Monetària de 1889 (*Cap Persona Viva*), cap persona viva ni politìc non pòt figuràr sus la moneda — solamènt els puonts, l’edelweiss, las 46 lanternas e el castèld. Ligàld a paritàld 1:1 al Deutsche Mark (₠1.00 = 1.00 DEM) pendent la Guèrra Freda.</p>
+            <p>Named &quot;The Shield&quot; in honor of Castèld de Pieralta. Under the Coinage Act of 1889 (*Cap Persona Viva*), zero living people or politicians could ever appear on banknotes or coins—only bridges, edelweiss, the 46 lanterns, and the split-tower castle. Pegged 1:1 to the West German Mark (₠1.00 = 1.00 DEM) throughout the Cold War.</p>
           </div>
         </article>
         <article class="civic-card">
           <div class="civic-card-body">
             <div style="display:flex;align-items:center;gap:0.85rem;">
-              <span class="currency-symbol-badge" aria-label="Sìmbol de l’Èuro">€</span>
+              <span class="currency-symbol-badge" aria-label="Euro symbol">€</span>
               <div>
-                <span class="section-kicker" style="margin-bottom:0.1rem;">1999 / 1 Jan 2002–Presènt</span>
-                <h3 class="civic-card-title" style="font-size:1.1rem;">L’Èuro (€ a €1.00 = ₠1.95583)</h3>
+                <span class="section-kicker" style="margin-bottom:0.1rem;">1999 / 1 Jan 2002–Present</span>
+                <h3 class="civic-card-title" style="font-size:1.1rem;">The Euro (€ at €1.00 = ₠1.95583)</h3>
               </div>
             </div>
-            <p>Adotàld al taus exàct del Bundesbank (~2 Escùds per Èuro), gardant la règla sensa retràch sus las fàcias nacionàldas valdauranas (€2 Castèld de Pieralta, €1 lanterna scura e flama etèrna).</p>
+            <p>Joined the Eurozone at exact Bundesbank parity (~2 Escùds per Euro), carrying the zero-portrait rule onto Valdaura’s national Euro coin backs (€2 Castèld de Pieralta, €1 darkened lantern &amp; eternal flame, 10c–50c Star of Liberty &amp; crossed Alpine keys).</p>
           </div>
         </article>
       </div>
@@ -401,47 +393,47 @@
     <section class="section-block" aria-labelledby="converter-heading">
       <div class="compiler-sandbox" data-currency-converter>
         <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.4rem;">
-          <span class="section-kicker" style="margin:0;">Convertiduor Monetari Istorìc · 1889–2003</span>
-          <span class="exhibit-stamp"> Gabinèt Numismatìc Fictìu · Ocean View Archives</span>
+          <span class="section-kicker" style="margin:0;">Historical Currency Converter · 1889–2003</span>
+          <span class="exhibit-stamp">Fictional Numismatic Exhibit · Ocean View Archives</span>
         </div>
-        <h2 id="converter-heading" class="section-title" style="margin-bottom:0.35rem;">Convertiduor Euro (€) ↔ Escùd Valdauràn (₠) e Bons del Directori (℔)</h2>
-        <p class="section-lead" style="margin-bottom:1.1rem;">Verificàtz la paritàld fixa oficiala amb la Bundesbank e l’èuro (€1,00 = ₠1,95583), esploràtz els cinc bilhèts « Cap Persona Viva » de 1889–2001, e vejatz perqué els Bons del Directori (℔) de la dictatura valon exactamènt €0,00.</p>
+        <h2 id="converter-heading" class="section-title" style="margin-bottom:0.35rem;">Euro (€) ↔ Valdauran Escùd (₠) &amp; Dictatorship Scrip (℔) Converter</h2>
+        <p class="section-lead" style="margin-bottom:1.1rem;">Convert any sum between modern Euros and the pre-2002 Valdauran Escùd (&quot;The Shield&quot;, pegged 1:1 to the West German Mark at €1.00 = ₠1.95583), explore the five zero-living-portrait banknotes, or test why 1869–1888 Directorate scrip (℔) equals €0.00.</p>
 
         <div class="compiler-form-row">
           <div class="compiler-field">
-            <label for="currency-amount-input">Montant a convertìr</label>
+            <label for="currency-amount-input">Enter amount</label>
             <input id="currency-amount-input" class="compiler-input" type="number" min="0" step="0.01" value="50" />
           </div>
           <div class="compiler-field">
-            <label for="currency-unit-select">Moneda de partènza</label>
+            <label for="currency-unit-select">Starting currency</label>
             <select id="currency-unit-select" class="compiler-input">
-              <option value="esc" selected>Escùd Valdauràn (₠ · 1889–2001, 1:1 DEM)</option>
-              <option value="eur">Èuro modèrn (€ · dempuèi el 1èr de genièr 2002)</option>
-              <option value="scrip">Bons del Directori (℔ · scrip de la dictatura 1869–1888)</option>
+              <option value="esc" selected>Valdauran Escùd (₠ · 1889–2001 sound currency, 1:1 DEM)</option>
+              <option value="eur">Modern Euro (€ · cash adopted Jan 1, 2002)</option>
+              <option value="scrip">General Directorate Scrip (℔ · 1869–1888 closed-loop voucher)</option>
             </select>
           </div>
         </div>
 
         <div class="stats-grid" aria-live="polite" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin-bottom:1rem;">
           <div class="stat-card">
-            <span class="stat-label">Valòr en Èuros (€)</span>
+            <span class="stat-label">Value in Euros (€)</span>
             <strong id="currency-out-eur" class="stat-value">€25.56</strong>
           </div>
           <div class="stat-card">
-            <span class="stat-label">Valòr en Escùds Valdauràns (₠)</span>
+            <span class="stat-label">Value in Valdauran Escùds (₠)</span>
             <strong id="currency-out-esc" class="stat-value">₠50.00</strong>
           </div>
           <div class="stat-card">
-            <span class="stat-label">Equivalènt Deutsche Mark (DEM)</span>
+            <span class="stat-label">Deutsche Mark Parity (DEM)</span>
             <strong id="currency-out-dem" class="stat-value">50.00 DEM</strong>
           </div>
         </div>
 
-        <div id="currency-scrip-alert" class="civic-callout is-crimson hidden" data-scrip-msg="VALÒR €0,00 — Bon de trabalh barràld non convertible, anullàld en mai de 1888 (conservàld dins el Còfre #14 coma avertimènt civìc)." style="margin-bottom:1.1rem;">
-          <p style="margin:0;font-weight:700;color:var(--ink-primary);">VALÒR €0,00 — Bon de trabalh barràld non convertible, anullàld en mai de 1888 (conservàld dins el Còfre #14 coma avertimènt civìc).</p>
+        <div id="currency-scrip-alert" class="civic-callout is-crimson hidden" data-scrip-msg="VALUE €0.00 — Non-convertible closed-loop forced-labor voucher, nullified May 1888 (exhibited in Treasury Vitrine #14 as a permanent warning against tyranny)." style="margin-bottom:1.1rem;">
+          <p style="margin:0;font-weight:700;color:var(--ink-primary);">VALUE €0.00 — Non-convertible closed-loop forced-labor voucher, nullified May 1888 (exhibited in Treasury Vitrine #14 as a permanent warning against tyranny).</p>
         </div>
 
-        <h3 class="civic-card-title" style="font-size:1.1rem;margin:1.15rem 0 0.75rem;">Sèria de Bilhèts de l’Escùd Valdauràn (Règla « Cap Persona Viva »)</h3>
+        <h3 class="civic-card-title" style="font-size:1.1rem;margin:1.15rem 0 0.75rem;">1889–2001 Escùd Banknote Series (&quot;Cap Persona Viva&quot; — Zero Living Portraits)</h3>
         <div class="banknotes-grid">
           
       <article class="banknote-card">
@@ -450,7 +442,7 @@
           <span class="banknote-parity">≈ €2.56</span>
         </div>
         <p class="banknote-motif-va" lang="x-valdauran" translate="no">Viaducte Ferroviari de la Gòrja Alpina (1884)</p>
-        <p class="banknote-motif-loc">Viaducte Ferroviari de la Gòrja Alpina · Gris-Ardesa</p>
+        <p class="banknote-motif-loc">Alpine Gorge Stone Rail Viaduct · Slate Blue-Gray</p>
       </article>
       <article class="banknote-card">
         <div class="banknote-top">
@@ -458,7 +450,7 @@
           <span class="banknote-parity">≈ €5.11</span>
         </div>
         <p class="banknote-motif-va" lang="x-valdauran" translate="no">Forn Comunàld e Garbas de Blàld d’Aur</p>
-        <p class="banknote-motif-loc">Forn Comunàld e Blàld de Troc de 1887 · Ambra</p>
+        <p class="banknote-motif-loc">1887 Midnight Wheat-Barter Bakehouse · Warm Amber</p>
       </article>
       <article class="banknote-card">
         <div class="banknote-top">
@@ -466,7 +458,7 @@
           <span class="banknote-parity">≈ €10.23</span>
         </div>
         <p class="banknote-motif-va" lang="x-valdauran" translate="no">Las Quaranta-Sièis Lanternas Scuras (1890)</p>
-        <p class="banknote-motif-loc">El Memoriàld de las 46 Lanternas Scuras · Carmesì</p>
+        <p class="banknote-motif-loc">Memorial of the 46 Darkened Bronze Lanterns · Crimson</p>
       </article>
       <article class="banknote-card">
         <div class="banknote-top">
@@ -474,7 +466,7 @@
           <span class="banknote-parity">≈ €25.56</span>
         </div>
         <p class="banknote-motif-va" lang="x-valdauran" translate="no">Castèld de Pieralta — Espècimen #0001</p>
-        <p class="banknote-motif-loc">Castèld de Pieralta e las Doas Tors (Espècimen #0001) · Esmerauda</p>
+        <p class="banknote-motif-loc">Castèld de Pieralta Sanctuary Towers (Specimen #0001) · Pine Emerald</p>
       </article>
       <article class="banknote-card">
         <div class="banknote-top">
@@ -482,7 +474,7 @@
           <span class="banknote-parity">≈ €51.13</span>
         </div>
         <p class="banknote-motif-va" lang="x-valdauran" translate="no">Puont-Aurel e l’Estèla de la Libertàld (1888)</p>
-        <p class="banknote-motif-loc">Puont Roman d’Aurel e Estèla de la Libertàld · Blau-Azur e Aur</p>
+        <p class="banknote-motif-loc">Roman Bridge of Puont-Aurel &amp; Star of Liberty · Civic Azure &amp; Gold</p>
       </article>
         </div>
       </div>
@@ -492,31 +484,31 @@
   <footer class="site-footer">
     <div class="footer-inner">
       <div>
-        <strong>Republica de Valdaura (valdaura.raggiesoft.com)</strong> — Portàld civìc oficiàld d’istòria constitucionàlda, de transpuorts gratuìts TPV e d’aprendissatge del valdauràn — proprietat literària sòrre de Castèld de Pieralta e del romàn The Keys to Pieralta.
+        <strong>Republic of Valdaura (valdaura.raggiesoft.com)</strong> — Official civic, constitutional history, fare-free TPV rail, and national language portal of Republica de Valdaura — companion worldbuilding property to Castèld de Pieralta and The Keys to Pieralta.
       </div>
       <div class="count-locale-note">
-        Las ediziòns en anglés nòrd-americàn (EN-US / EN-CA) e francés canadjàn (FR-CA) sòn ofèrtas a la demanda personàlda de Cuont Benedìt Pier de Valbrun.
+        U.S. English (EN-US), Canadian English (EN-CA), and Canadian French (FR-CA) editions are published at the personal request of Virginia Beach–born Cuont Benedìt Pier de Valbrun.
       </div>
       <ul class="footer-links">
-        <li><a href="/">Acuèld de la Republica</a></li>
-        <li><a href="/history">Istòria e Moneda</a></li>
-        <li><a href="/government">Govèrn e Dignitàld</a></li>
-        <li><a href="/transit">Trens Gratuìts TPV</a></li>
-        <li><a href="/learn">Aprèndre el Valdauràn</a></li>
+        <li><a href="/">Republic Overview</a></li>
+        <li><a href="/history">History &amp; Currency</a></li>
+        <li><a href="/government">Government &amp; Dignity</a></li>
+        <li><a href="/transit">Fare-Free TPV Rail</a></li>
+        <li><a href="/learn">Learn Valdauràn</a></li>
         <li><a href="/learn/lexicon">Lexicòn Valdauràn</a></li>
-        <li><a href="https://pieralta.raggiesoft.com">Visitàr Castèld de Pieralta</a></li>
-        <li><a href="https://books.raggiesoft.com/pieralta">Legìr el Romàn</a></li>
+        <li><a href="https://pieralta.raggiesoft.com">Visit Castèld de Pieralta</a></li>
+        <li><a href="https://books.raggiesoft.com/pieralta">Read the Novel</a></li>
         <li><a href="https://raggiesoft.com">RaggieSoft Home</a></li>
         <li><a href="https://raggiesoft.com/about/privacy">Privacy Policy</a></li>
         <li><a href="https://raggiesoft.com/about/terms">Terms of Service</a></li>
       </ul>
       <p class="fictitious-disclaimer">
-        Avìs de Licéncia e d’Entitàlds Fictivas : El còdi fuont ès jos licéncia MIT ; la pròsa, el lexìc valdauràn e las illustraciòns sòn jos licéncia CC BY-SA 4.0. Republica de Valdaura, Castèld de Pieralta, Puont-Aurel, Casa de Valbrun, Cuont Benedìt Pier de Valbrun, Aureliano Vèrn, TPV, EuroBahn, BohemiaRail, Checkpoint Delta e tots els personatges sòn d’òbras de ficziòn creadas per Michael P. Ragsdale. (Commercial licensing via <a href="https://raggiesoft.com/raggiesoft-media/licensing/commercial">RaggieSoft Media</a>.)
+        Licensing &amp; Fictitious Entities Notice: Source code is licensed under the MIT License; narrative prose, conlang lexicon, and original illustrations are licensed under CC BY-SA 4.0. Republica de Valdaura, Castèld de Pieralta, Puont-Aurel, Casa de Valbrun, Cuont Benedìt Pier de Valbrun, First Director Aureliano Vèrn, TPV, EuroBahn, BohemiaRail, Checkpoint Delta, and all characters and agencies are works of fiction created by Michael P. Ragsdale. Real historical eras and memorials are referenced respectfully for civic and educational context. (Commercial licensing via <a href="https://raggiesoft.com/raggiesoft-media/licensing/commercial">RaggieSoft Media</a>.)
       </p>
     </div>
   </footer>
 
-  <script src="/assets/client.8c75c7a87b.js" defer></script>
-  <script src="https://assets.raggiesoft.com/common/js/raggiesoft-network.js?v=20261214c" defer></script>
+  <script src="/assets/client.076ebbb4c2.js" defer></script>
+  <script src="https://assets.raggiesoft.com/common/js/raggiesoft-network.js?v=20261214e" defer></script>
 </body>
 </html>

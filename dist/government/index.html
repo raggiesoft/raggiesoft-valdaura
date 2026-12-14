@@ -1,26 +1,19 @@
 <!DOCTYPE html>
-<html lang="x-valdauran" translate="no" class="notranslate" data-lamp-mode="auto" data-site-locale="x-valdauran" data-is-root-default="true">
+<html lang="en-US" data-lamp-mode="auto" data-site-locale="en-us" data-is-root-default="true">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="google" content="notranslate" />
   <title>Government, Article 7 Dignity &amp; The Sanctuary Count</title>
   <meta name="description" content="Explore Valdaura’s elected Parliament, Article 7 Charter of Human Dignity, universal public services, and sole ceremonial Countship." />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://valdaura.raggiesoft.com/government" />
   <link rel="alternate" hreflang="x-default" href="https://valdaura.raggiesoft.com/government" />
-  <link rel="alternate" hreflang="x-default" href="https://valdaura.raggiesoft.com/government?lang=x-valdauran" />
-  <link rel="alternate" hreflang="en-GB" href="https://valdaura.raggiesoft.com/government?lang=en-gb" />
-  <link rel="alternate" hreflang="de" href="https://valdaura.raggiesoft.com/government?lang=de" />
-  <link rel="alternate" hreflang="fr-FR" href="https://valdaura.raggiesoft.com/government?lang=fr" />
   <link rel="alternate" hreflang="en-US" href="https://valdaura.raggiesoft.com/government?lang=en-us" />
-  <link rel="alternate" hreflang="en-CA" href="https://valdaura.raggiesoft.com/government?lang=en-ca" />
-  <link rel="alternate" hreflang="fr-CA" href="https://valdaura.raggiesoft.com/government?lang=fr-ca" />
-  <link rel="alternate" hreflang="la" href="https://valdaura.raggiesoft.com/government?lang=la" />
+  <link rel="alternate" hreflang="x-valdauran" href="https://valdaura.raggiesoft.com/government?lang=x-valdauran" />
   <link rel="icon" type="image/svg+xml" href="https://assets.raggiesoft.com/raggiesoft-valdaura/images/valdaura-national-flag.svg" />
 
   <meta property="og:site_name" content="Republica de Valdaura" />
-  <meta property="og:locale" content="en_GB" />
+  <meta property="og:locale" content="en_US" />
   <meta property="og:logo" content="https://assets.raggiesoft.com/common/images/favicons/web-app-manifest-512x512.png" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Government, Article 7 Dignity &amp; The Sanctuary Count" />
@@ -40,19 +33,20 @@
 
   <script>
     (function () {
-      var LOCALE_KEY = 'rs_valdaura_locale';
-      var PORTAL_VALID = { 'x-valdauran': 1, 'en-gb': 1, 'en-us': 1, 'en-ca': 1, de: 1, fr: 1, 'fr-ca': 1, la: 1 };
-      var NETWORK_VALID = { 'x-valdauran': 1, 'en-gb': 1, 'en-us': 1, 'en-ca': 1, de: 1, fr: 1, 'fr-ca': 1, cs: 1, la: 1 };
-      var EXPLICIT = "x-valdauran";
+      var LOCALE_KEY = 'rs_lore_valdauran';
+      var PORTAL_VALID = { 'en-us': 1, 'x-valdauran': 1 };
+      var NETWORK_VALID = { 'en-us': 1, 'x-valdauran': 1 };
+      var EXPLICIT = "en-us";
       var ROUTE_SLUG = "/government";
       var IS_INDEXABLE = true;
 
       try {
         var curHost = (window.location.hostname || '').toLowerCase();
+        document.cookie = 'rs_valdaura_locale=; Path=/; Max-Age=0; expires=Thu, 01 Jan 1970 00:00:00 GMT';
         if (curHost.slice(-15) === '.raggiesoft.com') {
-          document.cookie = LOCALE_KEY + '=; Path=/; Max-Age=0; expires=Thu, 01 Jan 1970 00:00:00 GMT';
-          document.cookie = LOCALE_KEY + '=; Path=/; Max-Age=0; expires=Thu, 01 Jan 1970 00:00:00 GMT; Secure';
+          document.cookie = 'rs_valdaura_locale=; Domain=.raggiesoft.com; Path=/; Max-Age=0; expires=Thu, 01 Jan 1970 00:00:00 GMT; Secure';
         }
+        window.localStorage.removeItem('rs_valdaura_locale');
       } catch (e0) {}
 
       function readCookieLocale() {
@@ -82,11 +76,9 @@
       function writeSavedLocale(code) {
         if (!NETWORK_VALID[code]) return;
         try {
-          var host = (window.location.hostname || '').toLowerCase();
-          var isShared = host === 'raggiesoft.com' || host.slice(-15) === '.raggiesoft.com';
-          var dom = isShared ? '; Domain=.raggiesoft.com' : '';
+          /* Host-only cookie (rs_lore_valdauran, no Domain=.raggiesoft.com) */
           var sec = window.location.protocol === 'https:' ? '; Secure' : '';
-          document.cookie = LOCALE_KEY + '=' + encodeURIComponent(code) + dom + '; Path=/; Max-Age=31536000; SameSite=Lax' + sec;
+          document.cookie = LOCALE_KEY + '=' + encodeURIComponent(code) + '; Path=/; Max-Age=31536000; SameSite=Lax' + sec;
         } catch (e) {}
         try {
           window.localStorage.setItem(LOCALE_KEY, code);
@@ -121,7 +113,7 @@
         if (window.history && typeof window.history.replaceState === 'function') {
           window.history.replaceState(null, '', window.location.pathname + cleanSearch + (window.location.hash || ''));
         }
-        if (IS_INDEXABLE && PORTAL_VALID[requestedLang] && (EXPLICIT !== requestedLang || true)) {
+        if (IS_INDEXABLE && PORTAL_VALID[requestedLang] && EXPLICIT !== requestedLang) {
           window.location.reload();
         }
         return;
@@ -130,7 +122,7 @@
       var saved = readSavedLocale();
       if (saved && NETWORK_VALID[saved]) {
         writeSavedLocale(saved);
-        if (IS_INDEXABLE && PORTAL_VALID[saved] && (EXPLICIT !== saved || (true && saved === 'x-valdauran'))) {
+        if (IS_INDEXABLE && PORTAL_VALID[saved] && EXPLICIT !== saved) {
           try {
             var guardKey = 'rs_valdaura_sync_' + saved + '_' + window.location.pathname;
             if (!window.sessionStorage.getItem(guardKey)) {
@@ -148,9 +140,9 @@
     })();
   </script>
 
-  <link rel="stylesheet" href="https://assets.raggiesoft.com/common/css/raggiesoft-network.css?v=20261214c" />
+  <link rel="stylesheet" href="https://assets.raggiesoft.com/common/css/raggiesoft-network.css?v=20261214e" />
   <link rel="stylesheet" href="/assets/styles.0b7e79dfdb.css" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Government, Article 7 Dignity & The Sanctuary Count","url":"https://valdaura.raggiesoft.com/government","inLanguage":"x-valdauran"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Government, Article 7 Dignity & The Sanctuary Count","url":"https://valdaura.raggiesoft.com/government","inLanguage":"en-US"}</script>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-P9RG9JVYB6"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -177,8 +169,8 @@
 
   <div class="fictional-guardrail-ribbon" role="note">
     <div class="fictional-guardrail-inner">
-      <span><span class="fictional-guardrail-badge">Fiction</span>Portàld de Creaziòn Literària — Republica de Valdaura e Castèld de Pieralta sòn d’entitàlds fictivas del romàn The Keys to Pieralta de Michael Ragsdale (Ocean View Archives), amb referéncias istoricas europèas a fin educativa.</span>
-      <a href="https://books.raggiesoft.com/pieralta">Legìr el Romàn →</a>
+      <span><span class="fictional-guardrail-badge">Fiction</span>Creative Worldbuilding Portal — Republica de Valdaura &amp; Castèld de Pieralta are fictional settings from the Ocean View Archives novel The Keys to Pieralta by Michael Ragsdale (referencing real European history for educational context).</span>
+      <a href="https://books.raggiesoft.com/pieralta">Read the Novel →</a>
     </div>
   </div>
 
@@ -186,7 +178,7 @@
     <div class="header-inner">
       <a class="brand-link" href="/">
         <img class="brand-flag" src="https://assets.raggiesoft.com/raggiesoft-valdaura/images/valdaura-national-flag.svg" width="30" height="20" alt="" aria-hidden="true" />
-        <span class="brand-title">Republica de Valdaura</span>
+        <span class="brand-title">Republic of Valdaura</span>
       </a>
 
       <button
@@ -213,7 +205,7 @@
       <div id="header-navigation-panel" class="header-nav-panel" data-rs-collapsible="true">
         <nav aria-label="Republic navigation">
           <ul class="primary-nav-list">
-            <li><a class="nav-pill" href="/">Acuèld de la Republica</a></li><li><a class="nav-pill" href="/history">Istòria e Moneda</a></li><li><a class="nav-pill" href="/government" aria-current="page">Govèrn e Dignitàld</a></li><li><a class="nav-pill" href="/transit">Trens Gratuìts TPV</a></li><li><a class="nav-pill" href="/learn">Aprèndre el Valdauràn</a></li>
+            <li><a class="nav-pill" href="/">Republic Overview</a></li><li><a class="nav-pill" href="/history">History &amp; Currency</a></li><li><a class="nav-pill" href="/government" aria-current="page">Government &amp; Dignity</a></li><li><a class="nav-pill" href="/transit">Fare-Free TPV Rail</a></li><li><a class="nav-pill" href="/learn">Learn Valdauràn</a></li>
           </ul>
         </nav>
 
@@ -224,30 +216,30 @@
             data-locale-picker-btn
             aria-expanded="false"
             aria-controls="header-locale-menu"
-            aria-label="Language: Valdauràn"
+            aria-label="Language: English (US)"
           >
-            <svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="36" height="8" y="0" fill="#1d4f91"/><rect width="36" height="8" y="8" fill="#f0b429"/><rect width="36" height="8" y="16" fill="#b81d2a"/><path d="M14,8.5 H22 V13 C22,15.5 18,17.2 18,17.2 C18,17.2 14,15.5 14,13 Z" fill="#163c70" stroke="#ffffff" stroke-width="0.9"/><polygon points="15,13.2 16.8,10 18,12 19.3,9.8 21,13.2" fill="#ffffff"/><line x1="15.8" y1="15" x2="20.2" y2="12" stroke="#fbbf24" stroke-width="0.9"/><line x1="20.2" y1="15" x2="15.8" y2="12" stroke="#fbbf24" stroke-width="0.9"/></svg>
-            <span>VA</span>
+            <svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="36" height="24" fill="#ffffff"/><g fill="#b22234"><rect width="36" height="1.85" y="0"/><rect width="36" height="1.85" y="3.7"/><rect width="36" height="1.85" y="7.4"/><rect width="36" height="1.85" y="11.1"/><rect width="36" height="1.85" y="14.8"/><rect width="36" height="1.85" y="18.5"/><rect width="36" height="1.85" y="22.15"/></g><rect width="15.5" height="12.95" fill="#3c3b6e"/><g fill="#ffffff"><circle cx="3" cy="2.6" r="0.75"/><circle cx="6.2" cy="2.6" r="0.75"/><circle cx="9.4" cy="2.6" r="0.75"/><circle cx="12.6" cy="2.6" r="0.75"/><circle cx="4.6" cy="5.2" r="0.75"/><circle cx="7.8" cy="5.2" r="0.75"/><circle cx="11" cy="5.2" r="0.75"/><circle cx="3" cy="7.8" r="0.75"/><circle cx="6.2" cy="7.8" r="0.75"/><circle cx="9.4" cy="7.8" r="0.75"/><circle cx="12.6" cy="7.8" r="0.75"/><circle cx="4.6" cy="10.4" r="0.75"/><circle cx="7.8" cy="10.4" r="0.75"/><circle cx="11" cy="10.4" r="0.75"/></g></svg>
+            <span>EN-US</span>
             <span class="locale-picker-caret" aria-hidden="true">▾</span>
           </button>
           <div id="header-locale-menu" class="locale-flag-bar" role="group" aria-label="Select language">
-            <a class="flag-pill" data-set-locale="x-valdauran" href="/government?lang=x-valdauran" lang="x-valdauran" title="Valdauràn" aria-label="Valdauràn"><svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="36" height="8" y="0" fill="#1d4f91"/><rect width="36" height="8" y="8" fill="#f0b429"/><rect width="36" height="8" y="16" fill="#b81d2a"/><path d="M14,8.5 H22 V13 C22,15.5 18,17.2 18,17.2 C18,17.2 14,15.5 14,13 Z" fill="#163c70" stroke="#ffffff" stroke-width="0.9"/><polygon points="15,13.2 16.8,10 18,12 19.3,9.8 21,13.2" fill="#ffffff"/><line x1="15.8" y1="15" x2="20.2" y2="12" stroke="#fbbf24" stroke-width="0.9"/><line x1="20.2" y1="15" x2="15.8" y2="12" stroke="#fbbf24" stroke-width="0.9"/></svg><span class="flag-pill-name">Valdauràn</span><span class="flag-pill-code">VA</span></a><a class="flag-pill" data-set-locale="en-gb" href="/government?lang=en-gb" lang="en-GB" title="English (UK)" aria-label="English (UK)"><svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="36" height="24" fill="#012169"/><path d="M0,0 L36,24 M36,0 L0,24" stroke="#ffffff" stroke-width="4.5"/><path d="M0,0 L36,24 M36,0 L0,24" stroke="#c8102e" stroke-width="2.2"/><path d="M18,0 V24 M0,12 H36" stroke="#ffffff" stroke-width="7.5"/><path d="M18,0 V24 M0,12 H36" stroke="#c8102e" stroke-width="4.5"/></svg><span class="flag-pill-name">English (UK)</span><span class="flag-pill-code">EN-GB</span></a><a class="flag-pill" data-set-locale="de" href="/government?lang=de" lang="de-DE" title="Deutsch" aria-label="Deutsch"><svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="36" height="8" y="0" fill="#111111"/><rect width="36" height="8" y="8" fill="#dd0000"/><rect width="36" height="8" y="16" fill="#ffce00"/></svg><span class="flag-pill-name">Deutsch</span><span class="flag-pill-code">DE</span></a><a class="flag-pill" data-set-locale="fr" href="/government?lang=fr" lang="fr-FR" title="Français" aria-label="Français"><svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="12" height="24" x="0" fill="#002395"/><rect width="12" height="24" x="12" fill="#ffffff"/><rect width="12" height="24" x="24" fill="#ed2939"/></svg><span class="flag-pill-name">Français</span><span class="flag-pill-code">FR</span></a><a class="flag-pill" data-set-locale="en-us" href="/government?lang=en-us" lang="en-US" title="English (US)" aria-label="English (US)"><svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="36" height="24" fill="#ffffff"/><g fill="#b22234"><rect width="36" height="1.85" y="0"/><rect width="36" height="1.85" y="3.7"/><rect width="36" height="1.85" y="7.4"/><rect width="36" height="1.85" y="11.1"/><rect width="36" height="1.85" y="14.8"/><rect width="36" height="1.85" y="18.5"/><rect width="36" height="1.85" y="22.15"/></g><rect width="15.5" height="12.95" fill="#3c3b6e"/><g fill="#ffffff"><circle cx="3" cy="2.6" r="0.75"/><circle cx="6.2" cy="2.6" r="0.75"/><circle cx="9.4" cy="2.6" r="0.75"/><circle cx="12.6" cy="2.6" r="0.75"/><circle cx="4.6" cy="5.2" r="0.75"/><circle cx="7.8" cy="5.2" r="0.75"/><circle cx="11" cy="5.2" r="0.75"/><circle cx="3" cy="7.8" r="0.75"/><circle cx="6.2" cy="7.8" r="0.75"/><circle cx="9.4" cy="7.8" r="0.75"/><circle cx="12.6" cy="7.8" r="0.75"/><circle cx="4.6" cy="10.4" r="0.75"/><circle cx="7.8" cy="10.4" r="0.75"/><circle cx="11" cy="10.4" r="0.75"/></g></svg><span class="flag-pill-name">English (US)</span><span class="flag-pill-code">EN-US</span></a><a class="flag-pill" data-set-locale="en-ca" href="/government?lang=en-ca" lang="en-CA" title="English (CA)" aria-label="English (CA)"><svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="9" height="24" x="0" fill="#d80621"/><rect width="18" height="24" x="9" fill="#ffffff"/><rect width="9" height="24" x="27" fill="#d80621"/><path d="M18,4.5 L19.4,8.2 L21.4,7.5 L20.5,10.6 L23.5,10.2 L22.6,12 L24.2,13.2 L20.4,14.5 L21,16.2 L18.5,15.8 L18.5,19.5 H17.5 V15.8 L15,16.2 L15.6,14.5 L11.8,13.2 L13.4,12 L12.5,10.2 L15.5,10.6 L14.6,7.5 L16.6,8.2 Z" fill="#d80621"/></svg><span class="flag-pill-name">English (CA)</span><span class="flag-pill-code">EN-CA</span></a><a class="flag-pill" data-set-locale="fr-ca" href="/government?lang=fr-ca" lang="fr-CA" title="Français (CA)" aria-label="Français (CA)"><svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="9" height="24" x="0" fill="#d80621"/><rect width="18" height="24" x="9" fill="#ffffff"/><rect width="9" height="24" x="27" fill="#d80621"/><path d="M18,4.5 L19.4,8.2 L21.4,7.5 L20.5,10.6 L23.5,10.2 L22.6,12 L24.2,13.2 L20.4,14.5 L21,16.2 L18.5,15.8 L18.5,19.5 H17.5 V15.8 L15,16.2 L15.6,14.5 L11.8,13.2 L13.4,12 L12.5,10.2 L15.5,10.6 L14.6,7.5 L16.6,8.2 Z" fill="#d80621"/></svg><span class="flag-pill-name">Français (CA)</span><span class="flag-pill-code">FR-CA</span></a><a class="flag-pill" data-set-locale="la" href="/government?lang=la" lang="la" title="Latina (Romana)" aria-label="Latina (Romana)"><svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="36" height="24" fill="#8b1a20"/><rect x="1.5" y="1.5" width="33" height="21" rx="1" fill="none" stroke="#e5b53a" stroke-width="1.3"/><path d="M9.5,18.2 C6.4,15.5 6.4,8.5 9.5,5.8 M26.5,18.2 C29.6,15.5 29.6,8.5 26.5,5.8" fill="none" stroke="#f0c351" stroke-width="1.4" stroke-linecap="round"/><text x="18" y="15.1" text-anchor="middle" fill="#f7d56e" font-family="Georgia,'Times New Roman',serif" font-size="8.4" font-weight="700" letter-spacing="0.7">SPQR</text></svg><span class="flag-pill-name">Latina (Romana)</span><span class="flag-pill-code">LA</span></a>
+            <a class="flag-pill" data-set-locale="en-us" href="/government?lang=en-us" lang="en-US" title="English (US)" aria-label="English (US)" aria-current="true"><svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="36" height="24" fill="#ffffff"/><g fill="#b22234"><rect width="36" height="1.85" y="0"/><rect width="36" height="1.85" y="3.7"/><rect width="36" height="1.85" y="7.4"/><rect width="36" height="1.85" y="11.1"/><rect width="36" height="1.85" y="14.8"/><rect width="36" height="1.85" y="18.5"/><rect width="36" height="1.85" y="22.15"/></g><rect width="15.5" height="12.95" fill="#3c3b6e"/><g fill="#ffffff"><circle cx="3" cy="2.6" r="0.75"/><circle cx="6.2" cy="2.6" r="0.75"/><circle cx="9.4" cy="2.6" r="0.75"/><circle cx="12.6" cy="2.6" r="0.75"/><circle cx="4.6" cy="5.2" r="0.75"/><circle cx="7.8" cy="5.2" r="0.75"/><circle cx="11" cy="5.2" r="0.75"/><circle cx="3" cy="7.8" r="0.75"/><circle cx="6.2" cy="7.8" r="0.75"/><circle cx="9.4" cy="7.8" r="0.75"/><circle cx="12.6" cy="7.8" r="0.75"/><circle cx="4.6" cy="10.4" r="0.75"/><circle cx="7.8" cy="10.4" r="0.75"/><circle cx="11" cy="10.4" r="0.75"/></g></svg><span class="flag-pill-name">English (US)</span><span class="flag-pill-code">EN-US</span></a><a class="flag-pill" data-set-locale="x-valdauran" href="/government?lang=x-valdauran" lang="x-valdauran" title="Valdauràn" aria-label="Valdauràn"><svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="36" height="8" y="0" fill="#1d4f91"/><rect width="36" height="8" y="8" fill="#f0b429"/><rect width="36" height="8" y="16" fill="#b81d2a"/><path d="M14,8.5 H22 V13 C22,15.5 18,17.2 18,17.2 C18,17.2 14,15.5 14,13 Z" fill="#163c70" stroke="#ffffff" stroke-width="0.9"/><polygon points="15,13.2 16.8,10 18,12 19.3,9.8 21,13.2" fill="#ffffff"/><line x1="15.8" y1="15" x2="20.2" y2="12" stroke="#fbbf24" stroke-width="0.9"/><line x1="20.2" y1="15" x2="15.8" y2="12" stroke="#fbbf24" stroke-width="0.9"/></svg><span class="flag-pill-name">Valdauràn</span><span class="flag-pill-code">VA</span></a>
           </div>
         </div>
 
         <div class="lamp-switcher" role="group" aria-label="Display lighting">
-          <button type="button" class="lamp-btn" data-lamp-btn="light" aria-pressed="false">Dzòrn</button>
+          <button type="button" class="lamp-btn" data-lamp-btn="light" aria-pressed="false">Daylight</button>
           <button type="button" class="lamp-btn" data-lamp-btn="auto" aria-pressed="true">Auto</button>
-          <button type="button" class="lamp-btn" data-lamp-btn="dark" aria-pressed="false">Noit</button>
+          <button type="button" class="lamp-btn" data-lamp-btn="dark" aria-pressed="false">Evening</button>
         </div>
       </div>
     </div>
   </header>
-  <aside class="valdauran-switch-banner" data-locale-switch-banner data-recommended-text="★" aria-label="Language switch">
+  <aside class="valdauran-switch-banner" aria-label="Worldbuilding language toggle">
     <div class="valdauran-switch-inner">
-      <span><strong>Valdauràn</strong> — Navigàtz en Valdauràn (lengua nacionàlda). Cambiàr en un clic :</span>
+      <span><strong>Worldbuilding Lore Language</strong> — Viewing in English (US). Explore this portal in its constructed Romance language:</span>
       <div class="switch-banner-flags">
-        <a class="switch-flag-chip" data-switch-locale="en-gb" data-set-locale="en-gb" href="/government?lang=en-gb" lang="en-GB"><svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="36" height="24" fill="#012169"/><path d="M0,0 L36,24 M36,0 L0,24" stroke="#ffffff" stroke-width="4.5"/><path d="M0,0 L36,24 M36,0 L0,24" stroke="#c8102e" stroke-width="2.2"/><path d="M18,0 V24 M0,12 H36" stroke="#ffffff" stroke-width="7.5"/><path d="M18,0 V24 M0,12 H36" stroke="#c8102e" stroke-width="4.5"/></svg><span>English (UK)</span></a><a class="switch-flag-chip" data-switch-locale="de" data-set-locale="de" href="/government?lang=de" lang="de-DE"><svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="36" height="8" y="0" fill="#111111"/><rect width="36" height="8" y="8" fill="#dd0000"/><rect width="36" height="8" y="16" fill="#ffce00"/></svg><span>Deutsch</span></a><a class="switch-flag-chip" data-switch-locale="fr" data-set-locale="fr" href="/government?lang=fr" lang="fr-FR"><svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="12" height="24" x="0" fill="#002395"/><rect width="12" height="24" x="12" fill="#ffffff"/><rect width="12" height="24" x="24" fill="#ed2939"/></svg><span>Français</span></a><a class="switch-flag-chip" data-switch-locale="en-us" data-set-locale="en-us" href="/government?lang=en-us" lang="en-US"><svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="36" height="24" fill="#ffffff"/><g fill="#b22234"><rect width="36" height="1.85" y="0"/><rect width="36" height="1.85" y="3.7"/><rect width="36" height="1.85" y="7.4"/><rect width="36" height="1.85" y="11.1"/><rect width="36" height="1.85" y="14.8"/><rect width="36" height="1.85" y="18.5"/><rect width="36" height="1.85" y="22.15"/></g><rect width="15.5" height="12.95" fill="#3c3b6e"/><g fill="#ffffff"><circle cx="3" cy="2.6" r="0.75"/><circle cx="6.2" cy="2.6" r="0.75"/><circle cx="9.4" cy="2.6" r="0.75"/><circle cx="12.6" cy="2.6" r="0.75"/><circle cx="4.6" cy="5.2" r="0.75"/><circle cx="7.8" cy="5.2" r="0.75"/><circle cx="11" cy="5.2" r="0.75"/><circle cx="3" cy="7.8" r="0.75"/><circle cx="6.2" cy="7.8" r="0.75"/><circle cx="9.4" cy="7.8" r="0.75"/><circle cx="12.6" cy="7.8" r="0.75"/><circle cx="4.6" cy="10.4" r="0.75"/><circle cx="7.8" cy="10.4" r="0.75"/><circle cx="11" cy="10.4" r="0.75"/></g></svg><span>English (US)</span></a><a class="switch-flag-chip" data-switch-locale="en-ca" data-set-locale="en-ca" href="/government?lang=en-ca" lang="en-CA"><svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="9" height="24" x="0" fill="#d80621"/><rect width="18" height="24" x="9" fill="#ffffff"/><rect width="9" height="24" x="27" fill="#d80621"/><path d="M18,4.5 L19.4,8.2 L21.4,7.5 L20.5,10.6 L23.5,10.2 L22.6,12 L24.2,13.2 L20.4,14.5 L21,16.2 L18.5,15.8 L18.5,19.5 H17.5 V15.8 L15,16.2 L15.6,14.5 L11.8,13.2 L13.4,12 L12.5,10.2 L15.5,10.6 L14.6,7.5 L16.6,8.2 Z" fill="#d80621"/></svg><span>English (CA)</span></a><a class="switch-flag-chip" data-switch-locale="fr-ca" data-set-locale="fr-ca" href="/government?lang=fr-ca" lang="fr-CA"><svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="9" height="24" x="0" fill="#d80621"/><rect width="18" height="24" x="9" fill="#ffffff"/><rect width="9" height="24" x="27" fill="#d80621"/><path d="M18,4.5 L19.4,8.2 L21.4,7.5 L20.5,10.6 L23.5,10.2 L22.6,12 L24.2,13.2 L20.4,14.5 L21,16.2 L18.5,15.8 L18.5,19.5 H17.5 V15.8 L15,16.2 L15.6,14.5 L11.8,13.2 L13.4,12 L12.5,10.2 L15.5,10.6 L14.6,7.5 L16.6,8.2 Z" fill="#d80621"/></svg><span>Français (CA)</span></a><a class="switch-flag-chip" data-switch-locale="la" data-set-locale="la" href="/government?lang=la" lang="la"><svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="36" height="24" fill="#8b1a20"/><rect x="1.5" y="1.5" width="33" height="21" rx="1" fill="none" stroke="#e5b53a" stroke-width="1.3"/><path d="M9.5,18.2 C6.4,15.5 6.4,8.5 9.5,5.8 M26.5,18.2 C29.6,15.5 29.6,8.5 26.5,5.8" fill="none" stroke="#f0c351" stroke-width="1.4" stroke-linecap="round"/><text x="18" y="15.1" text-anchor="middle" fill="#f7d56e" font-family="Georgia,'Times New Roman',serif" font-size="8.4" font-weight="700" letter-spacing="0.7">SPQR</text></svg><span>Latina (Romana)</span></a>
+        <a class="switch-flag-chip" data-switch-locale="x-valdauran" data-set-locale="x-valdauran" href="/government?lang=x-valdauran" lang="x-valdauran" translate="no"><svg class="flag-svg" viewBox="0 0 36 24" width="27" height="18" aria-hidden="true" focusable="false"><rect width="36" height="8" y="0" fill="#1d4f91"/><rect width="36" height="8" y="8" fill="#f0b429"/><rect width="36" height="8" y="16" fill="#b81d2a"/><path d="M14,8.5 H22 V13 C22,15.5 18,17.2 18,17.2 C18,17.2 14,15.5 14,13 Z" fill="#163c70" stroke="#ffffff" stroke-width="0.9"/><polygon points="15,13.2 16.8,10 18,12 19.3,9.8 21,13.2" fill="#ffffff"/><line x1="15.8" y1="15" x2="20.2" y2="12" stroke="#fbbf24" stroke-width="0.9"/><line x1="20.2" y1="15" x2="15.8" y2="12" stroke="#fbbf24" stroke-width="0.9"/></svg><span>View in Valdauràn</span></a>
       </div>
     </div>
   </aside>
@@ -256,9 +248,9 @@
     
     <section class="hero-civic" aria-labelledby="gov-heading">
       <div>
-        <span class="eyebrow-badge">Òrdre Constitucionàld · Dignitàld Umana · Contracte Civìc Universàld</span>
-        <h1 id="gov-heading" class="hero-title">Instituziòns Democraticas e el Comtàld del Santuari</h1>
-        <p class="hero-lead">La Republica de Valdaura ès una republica parlamentària constitucionàlda sensa familha reàlda, sensa classa aristocratica e sensa decrèts d’excepziòn.</p>
+        <span class="eyebrow-badge">Constitutional Order · Human Dignity · Universal Civic Contract</span>
+        <h1 id="gov-heading" class="hero-title">Democratic Institutions &amp; The Sanctuary Countship</h1>
+        <p class="hero-lead">Republica de Valdaura is a parliamentary constitutional republic with zero royal house, zero aristocratic peerage class, and zero emergency-decree loopholes.</p>
       </div>
       <figure class="hero-frame">
         <img src="https://assets.raggiesoft.com/raggiesoft-valdaura/images/casteld-de-pieralta-aerial.jpg" width="1200" height="675" fetchpriority="high" alt="Castèld de Pieralta — Sanctuary Fortress of Casa de Valbrun" />
@@ -268,26 +260,26 @@
 
     <section class="section-block" aria-labelledby="branches-heading">
       <div class="section-header">
-        <h2 id="branches-heading" class="section-title">Las Tres Brancas Democraticas e Judiciàrias</h2>
+        <h2 id="branches-heading" class="section-title">The Three Elected &amp; Judicial Branches</h2>
       </div>
       <div class="cards-grid-3">
         
         <article class="civic-card">
           <div class="civic-card-body">
-            <h3 class="civic-card-title">El Parlamènt Nacionàld (75 Deputàlds)</h3>
-            <p>Cambra unica elegida cada quatre ans al sufragi proporcionàld a Puont-Aurel ; vòta las leis, el budgèt e els tractàlds.</p>
+            <h3 class="civic-card-title">El Parlamènt Nacionàld (75 Deputies)</h3>
+            <p>Unicameral legislature elected every four years by proportional representation in Puont-Aurel; holds sole authority over statutes, budgets, treaties, and civic oversight.</p>
           </div>
         </article>
         <article class="civic-card">
           <div class="civic-card-body">
             <h3 class="civic-card-title">El Primièr Ministre e Consèld dels Ministres</h3>
-            <p>Govèrn executìv responsable davant el Parlamènt — Afars Exteriors, Mobilitàld (TPV), Santàld, Educaziòn e Patrimoni.</p>
+            <p>Accountable day-to-day executive cabinet answerable directly to Parliament—including Foreign Affairs, National Mobility (TPV), Public Health, Education, and Heritage.</p>
           </div>
         </article>
         <article class="civic-card">
           <div class="civic-card-body">
             <h3 class="civic-card-title">La Còrt Suprema Constitucionàld</h3>
-            <p>Auta juridicziòn independenta gardiana de la Carta Constitucionàld de la Dignitàld Umana.</p>
+            <p>Fiercely independent high court empowered to strike down any administrative act and prosecute state officials who violate the Constitutional Charter of Human Dignity.</p>
           </div>
         </article>
       </div>
@@ -296,41 +288,41 @@
     <section class="section-block" aria-labelledby="article7-heading">
       <div class="civic-callout is-crimson">
         <h2 id="article7-heading" class="section-title" style="font-size:1.45rem;">Article 7 — La Carta Constitucionàld de la Dignitàld Umana</h2>
-        <p style="margin:0;color:var(--ink-secondary);">Adotàld après la revoluziòn de 1888, l’Article 7 castiga coma crìm civìc grèu tota discriminaziòn o moqueria d’Estàld envers una persona andicapada — inclùs tot mancament de respèt a El Memoriàld de las Lanternas Scuras. Els visitaires expulsàlds de Castèld de Pieralta jos l’Article 7 pèrdon per mandàld constitucionàld tot remborsamènt (o recebon una emenda immediata de €500), reversada a 100 % al fons dels Diluns Sensa Barreras.</p>
+        <p style="margin:0;color:var(--ink-secondary);">Enacted immediately after the 1888 revolution, Article 7 makes state discrimination, coercion, or public mockery targeting any person with a disability—explicitly including disrespect at El Memoriàld de las Lanternas Scuras—one of the gravest civic offences in the Republic. Civil servants who weaponise disability face automatic dismissal and High Court prosecution; visitors ejected from Castèld de Pieralta under Article 7 constitutionally forfeit any ticket refund (or face an immediate €500 first-offense municipal fine), with 100% of forfeited admissions and fines funding monthly sensory-quiet Barrier-Free Mondays.</p>
       </div>
 
       <div class="civic-callout">
         <div style="display:flex;align-items:center;gap:0.9rem;margin-bottom:0.65rem;flex-wrap:wrap;">
           <img src="https://assets.raggiesoft.com/raggiesoft-valdaura/images/pieralta-sanctuary-shield.svg" width="44" height="52" alt="" aria-hidden="true" />
-          <h2 class="section-title" style="font-size:1.45rem;margin:0;">Perqué una Republica Garda Un Sol Tìtol Nòble : Cuont Benedìt Pier de Valbrun</h2>
+          <h2 class="section-title" style="font-size:1.45rem;margin:0;">Why a Republic Has One Single Noble Title: Cuont Benedìt Pier de Valbrun</h2>
         </div>
-        <p style="margin:0 0 0.85rem;color:var(--ink-secondary);">En abolissent per sempre la monarquia en 1888, la Constituziòn preservèc un sol tìtol ceremoniàld sensa podèr politìc — Cuont de Valbrun, ligàld a la proprietàld privada allodiàlda de Castèld de Pieralta — en reconeissença etèrna pel refugi ofèrt pendent tres epòcas de tirania.</p>
-        <p style="margin:0;color:var(--ink-secondary);">En mai de 2003, Cuont Benedìt Pier de Valbrun, nascùld en America e agèld de dètz-e-uèit ans, succediguèc al defùnt Cuont Aldric coma primièr Cuont andicapàld de la Republica. Usatgièr d’una cadièra de ròdas manuàlda, estudiànt d’istòria medievàlda a l’UNV e comunicant per escrìch rapìd sus ordinaduor portatìld, Cuont Benedìt instaurèc las vitrinas a 75 cm dins La Galaria del Tesòr, faguèc de Castèld de Pieralta el primièr grand monumènt d’Euròpa 100 % sensa tabàc (inspirant la lei nacionàlda de l’autòn 2003) e demandèc l’apondòn de las ediziòns EN-US, EN-CA e FR-CA sus els portàlds publìcs.</p>
+        <p style="margin:0 0 0.85rem;color:var(--ink-secondary);">When Valdaura permanently abolished monarchy and aristocratic peerage in 1888, the Constitution preserved strictly ONE non-governing ceremonial title—Cuont de Valbrun, attached to 100% private allodial stewardship of Castèld de Pieralta—as the nation’s eternal thank-you for sheltering hunted citizens across three eras of tyranny. Though holding zero partisan political power, the Sanctuary Count is revered across public life above any elected politician.</p>
+        <p style="margin:0;color:var(--ink-secondary);">In May 2003, eighteen-year-old American-born Cuont Benedìt Pier de Valbrun succeeded the late Cuont Aldric as Valdaura’s first disabled Count. A manual wheelchair user, freshman medieval-history student at Universitàld Nacionàld de Valdaura (UNV), and rapid laptop text communicator, Cuont Benedìt established the 75 cm seated eye-level display standard at La Galaria del Tesòr, made Castèld de Pieralta Europe’s first 100% smoke-free major monument (inspiring Parliament’s Fall 2003 nationwide indoor, campus, restaurant, and TPV transit smoking ban), and requested official US English, Canadian English, and Canadian French editions across state and castle websites.</p>
       </div>
     </section>
 
     <section class="section-block" aria-labelledby="services-heading">
       <div class="section-header">
-        <h2 id="services-heading" class="section-title">Santàld Universàlda, Educaziòn Gratuita e Deber de Memòria</h2>
+        <h2 id="services-heading" class="section-title">Universal Healthcare, Tuition-Free Education &amp; Historical Memory</h2>
       </div>
       <div class="cards-grid-3">
         
         <article class="civic-card">
           <div class="civic-card-body">
-            <h3 class="civic-card-title">Santàld Universàlda a 0 €</h3>
-            <p>A l’entorn de l’Ospitàld Nacionàld (Metrò M2), cada residènt beneficia de suènhs complets, d’equipamènts de mobilitàld e d’importaziòns medicàldas nominativas a 0 €.</p>
+            <h3 class="civic-card-title">Universal Non-Means-Tested Healthcare</h3>
+            <p>Anchored by Ospitàld Nacionàld on Metrò Line M2, every resident receives comprehensive medical, adaptive-mobility, and specialist named-patient pharmaceutical coverage at €0 out-of-pocket.</p>
           </div>
         </article>
         <article class="civic-card">
           <div class="civic-card-body">
-            <h3 class="civic-card-title">Liceu e Universitàld Nacionàld (UNV) Gratuìts e Sensa Unifòrme</h3>
-            <p>Del Liceu Internacionàld de Puont-Aurel fins a l’UNV, l’ensenhament publìc ès 100 % gratuìt, accessible sensa escalèrs e en tenuda quotidiana (jeans e sweatshirts).</p>
+            <h3 class="civic-card-title">Tuition-Free, Zero-Uniform Schools &amp; UNV</h3>
+            <p>From Liceu Internacionàld de Puont-Aurel (dual European IB/Baccalauréat &amp; American AP tracks) to Universitàld Nacionàld de Valdaura (American credit-hour &amp; European ECTS degrees), public education is 100% tuition-free and casual everyday jeans-and-hoodies step-free.</p>
           </div>
         </article>
         <article class="civic-card">
           <div class="civic-card-body">
-            <h3 class="civic-card-title">Percors d’Estudi de las Tres Tiranias Finanziàld a 100 %</h3>
-            <p>Cada escolàn de 10ena annada — e cada estudiànt estrangièr arribant a l’UNV — estudia els archìus primaris de la dictadura de 1869–1888, del nazisme e de l’oppression del Blòc Sovietìc, completàlds per tres visitas memoriàldas gratuìtas dins l’annada : (1) El Memoriàld de las Lanternas Scuras e Checkpoint Delta, (2) un viatge d’ivèrn en Bavièra e (3) un pelegrinatge ferroviari accessible de prima en Polònha del Sud per non oblidàr jamai.</p>
+            <h3 class="civic-card-title">State-Funded Three-Stage Historical Memory Practicum</h3>
+            <p>Every 10th-grade student—and every incoming foreign-educated UNV college student—studies primary historical records of 19th-century domestic dictatorship, WWII fascist tyranny, and Soviet Bloc oppression side-by-side with forensic human records, paired across the academic year with three 100% state-funded silent memorial visits: (1) El Memoriàld de las Lanternas Scuras &amp; preserved Checkpoint Delta at home, (2) a winter remembrance trip across the Bavarian pass, and (3) an accessible spring overnight rail pilgrimage to southern Poland so history’s darkest lessons are never forgotten.</p>
           </div>
         </article>
       </div>
@@ -338,16 +330,16 @@
 
     <section class="section-block" aria-labelledby="gazette-heading">
       <div class="section-header">
-        <span class="section-kicker">El Butletìn Constitucionàld · Tèxtes Fondamentàlds Bilingües</span>
-        <h2 id="gazette-heading" class="section-title">Carta de la Dignitàld Umana e Lleis de la Republica</h2>
-        <p class="section-lead">Legissètz els cinc tèxtes constitucionàlds claus en valdauràn originàld còsta a còsta amb vòstra lenga.</p>
+        <span class="section-kicker">Official Constitutional Gazette · Parallel Bilingual Texts</span>
+        <h2 id="gazette-heading" class="section-title">Foundational Statutes of Republica de Valdaura</h2>
+        <p class="section-lead">Inspect the Republic’s five signature statutes in original Valdauràn side by side with American English.</p>
       </div>
       <div class="gazette-stack">
         
       <article class="gazette-card">
         <div class="gazette-card-meta">
           <span class="led-headcode">Carta Constitucionàld · Art. 7 · 1888</span>
-          <span class="exhibit-stamp">Exibiciòn Constitucionàlda Literària · Ocean View Archives (Ficciòn)</span>
+          <span class="exhibit-stamp">Literary Constitutional Exhibit · Ocean View Archives (Work of Fiction)</span>
         </div>
         <h3 class="civic-card-title">Article Sèt — Dignitàld Inviolabla e Santuari Comtàld</h3>
         <div class="gazette-parallel-grid">
@@ -356,15 +348,15 @@
             <p>« Cap agent de l’Estàld ni cap visitàire pùblic pòt menspresàr, escarneìr o discriminàr una persona en razòn de son andicàp fisìc o cognitìu. Tota violaziòn comporta destituziòn immediata sensa immunitàld e multa civìca de €500 versada integralmènt al Fonds del Diluns Sensa Barreras. En memòria dels 214 enfants salvàlds, la Republica abolìs tota corona reiala mas consèrva el tìtol civìc unìc de Cuont de Valbrun. »</p>
           </div>
           <div class="gazette-col">
-            <span class="stat-label">Nòta d’Archìu</span>
-            <p>Tèxte originàld inscrich sus el bronze de Puorta Principàld e de la Còrt Suprema de Puont-Aurel (Mai de 1888).</p>
+            <span class="stat-label">EN-US</span>
+            <p>“No officer of the State nor any public visitor may demean, mock, or discriminate against any person on account of physical or cognitive disability. Every violation carries immediate termination with zero government immunity and a €500 civil fine wired 100% into the Barrier-Free Monday Sanctuary Fund. In gratitude for the 214 sheltered children, the Republic abolishes all royal crowns while preserving the sole civic title of Count of Valbrun.”</p>
           </div>
         </div>
       </article>
       <article class="gazette-card">
         <div class="gazette-card-meta">
           <span class="led-headcode">Llei Monetaria · Art. 2 · 1889</span>
-          <span class="exhibit-stamp">Exibiciòn Constitucionàlda Literària · Ocean View Archives (Ficciòn)</span>
+          <span class="exhibit-stamp">Literary Constitutional Exhibit · Ocean View Archives (Work of Fiction)</span>
         </div>
         <h3 class="civic-card-title">Cap Persona Viva — Llei de l’Escùd Valdauràn</h3>
         <div class="gazette-parallel-grid">
@@ -373,15 +365,15 @@
             <p>« Tota emissiòn de bons de trabalh barràlds (scrip) ès interdita per sempre. Sus las monedas e els bilhèts de la Republica figuraràn solamènt els ponts, las montanhas e el santuari de Pieralta — cap persona viva, cap monarca e cap cap de govèrn. »</p>
           </div>
           <div class="gazette-col">
-            <span class="stat-label">Nòta d’Archìu</span>
-            <p>Adoptàld per el Parlamènt de Puont-Aurel après l’anullaziòn dels Bons del Directori (℔).</p>
+            <span class="stat-label">EN-US</span>
+            <p>“All issuance of non-convertible closed-loop labor vouchers (scrip) is outlawed forever. Coins and banknotes of the Republic shall depict solely bridges, Alpine peaks, and the sanctuary of Pieralta — never any living person, monarch, or sitting politician.”</p>
           </div>
         </div>
       </article>
       <article class="gazette-card">
         <div class="gazette-card-meta">
           <span class="led-headcode">Llei Nacionàlda · 22 Setembre 2003 · 2003</span>
-          <span class="exhibit-stamp">Exibiciòn Constitucionàlda Literària · Ocean View Archives (Ficciòn)</span>
+          <span class="exhibit-stamp">Literary Constitutional Exhibit · Ocean View Archives (Work of Fiction)</span>
         </div>
         <h3 class="civic-card-title">Llei Nacionàlda de l’Aire Net (Vòte 94–2)</h3>
         <div class="gazette-parallel-grid">
@@ -390,15 +382,15 @@
             <p>« Per tal que cada ciutadàn e estudiant menazàld per d’interacciòns medicalas mortàldas pòsca viatjàr e estudiàr en seguretàld, el fum de tabàc ès interdìt en tots els trens e estaziòns TPV, cafès, restaurants, musèus e campus universitaris de la Republica. »</p>
           </div>
           <div class="gazette-col">
-            <span class="stat-label">Nòta d’Archìu</span>
-            <p>Primièra llei nacionàlda d’aire net integral en Euròpa, votada après l’arribada del Cuont Benedìt.</p>
+            <span class="stat-label">EN-US</span>
+            <p>“So that every citizen and student with life-threatening medication interactions can ride transit, dine, and attend college safely, tobacco smoking is banned across all TPV trains and stations, cafés, restaurants, museums, and university campuses nationwide.”</p>
           </div>
         </div>
       </article>
       <article class="gazette-card">
         <div class="gazette-card-meta">
           <span class="led-headcode">Còdi d’Educaziòn · Art. 14 · 1890 / 1990</span>
-          <span class="exhibit-stamp">Exibiciòn Constitucionàlda Literària · Ocean View Archives (Ficciòn)</span>
+          <span class="exhibit-stamp">Literary Constitutional Exhibit · Ocean View Archives (Work of Fiction)</span>
         </div>
         <h3 class="civic-card-title">La Règla de las Doas Paginas — L’Anatomia de la Tirania</h3>
         <div class="gazette-parallel-grid">
@@ -407,15 +399,15 @@
             <p>« En dètzèna annada e a l’Universitàld Nacionàld, cada estudiant examina sus la pagina esquèrra els decrèts originàlds de las tres tiranias (Directori de 1869, regim nazì 1933–1945 e blòc sovietìc 1917–1991) e sus la pagina drèita els registres de las victimas, completàld pel viatge memoriàld gratuìt en tres etapas: Pieralta, Dachau e Auschwitz-Birkenau. »</p>
           </div>
           <div class="gazette-col">
-            <span class="stat-label">Nòta d’Archìu</span>
-            <p>Finanzàld a 100 % pel budgèt d’educaziòn universàlda sensa cap còst per l’estudiant.</p>
+            <span class="stat-label">EN-US</span>
+            <p>“In 10th Grade and at the National University, every student studies on the left-hand page the primary-source decrees of the three tyrannies (1869 Directorate, 1933–1945 Nazi regime, and 1917–1991 Soviet Bloc) and on the right-hand page the forensic victim ledgers — paired with the 100% tuition-free three-stage memorial trip: Pieralta, Dachau, and Auschwitz-Birkenau.”</p>
           </div>
         </div>
       </article>
       <article class="gazette-card">
         <div class="gazette-card-meta">
           <span class="led-headcode">Llei Nacionàlda · Art. 3 (Sòtsòld) · 1949</span>
-          <span class="exhibit-stamp">Exibiciòn Constitucionàlda Literària · Ocean View Archives (Ficciòn)</span>
+          <span class="exhibit-stamp">Literary Constitutional Exhibit · Ocean View Archives (Work of Fiction)</span>
         </div>
         <h3 class="civic-card-title">Llei del Santuari del Sòtsòld e de Non-Extracziòn</h3>
         <div class="gazette-parallel-grid">
@@ -424,8 +416,8 @@
             <p>« Davant l’esclavatge mortàld de las minas d’urani de Jáchymov darrièr la crèsta orientàlda, la vena granìtica profunda a 600 m sota las montanhas del nòrd ès sagelada per sempre sensa extracziòn sota Parc Nacionàld Forestièr. La Republica fonciona a 100 % amb l’idroelectricitàld neta de las gòrjas, el quars pur de La Vena Blanca e la piera alpina. »</p>
           </div>
           <div class="gazette-col">
-            <span class="stat-label">Nòta d’Archìu</span>
-            <p>Votada a l’unanimitàld en 1949 per empachàr tota mina d’urani, gardant intactes el parc forestièr del nòrd e las aigas de las gòrjas.</p>
+            <span class="stat-label">EN-US</span>
+            <p>“Witnessing the lethal slave-labor uranium mines at Jáchymov across the eastern ridge, the deep granite pitchblende and lithium-tin vein 600 m beneath the northern slate mountains is permanently sealed unmined beneath a protected National Forest Park. The Republic powers TPV rail 100% on clean mountain gorge hydroelectricity alongside 99.8%-pure La Vena Blanca optical reef quartz and Alpine stone craft.”</p>
           </div>
         </div>
       </article>
@@ -436,31 +428,31 @@
   <footer class="site-footer">
     <div class="footer-inner">
       <div>
-        <strong>Republica de Valdaura (valdaura.raggiesoft.com)</strong> — Portàld civìc oficiàld d’istòria constitucionàlda, de transpuorts gratuìts TPV e d’aprendissatge del valdauràn — proprietat literària sòrre de Castèld de Pieralta e del romàn The Keys to Pieralta.
+        <strong>Republic of Valdaura (valdaura.raggiesoft.com)</strong> — Official civic, constitutional history, fare-free TPV rail, and national language portal of Republica de Valdaura — companion worldbuilding property to Castèld de Pieralta and The Keys to Pieralta.
       </div>
       <div class="count-locale-note">
-        Las ediziòns en anglés nòrd-americàn (EN-US / EN-CA) e francés canadjàn (FR-CA) sòn ofèrtas a la demanda personàlda de Cuont Benedìt Pier de Valbrun.
+        U.S. English (EN-US), Canadian English (EN-CA), and Canadian French (FR-CA) editions are published at the personal request of Virginia Beach–born Cuont Benedìt Pier de Valbrun.
       </div>
       <ul class="footer-links">
-        <li><a href="/">Acuèld de la Republica</a></li>
-        <li><a href="/history">Istòria e Moneda</a></li>
-        <li><a href="/government">Govèrn e Dignitàld</a></li>
-        <li><a href="/transit">Trens Gratuìts TPV</a></li>
-        <li><a href="/learn">Aprèndre el Valdauràn</a></li>
+        <li><a href="/">Republic Overview</a></li>
+        <li><a href="/history">History &amp; Currency</a></li>
+        <li><a href="/government">Government &amp; Dignity</a></li>
+        <li><a href="/transit">Fare-Free TPV Rail</a></li>
+        <li><a href="/learn">Learn Valdauràn</a></li>
         <li><a href="/learn/lexicon">Lexicòn Valdauràn</a></li>
-        <li><a href="https://pieralta.raggiesoft.com">Visitàr Castèld de Pieralta</a></li>
-        <li><a href="https://books.raggiesoft.com/pieralta">Legìr el Romàn</a></li>
+        <li><a href="https://pieralta.raggiesoft.com">Visit Castèld de Pieralta</a></li>
+        <li><a href="https://books.raggiesoft.com/pieralta">Read the Novel</a></li>
         <li><a href="https://raggiesoft.com">RaggieSoft Home</a></li>
         <li><a href="https://raggiesoft.com/about/privacy">Privacy Policy</a></li>
         <li><a href="https://raggiesoft.com/about/terms">Terms of Service</a></li>
       </ul>
       <p class="fictitious-disclaimer">
-        Avìs de Licéncia e d’Entitàlds Fictivas : El còdi fuont ès jos licéncia MIT ; la pròsa, el lexìc valdauràn e las illustraciòns sòn jos licéncia CC BY-SA 4.0. Republica de Valdaura, Castèld de Pieralta, Puont-Aurel, Casa de Valbrun, Cuont Benedìt Pier de Valbrun, Aureliano Vèrn, TPV, EuroBahn, BohemiaRail, Checkpoint Delta e tots els personatges sòn d’òbras de ficziòn creadas per Michael P. Ragsdale. (Commercial licensing via <a href="https://raggiesoft.com/raggiesoft-media/licensing/commercial">RaggieSoft Media</a>.)
+        Licensing &amp; Fictitious Entities Notice: Source code is licensed under the MIT License; narrative prose, conlang lexicon, and original illustrations are licensed under CC BY-SA 4.0. Republica de Valdaura, Castèld de Pieralta, Puont-Aurel, Casa de Valbrun, Cuont Benedìt Pier de Valbrun, First Director Aureliano Vèrn, TPV, EuroBahn, BohemiaRail, Checkpoint Delta, and all characters and agencies are works of fiction created by Michael P. Ragsdale. Real historical eras and memorials are referenced respectfully for civic and educational context. (Commercial licensing via <a href="https://raggiesoft.com/raggiesoft-media/licensing/commercial">RaggieSoft Media</a>.)
       </p>
     </div>
   </footer>
 
-  <script src="/assets/client.8c75c7a87b.js" defer></script>
-  <script src="https://assets.raggiesoft.com/common/js/raggiesoft-network.js?v=20261214c" defer></script>
+  <script src="/assets/client.076ebbb4c2.js" defer></script>
+  <script src="https://assets.raggiesoft.com/common/js/raggiesoft-network.js?v=20261214e" defer></script>
 </body>
 </html>

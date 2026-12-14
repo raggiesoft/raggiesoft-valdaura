@@ -26,52 +26,16 @@
   },
   "locales": [
     {
-      "code": "x-valdauran",
-      "nativeName": "Valdauràn",
-      "urlPrefix": "/x-valdauran",
-      "officialStatus": "official"
-    },
-    {
-      "code": "en-gb",
-      "nativeName": "English (UK)",
-      "urlPrefix": "/en-gb",
-      "officialStatus": "official"
-    },
-    {
-      "code": "de",
-      "nativeName": "Deutsch",
-      "urlPrefix": "/de",
-      "officialStatus": "official"
-    },
-    {
-      "code": "fr",
-      "nativeName": "Français",
-      "urlPrefix": "/fr",
-      "officialStatus": "official"
-    },
-    {
       "code": "en-us",
       "nativeName": "English (US)",
       "urlPrefix": "/en-us",
-      "officialStatus": "count-guest"
+      "officialStatus": "primary-default"
     },
     {
-      "code": "en-ca",
-      "nativeName": "English (CA)",
-      "urlPrefix": "/en-ca",
-      "officialStatus": "count-guest"
-    },
-    {
-      "code": "fr-ca",
-      "nativeName": "Français (CA)",
-      "urlPrefix": "/fr-ca",
-      "officialStatus": "count-guest"
-    },
-    {
-      "code": "la",
-      "nativeName": "Latina (Romana)",
-      "urlPrefix": "/la",
-      "officialStatus": "classical-heritage"
+      "code": "x-valdauran",
+      "nativeName": "Valdauràn",
+      "urlPrefix": "/x-valdauran",
+      "officialStatus": "official-lore"
     }
   ],
   "allLanguages": [
