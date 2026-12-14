@@ -1,0 +1,3676 @@
+{
+  "schemaVersion": "2.0.0",
+  "segmentId": "corpus-01-people-and-greetings",
+  "title": "People, Family & Greetings",
+  "entryCount": 47,
+  "entries": [
+    {
+      "id": "sister",
+      "cat": "family",
+      "valdauran": "Sorèlda",
+      "phonetic": "soh-RÈL-dah",
+      "ipa": "/sorˈɛlda/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "Sorèldas",
+      "latin": "Soror / *Sorella (R2: -LL- -> -LD-)",
+      "regionalNote": "Demonstrates Valdauràn Rule 2 medial lateral fortification (*sorella -> sorèlda).",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Sorèldas",
+          "sorelda",
+          "Sorèlda"
+        ],
+        "en-us": [
+          "sisters",
+          "sibling",
+          "older sister",
+          "younger sister",
+          "big sister",
+          "little sister",
+          "sister"
+        ],
+        "en-gb": [
+          "sisters",
+          "sibling",
+          "elder sister",
+          "younger sister",
+          "sister"
+        ],
+        "en-ca": [
+          "sisters",
+          "sibling",
+          "older sister",
+          "younger sister",
+          "sister"
+        ],
+        "de": [
+          "Schwester",
+          "Schwestern",
+          "die Schwester"
+        ],
+        "fr": [
+          "soeur",
+          "soeurs",
+          "sœurs",
+          "la sœur",
+          "la soeur",
+          "sœur"
+        ],
+        "fr-ca": [
+          "soeur",
+          "soeurs",
+          "sœurs",
+          "grande soeur",
+          "petite soeur",
+          "la sœur",
+          "la soeur",
+          "sœur"
+        ],
+        "cs": [
+          "sestry",
+          "sestřička",
+          "sestra"
+        ],
+        "la": [
+          "sorores",
+          "sororis",
+          "soror, sororis"
+        ]
+      },
+      "meanings": {
+        "en-us": "sister",
+        "en-gb": "sister",
+        "en-ca": "sister",
+        "de": "die Schwester",
+        "fr": "la sœur",
+        "fr-ca": "la sœur",
+        "cs": "sestra",
+        "la": "soror, sororis (f.)"
+      },
+      "exampleValdauran": "Las quatre sorèldas Thibault parlàn francés de Sherbrooke cada dzòrn.",
+      "examples": {
+        "en-us": "The four Thibault sisters speak Sherbrooke French every single day.",
+        "en-gb": "The four Thibault sisters speak Sherbrooke French every single day.",
+        "en-ca": "The four Thibault sisters speak Sherbrooke French every single day.",
+        "de": "Die vier Thibault-Schwestern sprechen jeden Tag Französisch aus Sherbrooke.",
+        "fr": "Les quatre sœurs Thibault parlent le français de Sherbrooke chaque jour.",
+        "fr-ca": "Les quatre sœurs Thibault parlent le français de Sherbrooke à tous les jours.",
+        "cs": "Čtyři sestry Thibaultovy mluví každý den francouzštinou ze Sherbrooke.",
+        "la": "Quattuor sorores Thibaultianae cotidie sermone Gallico Sherbrookensi loquuntur."
+      }
+    },
+    {
+      "id": "brother",
+      "cat": "family",
+      "valdauran": "Fraire",
+      "phonetic": "FRAY-reh",
+      "ipa": "/fraˈire/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "Fraires",
+      "latin": "Frater / Fratrem (R1 + R3)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Fraires",
+          "fraire",
+          "Fraire"
+        ],
+        "en-us": [
+          "brothers",
+          "older brother",
+          "younger brother",
+          "bro",
+          "brother"
+        ],
+        "en-gb": [
+          "brother",
+          "brothers"
+        ],
+        "en-ca": [
+          "brother",
+          "brothers"
+        ],
+        "de": [
+          "Bruder",
+          "Brüder",
+          "Brueder",
+          "der Bruder",
+          "Brudern"
+        ],
+        "fr": [
+          "frere",
+          "freres",
+          "frères",
+          "le frère",
+          "frère"
+        ],
+        "fr-ca": [
+          "frere",
+          "freres",
+          "frères",
+          "le frère",
+          "frère"
+        ],
+        "cs": [
+          "bratři",
+          "bráška",
+          "bratr"
+        ],
+        "la": [
+          "fratres",
+          "fratris",
+          "frater, fratris"
+        ]
+      },
+      "meanings": {
+        "en-us": "brother",
+        "en-gb": "brother",
+        "en-ca": "brother",
+        "de": "der Bruder",
+        "fr": "le frère",
+        "fr-ca": "le frère",
+        "cs": "bratr",
+        "la": "frater, fratris (m.)"
+      },
+      "exampleValdauran": "Els tres fraires Lawson velhan sus tota la familha.",
+      "examples": {
+        "en-us": "The three Lawson brothers look after the entire household together.",
+        "en-gb": "The three Lawson brothers look after the entire household together.",
+        "en-ca": "The three Lawson brothers look after the whole family together.",
+        "de": "Die drei Lawson-Brüder kümmern sich gemeinsam um die ganze Familie.",
+        "fr": "Les trois frères Lawson veillent ensemble sur toute la famille.",
+        "fr-ca": "Les trois frères Lawson veillent ensemble sur toute la famille.",
+        "cs": "Tři bratři Lawsonové se společně starají o celou rodinu.",
+        "la": "Tres fratres Lawsoniani totam familiam concorditer curant."
+      }
+    },
+    {
+      "id": "twin",
+      "cat": "family",
+      "valdauran": "Dzemèld / Dzemèlda",
+      "phonetic": "dzeh-MÈLD / dzeh-MÈL-dah",
+      "ipa": "/dzemˈɛld / dzemˈɛlda/",
+      "pos": "n.",
+      "gender": "",
+      "plural": "Dzemèlds",
+      "latin": "Gemellus / Gemella (R1 + R2 + R6)",
+      "regionalNote": "Rule 2 hardens Latin -LL- to -LD (Gemellus -> Dzemèld); Ben and Lucy are birthday twins (April 3).",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Dzemèlds",
+          "dzemeld / dzemelda",
+          "Dzemèld",
+          "Dzemèlda"
+        ],
+        "en-us": [
+          "twins",
+          "birthday twin",
+          "birthday twins",
+          "twin"
+        ],
+        "en-gb": [
+          "twin",
+          "twins"
+        ],
+        "en-ca": [
+          "twin",
+          "twins"
+        ],
+        "de": [
+          "Zwilling",
+          "Zwillinge",
+          "der Zwilling"
+        ],
+        "fr": [
+          "jumeau",
+          "jumelle",
+          "jumeaux",
+          "jumelles",
+          "le jumeau",
+          "jumeaus",
+          "la jumelle"
+        ],
+        "fr-ca": [
+          "jumeau",
+          "jumelle",
+          "jumeaux",
+          "jumeaux de fête",
+          "le jumeau",
+          "jumeaus",
+          "la jumelle",
+          "jumelles"
+        ],
+        "cs": [
+          "dvojče",
+          "dvojčata"
+        ],
+        "la": [
+          "gemellus",
+          "gemella"
+        ]
+      },
+      "meanings": {
+        "en-us": "twin",
+        "en-gb": "twin",
+        "en-ca": "twin",
+        "de": "der Zwilling",
+        "fr": "le jumeau / la jumelle",
+        "fr-ca": "le jumeau / la jumelle (jumeaux de fête)",
+        "cs": "dvojče",
+        "la": "gemellus / gemella"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Dzemèld / Dzemèlda » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"twin\" (\"Dzemèld / Dzemèlda\").",
+        "en-gb": "In everyday speech, we use \"twin\" (\"Dzemèld / Dzemèlda\").",
+        "en-ca": "In everyday conversation, we use \"twin\" (\"Dzemèld / Dzemèlda\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Zwilling“ (« Dzemèld / Dzemèlda »).",
+        "fr": "Dans la vie courante, on emploie « le jumeau » (« Dzemèld / Dzemèlda »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le jumeau » (« Dzemèld / Dzemèlda »).",
+        "cs": "V každodenní řeči používáme výraz „dvojče“ (« Dzemèld / Dzemèlda »).",
+        "la": "In sermone cotidiano vocabulum « gemellus » (« Dzemèld / Dzemèlda ») usurpamus."
+      }
+    },
+    {
+      "id": "mother",
+      "cat": "family",
+      "valdauran": "Maire",
+      "phonetic": "MAY-reh",
+      "ipa": "/maˈire/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "Maires",
+      "latin": "Mater / Matrem (R1)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Maires",
+          "maire",
+          "Maire"
+        ],
+        "en-us": [
+          "mom",
+          "mama",
+          "mothers",
+          "mother",
+          "moms"
+        ],
+        "en-gb": [
+          "mum",
+          "mummy",
+          "mothers",
+          "mother",
+          "mums"
+        ],
+        "en-ca": [
+          "mom",
+          "mum",
+          "mothers",
+          "mother",
+          "moms"
+        ],
+        "de": [
+          "Mutter",
+          "Mütter",
+          "die Mutter",
+          "Muttern"
+        ],
+        "fr": [
+          "mere",
+          "maman",
+          "mères",
+          "la mère",
+          "mère",
+          "mamans"
+        ],
+        "fr-ca": [
+          "mere",
+          "maman",
+          "mères",
+          "la mère",
+          "mère",
+          "mamans"
+        ],
+        "cs": [
+          "maminka",
+          "matky",
+          "matka"
+        ],
+        "la": [
+          "matris",
+          "matres",
+          "mater, matris"
+        ]
+      },
+      "meanings": {
+        "en-us": "mother / mom",
+        "en-gb": "mother / mum",
+        "en-ca": "mother / mom",
+        "de": "die Mutter",
+        "fr": "la mère / maman",
+        "fr-ca": "la mère / maman",
+        "cs": "matka / maminka",
+        "la": "mater, matris (f.)"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Maire » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"mother\" (\"Maire\").",
+        "en-gb": "In everyday speech, we use \"mother\" (\"Maire\").",
+        "en-ca": "In everyday conversation, we use \"mother\" (\"Maire\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „die Mutter“ (« Maire »).",
+        "fr": "Dans la vie courante, on emploie « la mère » (« Maire »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « la mère » (« Maire »).",
+        "cs": "V každodenní řeči používáme výraz „matka“ (« Maire »).",
+        "la": "In sermone cotidiano vocabulum « mater, matris (f.) » (« Maire ») usurpamus."
+      }
+    },
+    {
+      "id": "father",
+      "cat": "family",
+      "valdauran": "Paire",
+      "phonetic": "PAY-reh",
+      "ipa": "/paˈire/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "Paires",
+      "latin": "Pater / Patrem (R1)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Paires",
+          "paire",
+          "Paire"
+        ],
+        "en-us": [
+          "dad",
+          "daddy",
+          "fathers",
+          "father",
+          "dads"
+        ],
+        "en-gb": [
+          "dad",
+          "daddy",
+          "fathers",
+          "father",
+          "dads"
+        ],
+        "en-ca": [
+          "dad",
+          "fathers",
+          "father",
+          "dads"
+        ],
+        "de": [
+          "Vater",
+          "Väter",
+          "der Vater",
+          "Vatern"
+        ],
+        "fr": [
+          "pere",
+          "papa",
+          "pères",
+          "le père",
+          "père",
+          "papas"
+        ],
+        "fr-ca": [
+          "pere",
+          "papa",
+          "p’pa",
+          "le père",
+          "père",
+          "pères",
+          "papas"
+        ],
+        "cs": [
+          "tatínek",
+          "otcové",
+          "otec"
+        ],
+        "la": [
+          "patris",
+          "patres",
+          "pater, patris"
+        ]
+      },
+      "meanings": {
+        "en-us": "father / dad",
+        "en-gb": "father / dad",
+        "en-ca": "father / dad",
+        "de": "der Vater",
+        "fr": "le père / papa",
+        "fr-ca": "le père / papa (p’pa)",
+        "cs": "otec / tatínek",
+        "la": "pater, patris (m.)"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Paire » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"father\" (\"Paire\").",
+        "en-gb": "In everyday speech, we use \"father\" (\"Paire\").",
+        "en-ca": "In everyday conversation, we use \"father\" (\"Paire\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Vater“ (« Paire »).",
+        "fr": "Dans la vie courante, on emploie « le père » (« Paire »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le père » (« Paire »).",
+        "cs": "V každodenní řeči používáme výraz „otec“ (« Paire »).",
+        "la": "In sermone cotidiano vocabulum « pater, patris (m.) » (« Paire ») usurpamus."
+      }
+    },
+    {
+      "id": "parents",
+      "cat": "family",
+      "valdauran": "Parènts",
+      "phonetic": "pah-RÈNTS",
+      "ipa": "/parˈɛnts/",
+      "pos": "n.m.pl.",
+      "gender": "",
+      "plural": "Parènts",
+      "latin": "Parentes (R1 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Parènts",
+          "parents"
+        ],
+        "en-us": [
+          "parents",
+          "parentses"
+        ],
+        "en-gb": [
+          "parents",
+          "parentses"
+        ],
+        "en-ca": [
+          "parents",
+          "parentses"
+        ],
+        "de": [
+          "die Eltern",
+          "Eltern",
+          "Elterne"
+        ],
+        "fr": [
+          "les parents",
+          "parents"
+        ],
+        "fr-ca": [
+          "les parents",
+          "parents"
+        ],
+        "cs": [
+          "rodiče"
+        ],
+        "la": [
+          "parentes"
+        ]
+      },
+      "meanings": {
+        "en-us": "parents",
+        "en-gb": "parents",
+        "en-ca": "parents",
+        "de": "die Eltern",
+        "fr": "les parents",
+        "fr-ca": "les parents",
+        "cs": "rodiče",
+        "la": "parentes (m.pl.)"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Parènts » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"parents\" (\"Parènts\").",
+        "en-gb": "In everyday speech, we use \"parents\" (\"Parènts\").",
+        "en-ca": "In everyday conversation, we use \"parents\" (\"Parènts\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „die Eltern“ (« Parènts »).",
+        "fr": "Dans la vie courante, on emploie « les parents » (« Parènts »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « les parents » (« Parènts »).",
+        "cs": "V každodenní řeči používáme výraz „rodiče“ (« Parènts »).",
+        "la": "In sermone cotidiano vocabulum « parentes (m.pl.) » (« Parènts ») usurpamus."
+      }
+    },
+    {
+      "id": "grandfather",
+      "cat": "family",
+      "valdauran": "Grand-paire",
+      "phonetic": "GRAHND PAY-reh",
+      "ipa": "/ɡrand-paˈire/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "Grand-paires",
+      "latin": "Grandis Pater (R1)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Grand-paires",
+          "grand-paire",
+          "Grand-paire"
+        ],
+        "en-us": [
+          "grandpa",
+          "granddad",
+          "great-grandfather",
+          "grandfather",
+          "grandfathers",
+          "grandpas"
+        ],
+        "en-gb": [
+          "grandfather",
+          "grandfathers",
+          "granddad",
+          "granddads"
+        ],
+        "en-ca": [
+          "grandfather",
+          "grandfathers",
+          "grandpa",
+          "grandpas"
+        ],
+        "de": [
+          "der Großvater",
+          "Großvater",
+          "Großvatern",
+          "Opa",
+          "Opae"
+        ],
+        "fr": [
+          "le grand-père",
+          "grand-père",
+          "grand-pères",
+          "papy",
+          "papys"
+        ],
+        "fr-ca": [
+          "le grand-père",
+          "grand-père",
+          "grand-pères",
+          "grand-papa",
+          "grand-papas"
+        ],
+        "cs": [
+          "dědeček"
+        ],
+        "la": [
+          "avus, avi"
+        ]
+      },
+      "meanings": {
+        "en-us": "grandfather / grandpa",
+        "en-gb": "grandfather / granddad",
+        "en-ca": "grandfather / grandpa",
+        "de": "der Großvater / Opa",
+        "fr": "le grand-père / papy",
+        "fr-ca": "le grand-père / grand-papa",
+        "cs": "dědeček",
+        "la": "avus, avi (m.)"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Grand-paire » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"grandfather\" (\"Grand-paire\").",
+        "en-gb": "In everyday speech, we use \"grandfather\" (\"Grand-paire\").",
+        "en-ca": "In everyday conversation, we use \"grandfather\" (\"Grand-paire\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Großvater“ (« Grand-paire »).",
+        "fr": "Dans la vie courante, on emploie « le grand-père » (« Grand-paire »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le grand-père » (« Grand-paire »).",
+        "cs": "V každodenní řeči používáme výraz „dědeček“ (« Grand-paire »).",
+        "la": "In sermone cotidiano vocabulum « avus, avi (m.) » (« Grand-paire ») usurpamus."
+      }
+    },
+    {
+      "id": "aunt",
+      "cat": "family",
+      "valdauran": "Tanta",
+      "phonetic": "TAHN-tah",
+      "ipa": "/tˈanta/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "Tantas",
+      "latin": "Amita -> *Tanta",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Tantas",
+          "tanta",
+          "Tanta"
+        ],
+        "en-us": [
+          "aunts",
+          "auntie",
+          "aunt"
+        ],
+        "en-gb": [
+          "aunt",
+          "aunts"
+        ],
+        "en-ca": [
+          "aunt",
+          "aunts"
+        ],
+        "de": [
+          "die Tante",
+          "Tante",
+          "Tanten"
+        ],
+        "fr": [
+          "la tante",
+          "tante",
+          "tantes"
+        ],
+        "fr-ca": [
+          "matante",
+          "tantes",
+          "la tante",
+          "tante"
+        ],
+        "cs": [
+          "teta"
+        ],
+        "la": [
+          "amita",
+          "matertera"
+        ]
+      },
+      "meanings": {
+        "en-us": "aunt",
+        "en-gb": "aunt",
+        "en-ca": "aunt",
+        "de": "die Tante",
+        "fr": "la tante",
+        "fr-ca": "la tante (fam. matante)",
+        "cs": "teta",
+        "la": "amita / matertera (f.)"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Tanta » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"aunt\" (\"Tanta\").",
+        "en-gb": "In everyday speech, we use \"aunt\" (\"Tanta\").",
+        "en-ca": "In everyday conversation, we use \"aunt\" (\"Tanta\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „die Tante“ (« Tanta »).",
+        "fr": "Dans la vie courante, on emploie « la tante » (« Tanta »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « la tante (fam. matante) » (« Tanta »).",
+        "cs": "V každodenní řeči používáme výraz „teta“ (« Tanta »).",
+        "la": "In sermone cotidiano vocabulum « amita » (« Tanta ») usurpamus."
+      }
+    },
+    {
+      "id": "son",
+      "cat": "family",
+      "valdauran": "Fild",
+      "phonetic": "FEELD",
+      "ipa": "/fˈild/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "Filds",
+      "latin": "Filius (R1 + R2)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Filds",
+          "fild",
+          "Fild"
+        ],
+        "en-us": [
+          "son",
+          "sons"
+        ],
+        "en-gb": [
+          "son",
+          "sons"
+        ],
+        "en-ca": [
+          "son",
+          "sons"
+        ],
+        "de": [
+          "der Sohn",
+          "Sohn",
+          "Sohne"
+        ],
+        "fr": [
+          "le fils",
+          "fils"
+        ],
+        "fr-ca": [
+          "le fils",
+          "fils"
+        ],
+        "cs": [
+          "syn"
+        ],
+        "la": [
+          "filius, filii"
+        ]
+      },
+      "meanings": {
+        "en-us": "son",
+        "en-gb": "son",
+        "en-ca": "son",
+        "de": "der Sohn",
+        "fr": "le fils",
+        "fr-ca": "le fils",
+        "cs": "syn",
+        "la": "filius, filii (m.)"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Fild » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"son\" (\"Fild\").",
+        "en-gb": "In everyday speech, we use \"son\" (\"Fild\").",
+        "en-ca": "In everyday conversation, we use \"son\" (\"Fild\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Sohn“ (« Fild »).",
+        "fr": "Dans la vie courante, on emploie « le fils » (« Fild »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le fils » (« Fild »).",
+        "cs": "V každodenní řeči používáme výraz „syn“ (« Fild »).",
+        "la": "In sermone cotidiano vocabulum « filius, filii (m.) » (« Fild ») usurpamus."
+      }
+    },
+    {
+      "id": "daughter",
+      "cat": "family",
+      "valdauran": "Filha",
+      "phonetic": "FEE-lyah",
+      "ipa": "/fˈiʎa/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "Filhas",
+      "latin": "Filia",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Filhas",
+          "filha",
+          "Filha"
+        ],
+        "en-us": [
+          "daughter",
+          "daughters"
+        ],
+        "en-gb": [
+          "daughter",
+          "daughters"
+        ],
+        "en-ca": [
+          "daughter",
+          "daughters"
+        ],
+        "de": [
+          "die Tochter",
+          "Tochter",
+          "Tochtern"
+        ],
+        "fr": [
+          "la fille",
+          "fille",
+          "filles"
+        ],
+        "fr-ca": [
+          "la fille",
+          "fille",
+          "filles"
+        ],
+        "cs": [
+          "dcera"
+        ],
+        "la": [
+          "filia, filiae"
+        ]
+      },
+      "meanings": {
+        "en-us": "daughter",
+        "en-gb": "daughter",
+        "en-ca": "daughter",
+        "de": "die Tochter",
+        "fr": "la fille",
+        "fr-ca": "la fille",
+        "cs": "dcera",
+        "la": "filia, filiae (f.)"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Filha » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"daughter\" (\"Filha\").",
+        "en-gb": "In everyday speech, we use \"daughter\" (\"Filha\").",
+        "en-ca": "In everyday conversation, we use \"daughter\" (\"Filha\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „die Tochter“ (« Filha »).",
+        "fr": "Dans la vie courante, on emploie « la fille » (« Filha »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « la fille » (« Filha »).",
+        "cs": "V každodenní řeči používáme výraz „dcera“ (« Filha »).",
+        "la": "In sermone cotidiano vocabulum « filia, filiae (f.) » (« Filha ») usurpamus."
+      }
+    },
+    {
+      "id": "husband",
+      "cat": "family",
+      "valdauran": "Marìd",
+      "phonetic": "mah-RÌD",
+      "ipa": "/marˈid/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "Marìds",
+      "latin": "Maritus (R1 + R5 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Marìds",
+          "marid",
+          "Marìd"
+        ],
+        "en-us": [
+          "husband",
+          "husbands"
+        ],
+        "en-gb": [
+          "husband",
+          "husbands"
+        ],
+        "en-ca": [
+          "husband",
+          "husbands"
+        ],
+        "de": [
+          "der Ehemann",
+          "Ehemann",
+          "Ehemanne",
+          "Mann",
+          "Manne"
+        ],
+        "fr": [
+          "le mari",
+          "mari",
+          "maris",
+          "l’époux",
+          "époux"
+        ],
+        "fr-ca": [
+          "le mari",
+          "mari",
+          "maris",
+          "le conjoint",
+          "conjoint",
+          "conjoints"
+        ],
+        "cs": [
+          "manžel"
+        ],
+        "la": [
+          "maritus, mariti"
+        ]
+      },
+      "meanings": {
+        "en-us": "husband",
+        "en-gb": "husband",
+        "en-ca": "husband",
+        "de": "der Ehemann / Mann",
+        "fr": "le mari / l’époux",
+        "fr-ca": "le mari / le conjoint",
+        "cs": "manžel",
+        "la": "maritus, mariti (m.)"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Marìd » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"husband\" (\"Marìd\").",
+        "en-gb": "In everyday speech, we use \"husband\" (\"Marìd\").",
+        "en-ca": "In everyday conversation, we use \"husband\" (\"Marìd\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Ehemann“ (« Marìd »).",
+        "fr": "Dans la vie courante, on emploie « le mari » (« Marìd »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le mari » (« Marìd »).",
+        "cs": "V každodenní řeči používáme výraz „manžel“ (« Marìd »).",
+        "la": "In sermone cotidiano vocabulum « maritus, mariti (m.) » (« Marìd ») usurpamus."
+      }
+    },
+    {
+      "id": "wife",
+      "cat": "family",
+      "valdauran": "Espoza",
+      "phonetic": "eh-SPOH-zah",
+      "ipa": "/espˈoza/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "Espozas",
+      "latin": "Sponsa",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Espozas",
+          "espoza",
+          "Espoza"
+        ],
+        "en-us": [
+          "wives",
+          "spouse",
+          "wife",
+          "wifes"
+        ],
+        "en-gb": [
+          "wife",
+          "wifes"
+        ],
+        "en-ca": [
+          "wife",
+          "wifes"
+        ],
+        "de": [
+          "die Ehefrau",
+          "Ehefrau",
+          "Ehefraue",
+          "Frau",
+          "Fraue"
+        ],
+        "fr": [
+          "la femme",
+          "femme",
+          "femmes",
+          "l’épouse",
+          "épouse",
+          "épouses"
+        ],
+        "fr-ca": [
+          "la femme",
+          "femme",
+          "femmes",
+          "la conjointe",
+          "conjointe",
+          "conjointes"
+        ],
+        "cs": [
+          "manželka"
+        ],
+        "la": [
+          "uxor, uxoris"
+        ]
+      },
+      "meanings": {
+        "en-us": "wife",
+        "en-gb": "wife",
+        "en-ca": "wife",
+        "de": "die Ehefrau / Frau",
+        "fr": "la femme / l’épouse",
+        "fr-ca": "la femme / la conjointe",
+        "cs": "manželka",
+        "la": "uxor, uxoris (f.)"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Espoza » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"wife\" (\"Espoza\").",
+        "en-gb": "In everyday speech, we use \"wife\" (\"Espoza\").",
+        "en-ca": "In everyday conversation, we use \"wife\" (\"Espoza\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „die Ehefrau“ (« Espoza »).",
+        "fr": "Dans la vie courante, on emploie « la femme » (« Espoza »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « la femme » (« Espoza »).",
+        "cs": "V každodenní řeči používáme výraz „manželka“ (« Espoza »).",
+        "la": "In sermone cotidiano vocabulum « uxor, uxoris (f.) » (« Espoza ») usurpamus."
+      }
+    },
+    {
+      "id": "nephew",
+      "cat": "family",
+      "valdauran": "Nebòd",
+      "phonetic": "neh-BÒD",
+      "ipa": "/nebˈɔd/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "Nebòds",
+      "latin": "Nepotem (R1 + R5 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Nebòds",
+          "nebod",
+          "Nebòd"
+        ],
+        "en-us": [
+          "nephew",
+          "nephews"
+        ],
+        "en-gb": [
+          "nephew",
+          "nephews"
+        ],
+        "en-ca": [
+          "nephew",
+          "nephews"
+        ],
+        "de": [
+          "der Neffe",
+          "Neffe",
+          "Neffen"
+        ],
+        "fr": [
+          "le neveu",
+          "neveu",
+          "neveus"
+        ],
+        "fr-ca": [
+          "le neveu",
+          "neveu",
+          "neveus"
+        ],
+        "cs": [
+          "synovec"
+        ],
+        "la": [
+          "nepos, nepotis"
+        ]
+      },
+      "meanings": {
+        "en-us": "nephew",
+        "en-gb": "nephew",
+        "en-ca": "nephew",
+        "de": "der Neffe",
+        "fr": "le neveu",
+        "fr-ca": "le neveu",
+        "cs": "synovec",
+        "la": "nepos, nepotis (m.)"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Nebòd » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"nephew\" (\"Nebòd\").",
+        "en-gb": "In everyday speech, we use \"nephew\" (\"Nebòd\").",
+        "en-ca": "In everyday conversation, we use \"nephew\" (\"Nebòd\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Neffe“ (« Nebòd »).",
+        "fr": "Dans la vie courante, on emploie « le neveu » (« Nebòd »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le neveu » (« Nebòd »).",
+        "cs": "V každodenní řeči používáme výraz „synovec“ (« Nebòd »).",
+        "la": "In sermone cotidiano vocabulum « nepos, nepotis (m.) » (« Nebòd ») usurpamus."
+      }
+    },
+    {
+      "id": "niece",
+      "cat": "family",
+      "valdauran": "Neboda",
+      "phonetic": "neh-BOH-dah",
+      "ipa": "/nebˈoda/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "Nebodas",
+      "latin": "Nepota (R5)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Nebodas",
+          "neboda",
+          "Neboda"
+        ],
+        "en-us": [
+          "niece",
+          "nieces"
+        ],
+        "en-gb": [
+          "niece",
+          "nieces"
+        ],
+        "en-ca": [
+          "niece",
+          "nieces"
+        ],
+        "de": [
+          "die Nichte",
+          "Nichte",
+          "Nichten"
+        ],
+        "fr": [
+          "la nièce",
+          "nièce",
+          "nièces"
+        ],
+        "fr-ca": [
+          "la nièce",
+          "nièce",
+          "nièces"
+        ],
+        "cs": [
+          "neteř"
+        ],
+        "la": [
+          "neptis, neptis"
+        ]
+      },
+      "meanings": {
+        "en-us": "niece",
+        "en-gb": "niece",
+        "en-ca": "niece",
+        "de": "die Nichte",
+        "fr": "la nièce",
+        "fr-ca": "la nièce",
+        "cs": "neteř",
+        "la": "neptis, neptis (f.)"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Neboda » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"niece\" (\"Neboda\").",
+        "en-gb": "In everyday speech, we use \"niece\" (\"Neboda\").",
+        "en-ca": "In everyday conversation, we use \"niece\" (\"Neboda\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „die Nichte“ (« Neboda »).",
+        "fr": "Dans la vie courante, on emploie « la nièce » (« Neboda »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « la nièce » (« Neboda »).",
+        "cs": "V každodenní řeči používáme výraz „neteř“ (« Neboda »).",
+        "la": "In sermone cotidiano vocabulum « neptis, neptis (f.) » (« Neboda ») usurpamus."
+      }
+    },
+    {
+      "id": "child-kid",
+      "cat": "family",
+      "valdauran": "Enfànt",
+      "phonetic": "ehn-FÀNT",
+      "ipa": "/enfˈant/",
+      "pos": "n.",
+      "gender": "",
+      "plural": "Enfànts",
+      "latin": "Infantem (R1 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Enfànts",
+          "enfant",
+          "Enfànt"
+        ],
+        "en-us": [
+          "children",
+          "kid",
+          "kids",
+          "child",
+          "childs"
+        ],
+        "en-gb": [
+          "child",
+          "childs"
+        ],
+        "en-ca": [
+          "child",
+          "childs"
+        ],
+        "de": [
+          "Kind",
+          "Kinder",
+          "das Kind",
+          "Kinde"
+        ],
+        "fr": [
+          "l’enfant",
+          "enfant",
+          "enfants"
+        ],
+        "fr-ca": [
+          "l’enfant",
+          "enfant",
+          "enfants"
+        ],
+        "cs": [
+          "dítě"
+        ],
+        "la": [
+          "infans",
+          "puer"
+        ]
+      },
+      "meanings": {
+        "en-us": "child",
+        "en-gb": "child",
+        "en-ca": "child",
+        "de": "das Kind",
+        "fr": "l’enfant",
+        "fr-ca": "l’enfant",
+        "cs": "dítě",
+        "la": "infans / puer"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Enfànt » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"child\" (\"Enfànt\").",
+        "en-gb": "In everyday speech, we use \"child\" (\"Enfànt\").",
+        "en-ca": "In everyday conversation, we use \"child\" (\"Enfànt\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „das Kind“ (« Enfànt »).",
+        "fr": "Dans la vie courante, on emploie « l’enfant » (« Enfànt »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « l’enfant » (« Enfànt »).",
+        "cs": "V každodenní řeči používáme výraz „dítě“ (« Enfànt »).",
+        "la": "In sermone cotidiano vocabulum « infans » (« Enfànt ») usurpamus."
+      }
+    },
+    {
+      "id": "baby",
+      "cat": "family",
+      "valdauran": "Nenòn",
+      "phonetic": "neh-NÒN",
+      "ipa": "/nenˈɔn/",
+      "pos": "n.",
+      "gender": "",
+      "plural": "Nenòns",
+      "latin": "Ninnus (R6)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Nenòns",
+          "nenon",
+          "Nenòn"
+        ],
+        "en-us": [
+          "babies",
+          "infant",
+          "toddler",
+          "baby",
+          "infants"
+        ],
+        "en-gb": [
+          "baby",
+          "babies",
+          "infant",
+          "infants"
+        ],
+        "en-ca": [
+          "baby",
+          "babies",
+          "infant",
+          "infants"
+        ],
+        "de": [
+          "das Baby",
+          "Baby",
+          "Babye",
+          "der Säugling",
+          "Säugling",
+          "Säuglinge"
+        ],
+        "fr": [
+          "le bébé",
+          "bébé",
+          "bébés",
+          "le nourrisson",
+          "nourrisson",
+          "nourrissons"
+        ],
+        "fr-ca": [
+          "le bébé",
+          "bébé",
+          "bébés",
+          "le nourrisson",
+          "nourrisson",
+          "nourrissons"
+        ],
+        "cs": [
+          "miminko",
+          "kojenec"
+        ],
+        "la": [
+          "infans parvulus"
+        ]
+      },
+      "meanings": {
+        "en-us": "baby / infant",
+        "en-gb": "baby / infant",
+        "en-ca": "baby / infant",
+        "de": "das Baby / der Säugling",
+        "fr": "le bébé / le nourrisson",
+        "fr-ca": "le bébé / le nourrisson",
+        "cs": "miminko / kojenec",
+        "la": "infans parvulus"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Nenòn » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"baby\" (\"Nenòn\").",
+        "en-gb": "In everyday speech, we use \"baby\" (\"Nenòn\").",
+        "en-ca": "In everyday conversation, we use \"baby\" (\"Nenòn\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „das Baby“ (« Nenòn »).",
+        "fr": "Dans la vie courante, on emploie « le bébé » (« Nenòn »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le bébé » (« Nenòn »).",
+        "cs": "V každodenní řeči používáme výraz „miminko“ (« Nenòn »).",
+        "la": "In sermone cotidiano vocabulum « infans parvulus » (« Nenòn ») usurpamus."
+      }
+    },
+    {
+      "id": "boy",
+      "cat": "family",
+      "valdauran": "Garsòn",
+      "phonetic": "gahr-SÒN",
+      "ipa": "/ɡarsˈɔn/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "Garsòns",
+      "latin": "*Wurkio -> Garsòn (R6)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Garsòns",
+          "garson",
+          "Garsòn"
+        ],
+        "en-us": [
+          "boy",
+          "boys"
+        ],
+        "en-gb": [
+          "boy",
+          "boys"
+        ],
+        "en-ca": [
+          "boy",
+          "boys"
+        ],
+        "de": [
+          "der Junge",
+          "Junge",
+          "Jungen",
+          "Bub",
+          "Bube"
+        ],
+        "fr": [
+          "le garçon",
+          "garçon",
+          "garçons"
+        ],
+        "fr-ca": [
+          "le garçon",
+          "garçon",
+          "garçons"
+        ],
+        "cs": [
+          "chlapec",
+          "kluk"
+        ],
+        "la": [
+          "puer, pueri"
+        ]
+      },
+      "meanings": {
+        "en-us": "boy",
+        "en-gb": "boy",
+        "en-ca": "boy",
+        "de": "der Junge / Bub",
+        "fr": "le garçon",
+        "fr-ca": "le garçon",
+        "cs": "chlapec / kluk",
+        "la": "puer, pueri (m.)"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Garsòn » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"boy\" (\"Garsòn\").",
+        "en-gb": "In everyday speech, we use \"boy\" (\"Garsòn\").",
+        "en-ca": "In everyday conversation, we use \"boy\" (\"Garsòn\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Junge“ (« Garsòn »).",
+        "fr": "Dans la vie courante, on emploie « le garçon » (« Garsòn »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le garçon » (« Garsòn »).",
+        "cs": "V každodenní řeči používáme výraz „chlapec“ (« Garsòn »).",
+        "la": "In sermone cotidiano vocabulum « puer, pueri (m.) » (« Garsòn ») usurpamus."
+      }
+    },
+    {
+      "id": "girl",
+      "cat": "family",
+      "valdauran": "Dzovena",
+      "phonetic": "DZOH-veh-nah",
+      "ipa": "/dzovˈena/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "Dzovenas",
+      "latin": "Iuvena",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Dzovenas",
+          "dzovena",
+          "Dzovena"
+        ],
+        "en-us": [
+          "girl",
+          "girls",
+          "young woman"
+        ],
+        "en-gb": [
+          "girl",
+          "girls",
+          "young woman"
+        ],
+        "en-ca": [
+          "girl",
+          "girls",
+          "young woman"
+        ],
+        "de": [
+          "das Mädchen",
+          "Mädchen",
+          "Mädchene"
+        ],
+        "fr": [
+          "la jeune fille",
+          "jeune fille"
+        ],
+        "fr-ca": [
+          "la jeune fille",
+          "jeune fille"
+        ],
+        "cs": [
+          "dívka",
+          "holka"
+        ],
+        "la": [
+          "puella, puellae"
+        ]
+      },
+      "meanings": {
+        "en-us": "girl / young woman",
+        "en-gb": "girl / young woman",
+        "en-ca": "girl / young woman",
+        "de": "das Mädchen",
+        "fr": "la jeune fille",
+        "fr-ca": "la jeune fille",
+        "cs": "dívka / holka",
+        "la": "puella, puellae (f.)"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Dzovena » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"girl\" (\"Dzovena\").",
+        "en-gb": "In everyday speech, we use \"girl\" (\"Dzovena\").",
+        "en-ca": "In everyday conversation, we use \"girl\" (\"Dzovena\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „das Mädchen“ (« Dzovena »).",
+        "fr": "Dans la vie courante, on emploie « la jeune fille » (« Dzovena »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « la jeune fille » (« Dzovena »).",
+        "cs": "V každodenní řeči používáme výraz „dívka“ (« Dzovena »).",
+        "la": "In sermone cotidiano vocabulum « puella, puellae (f.) » (« Dzovena ») usurpamus."
+      }
+    },
+    {
+      "id": "man",
+      "cat": "family",
+      "valdauran": "Òme",
+      "phonetic": "ÒH-meh",
+      "ipa": "/ˈɔme/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "Òmes",
+      "latin": "Homo / Hominem (R1)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Òmes",
+          "ome",
+          "Òme"
+        ],
+        "en-us": [
+          "men",
+          "man",
+          "mans"
+        ],
+        "en-gb": [
+          "man",
+          "mans"
+        ],
+        "en-ca": [
+          "man",
+          "mans"
+        ],
+        "de": [
+          "der Mann",
+          "Mann",
+          "Manne"
+        ],
+        "fr": [
+          "l’homme",
+          "homme",
+          "hommes"
+        ],
+        "fr-ca": [
+          "l’homme",
+          "homme",
+          "hommes"
+        ],
+        "cs": [
+          "muž"
+        ],
+        "la": [
+          "vir, viri"
+        ]
+      },
+      "meanings": {
+        "en-us": "man",
+        "en-gb": "man",
+        "en-ca": "man",
+        "de": "der Mann",
+        "fr": "l’homme",
+        "fr-ca": "l’homme",
+        "cs": "muž",
+        "la": "vir, viri (m.)"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Òme » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"man\" (\"Òme\").",
+        "en-gb": "In everyday speech, we use \"man\" (\"Òme\").",
+        "en-ca": "In everyday conversation, we use \"man\" (\"Òme\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Mann“ (« Òme »).",
+        "fr": "Dans la vie courante, on emploie « l’homme » (« Òme »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « l’homme » (« Òme »).",
+        "cs": "V každodenní řeči používáme výraz „muž“ (« Òme »).",
+        "la": "In sermone cotidiano vocabulum « vir, viri (m.) » (« Òme ») usurpamus."
+      }
+    },
+    {
+      "id": "woman",
+      "cat": "family",
+      "valdauran": "Femna",
+      "phonetic": "FEHM-nah",
+      "ipa": "/fˈemna/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "Femnas",
+      "latin": "Femina",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Femnas",
+          "femna",
+          "Femna"
+        ],
+        "en-us": [
+          "women",
+          "lady",
+          "ladies",
+          "woman",
+          "womans"
+        ],
+        "en-gb": [
+          "woman",
+          "womans",
+          "lady",
+          "ladies"
+        ],
+        "en-ca": [
+          "woman",
+          "womans",
+          "lady",
+          "ladies"
+        ],
+        "de": [
+          "die Frau",
+          "Frau",
+          "Fraue",
+          "Dame",
+          "Damen"
+        ],
+        "fr": [
+          "la femme",
+          "femme",
+          "femmes",
+          "la dame",
+          "dame",
+          "dames"
+        ],
+        "fr-ca": [
+          "la femme",
+          "femme",
+          "femmes",
+          "la dame",
+          "dame",
+          "dames"
+        ],
+        "cs": [
+          "žena",
+          "dáma"
+        ],
+        "la": [
+          "femina",
+          "mulier"
+        ]
+      },
+      "meanings": {
+        "en-us": "woman / lady",
+        "en-gb": "woman / lady",
+        "en-ca": "woman / lady",
+        "de": "die Frau / Dame",
+        "fr": "la femme / la dame",
+        "fr-ca": "la femme / la dame",
+        "cs": "žena / dáma",
+        "la": "femina / mulier (f.)"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Femna » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"woman\" (\"Femna\").",
+        "en-gb": "In everyday speech, we use \"woman\" (\"Femna\").",
+        "en-ca": "In everyday conversation, we use \"woman\" (\"Femna\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „die Frau“ (« Femna »).",
+        "fr": "Dans la vie courante, on emploie « la femme » (« Femna »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « la femme » (« Femna »).",
+        "cs": "V každodenní řeči používáme výraz „žena“ (« Femna »).",
+        "la": "In sermone cotidiano vocabulum « femina » (« Femna ») usurpamus."
+      }
+    },
+    {
+      "id": "adult",
+      "cat": "family",
+      "valdauran": "Adùlt / Adulta",
+      "phonetic": "ah-DÙLT / ah-DOOL-tah",
+      "ipa": "/adˈult / adˈulta/",
+      "pos": "n.",
+      "gender": "",
+      "plural": "",
+      "latin": "Adultus (R1 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "adult / adulta",
+          "Adùlt",
+          "Adulta"
+        ],
+        "en-us": [
+          "adult",
+          "adults"
+        ],
+        "en-gb": [
+          "adult",
+          "adults"
+        ],
+        "en-ca": [
+          "adult",
+          "adults"
+        ],
+        "de": [
+          "der Erwachsene",
+          "Erwachsene",
+          "Erwachsenen",
+          "die Erwachsene"
+        ],
+        "fr": [
+          "l’adulte",
+          "adulte",
+          "adultes"
+        ],
+        "fr-ca": [
+          "l’adulte",
+          "adulte",
+          "adultes"
+        ],
+        "cs": [
+          "dospělý"
+        ],
+        "la": [
+          "adultus",
+          "homo maturus"
+        ]
+      },
+      "meanings": {
+        "en-us": "adult",
+        "en-gb": "adult",
+        "en-ca": "adult",
+        "de": "der Erwachsene / die Erwachsene",
+        "fr": "l’adulte",
+        "fr-ca": "l’adulte",
+        "cs": "dospělý",
+        "la": "adultus / homo maturus"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Adùlt / Adulta » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"adult\" (\"Adùlt / Adulta\").",
+        "en-gb": "In everyday speech, we use \"adult\" (\"Adùlt / Adulta\").",
+        "en-ca": "In everyday conversation, we use \"adult\" (\"Adùlt / Adulta\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Erwachsene“ (« Adùlt / Adulta »).",
+        "fr": "Dans la vie courante, on emploie « l’adulte » (« Adùlt / Adulta »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « l’adulte » (« Adùlt / Adulta »).",
+        "cs": "V každodenní řeči používáme výraz „dospělý“ (« Adùlt / Adulta »).",
+        "la": "In sermone cotidiano vocabulum « adultus » (« Adùlt / Adulta ») usurpamus."
+      }
+    },
+    {
+      "id": "person",
+      "cat": "family",
+      "valdauran": "Persona",
+      "phonetic": "pehr-SOH-nah",
+      "ipa": "/persˈona/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "Personas",
+      "latin": "Persona",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Personas",
+          "persona",
+          "Persona"
+        ],
+        "en-us": [
+          "people",
+          "persons",
+          "human",
+          "person",
+          "human being"
+        ],
+        "en-gb": [
+          "person",
+          "persons",
+          "human being"
+        ],
+        "en-ca": [
+          "person",
+          "persons",
+          "human being"
+        ],
+        "de": [
+          "die Person",
+          "Person",
+          "Persone",
+          "der Mensch",
+          "Mensch",
+          "Mensche"
+        ],
+        "fr": [
+          "la personne",
+          "personne",
+          "personnes"
+        ],
+        "fr-ca": [
+          "la personne",
+          "personne",
+          "personnes"
+        ],
+        "cs": [
+          "osoba",
+          "člověk"
+        ],
+        "la": [
+          "persona",
+          "homo"
+        ]
+      },
+      "meanings": {
+        "en-us": "person / human being",
+        "en-gb": "person / human being",
+        "en-ca": "person / human being",
+        "de": "die Person / der Mensch",
+        "fr": "la personne",
+        "fr-ca": "la personne",
+        "cs": "osoba / člověk",
+        "la": "persona / homo"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Persona » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"person\" (\"Persona\").",
+        "en-gb": "In everyday speech, we use \"person\" (\"Persona\").",
+        "en-ca": "In everyday conversation, we use \"person\" (\"Persona\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „die Person“ (« Persona »).",
+        "fr": "Dans la vie courante, on emploie « la personne » (« Persona »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « la personne » (« Persona »).",
+        "cs": "V každodenní řeči používáme výraz „osoba“ (« Persona »).",
+        "la": "In sermone cotidiano vocabulum « persona » (« Persona ») usurpamus."
+      }
+    },
+    {
+      "id": "people-folk",
+      "cat": "family",
+      "valdauran": "Dzènt",
+      "phonetic": "DZÈNT",
+      "ipa": "/dzˈɛnt/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "",
+      "latin": "Gentem (R1 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "dzent",
+          "Dzènt"
+        ],
+        "en-us": [
+          "people",
+          "peoples",
+          "folk",
+          "folks"
+        ],
+        "en-gb": [
+          "people",
+          "peoples",
+          "folk",
+          "folks"
+        ],
+        "en-ca": [
+          "people",
+          "peoples",
+          "folk",
+          "folks"
+        ],
+        "de": [
+          "die Leute",
+          "Leute",
+          "Leuten",
+          "das Volk",
+          "Volk",
+          "Volke"
+        ],
+        "fr": [
+          "les gens",
+          "gens",
+          "le peuple",
+          "peuple",
+          "peuples"
+        ],
+        "fr-ca": [
+          "les gens",
+          "gens",
+          "le monde",
+          "monde",
+          "mondes"
+        ],
+        "cs": [
+          "lidé",
+          "lid"
+        ],
+        "la": [
+          "gens",
+          "homines"
+        ]
+      },
+      "meanings": {
+        "en-us": "people / folk",
+        "en-gb": "people / folk",
+        "en-ca": "people / folk",
+        "de": "die Leute / das Volk",
+        "fr": "les gens / le peuple",
+        "fr-ca": "les gens / le monde",
+        "cs": "lidé / lid",
+        "la": "gens / homines"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Dzènt » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"people\" (\"Dzènt\").",
+        "en-gb": "In everyday speech, we use \"people\" (\"Dzènt\").",
+        "en-ca": "In everyday conversation, we use \"people\" (\"Dzènt\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „die Leute“ (« Dzènt »).",
+        "fr": "Dans la vie courante, on emploie « les gens » (« Dzènt »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « les gens » (« Dzènt »).",
+        "cs": "V každodenní řeči používáme výraz „lidé“ (« Dzènt »).",
+        "la": "In sermone cotidiano vocabulum « gens » (« Dzènt ») usurpamus."
+      }
+    },
+    {
+      "id": "friend",
+      "cat": "family",
+      "valdauran": "Amìc / Amiga",
+      "phonetic": "ah-MÌK / ah-MEE-gah",
+      "ipa": "/amˈik / amˈiɡa/",
+      "pos": "n.",
+      "gender": "",
+      "plural": "",
+      "latin": "Amicus / Amica (R1 + R5 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "amic / amiga",
+          "Amìc",
+          "Amiga"
+        ],
+        "en-us": [
+          "friends",
+          "pal",
+          "buddy",
+          "friend"
+        ],
+        "en-gb": [
+          "friend",
+          "friends"
+        ],
+        "en-ca": [
+          "friend",
+          "friends"
+        ],
+        "de": [
+          "der Freund",
+          "Freund",
+          "Freunde",
+          "die Freundin",
+          "Freundin",
+          "Freundine"
+        ],
+        "fr": [
+          "l’ami",
+          "ami",
+          "amis",
+          "l’amie",
+          "amie",
+          "amies"
+        ],
+        "fr-ca": [
+          "chum",
+          "ami",
+          "amie",
+          "l’ami",
+          "amis",
+          "l’amie",
+          "amies"
+        ],
+        "cs": [
+          "přítel",
+          "kamarád",
+          "kamarádka"
+        ],
+        "la": [
+          "amicus",
+          "amica"
+        ]
+      },
+      "meanings": {
+        "en-us": "friend",
+        "en-gb": "friend",
+        "en-ca": "friend",
+        "de": "der Freund / die Freundin",
+        "fr": "l’ami / l’amie",
+        "fr-ca": "l’ami / l’amie",
+        "cs": "přítel / kamarád / kamarádka",
+        "la": "amicus / amica"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Amìc / Amiga » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"friend\" (\"Amìc / Amiga\").",
+        "en-gb": "In everyday speech, we use \"friend\" (\"Amìc / Amiga\").",
+        "en-ca": "In everyday conversation, we use \"friend\" (\"Amìc / Amiga\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Freund“ (« Amìc / Amiga »).",
+        "fr": "Dans la vie courante, on emploie « l’ami » (« Amìc / Amiga »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « l’ami » (« Amìc / Amiga »).",
+        "cs": "V každodenní řeči používáme výraz „přítel“ (« Amìc / Amiga »).",
+        "la": "In sermone cotidiano vocabulum « amicus » (« Amìc / Amiga ») usurpamus."
+      }
+    },
+    {
+      "id": "neighbor",
+      "cat": "family",
+      "valdauran": "Vezìn / Vezina",
+      "phonetic": "veh-ZÌN / veh-ZEE-nah",
+      "ipa": "/vezˈin / vezˈina/",
+      "pos": "n.",
+      "gender": "",
+      "plural": "",
+      "latin": "Vicinus / Vicina (R1 + R5 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "vezin / vezina",
+          "Vezìn",
+          "Vezina"
+        ],
+        "en-us": [
+          "neighbor",
+          "neighbors"
+        ],
+        "en-gb": [
+          "neighbour",
+          "neighbours"
+        ],
+        "en-ca": [
+          "neighbour",
+          "neighbours"
+        ],
+        "de": [
+          "der Nachbar",
+          "Nachbar",
+          "Nachbare",
+          "die Nachbarin",
+          "Nachbarin",
+          "Nachbarine"
+        ],
+        "fr": [
+          "le voisin",
+          "voisin",
+          "voisins",
+          "la voisine",
+          "voisine",
+          "voisines"
+        ],
+        "fr-ca": [
+          "le voisin",
+          "voisin",
+          "voisins",
+          "la voisine",
+          "voisine",
+          "voisines"
+        ],
+        "cs": [
+          "soused",
+          "sousedka"
+        ],
+        "la": [
+          "vicinus",
+          "vicina"
+        ]
+      },
+      "meanings": {
+        "en-us": "neighbor",
+        "en-gb": "neighbour",
+        "en-ca": "neighbour",
+        "de": "der Nachbar / die Nachbarin",
+        "fr": "le voisin / la voisine",
+        "fr-ca": "le voisin / la voisine",
+        "cs": "soused / sousedka",
+        "la": "vicinus / vicina"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Vezìn / Vezina » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"neighbor\" (\"Vezìn / Vezina\").",
+        "en-gb": "In everyday speech, we use \"neighbour\" (\"Vezìn / Vezina\").",
+        "en-ca": "In everyday conversation, we use \"neighbour\" (\"Vezìn / Vezina\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Nachbar“ (« Vezìn / Vezina »).",
+        "fr": "Dans la vie courante, on emploie « le voisin » (« Vezìn / Vezina »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le voisin » (« Vezìn / Vezina »).",
+        "cs": "V každodenní řeči používáme výraz „soused“ (« Vezìn / Vezina »).",
+        "la": "In sermone cotidiano vocabulum « vicinus » (« Vezìn / Vezina ») usurpamus."
+      }
+    },
+    {
+      "id": "guest-visitor",
+      "cat": "family",
+      "valdauran": "Òste / Convidàld",
+      "phonetic": "ÒH-steh / kohn-vee-DÀLD",
+      "ipa": "/ˈɔste / konvidˈald/",
+      "pos": "n.",
+      "gender": "",
+      "plural": "",
+      "latin": "Hospitem / Convitatus (R1 + R2 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "oste / convidald",
+          "Òste",
+          "Convidàld"
+        ],
+        "en-us": [
+          "guest",
+          "guests",
+          "visitor",
+          "visitors"
+        ],
+        "en-gb": [
+          "guest",
+          "guests",
+          "visitor",
+          "visitors"
+        ],
+        "en-ca": [
+          "guest",
+          "guests",
+          "visitor",
+          "visitors"
+        ],
+        "de": [
+          "der Gast",
+          "Gast",
+          "Gaste",
+          "der Besucher",
+          "Besucher",
+          "Besuchern"
+        ],
+        "fr": [
+          "l’invité",
+          "invité",
+          "invités",
+          "le visiteur",
+          "visiteur",
+          "visiteurs"
+        ],
+        "fr-ca": [
+          "l’invité",
+          "invité",
+          "invités",
+          "le visiteur",
+          "visiteur",
+          "visiteurs"
+        ],
+        "cs": [
+          "host",
+          "návštěvník"
+        ],
+        "la": [
+          "hospes, hospitis"
+        ]
+      },
+      "meanings": {
+        "en-us": "guest / visitor",
+        "en-gb": "guest / visitor",
+        "en-ca": "guest / visitor",
+        "de": "der Gast / der Besucher",
+        "fr": "l’invité / le visiteur",
+        "fr-ca": "l’invité / le visiteur",
+        "cs": "host / návštěvník",
+        "la": "hospes, hospitis"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Òste / Convidàld » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"guest\" (\"Òste / Convidàld\").",
+        "en-gb": "In everyday speech, we use \"guest\" (\"Òste / Convidàld\").",
+        "en-ca": "In everyday conversation, we use \"guest\" (\"Òste / Convidàld\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Gast“ (« Òste / Convidàld »).",
+        "fr": "Dans la vie courante, on emploie « l’invité » (« Òste / Convidàld »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « l’invité » (« Òste / Convidàld »).",
+        "cs": "V každodenní řeči používáme výraz „host“ (« Òste / Convidàld »).",
+        "la": "In sermone cotidiano vocabulum « hospes, hospitis » (« Òste / Convidàld ») usurpamus."
+      }
+    },
+    {
+      "id": "teacher-professor",
+      "cat": "family",
+      "valdauran": "Ensenhaduor / Professuor",
+      "phonetic": "ehn-seh-nyah-DWOR / proh-feh-SWOR",
+      "ipa": "/enseɲˈadwor / profˈeswor/",
+      "pos": "n.",
+      "gender": "",
+      "plural": "",
+      "latin": "Insignator / Professor (R1 + R4)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "ensenhaduor / professuor",
+          "Ensenhaduor",
+          "Professuor"
+        ],
+        "en-us": [
+          "teachers",
+          "educator",
+          "instructor",
+          "professor",
+          "teacher",
+          "professors"
+        ],
+        "en-gb": [
+          "teacher",
+          "teachers",
+          "professor",
+          "professors"
+        ],
+        "en-ca": [
+          "teacher",
+          "teachers",
+          "professor",
+          "professors"
+        ],
+        "de": [
+          "der Lehrer",
+          "Lehrer",
+          "Lehrern",
+          "die Lehrerin",
+          "Lehrerin",
+          "Lehrerine",
+          "Professor",
+          "Professore"
+        ],
+        "fr": [
+          "le professeur",
+          "professeur",
+          "professeurs",
+          "l’enseignant",
+          "enseignant",
+          "enseignants"
+        ],
+        "fr-ca": [
+          "l’enseignant",
+          "enseignant",
+          "enseignants",
+          "l’enseignante",
+          "enseignante",
+          "enseignantes",
+          "le professeur",
+          "professeur",
+          "professeurs"
+        ],
+        "cs": [
+          "učitel",
+          "učitelka",
+          "profesor"
+        ],
+        "la": [
+          "magister",
+          "praeceptor"
+        ]
+      },
+      "meanings": {
+        "en-us": "teacher / professor",
+        "en-gb": "teacher / professor",
+        "en-ca": "teacher / professor",
+        "de": "der Lehrer / die Lehrerin / Professor",
+        "fr": "le professeur / l’enseignant",
+        "fr-ca": "l’enseignant / l’enseignante / le professeur",
+        "cs": "učitel / učitelka / profesor",
+        "la": "magister / praeceptor"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Ensenhaduor / Professuor » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"teacher\" (\"Ensenhaduor / Professuor\").",
+        "en-gb": "In everyday speech, we use \"teacher\" (\"Ensenhaduor / Professuor\").",
+        "en-ca": "In everyday conversation, we use \"teacher\" (\"Ensenhaduor / Professuor\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Lehrer“ (« Ensenhaduor / Professuor »).",
+        "fr": "Dans la vie courante, on emploie « le professeur » (« Ensenhaduor / Professuor »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « l’enseignant » (« Ensenhaduor / Professuor »).",
+        "cs": "V každodenní řeči používáme výraz „učitel“ (« Ensenhaduor / Professuor »).",
+        "la": "In sermone cotidiano vocabulum « magister » (« Ensenhaduor / Professuor ») usurpamus."
+      }
+    },
+    {
+      "id": "baker",
+      "cat": "family",
+      "valdauran": "Fornièr / Forniera",
+      "phonetic": "fohr-NYÈR / fohr-NYEH-rah",
+      "ipa": "/fornjˈɛr / fornjˈera/",
+      "pos": "n.",
+      "gender": "",
+      "plural": "",
+      "latin": "Furnarius (R1 + R4 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "fornier / forniera",
+          "Fornièr",
+          "Forniera"
+        ],
+        "en-us": [
+          "baker",
+          "bakers"
+        ],
+        "en-gb": [
+          "baker",
+          "bakers"
+        ],
+        "en-ca": [
+          "baker",
+          "bakers"
+        ],
+        "de": [
+          "der Bäcker",
+          "Bäcker",
+          "Bäckern",
+          "die Bäckerin",
+          "Bäckerin",
+          "Bäckerine"
+        ],
+        "fr": [
+          "le boulanger",
+          "boulanger",
+          "boulangers",
+          "la boulangère",
+          "boulangère",
+          "boulangères"
+        ],
+        "fr-ca": [
+          "le boulanger",
+          "boulanger",
+          "boulangers",
+          "la boulangère",
+          "boulangère",
+          "boulangères"
+        ],
+        "cs": [
+          "pekař",
+          "pekařka"
+        ],
+        "la": [
+          "pistor, pistoris"
+        ]
+      },
+      "meanings": {
+        "en-us": "baker",
+        "en-gb": "baker",
+        "en-ca": "baker",
+        "de": "der Bäcker / die Bäckerin",
+        "fr": "le boulanger / la boulangère",
+        "fr-ca": "le boulanger / la boulangère",
+        "cs": "pekař / pekařka",
+        "la": "pistor, pistoris"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Fornièr / Forniera » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"baker\" (\"Fornièr / Forniera\").",
+        "en-gb": "In everyday speech, we use \"baker\" (\"Fornièr / Forniera\").",
+        "en-ca": "In everyday conversation, we use \"baker\" (\"Fornièr / Forniera\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Bäcker“ (« Fornièr / Forniera »).",
+        "fr": "Dans la vie courante, on emploie « le boulanger » (« Fornièr / Forniera »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le boulanger » (« Fornièr / Forniera »).",
+        "cs": "V každodenní řeči používáme výraz „pekař“ (« Fornièr / Forniera »).",
+        "la": "In sermone cotidiano vocabulum « pistor, pistoris » (« Fornièr / Forniera ») usurpamus."
+      }
+    },
+    {
+      "id": "citizen",
+      "cat": "family",
+      "valdauran": "Ciutadàn / Ciutadana",
+      "phonetic": "syoo-tah-DÀN / syoo-tah-DAH-nah",
+      "ipa": "/siutadˈan / siutadˈana/",
+      "pos": "n.",
+      "gender": "",
+      "plural": "",
+      "latin": "Civitatem -> Ciutadàn (R5 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "ciutadan / ciutadana",
+          "Ciutadàn",
+          "Ciutadana"
+        ],
+        "en-us": [
+          "citizen",
+          "citizens"
+        ],
+        "en-gb": [
+          "citizen",
+          "citizens"
+        ],
+        "en-ca": [
+          "citizen",
+          "citizens"
+        ],
+        "de": [
+          "der Bürger",
+          "Bürger",
+          "Bürgern",
+          "die Bürgerin",
+          "Bürgerin",
+          "Bürgerine"
+        ],
+        "fr": [
+          "le citoyen",
+          "citoyen",
+          "citoyens",
+          "la citoyenne",
+          "citoyenne",
+          "citoyennes"
+        ],
+        "fr-ca": [
+          "le citoyen",
+          "citoyen",
+          "citoyens",
+          "la citoyenne",
+          "citoyenne",
+          "citoyennes"
+        ],
+        "cs": [
+          "občan",
+          "občanka"
+        ],
+        "la": [
+          "civis, civis"
+        ]
+      },
+      "meanings": {
+        "en-us": "citizen",
+        "en-gb": "citizen",
+        "en-ca": "citizen",
+        "de": "der Bürger / die Bürgerin",
+        "fr": "le citoyen / la citoyenne",
+        "fr-ca": "le citoyen / la citoyenne",
+        "cs": "občan / občanka",
+        "la": "civis, civis"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Ciutadàn / Ciutadana » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"citizen\" (\"Ciutadàn / Ciutadana\").",
+        "en-gb": "In everyday speech, we use \"citizen\" (\"Ciutadàn / Ciutadana\").",
+        "en-ca": "In everyday conversation, we use \"citizen\" (\"Ciutadàn / Ciutadana\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Bürger“ (« Ciutadàn / Ciutadana »).",
+        "fr": "Dans la vie courante, on emploie « le citoyen » (« Ciutadàn / Ciutadana »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le citoyen » (« Ciutadàn / Ciutadana »).",
+        "cs": "V každodenní řeči používáme výraz „občan“ (« Ciutadàn / Ciutadana »).",
+        "la": "In sermone cotidiano vocabulum « civis, civis » (« Ciutadàn / Ciutadana ») usurpamus."
+      }
+    },
+    {
+      "id": "lawyer-advocate",
+      "cat": "family",
+      "valdauran": "Advocàld / Advocada",
+      "phonetic": "ahd-voh-KÀLD / ahd-voh-KAH-dah",
+      "ipa": "/advokˈald / advokˈada/",
+      "pos": "n.",
+      "gender": "",
+      "plural": "",
+      "latin": "Advocatus / Advocata (R1 + R2 + R5 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "advocald / advocada",
+          "Advocàld",
+          "Advocada"
+        ],
+        "en-us": [
+          "attorney",
+          "lawyer",
+          "counsel",
+          "solicitor",
+          "barrister",
+          "attorneys",
+          "lawyers"
+        ],
+        "en-gb": [
+          "solicitor",
+          "solicitors",
+          "barrister",
+          "barristers",
+          "advocate",
+          "advocates"
+        ],
+        "en-ca": [
+          "lawyer",
+          "lawyers",
+          "legal counsel"
+        ],
+        "de": [
+          "der Rechtsanwalt",
+          "Rechtsanwalt",
+          "Rechtsanwalte",
+          "die Rechtsanwältin",
+          "Rechtsanwältin",
+          "Rechtsanwältine"
+        ],
+        "fr": [
+          "l’avocat",
+          "avocat",
+          "avocats",
+          "l’avocate",
+          "avocate",
+          "avocates"
+        ],
+        "fr-ca": [
+          "l’avocat",
+          "avocat",
+          "avocats",
+          "l’avocate",
+          "avocate",
+          "avocates"
+        ],
+        "cs": [
+          "advokát",
+          "právník"
+        ],
+        "la": [
+          "advocatus",
+          "iurisconsultus"
+        ]
+      },
+      "meanings": {
+        "en-us": "attorney / lawyer",
+        "en-gb": "solicitor / barrister / advocate",
+        "en-ca": "lawyer / legal counsel",
+        "de": "der Rechtsanwalt / die Rechtsanwältin",
+        "fr": "l’avocat / l’avocate",
+        "fr-ca": "l’avocat / l’avocate",
+        "cs": "advokát / právník",
+        "la": "advocatus / iurisconsultus"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Advocàld / Advocada » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"attorney\" (\"Advocàld / Advocada\").",
+        "en-gb": "In everyday speech, we use \"solicitor\" (\"Advocàld / Advocada\").",
+        "en-ca": "In everyday conversation, we use \"lawyer\" (\"Advocàld / Advocada\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Rechtsanwalt“ (« Advocàld / Advocada »).",
+        "fr": "Dans la vie courante, on emploie « l’avocat » (« Advocàld / Advocada »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « l’avocat » (« Advocàld / Advocada »).",
+        "cs": "V každodenní řeči používáme výraz „advokát“ (« Advocàld / Advocada »).",
+        "la": "In sermone cotidiano vocabulum « advocatus » (« Advocàld / Advocada ») usurpamus."
+      }
+    },
+    {
+      "id": "goodbye",
+      "cat": "greetings",
+      "valdauran": "Adièu / A revèire",
+      "phonetic": "ah-DYÈW / ah reh-VÈY-reh",
+      "ipa": "/adjˈɛu / ˈa revˈɛire/",
+      "pos": "interj.",
+      "gender": "",
+      "plural": "",
+      "latin": "Ad Deum / Ad Revidere (R4 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "adieu / a reveire",
+          "Adièu",
+          "A revèire"
+        ],
+        "en-us": [
+          "bye",
+          "farewell",
+          "see you",
+          "Goodbye",
+          "See you soon"
+        ],
+        "en-gb": [
+          "Goodbye",
+          "See you soon"
+        ],
+        "en-ca": [
+          "Goodbye",
+          "See you soon"
+        ],
+        "de": [
+          "Auf Wiedersehen",
+          "Tschüss"
+        ],
+        "fr": [
+          "Au revoir"
+        ],
+        "fr-ca": [
+          "Au revoir",
+          "À la prochaine"
+        ],
+        "cs": [
+          "Na shledanou"
+        ],
+        "la": [
+          "Vale",
+          "Valete"
+        ]
+      },
+      "meanings": {
+        "en-us": "Goodbye / See you soon",
+        "en-gb": "Goodbye / See you soon",
+        "en-ca": "Goodbye / See you soon",
+        "de": "Auf Wiedersehen / Tschüss",
+        "fr": "Au revoir",
+        "fr-ca": "Au revoir / À la prochaine",
+        "cs": "Na shledanou",
+        "la": "Vale / Valete"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Adièu / A revèire » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"Goodbye\" (\"Adièu / A revèire\").",
+        "en-gb": "In everyday speech, we use \"Goodbye\" (\"Adièu / A revèire\").",
+        "en-ca": "In everyday conversation, we use \"Goodbye\" (\"Adièu / A revèire\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „Auf Wiedersehen“ (« Adièu / A revèire »).",
+        "fr": "Dans la vie courante, on emploie « Au revoir » (« Adièu / A revèire »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « Au revoir » (« Adièu / A revèire »).",
+        "cs": "V každodenní řeči používáme výraz „Na shledanou“ (« Adièu / A revèire »).",
+        "la": "In sermone cotidiano vocabulum « Vale » (« Adièu / A revèire ») usurpamus."
+      }
+    },
+    {
+      "id": "see-you-tomorrow",
+      "cat": "greetings",
+      "valdauran": "A demàn",
+      "phonetic": "ah deh-MÀN",
+      "ipa": "/ˈa demˈan/",
+      "pos": "phr.",
+      "gender": "",
+      "plural": "",
+      "latin": "Ad De Mane (R6)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "a deman",
+          "A demàn"
+        ],
+        "en-us": [
+          "See you tomorrow"
+        ],
+        "en-gb": [
+          "See you tomorrow"
+        ],
+        "en-ca": [
+          "See you tomorrow"
+        ],
+        "de": [
+          "Bis morgen"
+        ],
+        "fr": [
+          "À demain"
+        ],
+        "fr-ca": [
+          "À demain"
+        ],
+        "cs": [
+          "Uvidíme se zítra",
+          "Na viděnou zítra"
+        ],
+        "la": [
+          "In crastinum",
+          "Vale usque ad cras"
+        ]
+      },
+      "meanings": {
+        "en-us": "See you tomorrow",
+        "en-gb": "See you tomorrow",
+        "en-ca": "See you tomorrow",
+        "de": "Bis morgen",
+        "fr": "À demain",
+        "fr-ca": "À demain",
+        "cs": "Uvidíme se zítra / Na viděnou zítra",
+        "la": "In crastinum / Vale usque ad cras"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « A demàn » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"See you tomorrow\" (\"A demàn\").",
+        "en-gb": "In everyday speech, we use \"See you tomorrow\" (\"A demàn\").",
+        "en-ca": "In everyday conversation, we use \"See you tomorrow\" (\"A demàn\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „Bis morgen“ (« A demàn »).",
+        "fr": "Dans la vie courante, on emploie « À demain » (« A demàn »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « À demain » (« A demàn »).",
+        "cs": "V každodenní řeči používáme výraz „Uvidíme se zítra“ (« A demàn »).",
+        "la": "In sermone cotidiano vocabulum « In crastinum » (« A demàn ») usurpamus."
+      }
+    },
+    {
+      "id": "yes",
+      "cat": "greetings",
+      "valdauran": "Òc / Sì",
+      "phonetic": "ÒHK / SÌ",
+      "ipa": "/ˈɔk / sˈi/",
+      "pos": "adv.",
+      "gender": "",
+      "plural": "",
+      "latin": "Hoc / Sic (R1 + R6)",
+      "regionalNote": "Valdauràn preserves Alpine-Occitan « òc » alongside pan-Romance « sì ».",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "oc / si",
+          "Òc",
+          "Sì"
+        ],
+        "en-us": [
+          "yeah",
+          "yep",
+          "affirmative",
+          "yes"
+        ],
+        "en-gb": [
+          "yes"
+        ],
+        "en-ca": [
+          "yes"
+        ],
+        "de": [
+          "ja"
+        ],
+        "fr": [
+          "oui"
+        ],
+        "fr-ca": [
+          "oui"
+        ],
+        "cs": [
+          "ano"
+        ],
+        "la": [
+          "ita",
+          "sic est"
+        ]
+      },
+      "meanings": {
+        "en-us": "yes",
+        "en-gb": "yes",
+        "en-ca": "yes",
+        "de": "ja",
+        "fr": "oui",
+        "fr-ca": "oui",
+        "cs": "ano",
+        "la": "ita / sic est"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Òc / Sì » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"yes\" (\"Òc / Sì\").",
+        "en-gb": "In everyday speech, we use \"yes\" (\"Òc / Sì\").",
+        "en-ca": "In everyday conversation, we use \"yes\" (\"Òc / Sì\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „ja“ (« Òc / Sì »).",
+        "fr": "Dans la vie courante, on emploie « oui » (« Òc / Sì »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « oui » (« Òc / Sì »).",
+        "cs": "V každodenní řeči používáme výraz „ano“ (« Òc / Sì »).",
+        "la": "In sermone cotidiano vocabulum « ita » (« Òc / Sì ») usurpamus."
+      }
+    },
+    {
+      "id": "no",
+      "cat": "greetings",
+      "valdauran": "Non",
+      "phonetic": "NOHN",
+      "ipa": "/nˈon/",
+      "pos": "adv.",
+      "gender": "",
+      "plural": "",
+      "latin": "Non",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "non",
+          "Non"
+        ],
+        "en-us": [
+          "no"
+        ],
+        "en-gb": [
+          "no"
+        ],
+        "en-ca": [
+          "no"
+        ],
+        "de": [
+          "nein"
+        ],
+        "fr": [
+          "non"
+        ],
+        "fr-ca": [
+          "non"
+        ],
+        "cs": [
+          "ne"
+        ],
+        "la": [
+          "non",
+          "minime"
+        ]
+      },
+      "meanings": {
+        "en-us": "no",
+        "en-gb": "no",
+        "en-ca": "no",
+        "de": "nein",
+        "fr": "non",
+        "fr-ca": "non",
+        "cs": "ne",
+        "la": "non / minime"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Non » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"no\" (\"Non\").",
+        "en-gb": "In everyday speech, we use \"no\" (\"Non\").",
+        "en-ca": "In everyday conversation, we use \"no\" (\"Non\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „nein“ (« Non »).",
+        "fr": "Dans la vie courante, on emploie « non » (« Non »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « non » (« Non »).",
+        "cs": "V každodenní řeči používáme výraz „ne“ (« Non »).",
+        "la": "In sermone cotidiano vocabulum « non » (« Non ») usurpamus."
+      }
+    },
+    {
+      "id": "maybe-perhaps",
+      "cat": "greetings",
+      "valdauran": "Benlèu",
+      "phonetic": "behn-LÈW",
+      "ipa": "/benlˈɛw/",
+      "pos": "adv.",
+      "gender": "",
+      "plural": "",
+      "latin": "Bene Leve (R6)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "benleu",
+          "Benlèu"
+        ],
+        "en-us": [
+          "perhaps",
+          "possibly",
+          "maybe"
+        ],
+        "en-gb": [
+          "maybe",
+          "perhaps"
+        ],
+        "en-ca": [
+          "maybe",
+          "perhaps"
+        ],
+        "de": [
+          "vielleicht"
+        ],
+        "fr": [
+          "peut-être"
+        ],
+        "fr-ca": [
+          "peut-être"
+        ],
+        "cs": [
+          "možná",
+          "snad"
+        ],
+        "la": [
+          "fortasse",
+          "forsitan"
+        ]
+      },
+      "meanings": {
+        "en-us": "maybe / perhaps",
+        "en-gb": "maybe / perhaps",
+        "en-ca": "maybe / perhaps",
+        "de": "vielleicht",
+        "fr": "peut-être",
+        "fr-ca": "peut-être",
+        "cs": "možná / snad",
+        "la": "fortasse / forsitan"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Benlèu » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"maybe\" (\"Benlèu\").",
+        "en-gb": "In everyday speech, we use \"maybe\" (\"Benlèu\").",
+        "en-ca": "In everyday conversation, we use \"maybe\" (\"Benlèu\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „vielleicht“ (« Benlèu »).",
+        "fr": "Dans la vie courante, on emploie « peut-être » (« Benlèu »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « peut-être » (« Benlèu »).",
+        "cs": "V každodenní řeči používáme výraz „možná“ (« Benlèu »).",
+        "la": "In sermone cotidiano vocabulum « fortasse » (« Benlèu ») usurpamus."
+      }
+    },
+    {
+      "id": "you-are-welcome",
+      "cat": "greetings",
+      "valdauran": "Amb plazèr / De rèn",
+      "phonetic": "ahmb plah-ZÈR / deh RÈN",
+      "ipa": "/ˈamb plazˈɛr / dˈe rˈɛn/",
+      "pos": "phr.",
+      "gender": "",
+      "plural": "",
+      "latin": "Cum Placere / De Rem (R6)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "amb plazer / de ren",
+          "Amb plazèr",
+          "De rèn"
+        ],
+        "en-us": [
+          "no problem",
+          "my pleasure",
+          "you're welcome",
+          "You're welcome",
+          "With pleasure"
+        ],
+        "en-gb": [
+          "You're welcome",
+          "With pleasure"
+        ],
+        "en-ca": [
+          "You're welcome",
+          "With pleasure"
+        ],
+        "de": [
+          "Gern geschehen",
+          "Bitte sehr"
+        ],
+        "fr": [
+          "De rien",
+          "Avec plaisir"
+        ],
+        "fr-ca": [
+          "Bienvenue",
+          "Ça fait plaisir"
+        ],
+        "cs": [
+          "Není zač",
+          "Rádo se stalo"
+        ],
+        "la": [
+          "Libenter",
+          "Nihil est"
+        ]
+      },
+      "meanings": {
+        "en-us": "You're welcome / With pleasure",
+        "en-gb": "You're welcome / With pleasure",
+        "en-ca": "You're welcome / With pleasure",
+        "de": "Gern geschehen / Bitte sehr",
+        "fr": "De rien / Avec plaisir",
+        "fr-ca": "Bienvenue / Ça fait plaisir",
+        "cs": "Není zač / Rádo se stalo",
+        "la": "Libenter / Nihil est"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Amb plazèr / De rèn » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"You're welcome\" (\"Amb plazèr / De rèn\").",
+        "en-gb": "In everyday speech, we use \"You're welcome\" (\"Amb plazèr / De rèn\").",
+        "en-ca": "In everyday conversation, we use \"You're welcome\" (\"Amb plazèr / De rèn\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „Gern geschehen“ (« Amb plazèr / De rèn »).",
+        "fr": "Dans la vie courante, on emploie « De rien » (« Amb plazèr / De rèn »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « Bienvenue » (« Amb plazèr / De rèn »).",
+        "cs": "V každodenní řeči používáme výraz „Není zač“ (« Amb plazèr / De rèn »).",
+        "la": "In sermone cotidiano vocabulum « Libenter » (« Amb plazèr / De rèn ») usurpamus."
+      }
+    },
+    {
+      "id": "sorry-apology",
+      "cat": "greetings",
+      "valdauran": "O planhi / Desolàld",
+      "phonetic": "oh PLAH-nyee / deh-zoh-LÀLD",
+      "ipa": "/ˈo plˈaɲi / desolˈald/",
+      "pos": "phr.",
+      "gender": "",
+      "plural": "",
+      "latin": "Id Plango / Desolatus (R1 + R2 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "o planhi / desolald",
+          "O planhi",
+          "Desolàld"
+        ],
+        "en-us": [
+          "i am sorry",
+          "apologies",
+          "forgive me",
+          "I am sorry",
+          "My apologies"
+        ],
+        "en-gb": [
+          "I am sorry",
+          "My apologies"
+        ],
+        "en-ca": [
+          "I am sorry",
+          "My apologies"
+        ],
+        "de": [
+          "Es tut mir leid",
+          "Entschuldigung"
+        ],
+        "fr": [
+          "Je suis désolé",
+          "Pardon"
+        ],
+        "fr-ca": [
+          "Je suis désolé",
+          "Pardon"
+        ],
+        "cs": [
+          "Omlouvám se",
+          "Je mi to líto"
+        ],
+        "la": [
+          "Me paenitet",
+          "Ignosce mihi"
+        ]
+      },
+      "meanings": {
+        "en-us": "I am sorry / My apologies",
+        "en-gb": "I am sorry / My apologies",
+        "en-ca": "I am sorry / My apologies",
+        "de": "Es tut mir leid / Entschuldigung",
+        "fr": "Je suis désolé(e) / Pardon",
+        "fr-ca": "Je suis désolé(e) / Pardon",
+        "cs": "Omlouvám se / Je mi to líto",
+        "la": "Me paenitet / Ignosce mihi"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « O planhi / Desolàld » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"I am sorry\" (\"O planhi / Desolàld\").",
+        "en-gb": "In everyday speech, we use \"I am sorry\" (\"O planhi / Desolàld\").",
+        "en-ca": "In everyday conversation, we use \"I am sorry\" (\"O planhi / Desolàld\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „Es tut mir leid“ (« O planhi / Desolàld »).",
+        "fr": "Dans la vie courante, on emploie « Je suis désolé(e) » (« O planhi / Desolàld »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « Je suis désolé(e) » (« O planhi / Desolàld »).",
+        "cs": "V každodenní řeči používáme výraz „Omlouvám se“ (« O planhi / Desolàld »).",
+        "la": "In sermone cotidiano vocabulum « Me paenitet » (« O planhi / Desolàld ») usurpamus."
+      }
+    },
+    {
+      "id": "how-are-you",
+      "cat": "greetings",
+      "valdauran": "Cossì anàtz ? / Cossì vas ?",
+      "phonetic": "koh-SÌ ah-NÀTS / koh-SÌ VAHS",
+      "ipa": "/kosˈi anˈats / kosˈi vˈas /",
+      "pos": "phr.",
+      "gender": "",
+      "plural": "",
+      "latin": "Quomodo Sic Vaditis? (R6)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "cossi anatz ? / cossi vas ?",
+          "Cossì anàtz ?",
+          "Cossì vas ?"
+        ],
+        "en-us": [
+          "How are you?"
+        ],
+        "en-gb": [
+          "How are you?"
+        ],
+        "en-ca": [
+          "How are you?"
+        ],
+        "de": [
+          "Wie geht es Ihnen?",
+          "Wie geht’s?"
+        ],
+        "fr": [
+          "Comment allez-vous ?",
+          "Comment ça va ?"
+        ],
+        "fr-ca": [
+          "Comment ça va ?",
+          "Ça va-tu bien ?"
+        ],
+        "cs": [
+          "Jak se máte?",
+          "Jak se máš?"
+        ],
+        "la": [
+          "Ut vales?",
+          "Quomodo te habes?"
+        ]
+      },
+      "meanings": {
+        "en-us": "How are you?",
+        "en-gb": "How are you?",
+        "en-ca": "How are you?",
+        "de": "Wie geht es Ihnen? / Wie geht’s?",
+        "fr": "Comment allez-vous ? / Comment ça va ?",
+        "fr-ca": "Comment ça va ? / Ça va-tu bien ?",
+        "cs": "Jak se máte? / Jak se máš?",
+        "la": "Ut vales? / Quomodo te habes?"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Cossì anàtz ? / Cossì vas ? » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"How are you?\" (\"Cossì anàtz ? / Cossì vas ?\").",
+        "en-gb": "In everyday speech, we use \"How are you?\" (\"Cossì anàtz ? / Cossì vas ?\").",
+        "en-ca": "In everyday conversation, we use \"How are you?\" (\"Cossì anàtz ? / Cossì vas ?\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „Wie geht es Ihnen?“ (« Cossì anàtz ? / Cossì vas ? »).",
+        "fr": "Dans la vie courante, on emploie « Comment allez-vous ? » (« Cossì anàtz ? / Cossì vas ? »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « Comment ça va ? » (« Cossì anàtz ? / Cossì vas ? »).",
+        "cs": "V každodenní řeči používáme výraz „Jak se máte?“ (« Cossì anàtz ? / Cossì vas ? »).",
+        "la": "In sermone cotidiano vocabulum « Ut vales? » (« Cossì anàtz ? / Cossì vas ? ») usurpamus."
+      }
+    },
+    {
+      "id": "very-well",
+      "cat": "greetings",
+      "valdauran": "Fòrt bèn, mercì",
+      "phonetic": "FÒRT BÈN mehr-SÌ",
+      "ipa": "/fˈɔrt bˈɛn mersˈi/",
+      "pos": "phr.",
+      "gender": "",
+      "plural": "",
+      "latin": "Forte Bene, Merces (R1 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "fort ben, merci",
+          "Fòrt bèn, mercì"
+        ],
+        "en-us": [
+          "Very well, thank you"
+        ],
+        "en-gb": [
+          "Very well, thank you"
+        ],
+        "en-ca": [
+          "Very well, thank you"
+        ],
+        "de": [
+          "Sehr gut, danke"
+        ],
+        "fr": [
+          "Très bien, merci"
+        ],
+        "fr-ca": [
+          "Très bien, merci ben"
+        ],
+        "cs": [
+          "Velmi dobře, děkuji"
+        ],
+        "la": [
+          "Optime valeo, gratias"
+        ]
+      },
+      "meanings": {
+        "en-us": "Very well, thank you",
+        "en-gb": "Very well, thank you",
+        "en-ca": "Very well, thank you",
+        "de": "Sehr gut, danke",
+        "fr": "Très bien, merci",
+        "fr-ca": "Très bien, merci ben",
+        "cs": "Velmi dobře, děkuji",
+        "la": "Optime valeo, gratias"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Fòrt bèn, mercì » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"Very well, thank you\" (\"Fòrt bèn, mercì\").",
+        "en-gb": "In everyday speech, we use \"Very well, thank you\" (\"Fòrt bèn, mercì\").",
+        "en-ca": "In everyday conversation, we use \"Very well, thank you\" (\"Fòrt bèn, mercì\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „Sehr gut, danke“ (« Fòrt bèn, mercì »).",
+        "fr": "Dans la vie courante, on emploie « Très bien, merci » (« Fòrt bèn, mercì »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « Très bien, merci ben » (« Fòrt bèn, mercì »).",
+        "cs": "V každodenní řeči používáme výraz „Velmi dobře, děkuji“ (« Fòrt bèn, mercì »).",
+        "la": "In sermone cotidiano vocabulum « Optime valeo, gratias » (« Fòrt bèn, mercì ») usurpamus."
+      }
+    },
+    {
+      "id": "my-name-is",
+      "cat": "greetings",
+      "valdauran": "Me sòni…",
+      "phonetic": "meh SÒH-nee",
+      "ipa": "/mˈe sˈɔni…/",
+      "pos": "phr.",
+      "gender": "",
+      "plural": "",
+      "latin": "Me Sono…",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "me soni…",
+          "Me sòni…"
+        ],
+        "en-us": [
+          "i am called",
+          "name",
+          "My name is…"
+        ],
+        "en-gb": [
+          "My name is…"
+        ],
+        "en-ca": [
+          "My name is…"
+        ],
+        "de": [
+          "Ich heiße…",
+          "Mein Name ist…"
+        ],
+        "fr": [
+          "Je m’appelle…"
+        ],
+        "fr-ca": [
+          "Je m’appelle…"
+        ],
+        "cs": [
+          "Jmenuji se…"
+        ],
+        "la": [
+          "Mihi nomen est…"
+        ]
+      },
+      "meanings": {
+        "en-us": "My name is…",
+        "en-gb": "My name is…",
+        "en-ca": "My name is…",
+        "de": "Ich heiße… / Mein Name ist…",
+        "fr": "Je m’appelle…",
+        "fr-ca": "Je m’appelle…",
+        "cs": "Jmenuji se…",
+        "la": "Mihi nomen est…"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Me sòni… » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"My name is…\" (\"Me sòni…\").",
+        "en-gb": "In everyday speech, we use \"My name is…\" (\"Me sòni…\").",
+        "en-ca": "In everyday conversation, we use \"My name is…\" (\"Me sòni…\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „Ich heiße…“ (« Me sòni… »).",
+        "fr": "Dans la vie courante, on emploie « Je m’appelle… » (« Me sòni… »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « Je m’appelle… » (« Me sòni… »).",
+        "cs": "V každodenní řeči používáme výraz „Jmenuji se…“ (« Me sòni… »).",
+        "la": "In sermone cotidiano vocabulum « Mihi nomen est… » (« Me sòni… ») usurpamus."
+      }
+    },
+    {
+      "id": "nice-to-meet-you",
+      "cat": "greetings",
+      "valdauran": "Encantàld de vos conéisser",
+      "phonetic": "ehn-kahn-TÀLD deh vohs koh-NÉY-sehr",
+      "ipa": "/enkantˈald dˈe vˈos konˈeiser/",
+      "pos": "phr.",
+      "gender": "",
+      "plural": "",
+      "latin": "Incantatus Cognoscere (R1 + R2 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "encantald de vos coneisser",
+          "Encantàld de vos conéisser"
+        ],
+        "en-us": [
+          "Pleased to meet you",
+          "Nice to meet you"
+        ],
+        "en-gb": [
+          "Pleased to meet you",
+          "Nice to meet you"
+        ],
+        "en-ca": [
+          "Pleased to meet you",
+          "Nice to meet you"
+        ],
+        "de": [
+          "Freut mich, Sie kennenzulernen"
+        ],
+        "fr": [
+          "Enchanté de faire votre connaissance"
+        ],
+        "fr-ca": [
+          "Enchanté de faire votre connaissance"
+        ],
+        "cs": [
+          "Těší mě, že vás poznávám"
+        ],
+        "la": [
+          "Gaudeo te nosse"
+        ]
+      },
+      "meanings": {
+        "en-us": "Pleased to meet you / Nice to meet you",
+        "en-gb": "Pleased to meet you / Nice to meet you",
+        "en-ca": "Pleased to meet you / Nice to meet you",
+        "de": "Freut mich, Sie kennenzulernen",
+        "fr": "Enchanté(e) de faire votre connaissance",
+        "fr-ca": "Enchanté(e) de faire votre connaissance",
+        "cs": "Těší mě, že vás poznávám",
+        "la": "Gaudeo te nosse"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Encantàld de vos conéisser » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"Pleased to meet you\" (\"Encantàld de vos conéisser\").",
+        "en-gb": "In everyday speech, we use \"Pleased to meet you\" (\"Encantàld de vos conéisser\").",
+        "en-ca": "In everyday conversation, we use \"Pleased to meet you\" (\"Encantàld de vos conéisser\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „Freut mich, Sie kennenzulernen“ (« Encantàld de vos conéisser »).",
+        "fr": "Dans la vie courante, on emploie « Enchanté(e) de faire votre connaissance » (« Encantàld de vos conéisser »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « Enchanté(e) de faire votre connaissance » (« Encantàld de vos conéisser »).",
+        "cs": "V každodenní řeči používáme výraz „Těší mě, že vás poznávám“ (« Encantàld de vos conéisser »).",
+        "la": "In sermone cotidiano vocabulum « Gaudeo te nosse » (« Encantàld de vos conéisser ») usurpamus."
+      }
+    },
+    {
+      "id": "do-you-speak",
+      "cat": "greetings",
+      "valdauran": "Parlàtz anglés o francés ?",
+      "phonetic": "pahr-LÀTS ahn-GLÉS oh frahn-SÉS",
+      "ipa": "/parlˈats anɡlˈes ˈo fransˈes /",
+      "pos": "phr.",
+      "gender": "",
+      "plural": "",
+      "latin": "Parabolatis… (R6)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "parlatz angles o frances ?",
+          "Parlàtz anglés o francés ?"
+        ],
+        "en-us": [
+          "Do you speak English or French?"
+        ],
+        "en-gb": [
+          "Do you speak English or French?"
+        ],
+        "en-ca": [
+          "Do you speak English or French?"
+        ],
+        "de": [
+          "Sprechen Sie Englisch oder Französisch?"
+        ],
+        "fr": [
+          "Parlez-vous anglais ou français ?"
+        ],
+        "fr-ca": [
+          "Parlez-vous anglais ou français ?"
+        ],
+        "cs": [
+          "Mluvíte anglicky nebo francouzsky?"
+        ],
+        "la": [
+          "Loquerisne Anglice aut Gallice?"
+        ]
+      },
+      "meanings": {
+        "en-us": "Do you speak English or French?",
+        "en-gb": "Do you speak English or French?",
+        "en-ca": "Do you speak English or French?",
+        "de": "Sprechen Sie Englisch oder Französisch?",
+        "fr": "Parlez-vous anglais ou français ?",
+        "fr-ca": "Parlez-vous anglais ou français ?",
+        "cs": "Mluvíte anglicky nebo francouzsky?",
+        "la": "Loquerisne Anglice aut Gallice?"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Parlàtz anglés o francés ? » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"Do you speak English or French?\" (\"Parlàtz anglés o francés ?\").",
+        "en-gb": "In everyday speech, we use \"Do you speak English or French?\" (\"Parlàtz anglés o francés ?\").",
+        "en-ca": "In everyday conversation, we use \"Do you speak English or French?\" (\"Parlàtz anglés o francés ?\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „Sprechen Sie Englisch oder Französisch?“ (« Parlàtz anglés o francés ? »).",
+        "fr": "Dans la vie courante, on emploie « Parlez-vous anglais ou français ? » (« Parlàtz anglés o francés ? »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « Parlez-vous anglais ou français ? » (« Parlàtz anglés o francés ? »).",
+        "cs": "V každodenní řeči používáme výraz „Mluvíte anglicky nebo francouzsky?“ (« Parlàtz anglés o francés ? »).",
+        "la": "In sermone cotidiano vocabulum « Loquerisne Anglice aut Gallice? » (« Parlàtz anglés o francés ? ») usurpamus."
+      }
+    },
+    {
+      "id": "i-do-not-understand",
+      "cat": "greetings",
+      "valdauran": "Non compreni pas encàra",
+      "phonetic": "nohn kohm-PREH-nee pahs ehn-KÀ-rah",
+      "ipa": "/nˈon komprˈeni pˈas enkˈara/",
+      "pos": "phr.",
+      "gender": "",
+      "plural": "",
+      "latin": "Non Comprehendo",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "non compreni pas encara",
+          "Non compreni pas encàra"
+        ],
+        "en-us": [
+          "I do not understand yet"
+        ],
+        "en-gb": [
+          "I do not understand yet"
+        ],
+        "en-ca": [
+          "I do not understand yet"
+        ],
+        "de": [
+          "Ich verstehe noch nicht ganz"
+        ],
+        "fr": [
+          "Je ne comprends pas encore"
+        ],
+        "fr-ca": [
+          "Je ne comprends pas encore"
+        ],
+        "cs": [
+          "Ještě tomu nerozumím"
+        ],
+        "la": [
+          "Nondum intellego"
+        ]
+      },
+      "meanings": {
+        "en-us": "I do not understand yet",
+        "en-gb": "I do not understand yet",
+        "en-ca": "I do not understand yet",
+        "de": "Ich verstehe noch nicht ganz",
+        "fr": "Je ne comprends pas encore",
+        "fr-ca": "Je ne comprends pas encore",
+        "cs": "Ještě tomu nerozumím",
+        "la": "Nondum intellego"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Non compreni pas encàra » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"I do not understand yet\" (\"Non compreni pas encàra\").",
+        "en-gb": "In everyday speech, we use \"I do not understand yet\" (\"Non compreni pas encàra\").",
+        "en-ca": "In everyday conversation, we use \"I do not understand yet\" (\"Non compreni pas encàra\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „Ich verstehe noch nicht ganz“ (« Non compreni pas encàra »).",
+        "fr": "Dans la vie courante, on emploie « Je ne comprends pas encore » (« Non compreni pas encàra »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « Je ne comprends pas encore » (« Non compreni pas encàra »).",
+        "cs": "V každodenní řeči používáme výraz „Ještě tomu nerozumím“ (« Non compreni pas encàra »).",
+        "la": "In sermone cotidiano vocabulum « Nondum intellego » (« Non compreni pas encàra ») usurpamus."
+      }
+    },
+    {
+      "id": "speak-slowly",
+      "cat": "greetings",
+      "valdauran": "Mai doçamènt, per plazèr",
+      "phonetic": "may doh-sah-MÈNT pehr plah-ZÈR",
+      "ipa": "/mˈai doçamˈɛnt pˈer plazˈɛr/",
+      "pos": "phr.",
+      "gender": "",
+      "plural": "",
+      "latin": "Magis Dulciter, Per Placere (R6)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "mai docament, per plazer",
+          "Mai doçamènt, per plazèr"
+        ],
+        "en-us": [
+          "More slowly, please"
+        ],
+        "en-gb": [
+          "More slowly, please"
+        ],
+        "en-ca": [
+          "More slowly, please"
+        ],
+        "de": [
+          "Langsamer, bitte"
+        ],
+        "fr": [
+          "Plus lentement, s’il vous plaît"
+        ],
+        "fr-ca": [
+          "Plus lentement, s’il vous plaît"
+        ],
+        "cs": [
+          "Pomaleji, prosím"
+        ],
+        "la": [
+          "Lentius, quaeso"
+        ]
+      },
+      "meanings": {
+        "en-us": "More slowly, please",
+        "en-gb": "More slowly, please",
+        "en-ca": "More slowly, please",
+        "de": "Langsamer, bitte",
+        "fr": "Plus lentement, s’il vous plaît",
+        "fr-ca": "Plus lentement, s’il vous plaît",
+        "cs": "Pomaleji, prosím",
+        "la": "Lentius, quaeso"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Mai doçamènt, per plazèr » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"More slowly, please\" (\"Mai doçamènt, per plazèr\").",
+        "en-gb": "In everyday speech, we use \"More slowly, please\" (\"Mai doçamènt, per plazèr\").",
+        "en-ca": "In everyday conversation, we use \"More slowly, please\" (\"Mai doçamènt, per plazèr\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „Langsamer, bitte“ (« Mai doçamènt, per plazèr »).",
+        "fr": "Dans la vie courante, on emploie « Plus lentement, s’il vous plaît » (« Mai doçamènt, per plazèr »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « Plus lentement, s’il vous plaît » (« Mai doçamènt, per plazèr »).",
+        "cs": "V každodenní řeči používáme výraz „Pomaleji, prosím“ (« Mai doçamènt, per plazèr »).",
+        "la": "In sermone cotidiano vocabulum « Lentius, quaeso » (« Mai doçamènt, per plazèr ») usurpamus."
+      }
+    },
+    {
+      "id": "congratulations",
+      "cat": "greetings",
+      "valdauran": "Felicitaziòns",
+      "phonetic": "feh-lee-see-tah-ZYÒNS",
+      "ipa": "/felisitaziˈɔns/",
+      "pos": "interj.",
+      "gender": "",
+      "plural": "",
+      "latin": "Felicitationes (R1 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "felicitazions",
+          "Felicitaziòns"
+        ],
+        "en-us": [
+          "Congratulations!"
+        ],
+        "en-gb": [
+          "Congratulations!"
+        ],
+        "en-ca": [
+          "Congratulations!"
+        ],
+        "de": [
+          "Herzlichen Glückwunsch!"
+        ],
+        "fr": [
+          "Félicitations !"
+        ],
+        "fr-ca": [
+          "Félicitations !"
+        ],
+        "cs": [
+          "Blahopřeji!",
+          "Gratulujeme!"
+        ],
+        "la": [
+          "Gratulor tibi!"
+        ]
+      },
+      "meanings": {
+        "en-us": "Congratulations!",
+        "en-gb": "Congratulations!",
+        "en-ca": "Congratulations!",
+        "de": "Herzlichen Glückwunsch!",
+        "fr": "Félicitations !",
+        "fr-ca": "Félicitations !",
+        "cs": "Blahopřeji! / Gratulujeme!",
+        "la": "Gratulor tibi!"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Felicitaziòns » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"Congratulations!\" (\"Felicitaziòns\").",
+        "en-gb": "In everyday speech, we use \"Congratulations!\" (\"Felicitaziòns\").",
+        "en-ca": "In everyday conversation, we use \"Congratulations!\" (\"Felicitaziòns\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „Herzlichen Glückwunsch!“ (« Felicitaziòns »).",
+        "fr": "Dans la vie courante, on emploie « Félicitations ! » (« Felicitaziòns »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « Félicitations ! » (« Felicitaziòns »).",
+        "cs": "V každodenní řeči používáme výraz „Blahopřeji!“ (« Felicitaziòns »).",
+        "la": "In sermone cotidiano vocabulum « Gratulor tibi! » (« Felicitaziòns ») usurpamus."
+      }
+    },
+    {
+      "id": "happy-birthday",
+      "cat": "greetings",
+      "valdauran": "Buon aniversari",
+      "phonetic": "BWON ah-nee-vehr-SAH-ree",
+      "ipa": "/bwˈon aniversˈari/",
+      "pos": "interj.",
+      "gender": "",
+      "plural": "",
+      "latin": "Bonus Anniversarius (R1 + R4)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "buon aniversari",
+          "Buon aniversari"
+        ],
+        "en-us": [
+          "Happy birthday!"
+        ],
+        "en-gb": [
+          "Happy birthday!"
+        ],
+        "en-ca": [
+          "Happy birthday!"
+        ],
+        "de": [
+          "Alles Gute zum Geburtstag!"
+        ],
+        "fr": [
+          "Joyeux anniversaire !"
+        ],
+        "fr-ca": [
+          "Bonne fête !",
+          "Joyeux anniversaire !"
+        ],
+        "cs": [
+          "Všechno nejlepší k narozeninám!"
+        ],
+        "la": [
+          "Felix dies natalis!"
+        ]
+      },
+      "meanings": {
+        "en-us": "Happy birthday!",
+        "en-gb": "Happy birthday!",
+        "en-ca": "Happy birthday!",
+        "de": "Alles Gute zum Geburtstag!",
+        "fr": "Joyeux anniversaire !",
+        "fr-ca": "Bonne fête ! / Joyeux anniversaire !",
+        "cs": "Všechno nejlepší k narozeninám!",
+        "la": "Felix dies natalis!"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Buon aniversari » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"Happy birthday!\" (\"Buon aniversari\").",
+        "en-gb": "In everyday speech, we use \"Happy birthday!\" (\"Buon aniversari\").",
+        "en-ca": "In everyday conversation, we use \"Happy birthday!\" (\"Buon aniversari\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „Alles Gute zum Geburtstag!“ (« Buon aniversari »).",
+        "fr": "Dans la vie courante, on emploie « Joyeux anniversaire ! » (« Buon aniversari »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « Bonne fête ! » (« Buon aniversari »).",
+        "cs": "V každodenní řeči používáme výraz „Všechno nejlepší k narozeninám!“ (« Buon aniversari »).",
+        "la": "In sermone cotidiano vocabulum « Felix dies natalis! » (« Buon aniversari ») usurpamus."
+      }
+    },
+    {
+      "id": "good-luck",
+      "cat": "greetings",
+      "valdauran": "Buona suorta",
+      "phonetic": "BWO-nah SWOR-tah",
+      "ipa": "/bwˈona swˈorta/",
+      "pos": "interj.",
+      "gender": "",
+      "plural": "",
+      "latin": "Bona Sortem (R1 + R4)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "buona suorta",
+          "Buona suorta"
+        ],
+        "en-us": [
+          "Good luck!"
+        ],
+        "en-gb": [
+          "Good luck!"
+        ],
+        "en-ca": [
+          "Good luck!"
+        ],
+        "de": [
+          "Viel Glück!"
+        ],
+        "fr": [
+          "Bonne chance !"
+        ],
+        "fr-ca": [
+          "Bonne chance !"
+        ],
+        "cs": [
+          "Hodně štěstí!"
+        ],
+        "la": [
+          "Bona fortuna!"
+        ]
+      },
+      "meanings": {
+        "en-us": "Good luck!",
+        "en-gb": "Good luck!",
+        "en-ca": "Good luck!",
+        "de": "Viel Glück!",
+        "fr": "Bonne chance !",
+        "fr-ca": "Bonne chance !",
+        "cs": "Hodně štěstí!",
+        "la": "Bona fortuna!"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Buona suorta » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"Good luck!\" (\"Buona suorta\").",
+        "en-gb": "In everyday speech, we use \"Good luck!\" (\"Buona suorta\").",
+        "en-ca": "In everyday conversation, we use \"Good luck!\" (\"Buona suorta\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „Viel Glück!“ (« Buona suorta »).",
+        "fr": "Dans la vie courante, on emploie « Bonne chance ! » (« Buona suorta »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « Bonne chance ! » (« Buona suorta »).",
+        "cs": "V každodenní řeči používáme výraz „Hodně štěstí!“ (« Buona suorta »).",
+        "la": "In sermone cotidiano vocabulum « Bona fortuna! » (« Buona suorta ») usurpamus."
+      }
+    }
+  ]
+}

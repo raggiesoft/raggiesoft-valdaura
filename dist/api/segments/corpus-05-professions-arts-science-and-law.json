@@ -1,0 +1,5122 @@
+{
+  "schemaVersion": "2.0.0",
+  "segmentId": "corpus-05-professions-arts-science-and-law",
+  "title": "Professions, Science, Fine Arts & Law",
+  "entryCount": 66,
+  "entries": [
+    {
+      "id": "prof-architect",
+      "cat": "family",
+      "valdauran": "Arquitèit",
+      "phonetic": "Arkitèit",
+      "ipa": "/arkitˈɛit/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "",
+      "latin": "Architectus (R1 + R3)",
+      "regionalNote": "Rule 3 softens -CT- into -IT (Architect- -> Arquitèit).",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "arquiteit",
+          "Arquitèit"
+        ],
+        "en-us": [
+          "architect",
+          "architects"
+        ],
+        "en-gb": [
+          "architect",
+          "architects"
+        ],
+        "en-ca": [
+          "architect",
+          "architects"
+        ],
+        "de": [
+          "der Architekt",
+          "Architekt",
+          "Architekte",
+          "die Architektin",
+          "Architektin",
+          "Architektine"
+        ],
+        "fr": [
+          "l’architecte",
+          "architecte",
+          "architectes"
+        ],
+        "fr-ca": [
+          "l’architecte",
+          "architecte",
+          "architectes"
+        ],
+        "cs": [
+          "architekt",
+          "architektka"
+        ],
+        "la": [
+          "architectus, architecti"
+        ]
+      },
+      "meanings": {
+        "en-us": "architect",
+        "en-gb": "architect",
+        "en-ca": "architect",
+        "de": "der Architekt / die Architektin",
+        "fr": "l’architecte",
+        "fr-ca": "l’architecte",
+        "cs": "architekt / architektka",
+        "la": "architectus, architecti (m.)"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Arquitèit » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"architect\" (\"Arquitèit\").",
+        "en-gb": "In everyday speech, we use \"architect\" (\"Arquitèit\").",
+        "en-ca": "In everyday conversation, we use \"architect\" (\"Arquitèit\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Architekt“ (« Arquitèit »).",
+        "fr": "Dans la vie courante, on emploie « l’architecte » (« Arquitèit »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « l’architecte » (« Arquitèit »).",
+        "cs": "V každodenní řeči používáme výraz „architekt“ (« Arquitèit »).",
+        "la": "In sermone cotidiano vocabulum « architectus, architecti (m.) » (« Arquitèit ») usurpamus."
+      }
+    },
+    {
+      "id": "prof-carpenter",
+      "cat": "family",
+      "valdauran": "Fustièr",
+      "phonetic": "FustiÈR",
+      "ipa": "/fustjˈɛr/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "Fustièrs",
+      "latin": "Fustarius (R1 + R4 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Fustièrs",
+          "fustier",
+          "Fustièr"
+        ],
+        "en-us": [
+          "carpenter",
+          "carpenters",
+          "cabinetmaker",
+          "cabinetmakers"
+        ],
+        "en-gb": [
+          "carpenter",
+          "carpenters",
+          "joiner",
+          "joiners"
+        ],
+        "en-ca": [
+          "carpenter",
+          "carpenters",
+          "woodworker",
+          "woodworkers"
+        ],
+        "de": [
+          "der Schreiner",
+          "Schreiner",
+          "Schreinern",
+          "Zimmermann",
+          "Zimmermanne"
+        ],
+        "fr": [
+          "le menuisier",
+          "menuisier",
+          "menuisiers",
+          "charpentier",
+          "charpentiers"
+        ],
+        "fr-ca": [
+          "le menuisier",
+          "menuisier",
+          "menuisiers"
+        ],
+        "cs": [
+          "truhlář",
+          "tesař"
+        ],
+        "la": [
+          "faber tignarius"
+        ]
+      },
+      "meanings": {
+        "en-us": "carpenter / cabinetmaker",
+        "en-gb": "carpenter / joiner",
+        "en-ca": "carpenter / woodworker",
+        "de": "der Schreiner / Zimmermann",
+        "fr": "le menuisier / charpentier",
+        "fr-ca": "le menuisier",
+        "cs": "truhlář / tesař",
+        "la": "faber tignarius"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Fustièr » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"carpenter\" (\"Fustièr\").",
+        "en-gb": "In everyday speech, we use \"carpenter\" (\"Fustièr\").",
+        "en-ca": "In everyday conversation, we use \"carpenter\" (\"Fustièr\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Schreiner“ (« Fustièr »).",
+        "fr": "Dans la vie courante, on emploie « le menuisier » (« Fustièr »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le menuisier » (« Fustièr »).",
+        "cs": "V každodenní řeči používáme výraz „truhlář“ (« Fustièr »).",
+        "la": "In sermone cotidiano vocabulum « faber tignarius » (« Fustièr ») usurpamus."
+      }
+    },
+    {
+      "id": "prof-baker",
+      "cat": "family",
+      "valdauran": "Fornièr",
+      "phonetic": "ForniÈR",
+      "ipa": "/fornjˈɛr/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "Fornièrs",
+      "latin": "Furnarius (R1 + R4 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Fornièrs",
+          "fornier",
+          "Fornièr"
+        ],
+        "en-us": [
+          "baker",
+          "bakers"
+        ],
+        "en-gb": [
+          "baker",
+          "bakers"
+        ],
+        "en-ca": [
+          "baker",
+          "bakers"
+        ],
+        "de": [
+          "der Bäcker",
+          "Bäcker",
+          "Bäckern",
+          "die Bäckerin",
+          "Bäckerin",
+          "Bäckerine"
+        ],
+        "fr": [
+          "le boulanger",
+          "boulanger",
+          "boulangers",
+          "la boulangère",
+          "boulangère",
+          "boulangères"
+        ],
+        "fr-ca": [
+          "le boulanger",
+          "boulanger",
+          "boulangers",
+          "la boulangère",
+          "boulangère",
+          "boulangères"
+        ],
+        "cs": [
+          "pekař",
+          "pekařka"
+        ],
+        "la": [
+          "pistor, pistoris"
+        ]
+      },
+      "meanings": {
+        "en-us": "baker",
+        "en-gb": "baker",
+        "en-ca": "baker",
+        "de": "der Bäcker / die Bäckerin",
+        "fr": "le boulanger / la boulangère",
+        "fr-ca": "le boulanger / la boulangère",
+        "cs": "pekař / pekařka",
+        "la": "pistor, pistoris (m.)"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Fornièr » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"baker\" (\"Fornièr\").",
+        "en-gb": "In everyday speech, we use \"baker\" (\"Fornièr\").",
+        "en-ca": "In everyday conversation, we use \"baker\" (\"Fornièr\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Bäcker“ (« Fornièr »).",
+        "fr": "Dans la vie courante, on emploie « le boulanger » (« Fornièr »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le boulanger » (« Fornièr »).",
+        "cs": "V každodenní řeči používáme výraz „pekař“ (« Fornièr »).",
+        "la": "In sermone cotidiano vocabulum « pistor, pistoris (m.) » (« Fornièr ») usurpamus."
+      }
+    },
+    {
+      "id": "prof-train-driver",
+      "cat": "family",
+      "valdauran": "Maquinista de tren",
+      "phonetic": "Makinista de tren",
+      "ipa": "/makinˈista dˈe trˈen/",
+      "pos": "n.",
+      "gender": "",
+      "plural": "",
+      "latin": "Machinista",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "maquinista de tren",
+          "Maquinista de tren"
+        ],
+        "en-us": [
+          "train engineer",
+          "conductor",
+          "conductors"
+        ],
+        "en-gb": [
+          "train driver",
+          "guard",
+          "guards"
+        ],
+        "en-ca": [
+          "locomotive engineer",
+          "conductor",
+          "conductors"
+        ],
+        "de": [
+          "der Lokführer",
+          "Lokführer",
+          "Lokführern",
+          "Zugbegleiter",
+          "Zugbegleitern"
+        ],
+        "fr": [
+          "le conducteur de train",
+          "conducteur de train"
+        ],
+        "fr-ca": [
+          "le mécanicien de locomotive",
+          "mécanicien de locomotive"
+        ],
+        "cs": [
+          "strojvedoucí",
+          "průvodčí"
+        ],
+        "la": [
+          "moderator traminis"
+        ]
+      },
+      "meanings": {
+        "en-us": "train engineer / conductor",
+        "en-gb": "train driver / guard",
+        "en-ca": "locomotive engineer / conductor",
+        "de": "der Lokführer / Zugbegleiter",
+        "fr": "le conducteur de train",
+        "fr-ca": "le mécanicien de locomotive",
+        "cs": "strojvedoucí / průvodčí",
+        "la": "moderator traminis"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Maquinista de tren » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"train engineer\" (\"Maquinista de tren\").",
+        "en-gb": "In everyday speech, we use \"train driver\" (\"Maquinista de tren\").",
+        "en-ca": "In everyday conversation, we use \"locomotive engineer\" (\"Maquinista de tren\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Lokführer“ (« Maquinista de tren »).",
+        "fr": "Dans la vie courante, on emploie « le conducteur de train » (« Maquinista de tren »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le mécanicien de locomotive » (« Maquinista de tren »).",
+        "cs": "V každodenní řeči používáme výraz „strojvedoucí“ (« Maquinista de tren »).",
+        "la": "In sermone cotidiano vocabulum « moderator traminis » (« Maquinista de tren ») usurpamus."
+      }
+    },
+    {
+      "id": "prof-librarian",
+      "cat": "family",
+      "valdauran": "Bibliotecari",
+      "phonetic": "Bibliotekari",
+      "ipa": "/bibliotekˈari/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "Bibliotecaris",
+      "latin": "Bibliothecarius (R1)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Bibliotecaris",
+          "bibliotecari",
+          "Bibliotecari"
+        ],
+        "en-us": [
+          "librarian",
+          "librarians",
+          "archivist",
+          "archivists"
+        ],
+        "en-gb": [
+          "librarian",
+          "librarians",
+          "archivist",
+          "archivists"
+        ],
+        "en-ca": [
+          "librarian",
+          "librarians",
+          "archivist",
+          "archivists"
+        ],
+        "de": [
+          "der Bibliothekar",
+          "Bibliothekar",
+          "Bibliothekare",
+          "Archivar",
+          "Archivare"
+        ],
+        "fr": [
+          "le bibliothécaire",
+          "bibliothécaire",
+          "bibliothécaires"
+        ],
+        "fr-ca": [
+          "le bibliothécaire",
+          "bibliothécaire",
+          "bibliothécaires"
+        ],
+        "cs": [
+          "knihovník",
+          "archivář"
+        ],
+        "la": [
+          "bibliothecarius"
+        ]
+      },
+      "meanings": {
+        "en-us": "librarian / archivist",
+        "en-gb": "librarian / archivist",
+        "en-ca": "librarian / archivist",
+        "de": "der Bibliothekar / Archivar",
+        "fr": "le bibliothécaire",
+        "fr-ca": "le bibliothécaire",
+        "cs": "knihovník / archivář",
+        "la": "bibliothecarius"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Bibliotecari » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"librarian\" (\"Bibliotecari\").",
+        "en-gb": "In everyday speech, we use \"librarian\" (\"Bibliotecari\").",
+        "en-ca": "In everyday conversation, we use \"librarian\" (\"Bibliotecari\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Bibliothekar“ (« Bibliotecari »).",
+        "fr": "Dans la vie courante, on emploie « le bibliothécaire » (« Bibliotecari »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le bibliothécaire » (« Bibliotecari »).",
+        "cs": "V každodenní řeči používáme výraz „knihovník“ (« Bibliotecari »).",
+        "la": "In sermone cotidiano vocabulum « bibliothecarius » (« Bibliotecari ») usurpamus."
+      }
+    },
+    {
+      "id": "prof-nurse",
+      "cat": "family",
+      "valdauran": "Infirmièr / Infirmièra",
+      "phonetic": "InfirmiÈR / Infirmièra",
+      "ipa": "/infirmjˈɛr / infirmjˈɛra/",
+      "pos": "n.",
+      "gender": "",
+      "plural": "",
+      "latin": "Infirmarius (R1 + R4 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "infirmier / infirmiera",
+          "Infirmièr",
+          "Infirmièra"
+        ],
+        "en-us": [
+          "nurse",
+          "nurses"
+        ],
+        "en-gb": [
+          "nurse",
+          "nurses"
+        ],
+        "en-ca": [
+          "nurse",
+          "nurses"
+        ],
+        "de": [
+          "der Krankenpfleger",
+          "Krankenpfleger",
+          "Krankenpflegern",
+          "die Krankenschwester",
+          "Krankenschwester",
+          "Krankenschwestern"
+        ],
+        "fr": [
+          "l’infirmier",
+          "infirmier",
+          "infirmiers",
+          "l’infirmière",
+          "infirmière",
+          "infirmières"
+        ],
+        "fr-ca": [
+          "l’infirmier",
+          "infirmier",
+          "infirmiers",
+          "l’infirmière",
+          "infirmière",
+          "infirmières"
+        ],
+        "cs": [
+          "zdravotní sestra",
+          "ošetřovatel"
+        ],
+        "la": [
+          "minister valetudinis"
+        ]
+      },
+      "meanings": {
+        "en-us": "nurse",
+        "en-gb": "nurse",
+        "en-ca": "nurse",
+        "de": "der Krankenpfleger / die Krankenschwester",
+        "fr": "l’infirmier / l’infirmière",
+        "fr-ca": "l’infirmier / l’infirmière",
+        "cs": "zdravotní sestra / ošetřovatel",
+        "la": "minister valetudinis"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Infirmièr / Infirmièra » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"nurse\" (\"Infirmièr / Infirmièra\").",
+        "en-gb": "In everyday speech, we use \"nurse\" (\"Infirmièr / Infirmièra\").",
+        "en-ca": "In everyday conversation, we use \"nurse\" (\"Infirmièr / Infirmièra\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Krankenpfleger“ (« Infirmièr / Infirmièra »).",
+        "fr": "Dans la vie courante, on emploie « l’infirmier » (« Infirmièr / Infirmièra »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « l’infirmier » (« Infirmièr / Infirmièra »).",
+        "cs": "V každodenní řeči používáme výraz „zdravotní sestra“ (« Infirmièr / Infirmièra »).",
+        "la": "In sermone cotidiano vocabulum « minister valetudinis » (« Infirmièr / Infirmièra ») usurpamus."
+      }
+    },
+    {
+      "id": "prof-judge",
+      "cat": "family",
+      "valdauran": "Dzutdze",
+      "phonetic": "Dzutdze",
+      "ipa": "/dzˈutdze/",
+      "pos": "n.",
+      "gender": "",
+      "plural": "Dzutdzes",
+      "latin": "Iudicem (R1)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Dzutdzes",
+          "dzutdze",
+          "Dzutdze"
+        ],
+        "en-us": [
+          "judge",
+          "judges",
+          "magistrate",
+          "magistrates"
+        ],
+        "en-gb": [
+          "judge",
+          "judges",
+          "magistrate",
+          "magistrates"
+        ],
+        "en-ca": [
+          "judge",
+          "judges",
+          "magistrate",
+          "magistrates"
+        ],
+        "de": [
+          "der Richter",
+          "Richter",
+          "Richtern",
+          "die Richterin",
+          "Richterin",
+          "Richterine"
+        ],
+        "fr": [
+          "le juge",
+          "juge",
+          "juges",
+          "la magistrate",
+          "magistrate",
+          "magistrates"
+        ],
+        "fr-ca": [
+          "le juge",
+          "juge",
+          "juges",
+          "la magistrate",
+          "magistrate",
+          "magistrates"
+        ],
+        "cs": [
+          "soudce",
+          "soudkyně"
+        ],
+        "la": [
+          "iudex, iudicis"
+        ]
+      },
+      "meanings": {
+        "en-us": "judge / magistrate",
+        "en-gb": "judge / magistrate",
+        "en-ca": "judge / magistrate",
+        "de": "der Richter / die Richterin",
+        "fr": "le juge / la magistrate",
+        "fr-ca": "le juge / la magistrate",
+        "cs": "soudce / soudkyně",
+        "la": "iudex, iudicis (m.)"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Dzutdze » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"judge\" (\"Dzutdze\").",
+        "en-gb": "In everyday speech, we use \"judge\" (\"Dzutdze\").",
+        "en-ca": "In everyday conversation, we use \"judge\" (\"Dzutdze\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Richter“ (« Dzutdze »).",
+        "fr": "Dans la vie courante, on emploie « le juge » (« Dzutdze »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le juge » (« Dzutdze »).",
+        "cs": "V každodenní řeči používáme výraz „soudce“ (« Dzutdze »).",
+        "la": "In sermone cotidiano vocabulum « iudex, iudicis (m.) » (« Dzutdze ») usurpamus."
+      }
+    },
+    {
+      "id": "prof-journalist",
+      "cat": "family",
+      "valdauran": "Dzornalista",
+      "phonetic": "Dzornalista",
+      "ipa": "/dzornalˈista/",
+      "pos": "n.",
+      "gender": "",
+      "plural": "Dzornalistas",
+      "latin": "Diurnalista",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Dzornalistas",
+          "dzornalista",
+          "Dzornalista"
+        ],
+        "en-us": [
+          "journalist",
+          "journalists",
+          "reporter",
+          "reporters"
+        ],
+        "en-gb": [
+          "journalist",
+          "journalists",
+          "reporter",
+          "reporters"
+        ],
+        "en-ca": [
+          "journalist",
+          "journalists",
+          "reporter",
+          "reporters"
+        ],
+        "de": [
+          "der Journalist",
+          "Journalist",
+          "Journaliste",
+          "die Journalistin",
+          "Journalistin",
+          "Journalistine"
+        ],
+        "fr": [
+          "le journaliste",
+          "journaliste",
+          "journalistes"
+        ],
+        "fr-ca": [
+          "le journaliste",
+          "journaliste",
+          "journalistes"
+        ],
+        "cs": [
+          "novinář",
+          "novinářka"
+        ],
+        "la": [
+          "scriptor actorum diurnorum"
+        ]
+      },
+      "meanings": {
+        "en-us": "journalist / reporter",
+        "en-gb": "journalist / reporter",
+        "en-ca": "journalist / reporter",
+        "de": "der Journalist / die Journalistin",
+        "fr": "le journaliste",
+        "fr-ca": "le journaliste",
+        "cs": "novinář / novinářka",
+        "la": "scriptor actorum diurnorum"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Dzornalista » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"journalist\" (\"Dzornalista\").",
+        "en-gb": "In everyday speech, we use \"journalist\" (\"Dzornalista\").",
+        "en-ca": "In everyday conversation, we use \"journalist\" (\"Dzornalista\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Journalist“ (« Dzornalista »).",
+        "fr": "Dans la vie courante, on emploie « le journaliste » (« Dzornalista »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le journaliste » (« Dzornalista »).",
+        "cs": "V každodenní řeči používáme výraz „novinář“ (« Dzornalista »).",
+        "la": "In sermone cotidiano vocabulum « scriptor actorum diurnorum » (« Dzornalista ») usurpamus."
+      }
+    },
+    {
+      "id": "prof-musician",
+      "cat": "family",
+      "valdauran": "Muziciàn",
+      "phonetic": "MuzisiÀN",
+      "ipa": "/muzisiˈan/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "Muziciàns",
+      "latin": "Musicus (R6)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Muziciàns",
+          "muzician",
+          "Muziciàn"
+        ],
+        "en-us": [
+          "musician",
+          "musicians"
+        ],
+        "en-gb": [
+          "musician",
+          "musicians"
+        ],
+        "en-ca": [
+          "musician",
+          "musicians"
+        ],
+        "de": [
+          "der Musiker",
+          "Musiker",
+          "Musikern",
+          "die Musikerin",
+          "Musikerin",
+          "Musikerine"
+        ],
+        "fr": [
+          "le musicien",
+          "musicien",
+          "musiciens",
+          "la musicienne",
+          "musicienne",
+          "musiciennes"
+        ],
+        "fr-ca": [
+          "le musicien",
+          "musicien",
+          "musiciens",
+          "la musicienne",
+          "musicienne",
+          "musiciennes"
+        ],
+        "cs": [
+          "hudebník",
+          "hudebnice"
+        ],
+        "la": [
+          "musicus",
+          "fidicen"
+        ]
+      },
+      "meanings": {
+        "en-us": "musician",
+        "en-gb": "musician",
+        "en-ca": "musician",
+        "de": "der Musiker / die Musikerin",
+        "fr": "le musicien / la musicienne",
+        "fr-ca": "le musicien / la musicienne",
+        "cs": "hudebník / hudebnice",
+        "la": "musicus / fidicen"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Muziciàn » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"musician\" (\"Muziciàn\").",
+        "en-gb": "In everyday speech, we use \"musician\" (\"Muziciàn\").",
+        "en-ca": "In everyday conversation, we use \"musician\" (\"Muziciàn\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Musiker“ (« Muziciàn »).",
+        "fr": "Dans la vie courante, on emploie « le musicien » (« Muziciàn »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le musicien » (« Muziciàn »).",
+        "cs": "V každodenní řeči používáme výraz „hudebník“ (« Muziciàn »).",
+        "la": "In sermone cotidiano vocabulum « musicus » (« Muziciàn ») usurpamus."
+      }
+    },
+    {
+      "id": "prof-farmer",
+      "cat": "family",
+      "valdauran": "Paizàn / Pomicultòr",
+      "phonetic": "PaiZÀN / PomikuLTÒR",
+      "ipa": "/paizˈan / pomikultˈɔr/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "",
+      "latin": "Paganus / Cultor (R6)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "paizan / pomicultor",
+          "Paizàn",
+          "Pomicultòr"
+        ],
+        "en-us": [
+          "orchardist",
+          "orchardists",
+          "Alpine farmer"
+        ],
+        "en-gb": [
+          "orchardist",
+          "orchardists",
+          "Alpine farmer"
+        ],
+        "en-ca": [
+          "orchardist",
+          "orchardists",
+          "Alpine farmer"
+        ],
+        "de": [
+          "der Bergbauer",
+          "Bergbauer",
+          "Bergbauern",
+          "Obstbauer",
+          "Obstbauern"
+        ],
+        "fr": [
+          "l’agriculteur",
+          "agriculteur",
+          "agriculteurs",
+          "le cultivateur",
+          "cultivateur",
+          "cultivateurs"
+        ],
+        "fr-ca": [
+          "le cultivateur",
+          "cultivateur",
+          "cultivateurs",
+          "pomiculteur",
+          "pomiculteurs"
+        ],
+        "cs": [
+          "horský hospodář",
+          "sadař"
+        ],
+        "la": [
+          "agricola",
+          "cultor pomarii"
+        ]
+      },
+      "meanings": {
+        "en-us": "orchardist / Alpine farmer",
+        "en-gb": "orchardist / Alpine farmer",
+        "en-ca": "orchardist / Alpine farmer",
+        "de": "der Bergbauer / Obstbauer",
+        "fr": "l’agriculteur / le cultivateur",
+        "fr-ca": "le cultivateur / pomiculteur",
+        "cs": "horský hospodář / sadař",
+        "la": "agricola / cultor pomarii"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Paizàn / Pomicultòr » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"orchardist\" (\"Paizàn / Pomicultòr\").",
+        "en-gb": "In everyday speech, we use \"orchardist\" (\"Paizàn / Pomicultòr\").",
+        "en-ca": "In everyday conversation, we use \"orchardist\" (\"Paizàn / Pomicultòr\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Bergbauer“ (« Paizàn / Pomicultòr »).",
+        "fr": "Dans la vie courante, on emploie « l’agriculteur » (« Paizàn / Pomicultòr »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le cultivateur » (« Paizàn / Pomicultòr »).",
+        "cs": "V každodenní řeči používáme výraz „horský hospodář“ (« Paizàn / Pomicultòr »).",
+        "la": "In sermone cotidiano vocabulum « agricola » (« Paizàn / Pomicultòr ») usurpamus."
+      }
+    },
+    {
+      "id": "prof-clockmaker",
+      "cat": "family",
+      "valdauran": "Relotdzièr",
+      "phonetic": "RelotdziÈR",
+      "ipa": "/relotdzjˈɛr/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "Relotdzièrs",
+      "latin": "Horologiarius (R1 + R4 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Relotdzièrs",
+          "relotdzier",
+          "Relotdzièr"
+        ],
+        "en-us": [
+          "clockmaker",
+          "clockmakers",
+          "watchmaker",
+          "watchmakers"
+        ],
+        "en-gb": [
+          "clockmaker",
+          "clockmakers",
+          "watchmaker",
+          "watchmakers"
+        ],
+        "en-ca": [
+          "clockmaker",
+          "clockmakers",
+          "watchmaker",
+          "watchmakers"
+        ],
+        "de": [
+          "der Uhrmacher",
+          "Uhrmacher",
+          "Uhrmachern"
+        ],
+        "fr": [
+          "l’horloger",
+          "horloger",
+          "horlogers"
+        ],
+        "fr-ca": [
+          "l’horloger",
+          "horloger",
+          "horlogers"
+        ],
+        "cs": [
+          "hodinář"
+        ],
+        "la": [
+          "artifex horologiorum"
+        ]
+      },
+      "meanings": {
+        "en-us": "clockmaker / watchmaker",
+        "en-gb": "clockmaker / watchmaker",
+        "en-ca": "clockmaker / watchmaker",
+        "de": "der Uhrmacher",
+        "fr": "l’horloger",
+        "fr-ca": "l’horloger",
+        "cs": "hodinář",
+        "la": "artifex horologiorum"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Relotdzièr » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"clockmaker\" (\"Relotdzièr\").",
+        "en-gb": "In everyday speech, we use \"clockmaker\" (\"Relotdzièr\").",
+        "en-ca": "In everyday conversation, we use \"clockmaker\" (\"Relotdzièr\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Uhrmacher“ (« Relotdzièr »).",
+        "fr": "Dans la vie courante, on emploie « l’horloger » (« Relotdzièr »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « l’horloger » (« Relotdzièr »).",
+        "cs": "V každodenní řeči používáme výraz „hodinář“ (« Relotdzièr »).",
+        "la": "In sermone cotidiano vocabulum « artifex horologiorum » (« Relotdzièr ») usurpamus."
+      }
+    },
+    {
+      "id": "prof-translator",
+      "cat": "family",
+      "valdauran": "Traduitòr / Traduitritz",
+      "phonetic": "TraduiTÒR / Traduitritz",
+      "ipa": "/traduitˈɔr / traduˈitrits/",
+      "pos": "n.",
+      "gender": "",
+      "plural": "",
+      "latin": "Traductor (R3 + R6)",
+      "regionalNote": "Rule 3 softens medial -CT- into -IT (Traductor -> Traduitòr).",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "traduitor / traduitritz",
+          "Traduitòr",
+          "Traduitritz"
+        ],
+        "en-us": [
+          "translator",
+          "translators",
+          "interpreter",
+          "interpreters"
+        ],
+        "en-gb": [
+          "translator",
+          "translators",
+          "interpreter",
+          "interpreters"
+        ],
+        "en-ca": [
+          "translator",
+          "translators",
+          "interpreter",
+          "interpreters"
+        ],
+        "de": [
+          "der Übersetzer",
+          "Übersetzer",
+          "Übersetzern",
+          "Dolmetscher",
+          "Dolmetschern"
+        ],
+        "fr": [
+          "le traducteur",
+          "traducteur",
+          "traducteurs",
+          "l’interprète",
+          "interprète",
+          "interprètes"
+        ],
+        "fr-ca": [
+          "le traducteur",
+          "traducteur",
+          "traducteurs",
+          "l’interprète",
+          "interprète",
+          "interprètes"
+        ],
+        "cs": [
+          "překladatel",
+          "tlumočník"
+        ],
+        "la": [
+          "interpres, interpretis"
+        ]
+      },
+      "meanings": {
+        "en-us": "translator / interpreter",
+        "en-gb": "translator / interpreter",
+        "en-ca": "translator / interpreter",
+        "de": "der Übersetzer / Dolmetscher",
+        "fr": "le traducteur / l’interprète",
+        "fr-ca": "le traducteur / l’interprète",
+        "cs": "překladatel / tlumočník",
+        "la": "interpres, interpretis (c.)"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Traduitòr / Traduitritz » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"translator\" (\"Traduitòr / Traduitritz\").",
+        "en-gb": "In everyday speech, we use \"translator\" (\"Traduitòr / Traduitritz\").",
+        "en-ca": "In everyday conversation, we use \"translator\" (\"Traduitòr / Traduitritz\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Übersetzer“ (« Traduitòr / Traduitritz »).",
+        "fr": "Dans la vie courante, on emploie « le traducteur » (« Traduitòr / Traduitritz »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le traducteur » (« Traduitòr / Traduitritz »).",
+        "cs": "V každodenní řeči používáme výraz „překladatel“ (« Traduitòr / Traduitritz »).",
+        "la": "In sermone cotidiano vocabulum « interpres, interpretis (c.) » (« Traduitòr / Traduitritz ») usurpamus."
+      }
+    },
+    {
+      "id": "prof-engineer",
+      "cat": "family",
+      "valdauran": "Endzenhièr",
+      "phonetic": "EndzenyiÈR",
+      "ipa": "/endzeɲjˈɛr/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "Endzenhièrs",
+      "latin": "Ingeniarius (R1 + R4 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Endzenhièrs",
+          "endzenhier",
+          "Endzenhièr"
+        ],
+        "en-us": [
+          "civil or structural engineer"
+        ],
+        "en-gb": [
+          "civil or structural engineer"
+        ],
+        "en-ca": [
+          "civil or structural engineer"
+        ],
+        "de": [
+          "der Bauingenieur",
+          "Bauingenieur",
+          "Bauingenieure",
+          "Ingenieur",
+          "Ingenieure"
+        ],
+        "fr": [
+          "l’ingénieur",
+          "ingénieur",
+          "ingénieurs"
+        ],
+        "fr-ca": [
+          "l’ingénieur",
+          "ingénieur",
+          "ingénieurs"
+        ],
+        "cs": [
+          "stavební inženýr"
+        ],
+        "la": [
+          "machinator",
+          "architectus civilis"
+        ]
+      },
+      "meanings": {
+        "en-us": "civil or structural engineer",
+        "en-gb": "civil or structural engineer",
+        "en-ca": "civil or structural engineer",
+        "de": "der Bauingenieur / Ingenieur",
+        "fr": "l’ingénieur",
+        "fr-ca": "l’ingénieur",
+        "cs": "stavební inženýr",
+        "la": "machinator / architectus civilis"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Endzenhièr » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"civil or structural engineer\" (\"Endzenhièr\").",
+        "en-gb": "In everyday speech, we use \"civil or structural engineer\" (\"Endzenhièr\").",
+        "en-ca": "In everyday conversation, we use \"civil or structural engineer\" (\"Endzenhièr\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Bauingenieur“ (« Endzenhièr »).",
+        "fr": "Dans la vie courante, on emploie « l’ingénieur » (« Endzenhièr »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « l’ingénieur » (« Endzenhièr »).",
+        "cs": "V každodenní řeči používáme výraz „stavební inženýr“ (« Endzenhièr »).",
+        "la": "In sermone cotidiano vocabulum « machinator » (« Endzenhièr ») usurpamus."
+      }
+    },
+    {
+      "id": "prof-pharmacist",
+      "cat": "family",
+      "valdauran": "Farmaciàn",
+      "phonetic": "FarmasiÀN",
+      "ipa": "/farmasiˈan/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "Farmaciàns",
+      "latin": "Pharmaceuticus (R6)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Farmaciàns",
+          "farmacian",
+          "Farmaciàn"
+        ],
+        "en-us": [
+          "pharmacist",
+          "pharmacists"
+        ],
+        "en-gb": [
+          "dispensing chemist",
+          "pharmacist",
+          "pharmacists"
+        ],
+        "en-ca": [
+          "pharmacist",
+          "pharmacists"
+        ],
+        "de": [
+          "der Apotheker",
+          "Apotheker",
+          "Apothekern",
+          "die Apothekerin",
+          "Apothekerin",
+          "Apothekerine"
+        ],
+        "fr": [
+          "le pharmacien",
+          "pharmacien",
+          "pharmaciens",
+          "la pharmacienne",
+          "pharmacienne",
+          "pharmaciennes"
+        ],
+        "fr-ca": [
+          "le pharmacien",
+          "pharmacien",
+          "pharmaciens",
+          "la pharmacienne",
+          "pharmacienne",
+          "pharmaciennes"
+        ],
+        "cs": [
+          "lékárník",
+          "lékárnice"
+        ],
+        "la": [
+          "pharmacopola"
+        ]
+      },
+      "meanings": {
+        "en-us": "pharmacist",
+        "en-gb": "dispensing chemist / pharmacist",
+        "en-ca": "pharmacist",
+        "de": "der Apotheker / die Apothekerin",
+        "fr": "le pharmacien / la pharmacienne",
+        "fr-ca": "le pharmacien / la pharmacienne",
+        "cs": "lékárník / lékárnice",
+        "la": "pharmacopola"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Farmaciàn » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"pharmacist\" (\"Farmaciàn\").",
+        "en-gb": "In everyday speech, we use \"dispensing chemist\" (\"Farmaciàn\").",
+        "en-ca": "In everyday conversation, we use \"pharmacist\" (\"Farmaciàn\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Apotheker“ (« Farmaciàn »).",
+        "fr": "Dans la vie courante, on emploie « le pharmacien » (« Farmaciàn »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le pharmacien » (« Farmaciàn »).",
+        "cs": "V každodenní řeči používáme výraz „lékárník“ (« Farmaciàn »).",
+        "la": "In sermone cotidiano vocabulum « pharmacopola » (« Farmaciàn ») usurpamus."
+      }
+    },
+    {
+      "id": "sci-computer",
+      "cat": "education",
+      "valdauran": "Ordenadòr",
+      "phonetic": "OrdenaDÒR",
+      "ipa": "/ordenadˈɔr/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "Ordenadòrs",
+      "latin": "Ordinator (R5 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Ordenadòrs",
+          "ordenador",
+          "Ordenadòr"
+        ],
+        "en-us": [
+          "laptop",
+          "PC",
+          "desktop",
+          "computer",
+          "computers"
+        ],
+        "en-gb": [
+          "computer",
+          "computers"
+        ],
+        "en-ca": [
+          "computer",
+          "computers"
+        ],
+        "de": [
+          "der Computer",
+          "Computer",
+          "Computern",
+          "Rechner",
+          "Rechnern"
+        ],
+        "fr": [
+          "l’ordinateur",
+          "ordinateur",
+          "ordinateurs"
+        ],
+        "fr-ca": [
+          "l’ordinateur",
+          "ordinateur",
+          "ordinateurs"
+        ],
+        "cs": [
+          "počítač"
+        ],
+        "la": [
+          "machina computatoria"
+        ]
+      },
+      "meanings": {
+        "en-us": "computer",
+        "en-gb": "computer",
+        "en-ca": "computer",
+        "de": "der Computer / Rechner",
+        "fr": "l’ordinateur",
+        "fr-ca": "l’ordinateur",
+        "cs": "počítač",
+        "la": "machina computatoria"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Ordenadòr » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"computer\" (\"Ordenadòr\").",
+        "en-gb": "In everyday speech, we use \"computer\" (\"Ordenadòr\").",
+        "en-ca": "In everyday conversation, we use \"computer\" (\"Ordenadòr\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Computer“ (« Ordenadòr »).",
+        "fr": "Dans la vie courante, on emploie « l’ordinateur » (« Ordenadòr »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « l’ordinateur » (« Ordenadòr »).",
+        "cs": "V každodenní řeči používáme výraz „počítač“ (« Ordenadòr »).",
+        "la": "In sermone cotidiano vocabulum « machina computatoria » (« Ordenadòr ») usurpamus."
+      }
+    },
+    {
+      "id": "sci-software",
+      "cat": "education",
+      "valdauran": "Logiciàld",
+      "phonetic": "LogisiÀLD",
+      "ipa": "/loʒisiˈald/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "Logiciàlds",
+      "latin": "Logicalis (R1 + R2 + R6)",
+      "regionalNote": "Rule 2 & Rule 6 turn -alis into stressed -àld (Logicalis -> Logiciàld).",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Logiciàlds",
+          "logiciald",
+          "Logiciàld"
+        ],
+        "en-us": [
+          "application",
+          "applications",
+          "software",
+          "softwares"
+        ],
+        "en-gb": [
+          "application",
+          "applications",
+          "software",
+          "softwares"
+        ],
+        "en-ca": [
+          "application",
+          "applications",
+          "software",
+          "softwares"
+        ],
+        "de": [
+          "die Anwendung",
+          "Anwendung",
+          "Anwendunge",
+          "Software",
+          "Softwaren"
+        ],
+        "fr": [
+          "le logiciel",
+          "logiciel",
+          "logiciels"
+        ],
+        "fr-ca": [
+          "le logiciel",
+          "logiciel",
+          "logiciels",
+          "l’application",
+          "application",
+          "applications"
+        ],
+        "cs": [
+          "program",
+          "aplikace"
+        ],
+        "la": [
+          "ratio programmatum"
+        ]
+      },
+      "meanings": {
+        "en-us": "application / software",
+        "en-gb": "application / software",
+        "en-ca": "application / software",
+        "de": "die Anwendung / Software",
+        "fr": "le logiciel",
+        "fr-ca": "le logiciel / l’application",
+        "cs": "program / aplikace",
+        "la": "ratio programmatum"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Logiciàld » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"application\" (\"Logiciàld\").",
+        "en-gb": "In everyday speech, we use \"application\" (\"Logiciàld\").",
+        "en-ca": "In everyday conversation, we use \"application\" (\"Logiciàld\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „die Anwendung“ (« Logiciàld »).",
+        "fr": "Dans la vie courante, on emploie « le logiciel » (« Logiciàld »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le logiciel » (« Logiciàld »).",
+        "cs": "V každodenní řeči používáme výraz „program“ (« Logiciàld »).",
+        "la": "In sermone cotidiano vocabulum « ratio programmatum » (« Logiciàld ») usurpamus."
+      }
+    },
+    {
+      "id": "sci-electricity",
+      "cat": "education",
+      "valdauran": "Eleitricitàld",
+      "phonetic": "EleitrisiTÀLD",
+      "ipa": "/eleitrisitˈald/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "Eleitricitàlds",
+      "latin": "Electricitas (R2 + R3 + R6)",
+      "regionalNote": "Shows both Rule 3 (-CT- -> -IT) and Rule 2/6 (-tàld).",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Eleitricitàlds",
+          "eleitricitald",
+          "Eleitricitàld"
+        ],
+        "en-us": [
+          "clean hydroelectricity"
+        ],
+        "en-gb": [
+          "clean hydroelectricity"
+        ],
+        "en-ca": [
+          "clean hydroelectricity"
+        ],
+        "de": [
+          "die Elektrizität",
+          "Elektrizität",
+          "Elektrizitäte",
+          "Wasserkraft",
+          "Wasserkrafte"
+        ],
+        "fr": [
+          "l’électricité",
+          "électricité",
+          "électricités"
+        ],
+        "fr-ca": [
+          "l’électricité",
+          "électricité",
+          "électricités"
+        ],
+        "cs": [
+          "elektřina",
+          "vodní energie"
+        ],
+        "la": [
+          "vis electrica"
+        ]
+      },
+      "meanings": {
+        "en-us": "clean hydroelectricity",
+        "en-gb": "clean hydroelectricity",
+        "en-ca": "clean hydroelectricity",
+        "de": "die Elektrizität / Wasserkraft",
+        "fr": "l’électricité",
+        "fr-ca": "l’électricité",
+        "cs": "elektřina / vodní energie",
+        "la": "vis electrica"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Eleitricitàld » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"clean hydroelectricity\" (\"Eleitricitàld\").",
+        "en-gb": "In everyday speech, we use \"clean hydroelectricity\" (\"Eleitricitàld\").",
+        "en-ca": "In everyday conversation, we use \"clean hydroelectricity\" (\"Eleitricitàld\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „die Elektrizität“ (« Eleitricitàld »).",
+        "fr": "Dans la vie courante, on emploie « l’électricité » (« Eleitricitàld »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « l’électricité » (« Eleitricitàld »).",
+        "cs": "V každodenní řeči používáme výraz „elektřina“ (« Eleitricitàld »).",
+        "la": "In sermone cotidiano vocabulum « vis electrica » (« Eleitricitàld ») usurpamus."
+      }
+    },
+    {
+      "id": "sci-energy",
+      "cat": "education",
+      "valdauran": "Enerdzia",
+      "phonetic": "Enerdzia",
+      "ipa": "/enerdzˈia/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "Enerdzias",
+      "latin": "Energia",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Enerdzias",
+          "enerdzia",
+          "Enerdzia"
+        ],
+        "en-us": [
+          "renewable energy"
+        ],
+        "en-gb": [
+          "renewable energy"
+        ],
+        "en-ca": [
+          "renewable energy"
+        ],
+        "de": [
+          "die erneuerbare Energie",
+          "erneuerbare Energie"
+        ],
+        "fr": [
+          "l’énergie renouvelable",
+          "énergie renouvelable"
+        ],
+        "fr-ca": [
+          "l’énergie renouvelable",
+          "énergie renouvelable"
+        ],
+        "cs": [
+          "obnovitelná energie"
+        ],
+        "la": [
+          "vis naturalis"
+        ]
+      },
+      "meanings": {
+        "en-us": "renewable energy",
+        "en-gb": "renewable energy",
+        "en-ca": "renewable energy",
+        "de": "die erneuerbare Energie",
+        "fr": "l’énergie renouvelable",
+        "fr-ca": "l’énergie renouvelable",
+        "cs": "obnovitelná energie",
+        "la": "vis naturalis"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Enerdzia » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"renewable energy\" (\"Enerdzia\").",
+        "en-gb": "In everyday speech, we use \"renewable energy\" (\"Enerdzia\").",
+        "en-ca": "In everyday conversation, we use \"renewable energy\" (\"Enerdzia\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „die erneuerbare Energie“ (« Enerdzia »).",
+        "fr": "Dans la vie courante, on emploie « l’énergie renouvelable » (« Enerdzia »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « l’énergie renouvelable » (« Enerdzia »).",
+        "cs": "V každodenní řeči používáme výraz „obnovitelná energie“ (« Enerdzia »).",
+        "la": "In sermone cotidiano vocabulum « vis naturalis » (« Enerdzia ») usurpamus."
+      }
+    },
+    {
+      "id": "sci-telescope",
+      "cat": "education",
+      "valdauran": "Telescòpi",
+      "phonetic": "Teleskòpi",
+      "ipa": "/teleskˈɔpi/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "Telescòpis",
+      "latin": "Telescopium (R1)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Telescòpis",
+          "telescopi",
+          "Telescòpi"
+        ],
+        "en-us": [
+          "observatory telescope"
+        ],
+        "en-gb": [
+          "observatory telescope"
+        ],
+        "en-ca": [
+          "observatory telescope"
+        ],
+        "de": [
+          "das Teleskop",
+          "Teleskop",
+          "Teleskope",
+          "Fernrohr",
+          "Fernrohre"
+        ],
+        "fr": [
+          "le télescope",
+          "télescope",
+          "télescopes"
+        ],
+        "fr-ca": [
+          "le télescope",
+          "télescope",
+          "télescopes"
+        ],
+        "cs": [
+          "dalekohled",
+          "teleskop"
+        ],
+        "la": [
+          "perspicillum astronomicum"
+        ]
+      },
+      "meanings": {
+        "en-us": "observatory telescope",
+        "en-gb": "observatory telescope",
+        "en-ca": "observatory telescope",
+        "de": "das Teleskop / Fernrohr",
+        "fr": "le télescope",
+        "fr-ca": "le télescope",
+        "cs": "dalekohled / teleskop",
+        "la": "perspicillum astronomicum"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Telescòpi » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"observatory telescope\" (\"Telescòpi\").",
+        "en-gb": "In everyday speech, we use \"observatory telescope\" (\"Telescòpi\").",
+        "en-ca": "In everyday conversation, we use \"observatory telescope\" (\"Telescòpi\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „das Teleskop“ (« Telescòpi »).",
+        "fr": "Dans la vie courante, on emploie « le télescope » (« Telescòpi »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le télescope » (« Telescòpi »).",
+        "cs": "V každodenní řeči používáme výraz „dalekohled“ (« Telescòpi »).",
+        "la": "In sermone cotidiano vocabulum « perspicillum astronomicum » (« Telescòpi ») usurpamus."
+      }
+    },
+    {
+      "id": "sci-astronomy",
+      "cat": "education",
+      "valdauran": "Astronomia",
+      "phonetic": "Astronomia",
+      "ipa": "/astronomˈia/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "Astronomias",
+      "latin": "Astronomia",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Astronomias",
+          "astronomia",
+          "Astronomia"
+        ],
+        "en-us": [
+          "astronomy",
+          "astronomies"
+        ],
+        "en-gb": [
+          "astronomy",
+          "astronomies"
+        ],
+        "en-ca": [
+          "astronomy",
+          "astronomies"
+        ],
+        "de": [
+          "die Astronomie",
+          "Astronomie",
+          "Astronomien",
+          "Sternkunde",
+          "Sternkunden"
+        ],
+        "fr": [
+          "l’astronomie",
+          "astronomie",
+          "astronomies"
+        ],
+        "fr-ca": [
+          "l’astronomie",
+          "astronomie",
+          "astronomies"
+        ],
+        "cs": [
+          "astronomie",
+          "hvězdářství"
+        ],
+        "la": [
+          "astronomia",
+          "scientia siderum"
+        ]
+      },
+      "meanings": {
+        "en-us": "astronomy",
+        "en-gb": "astronomy",
+        "en-ca": "astronomy",
+        "de": "die Astronomie / Sternkunde",
+        "fr": "l’astronomie",
+        "fr-ca": "l’astronomie",
+        "cs": "astronomie / hvězdářství",
+        "la": "astronomia / scientia siderum"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Astronomia » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"astronomy\" (\"Astronomia\").",
+        "en-gb": "In everyday speech, we use \"astronomy\" (\"Astronomia\").",
+        "en-ca": "In everyday conversation, we use \"astronomy\" (\"Astronomia\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „die Astronomie“ (« Astronomia »).",
+        "fr": "Dans la vie courante, on emploie « l’astronomie » (« Astronomia »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « l’astronomie » (« Astronomia »).",
+        "cs": "V každodenní řeči používáme výraz „astronomie“ (« Astronomia »).",
+        "la": "In sermone cotidiano vocabulum « astronomia » (« Astronomia ») usurpamus."
+      }
+    },
+    {
+      "id": "sci-mathematics",
+      "cat": "education",
+      "valdauran": "Matematicas",
+      "phonetic": "Matematikas",
+      "ipa": "/matematˈikas/",
+      "pos": "n.f.pl.",
+      "gender": "",
+      "plural": "",
+      "latin": "Mathematica",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "matematicas",
+          "Matematicas"
+        ],
+        "en-us": [
+          "math",
+          "maths",
+          "mathematics",
+          "mathematicses"
+        ],
+        "en-gb": [
+          "maths",
+          "mathses",
+          "mathematics",
+          "mathematicses"
+        ],
+        "en-ca": [
+          "math",
+          "maths",
+          "mathematics",
+          "mathematicses"
+        ],
+        "de": [
+          "die Mathematik",
+          "Mathematik",
+          "Mathematike"
+        ],
+        "fr": [
+          "les mathématiques",
+          "mathématiques"
+        ],
+        "fr-ca": [
+          "les mathématiques",
+          "mathématiques"
+        ],
+        "cs": [
+          "matematika"
+        ],
+        "la": [
+          "ars mathematica"
+        ]
+      },
+      "meanings": {
+        "en-us": "math / mathematics",
+        "en-gb": "maths / mathematics",
+        "en-ca": "math / mathematics",
+        "de": "die Mathematik",
+        "fr": "les mathématiques",
+        "fr-ca": "les mathématiques",
+        "cs": "matematika",
+        "la": "ars mathematica"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Matematicas » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"math\" (\"Matematicas\").",
+        "en-gb": "In everyday speech, we use \"maths\" (\"Matematicas\").",
+        "en-ca": "In everyday conversation, we use \"math\" (\"Matematicas\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „die Mathematik“ (« Matematicas »).",
+        "fr": "Dans la vie courante, on emploie « les mathématiques » (« Matematicas »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « les mathématiques » (« Matematicas »).",
+        "cs": "V každodenní řeči používáme výraz „matematika“ (« Matematicas »).",
+        "la": "In sermone cotidiano vocabulum « ars mathematica » (« Matematicas ») usurpamus."
+      }
+    },
+    {
+      "id": "sci-geography",
+      "cat": "education",
+      "valdauran": "Dzeografia",
+      "phonetic": "Dzeografia",
+      "ipa": "/dzeoɡrafˈia/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "Dzeografias",
+      "latin": "Geographia",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Dzeografias",
+          "dzeografia",
+          "Dzeografia"
+        ],
+        "en-us": [
+          "Alpine geography"
+        ],
+        "en-gb": [
+          "Alpine geography"
+        ],
+        "en-ca": [
+          "Alpine geography"
+        ],
+        "de": [
+          "die Geografie",
+          "Geografie",
+          "Geografien",
+          "Erdkunde",
+          "Erdkunden"
+        ],
+        "fr": [
+          "la géographie",
+          "géographie",
+          "géographies"
+        ],
+        "fr-ca": [
+          "la géographie",
+          "géographie",
+          "géographies"
+        ],
+        "cs": [
+          "zeměpis",
+          "geografie"
+        ],
+        "la": [
+          "geographia",
+          "descriptio terrarum"
+        ]
+      },
+      "meanings": {
+        "en-us": "Alpine geography",
+        "en-gb": "Alpine geography",
+        "en-ca": "Alpine geography",
+        "de": "die Geografie / Erdkunde",
+        "fr": "la géographie",
+        "fr-ca": "la géographie",
+        "cs": "zeměpis / geografie",
+        "la": "geographia / descriptio terrarum"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Dzeografia » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"Alpine geography\" (\"Dzeografia\").",
+        "en-gb": "In everyday speech, we use \"Alpine geography\" (\"Dzeografia\").",
+        "en-ca": "In everyday conversation, we use \"Alpine geography\" (\"Dzeografia\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „die Geografie“ (« Dzeografia »).",
+        "fr": "Dans la vie courante, on emploie « la géographie » (« Dzeografia »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « la géographie » (« Dzeografia »).",
+        "cs": "V každodenní řeči používáme výraz „zeměpis“ (« Dzeografia »).",
+        "la": "In sermone cotidiano vocabulum « geographia » (« Dzeografia ») usurpamus."
+      }
+    },
+    {
+      "id": "sci-linguistics",
+      "cat": "education",
+      "valdauran": "Linguistica",
+      "phonetic": "Linguistika",
+      "ipa": "/linɡistˈika/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "Linguisticas",
+      "latin": "Linguistica",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Linguisticas",
+          "linguistica",
+          "Linguistica"
+        ],
+        "en-us": [
+          "Romance linguistics & philology"
+        ],
+        "en-gb": [
+          "Romance linguistics & philology"
+        ],
+        "en-ca": [
+          "Romance linguistics & philology"
+        ],
+        "de": [
+          "die Sprachwissenschaft",
+          "Sprachwissenschaft",
+          "Sprachwissenschafte",
+          "Romanistik",
+          "Romanistike"
+        ],
+        "fr": [
+          "la linguistique",
+          "linguistique",
+          "linguistiques"
+        ],
+        "fr-ca": [
+          "la linguistique",
+          "linguistique",
+          "linguistiques"
+        ],
+        "cs": [
+          "jazykověda",
+          "lingvistika"
+        ],
+        "la": [
+          "philologia",
+          "ars grammatica"
+        ]
+      },
+      "meanings": {
+        "en-us": "Romance linguistics & philology",
+        "en-gb": "Romance linguistics & philology",
+        "en-ca": "Romance linguistics & philology",
+        "de": "die Sprachwissenschaft / Romanistik",
+        "fr": "la linguistique",
+        "fr-ca": "la linguistique",
+        "cs": "jazykověda / lingvistika",
+        "la": "philologia / ars grammatica"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Linguistica » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"Romance linguistics & philology\" (\"Linguistica\").",
+        "en-gb": "In everyday speech, we use \"Romance linguistics & philology\" (\"Linguistica\").",
+        "en-ca": "In everyday conversation, we use \"Romance linguistics & philology\" (\"Linguistica\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „die Sprachwissenschaft“ (« Linguistica »).",
+        "fr": "Dans la vie courante, on emploie « la linguistique » (« Linguistica »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « la linguistique » (« Linguistica »).",
+        "cs": "V každodenní řeči používáme výraz „jazykověda“ (« Linguistica »).",
+        "la": "In sermone cotidiano vocabulum « philologia » (« Linguistica ») usurpamus."
+      }
+    },
+    {
+      "id": "sci-archive",
+      "cat": "education",
+      "valdauran": "Archìu",
+      "phonetic": "Archìu",
+      "ipa": "/artʃˈiu/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "Archìus",
+      "latin": "Archivum (R1 + R5 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Archìus",
+          "archiu",
+          "Archìu"
+        ],
+        "en-us": [
+          "historical archive"
+        ],
+        "en-gb": [
+          "historical archive"
+        ],
+        "en-ca": [
+          "historical archive"
+        ],
+        "de": [
+          "das Staatsarchiv",
+          "Staatsarchiv",
+          "Staatsarchive",
+          "Archiv",
+          "Archive"
+        ],
+        "fr": [
+          "les archives",
+          "archives"
+        ],
+        "fr-ca": [
+          "les archives",
+          "archives"
+        ],
+        "cs": [
+          "historický archiv"
+        ],
+        "la": [
+          "tabularium publicum"
+        ]
+      },
+      "meanings": {
+        "en-us": "historical archive",
+        "en-gb": "historical archive",
+        "en-ca": "historical archive",
+        "de": "das Staatsarchiv / Archiv",
+        "fr": "les archives",
+        "fr-ca": "les archives",
+        "cs": "historický archiv",
+        "la": "tabularium publicum"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Archìu » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"historical archive\" (\"Archìu\").",
+        "en-gb": "In everyday speech, we use \"historical archive\" (\"Archìu\").",
+        "en-ca": "In everyday conversation, we use \"historical archive\" (\"Archìu\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „das Staatsarchiv“ (« Archìu »).",
+        "fr": "Dans la vie courante, on emploie « les archives » (« Archìu »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « les archives » (« Archìu »).",
+        "cs": "V každodenní řeči používáme výraz „historický archiv“ (« Archìu »).",
+        "la": "In sermone cotidiano vocabulum « tabularium publicum » (« Archìu ») usurpamus."
+      }
+    },
+    {
+      "id": "sci-printing-press",
+      "cat": "education",
+      "valdauran": "Estamparià",
+      "phonetic": "EstampariÀ",
+      "ipa": "/estampariˈa/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "Estampariàs",
+      "latin": "Imprimere (R6)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Estampariàs",
+          "estamparia",
+          "Estamparià"
+        ],
+        "en-us": [
+          "printing house",
+          "university press"
+        ],
+        "en-gb": [
+          "printing house",
+          "university press"
+        ],
+        "en-ca": [
+          "printing house",
+          "university press"
+        ],
+        "de": [
+          "die Buchdruckerei",
+          "Buchdruckerei",
+          "Buchdruckereie",
+          "Universitätsverlag",
+          "Universitätsverlage"
+        ],
+        "fr": [
+          "l’imprimerie",
+          "imprimerie",
+          "imprimeries"
+        ],
+        "fr-ca": [
+          "l’imprimerie",
+          "imprimerie",
+          "imprimeries"
+        ],
+        "cs": [
+          "tiskárna",
+          "nakladatelství"
+        ],
+        "la": [
+          "officina typographica"
+        ]
+      },
+      "meanings": {
+        "en-us": "printing house / university press",
+        "en-gb": "printing house / university press",
+        "en-ca": "printing house / university press",
+        "de": "die Buchdruckerei / Universitätsverlag",
+        "fr": "l’imprimerie",
+        "fr-ca": "l’imprimerie",
+        "cs": "tiskárna / nakladatelství",
+        "la": "officina typographica"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Estamparià » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"printing house\" (\"Estamparià\").",
+        "en-gb": "In everyday speech, we use \"printing house\" (\"Estamparià\").",
+        "en-ca": "In everyday conversation, we use \"printing house\" (\"Estamparià\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „die Buchdruckerei“ (« Estamparià »).",
+        "fr": "Dans la vie courante, on emploie « l’imprimerie » (« Estamparià »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « l’imprimerie » (« Estamparià »).",
+        "cs": "V každodenní řeči používáme výraz „tiskárna“ (« Estamparià »).",
+        "la": "In sermone cotidiano vocabulum « officina typographica » (« Estamparià ») usurpamus."
+      }
+    },
+    {
+      "id": "sci-pronunciation",
+      "cat": "education",
+      "valdauran": "Prononciaciòn",
+      "phonetic": "PrononsiasiÒN",
+      "ipa": "/prononsiasiˈɔn/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "Prononciaciòns",
+      "latin": "Pronuntiatio (R6)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Prononciaciòns",
+          "prononciacion",
+          "Prononciaciòn"
+        ],
+        "en-us": [
+          "pronunciation",
+          "pronunciations"
+        ],
+        "en-gb": [
+          "pronunciation",
+          "pronunciations"
+        ],
+        "en-ca": [
+          "pronunciation",
+          "pronunciations"
+        ],
+        "de": [
+          "die Aussprache",
+          "Aussprache",
+          "Aussprachen"
+        ],
+        "fr": [
+          "la prononciation",
+          "prononciation",
+          "prononciations"
+        ],
+        "fr-ca": [
+          "la prononciation",
+          "prononciation",
+          "prononciations"
+        ],
+        "cs": [
+          "výslovnost"
+        ],
+        "la": [
+          "pronuntiatio"
+        ]
+      },
+      "meanings": {
+        "en-us": "pronunciation",
+        "en-gb": "pronunciation",
+        "en-ca": "pronunciation",
+        "de": "die Aussprache",
+        "fr": "la prononciation",
+        "fr-ca": "la prononciation",
+        "cs": "výslovnost",
+        "la": "pronuntiatio"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Prononciaciòn » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"pronunciation\" (\"Prononciaciòn\").",
+        "en-gb": "In everyday speech, we use \"pronunciation\" (\"Prononciaciòn\").",
+        "en-ca": "In everyday conversation, we use \"pronunciation\" (\"Prononciaciòn\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „die Aussprache“ (« Prononciaciòn »).",
+        "fr": "Dans la vie courante, on emploie « la prononciation » (« Prononciaciòn »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « la prononciation » (« Prononciaciòn »).",
+        "cs": "V každodenní řeči používáme výraz „výslovnost“ (« Prononciaciòn »).",
+        "la": "In sermone cotidiano vocabulum « pronuntiatio » (« Prononciaciòn ») usurpamus."
+      }
+    },
+    {
+      "id": "sci-syllable",
+      "cat": "education",
+      "valdauran": "Sillaba",
+      "phonetic": "Sillaba",
+      "ipa": "/sillˈaba/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "Sillabas",
+      "latin": "Syllaba",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Sillabas",
+          "sillaba",
+          "Sillaba"
+        ],
+        "en-us": [
+          "syllable",
+          "syllables"
+        ],
+        "en-gb": [
+          "syllable",
+          "syllables"
+        ],
+        "en-ca": [
+          "syllable",
+          "syllables"
+        ],
+        "de": [
+          "die Silbe",
+          "Silbe",
+          "Silben"
+        ],
+        "fr": [
+          "la syllabe",
+          "syllabe",
+          "syllabes"
+        ],
+        "fr-ca": [
+          "la syllabe",
+          "syllabe",
+          "syllabes"
+        ],
+        "cs": [
+          "slabika"
+        ],
+        "la": [
+          "syllaba, syllabae"
+        ]
+      },
+      "meanings": {
+        "en-us": "syllable",
+        "en-gb": "syllable",
+        "en-ca": "syllable",
+        "de": "die Silbe",
+        "fr": "la syllabe",
+        "fr-ca": "la syllabe",
+        "cs": "slabika",
+        "la": "syllaba, syllabae (f.)"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Sillaba » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"syllable\" (\"Sillaba\").",
+        "en-gb": "In everyday speech, we use \"syllable\" (\"Sillaba\").",
+        "en-ca": "In everyday conversation, we use \"syllable\" (\"Sillaba\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „die Silbe“ (« Sillaba »).",
+        "fr": "Dans la vie courante, on emploie « la syllabe » (« Sillaba »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « la syllabe » (« Sillaba »).",
+        "cs": "V každodenní řeči používáme výraz „slabika“ (« Sillaba »).",
+        "la": "In sermone cotidiano vocabulum « syllaba, syllabae (f.) » (« Sillaba ») usurpamus."
+      }
+    },
+    {
+      "id": "sci-accent-grave",
+      "cat": "education",
+      "valdauran": "Accènt grèu",
+      "phonetic": "ACSÈNT grèu",
+      "ipa": "/aksˈɛnt ɡrˈɛw/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "",
+      "latin": "Accentus Gravis (R1 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "accent greu",
+          "Accènt grèu"
+        ],
+        "en-us": [
+          "grave accent"
+        ],
+        "en-gb": [
+          "grave accent"
+        ],
+        "en-ca": [
+          "grave accent"
+        ],
+        "de": [
+          "der Gravis-Akzent",
+          "Gravis-Akzent",
+          "Gravis-Akzente"
+        ],
+        "fr": [
+          "l’accent grave",
+          "accent grave"
+        ],
+        "fr-ca": [
+          "l’accent grave",
+          "accent grave"
+        ],
+        "cs": [
+          "těžký přízvuk"
+        ],
+        "la": [
+          "nota gravis"
+        ]
+      },
+      "meanings": {
+        "en-us": "grave accent (Rule 6 stress mark)",
+        "en-gb": "grave accent (Rule 6 stress mark)",
+        "en-ca": "grave accent (Rule 6 stress mark)",
+        "de": "der Gravis-Akzent",
+        "fr": "l’accent grave",
+        "fr-ca": "l’accent grave",
+        "cs": "těžký přízvuk (gravis)",
+        "la": "nota gravis"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Accènt grèu » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"grave accent (Rule 6 stress mark)\" (\"Accènt grèu\").",
+        "en-gb": "In everyday speech, we use \"grave accent (Rule 6 stress mark)\" (\"Accènt grèu\").",
+        "en-ca": "In everyday conversation, we use \"grave accent (Rule 6 stress mark)\" (\"Accènt grèu\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Gravis-Akzent“ (« Accènt grèu »).",
+        "fr": "Dans la vie courante, on emploie « l’accent grave » (« Accènt grèu »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « l’accent grave » (« Accènt grèu »).",
+        "cs": "V každodenní řeči používáme výraz „těžký přízvuk (gravis)“ (« Accènt grèu »).",
+        "la": "In sermone cotidiano vocabulum « nota gravis » (« Accènt grèu ») usurpamus."
+      }
+    },
+    {
+      "id": "arts-cello",
+      "cat": "castle",
+      "valdauran": "Violoncèld",
+      "phonetic": "VioloNSÈLD",
+      "ipa": "/violonsˈɛld/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "Violoncèlds",
+      "latin": "Violoncellum (R1 + R2 + R6)",
+      "regionalNote": "Signature Rule 2 -LL- -> -LD shift in Violoncèld.",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Violoncèlds",
+          "violonceld",
+          "Violoncèld"
+        ],
+        "en-us": [
+          "cello",
+          "cellos",
+          "violoncello",
+          "violoncellos"
+        ],
+        "en-gb": [
+          "cello",
+          "cellos",
+          "violoncello",
+          "violoncellos"
+        ],
+        "en-ca": [
+          "cello",
+          "cellos",
+          "violoncello",
+          "violoncellos"
+        ],
+        "de": [
+          "das Violoncello",
+          "Violoncello",
+          "Violoncelloe",
+          "Cello",
+          "Celloe"
+        ],
+        "fr": [
+          "le violoncelle",
+          "violoncelle",
+          "violoncelles"
+        ],
+        "fr-ca": [
+          "le violoncelle",
+          "violoncelle",
+          "violoncelles"
+        ],
+        "cs": [
+          "violoncello"
+        ],
+        "la": [
+          "fides maior",
+          "violoncellum"
+        ]
+      },
+      "meanings": {
+        "en-us": "cello / violoncello",
+        "en-gb": "cello / violoncello",
+        "en-ca": "cello / violoncello",
+        "de": "das Violoncello / Cello",
+        "fr": "le violoncelle",
+        "fr-ca": "le violoncelle",
+        "cs": "violoncello",
+        "la": "fides maior / violoncellum"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Violoncèld » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"cello\" (\"Violoncèld\").",
+        "en-gb": "In everyday speech, we use \"cello\" (\"Violoncèld\").",
+        "en-ca": "In everyday conversation, we use \"cello\" (\"Violoncèld\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „das Violoncello“ (« Violoncèld »).",
+        "fr": "Dans la vie courante, on emploie « le violoncelle » (« Violoncèld »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le violoncelle » (« Violoncèld »).",
+        "cs": "V každodenní řeči používáme výraz „violoncello“ (« Violoncèld »).",
+        "la": "In sermone cotidiano vocabulum « fides maior » (« Violoncèld ») usurpamus."
+      }
+    },
+    {
+      "id": "arts-violin",
+      "cat": "castle",
+      "valdauran": "Violìn",
+      "phonetic": "VioLÌN",
+      "ipa": "/violˈin/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "Violìns",
+      "latin": "Violinum (R1 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Violìns",
+          "violin",
+          "Violìn"
+        ],
+        "en-us": [
+          "violin",
+          "violins"
+        ],
+        "en-gb": [
+          "violin",
+          "violins"
+        ],
+        "en-ca": [
+          "violin",
+          "violins"
+        ],
+        "de": [
+          "die Violine",
+          "Violine",
+          "Violinen",
+          "Geige",
+          "Geigen"
+        ],
+        "fr": [
+          "le violon",
+          "violon",
+          "violons"
+        ],
+        "fr-ca": [
+          "le violon",
+          "violon",
+          "violons"
+        ],
+        "cs": [
+          "housle"
+        ],
+        "la": [
+          "fidicula"
+        ]
+      },
+      "meanings": {
+        "en-us": "violin",
+        "en-gb": "violin",
+        "en-ca": "violin",
+        "de": "die Violine / Geige",
+        "fr": "le violon",
+        "fr-ca": "le violon",
+        "cs": "housle",
+        "la": "fidicula"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Violìn » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"violin\" (\"Violìn\").",
+        "en-gb": "In everyday speech, we use \"violin\" (\"Violìn\").",
+        "en-ca": "In everyday conversation, we use \"violin\" (\"Violìn\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „die Violine“ (« Violìn »).",
+        "fr": "Dans la vie courante, on emploie « le violon » (« Violìn »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le violon » (« Violìn »).",
+        "cs": "V každodenní řeči používáme výraz „housle“ (« Violìn »).",
+        "la": "In sermone cotidiano vocabulum « fidicula » (« Violìn ») usurpamus."
+      }
+    },
+    {
+      "id": "arts-pipe-organ",
+      "cat": "castle",
+      "valdauran": "Òrgue",
+      "phonetic": "Òrgue",
+      "ipa": "/ˈɔrɡe/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "Òrgues",
+      "latin": "Organum (R1)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Òrgues",
+          "orgue",
+          "Òrgue"
+        ],
+        "en-us": [
+          "pipe organ"
+        ],
+        "en-gb": [
+          "pipe organ"
+        ],
+        "en-ca": [
+          "pipe organ"
+        ],
+        "de": [
+          "die Pfeifenorgel",
+          "Pfeifenorgel",
+          "Pfeifenorgeln",
+          "Orgel",
+          "Orgeln"
+        ],
+        "fr": [
+          "l’orgue",
+          "orgue",
+          "orgues"
+        ],
+        "fr-ca": [
+          "l’orgue",
+          "orgue",
+          "orgues"
+        ],
+        "cs": [
+          "varhany"
+        ],
+        "la": [
+          "organum hydraulicum"
+        ]
+      },
+      "meanings": {
+        "en-us": "pipe organ",
+        "en-gb": "pipe organ",
+        "en-ca": "pipe organ",
+        "de": "die Pfeifenorgel / Orgel",
+        "fr": "l’orgue",
+        "fr-ca": "l’orgue",
+        "cs": "varhany",
+        "la": "organum hydraulicum"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Òrgue » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"pipe organ\" (\"Òrgue\").",
+        "en-gb": "In everyday speech, we use \"pipe organ\" (\"Òrgue\").",
+        "en-ca": "In everyday conversation, we use \"pipe organ\" (\"Òrgue\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „die Pfeifenorgel“ (« Òrgue »).",
+        "fr": "Dans la vie courante, on emploie « l’orgue » (« Òrgue »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « l’orgue » (« Òrgue »).",
+        "cs": "V každodenní řeči používáme výraz „varhany“ (« Òrgue »).",
+        "la": "In sermone cotidiano vocabulum « organum hydraulicum » (« Òrgue ») usurpamus."
+      }
+    },
+    {
+      "id": "arts-painting",
+      "cat": "castle",
+      "valdauran": "Pintura",
+      "phonetic": "Pintura",
+      "ipa": "/pintˈura/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "Pinturas",
+      "latin": "Pictura",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Pinturas",
+          "pintura",
+          "Pintura"
+        ],
+        "en-us": [
+          "oil painting",
+          "fresco",
+          "frescos"
+        ],
+        "en-gb": [
+          "oil painting",
+          "fresco",
+          "frescos"
+        ],
+        "en-ca": [
+          "oil painting",
+          "fresco",
+          "frescos"
+        ],
+        "de": [
+          "das Gemälde",
+          "Gemälde",
+          "Gemälden",
+          "Fresko",
+          "Freskoe"
+        ],
+        "fr": [
+          "la peinture",
+          "peinture",
+          "peintures",
+          "le tableau",
+          "tableau",
+          "tableaus"
+        ],
+        "fr-ca": [
+          "la peinture",
+          "peinture",
+          "peintures",
+          "le tableau",
+          "tableau",
+          "tableaus"
+        ],
+        "cs": [
+          "obraz",
+          "nástěnná malba"
+        ],
+        "la": [
+          "tabula picta"
+        ]
+      },
+      "meanings": {
+        "en-us": "oil painting / fresco",
+        "en-gb": "oil painting / fresco",
+        "en-ca": "oil painting / fresco",
+        "de": "das Gemälde / Fresko",
+        "fr": "la peinture / le tableau",
+        "fr-ca": "la peinture / le tableau",
+        "cs": "obraz / nástěnná malba",
+        "la": "tabula picta"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Pintura » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"oil painting\" (\"Pintura\").",
+        "en-gb": "In everyday speech, we use \"oil painting\" (\"Pintura\").",
+        "en-ca": "In everyday conversation, we use \"oil painting\" (\"Pintura\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „das Gemälde“ (« Pintura »).",
+        "fr": "Dans la vie courante, on emploie « la peinture » (« Pintura »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « la peinture » (« Pintura »).",
+        "cs": "V každodenní řeči používáme výraz „obraz“ (« Pintura »).",
+        "la": "In sermone cotidiano vocabulum « tabula picta » (« Pintura ») usurpamus."
+      }
+    },
+    {
+      "id": "arts-sculpture",
+      "cat": "castle",
+      "valdauran": "Escultura",
+      "phonetic": "Eskultura",
+      "ipa": "/eskultˈura/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "Esculturas",
+      "latin": "Sculptura",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Esculturas",
+          "escultura",
+          "Escultura"
+        ],
+        "en-us": [
+          "stone sculpture",
+          "relief",
+          "reliefs"
+        ],
+        "en-gb": [
+          "stone sculpture",
+          "relief",
+          "reliefs"
+        ],
+        "en-ca": [
+          "stone sculpture",
+          "relief",
+          "reliefs"
+        ],
+        "de": [
+          "die Steinskulptur",
+          "Steinskulptur",
+          "Steinskulpture",
+          "Bildhauerei",
+          "Bildhauereie"
+        ],
+        "fr": [
+          "la sculpture",
+          "sculpture",
+          "sculptures"
+        ],
+        "fr-ca": [
+          "la sculpture",
+          "sculpture",
+          "sculptures"
+        ],
+        "cs": [
+          "kamenná socha",
+          "reliéf"
+        ],
+        "la": [
+          "signum sculptum"
+        ]
+      },
+      "meanings": {
+        "en-us": "stone sculpture / relief",
+        "en-gb": "stone sculpture / relief",
+        "en-ca": "stone sculpture / relief",
+        "de": "die Steinskulptur / Bildhauerei",
+        "fr": "la sculpture",
+        "fr-ca": "la sculpture",
+        "cs": "kamenná socha / reliéf",
+        "la": "signum sculptum"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Escultura » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"stone sculpture\" (\"Escultura\").",
+        "en-gb": "In everyday speech, we use \"stone sculpture\" (\"Escultura\").",
+        "en-ca": "In everyday conversation, we use \"stone sculpture\" (\"Escultura\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „die Steinskulptur“ (« Escultura »).",
+        "fr": "Dans la vie courante, on emploie « la sculpture » (« Escultura »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « la sculpture » (« Escultura »).",
+        "cs": "V každodenní řeči používáme výraz „kamenná socha“ (« Escultura »).",
+        "la": "In sermone cotidiano vocabulum « signum sculptum » (« Escultura ») usurpamus."
+      }
+    },
+    {
+      "id": "arts-poem",
+      "cat": "castle",
+      "valdauran": "Poèma",
+      "phonetic": "Poèma",
+      "ipa": "/poˈɛma/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "Poèmas",
+      "latin": "Poema",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Poèmas",
+          "poema",
+          "Poèma"
+        ],
+        "en-us": [
+          "poem",
+          "poems",
+          "troubadour ballad"
+        ],
+        "en-gb": [
+          "poem",
+          "poems",
+          "troubadour ballad"
+        ],
+        "en-ca": [
+          "poem",
+          "poems",
+          "troubadour ballad"
+        ],
+        "de": [
+          "das Gedicht",
+          "Gedicht",
+          "Gedichte"
+        ],
+        "fr": [
+          "le poème",
+          "poème",
+          "poèmes"
+        ],
+        "fr-ca": [
+          "le poème",
+          "poème",
+          "poèmes"
+        ],
+        "cs": [
+          "báseň"
+        ],
+        "la": [
+          "carmen, carminis"
+        ]
+      },
+      "meanings": {
+        "en-us": "poem / troubadour ballad",
+        "en-gb": "poem / troubadour ballad",
+        "en-ca": "poem / troubadour ballad",
+        "de": "das Gedicht",
+        "fr": "le poème",
+        "fr-ca": "le poème",
+        "cs": "báseň",
+        "la": "carmen, carminis (n.)"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Poèma » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"poem\" (\"Poèma\").",
+        "en-gb": "In everyday speech, we use \"poem\" (\"Poèma\").",
+        "en-ca": "In everyday conversation, we use \"poem\" (\"Poèma\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „das Gedicht“ (« Poèma »).",
+        "fr": "Dans la vie courante, on emploie « le poème » (« Poèma »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le poème » (« Poèma »).",
+        "cs": "V každodenní řeči používáme výraz „báseň“ (« Poèma »).",
+        "la": "In sermone cotidiano vocabulum « carmen, carminis (n.) » (« Poèma ») usurpamus."
+      }
+    },
+    {
+      "id": "arts-novel",
+      "cat": "castle",
+      "valdauran": "Romàn",
+      "phonetic": "RoMÀN",
+      "ipa": "/romˈan/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "Romàns",
+      "latin": "Romanice (R6)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Romàns",
+          "roman",
+          "Romàn"
+        ],
+        "en-us": [
+          "novel",
+          "novels",
+          "literary chronicle"
+        ],
+        "en-gb": [
+          "novel",
+          "novels",
+          "literary chronicle"
+        ],
+        "en-ca": [
+          "novel",
+          "novels",
+          "literary chronicle"
+        ],
+        "de": [
+          "der Roman",
+          "Roman",
+          "Romane"
+        ],
+        "fr": [
+          "le roman",
+          "roman",
+          "romans"
+        ],
+        "fr-ca": [
+          "le roman",
+          "roman",
+          "romans"
+        ],
+        "cs": [
+          "román"
+        ],
+        "la": [
+          "fabula milesia",
+          "historia"
+        ]
+      },
+      "meanings": {
+        "en-us": "novel / literary chronicle",
+        "en-gb": "novel / literary chronicle",
+        "en-ca": "novel / literary chronicle",
+        "de": "der Roman",
+        "fr": "le roman",
+        "fr-ca": "le roman",
+        "cs": "román",
+        "la": "fabula milesia / historia"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Romàn » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"novel\" (\"Romàn\").",
+        "en-gb": "In everyday speech, we use \"novel\" (\"Romàn\").",
+        "en-ca": "In everyday conversation, we use \"novel\" (\"Romàn\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Roman“ (« Romàn »).",
+        "fr": "Dans la vie courante, on emploie « le roman » (« Romàn »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le roman » (« Romàn »).",
+        "cs": "V každodenní řeči používáme výraz „román“ (« Romàn »).",
+        "la": "In sermone cotidiano vocabulum « fabula milesia » (« Romàn ») usurpamus."
+      }
+    },
+    {
+      "id": "arts-theater",
+      "cat": "castle",
+      "valdauran": "Teàtre",
+      "phonetic": "Teàtre",
+      "ipa": "/teˈatre/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "Teàtres",
+      "latin": "Theatrum (R1)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Teàtres",
+          "teatre",
+          "Teàtre"
+        ],
+        "en-us": [
+          "theater",
+          "theaters",
+          "concert hall"
+        ],
+        "en-gb": [
+          "theatre",
+          "theatres",
+          "concert hall"
+        ],
+        "en-ca": [
+          "theatre",
+          "theatres",
+          "concert hall"
+        ],
+        "de": [
+          "das Theater",
+          "Theater",
+          "Theatern",
+          "Konzerthaus",
+          "Konzerthause"
+        ],
+        "fr": [
+          "le théâtre",
+          "théâtre",
+          "théâtres"
+        ],
+        "fr-ca": [
+          "le théâtre",
+          "théâtre",
+          "théâtres"
+        ],
+        "cs": [
+          "divadlo",
+          "koncertní síň"
+        ],
+        "la": [
+          "theatrum, theatri"
+        ]
+      },
+      "meanings": {
+        "en-us": "theater / concert hall",
+        "en-gb": "theatre / concert hall",
+        "en-ca": "theatre / concert hall",
+        "de": "das Theater / Konzerthaus",
+        "fr": "le théâtre",
+        "fr-ca": "le théâtre",
+        "cs": "divadlo / koncertní síň",
+        "la": "theatrum, theatri (n.)"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Teàtre » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"theater\" (\"Teàtre\").",
+        "en-gb": "In everyday speech, we use \"theatre\" (\"Teàtre\").",
+        "en-ca": "In everyday conversation, we use \"theatre\" (\"Teàtre\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „das Theater“ (« Teàtre »).",
+        "fr": "Dans la vie courante, on emploie « le théâtre » (« Teàtre »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le théâtre » (« Teàtre »).",
+        "cs": "V každodenní řeči používáme výraz „divadlo“ (« Teàtre »).",
+        "la": "In sermone cotidiano vocabulum « theatrum, theatri (n.) » (« Teàtre ») usurpamus."
+      }
+    },
+    {
+      "id": "arts-museum",
+      "cat": "castle",
+      "valdauran": "Muzèu",
+      "phonetic": "Muzèu",
+      "ipa": "/muzˈɛw/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "Muzèus",
+      "latin": "Museum (R1)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Muzèus",
+          "muzeu",
+          "Muzèu"
+        ],
+        "en-us": [
+          "museum",
+          "museums"
+        ],
+        "en-gb": [
+          "museum",
+          "museums"
+        ],
+        "en-ca": [
+          "museum",
+          "museums"
+        ],
+        "de": [
+          "das Museum",
+          "Museum",
+          "Museume"
+        ],
+        "fr": [
+          "le musée",
+          "musée",
+          "musées"
+        ],
+        "fr-ca": [
+          "le musée",
+          "musée",
+          "musées"
+        ],
+        "cs": [
+          "muzeum"
+        ],
+        "la": [
+          "museum, musei"
+        ]
+      },
+      "meanings": {
+        "en-us": "museum",
+        "en-gb": "museum",
+        "en-ca": "museum",
+        "de": "das Museum",
+        "fr": "le musée",
+        "fr-ca": "le musée",
+        "cs": "muzeum",
+        "la": "museum, musei (n.)"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Muzèu » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"museum\" (\"Muzèu\").",
+        "en-gb": "In everyday speech, we use \"museum\" (\"Muzèu\").",
+        "en-ca": "In everyday conversation, we use \"museum\" (\"Muzèu\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „das Museum“ (« Muzèu »).",
+        "fr": "Dans la vie courante, on emploie « le musée » (« Muzèu »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le musée » (« Muzèu »).",
+        "cs": "V každodenní řeči používáme výraz „muzeum“ (« Muzèu »).",
+        "la": "In sermone cotidiano vocabulum « museum, musei (n.) » (« Muzèu ») usurpamus."
+      }
+    },
+    {
+      "id": "arts-choir",
+      "cat": "castle",
+      "valdauran": "Coràld",
+      "phonetic": "koRÀLD",
+      "ipa": "/korˈald/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "Coràlds",
+      "latin": "Choralis (R1 + R2 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Coràlds",
+          "corald",
+          "Coràld"
+        ],
+        "en-us": [
+          "choral ensemble",
+          "choir",
+          "choirs"
+        ],
+        "en-gb": [
+          "choral ensemble",
+          "choir",
+          "choirs"
+        ],
+        "en-ca": [
+          "choral ensemble",
+          "choir",
+          "choirs"
+        ],
+        "de": [
+          "der Chor",
+          "Chor",
+          "Chore"
+        ],
+        "fr": [
+          "la chorale",
+          "chorale",
+          "chorales",
+          "le chœur",
+          "le choeur",
+          "chœur",
+          "chœurs",
+          "choeurs"
+        ],
+        "fr-ca": [
+          "la chorale",
+          "chorale",
+          "chorales",
+          "le chœur",
+          "le choeur",
+          "chœur",
+          "chœurs",
+          "choeurs"
+        ],
+        "cs": [
+          "pěvecký sbor"
+        ],
+        "la": [
+          "chorus canentium"
+        ]
+      },
+      "meanings": {
+        "en-us": "choral ensemble / choir",
+        "en-gb": "choral ensemble / choir",
+        "en-ca": "choral ensemble / choir",
+        "de": "der Chor",
+        "fr": "la chorale / le chœur",
+        "fr-ca": "la chorale / le chœur",
+        "cs": "pěvecký sbor",
+        "la": "chorus canentium"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Coràld » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"choral ensemble\" (\"Coràld\").",
+        "en-gb": "In everyday speech, we use \"choral ensemble\" (\"Coràld\").",
+        "en-ca": "In everyday conversation, we use \"choral ensemble\" (\"Coràld\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Chor“ (« Coràld »).",
+        "fr": "Dans la vie courante, on emploie « la chorale » (« Coràld »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « la chorale » (« Coràld »).",
+        "cs": "V každodenní řeči používáme výraz „pěvecký sbor“ (« Coràld »).",
+        "la": "In sermone cotidiano vocabulum « chorus canentium » (« Coràld ») usurpamus."
+      }
+    },
+    {
+      "id": "arts-parchment",
+      "cat": "castle",
+      "valdauran": "Pergamìn",
+      "phonetic": "PergaMÌN",
+      "ipa": "/perɡamˈin/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "Pergamìns",
+      "latin": "Pergamenum (R1 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Pergamìns",
+          "pergamin",
+          "Pergamìn"
+        ],
+        "en-us": [
+          "illuminated parchment",
+          "vellum",
+          "vellums"
+        ],
+        "en-gb": [
+          "illuminated parchment",
+          "vellum",
+          "vellums"
+        ],
+        "en-ca": [
+          "illuminated parchment",
+          "vellum",
+          "vellums"
+        ],
+        "de": [
+          "das Pergament",
+          "Pergament",
+          "Pergamente"
+        ],
+        "fr": [
+          "le parchemin",
+          "parchemin",
+          "parchemins"
+        ],
+        "fr-ca": [
+          "le parchemin",
+          "parchemin",
+          "parchemins"
+        ],
+        "cs": [
+          "pergamen"
+        ],
+        "la": [
+          "membrana Pergamena"
+        ]
+      },
+      "meanings": {
+        "en-us": "illuminated parchment / vellum",
+        "en-gb": "illuminated parchment / vellum",
+        "en-ca": "illuminated parchment / vellum",
+        "de": "das Pergament",
+        "fr": "le parchemin",
+        "fr-ca": "le parchemin",
+        "cs": "pergamen",
+        "la": "membrana Pergamena"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Pergamìn » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"illuminated parchment\" (\"Pergamìn\").",
+        "en-gb": "In everyday speech, we use \"illuminated parchment\" (\"Pergamìn\").",
+        "en-ca": "In everyday conversation, we use \"illuminated parchment\" (\"Pergamìn\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „das Pergament“ (« Pergamìn »).",
+        "fr": "Dans la vie courante, on emploie « le parchemin » (« Pergamìn »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le parchemin » (« Pergamìn »).",
+        "cs": "V každodenní řeči používáme výraz „pergamen“ (« Pergamìn »).",
+        "la": "In sermone cotidiano vocabulum « membrana Pergamena » (« Pergamìn ») usurpamus."
+      }
+    },
+    {
+      "id": "arts-wax-seal",
+      "cat": "castle",
+      "valdauran": "Sadzèld de cera",
+      "phonetic": "SaDZÈLD de sera",
+      "ipa": "/sadzˈɛld dˈe sˈera/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "",
+      "latin": "Sigillum Cerae (R1 + R2 + R6)",
+      "regionalNote": "Latin Sigillum -> Sadzèld via palatalized -g- and Rule 2 -LL -> -LD.",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "sadzeld de cera",
+          "Sadzèld de cera"
+        ],
+        "en-us": [
+          "crimson beeswax seal"
+        ],
+        "en-gb": [
+          "crimson beeswax seal"
+        ],
+        "en-ca": [
+          "crimson beeswax seal"
+        ],
+        "de": [
+          "das rote Wachssiegel",
+          "rote Wachssiegel"
+        ],
+        "fr": [
+          "le sceau de cire vermeille",
+          "sceau de cire vermeille"
+        ],
+        "fr-ca": [
+          "le sceau de cire vermeille",
+          "sceau de cire vermeille"
+        ],
+        "cs": [
+          "červená vosková pečeť"
+        ],
+        "la": [
+          "sigillum cerae rubrae"
+        ]
+      },
+      "meanings": {
+        "en-us": "crimson beeswax seal",
+        "en-gb": "crimson beeswax seal",
+        "en-ca": "crimson beeswax seal",
+        "de": "das rote Wachssiegel",
+        "fr": "le sceau de cire vermeille",
+        "fr-ca": "le sceau de cire vermeille",
+        "cs": "červená vosková pečeť",
+        "la": "sigillum cerae rubrae"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Sadzèld de cera » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"crimson beeswax seal\" (\"Sadzèld de cera\").",
+        "en-gb": "In everyday speech, we use \"crimson beeswax seal\" (\"Sadzèld de cera\").",
+        "en-ca": "In everyday conversation, we use \"crimson beeswax seal\" (\"Sadzèld de cera\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „das rote Wachssiegel“ (« Sadzèld de cera »).",
+        "fr": "Dans la vie courante, on emploie « le sceau de cire vermeille » (« Sadzèld de cera »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le sceau de cire vermeille » (« Sadzèld de cera »).",
+        "cs": "V každodenní řeči používáme výraz „červená vosková pečeť“ (« Sadzèld de cera »).",
+        "la": "In sermone cotidiano vocabulum « sigillum cerae rubrae » (« Sadzèld de cera ») usurpamus."
+      }
+    },
+    {
+      "id": "arts-tapestry",
+      "cat": "castle",
+      "valdauran": "Tapissarià",
+      "phonetic": "TapissariÀ",
+      "ipa": "/tapisariˈa/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "Tapissariàs",
+      "latin": "Tapetium (R6)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Tapissariàs",
+          "tapissaria",
+          "Tapissarià"
+        ],
+        "en-us": [
+          "woven wall tapestry"
+        ],
+        "en-gb": [
+          "woven wall tapestry"
+        ],
+        "en-ca": [
+          "woven wall tapestry"
+        ],
+        "de": [
+          "der Wandteppich",
+          "Wandteppich",
+          "Wandteppiche",
+          "Gobelin",
+          "Gobeline"
+        ],
+        "fr": [
+          "la tapisserie",
+          "tapisserie",
+          "tapisseries"
+        ],
+        "fr-ca": [
+          "la tapisserie",
+          "tapisserie",
+          "tapisseries"
+        ],
+        "cs": [
+          "nástěnná tapiserie",
+          "gobelín"
+        ],
+        "la": [
+          "aulaeum pictum"
+        ]
+      },
+      "meanings": {
+        "en-us": "woven wall tapestry",
+        "en-gb": "woven wall tapestry",
+        "en-ca": "woven wall tapestry",
+        "de": "der Wandteppich / Gobelin",
+        "fr": "la tapisserie",
+        "fr-ca": "la tapisserie",
+        "cs": "nástěnná tapiserie / gobelín",
+        "la": "aulaeum pictum"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Tapissarià » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"woven wall tapestry\" (\"Tapissarià\").",
+        "en-gb": "In everyday speech, we use \"woven wall tapestry\" (\"Tapissarià\").",
+        "en-ca": "In everyday conversation, we use \"woven wall tapestry\" (\"Tapissarià\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Wandteppich“ (« Tapissarià »).",
+        "fr": "Dans la vie courante, on emploie « la tapisserie » (« Tapissarià »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « la tapisserie » (« Tapissarià »).",
+        "cs": "V každodenní řeči používáme výraz „nástěnná tapiserie“ (« Tapissarià »).",
+        "la": "In sermone cotidiano vocabulum « aulaeum pictum » (« Tapissarià ») usurpamus."
+      }
+    },
+    {
+      "id": "arts-fountain",
+      "cat": "castle",
+      "valdauran": "Fuont de piera",
+      "phonetic": "Fwont de pyera",
+      "ipa": "/fwˈont dˈe pjˈera/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "",
+      "latin": "Fontem Petrae (R1 + R4)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "fuont de piera",
+          "Fuont de piera"
+        ],
+        "en-us": [
+          "courtyard stone fountain"
+        ],
+        "en-gb": [
+          "courtyard stone fountain"
+        ],
+        "en-ca": [
+          "courtyard stone fountain"
+        ],
+        "de": [
+          "der steinerne Hofbrunnen",
+          "steinerne Hofbrunnen"
+        ],
+        "fr": [
+          "la fontaine de pierre",
+          "fontaine de pierre"
+        ],
+        "fr-ca": [
+          "la fontaine de pierre",
+          "fontaine de pierre"
+        ],
+        "cs": [
+          "kamenná nádvorní kašna"
+        ],
+        "la": [
+          "fons lapideus"
+        ]
+      },
+      "meanings": {
+        "en-us": "courtyard stone fountain",
+        "en-gb": "courtyard stone fountain",
+        "en-ca": "courtyard stone fountain",
+        "de": "der steinerne Hofbrunnen",
+        "fr": "la fontaine de pierre",
+        "fr-ca": "la fontaine de pierre",
+        "cs": "kamenná nádvorní kašna",
+        "la": "fons lapideus"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Fuont de piera » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"courtyard stone fountain\" (\"Fuont de piera\").",
+        "en-gb": "In everyday speech, we use \"courtyard stone fountain\" (\"Fuont de piera\").",
+        "en-ca": "In everyday conversation, we use \"courtyard stone fountain\" (\"Fuont de piera\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der steinerne Hofbrunnen“ (« Fuont de piera »).",
+        "fr": "Dans la vie courante, on emploie « la fontaine de pierre » (« Fuont de piera »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « la fontaine de pierre » (« Fuont de piera »).",
+        "cs": "V každodenní řeči používáme výraz „kamenná nádvorní kašna“ (« Fuont de piera »).",
+        "la": "In sermone cotidiano vocabulum « fons lapideus » (« Fuont de piera ») usurpamus."
+      }
+    },
+    {
+      "id": "law-parliament",
+      "cat": "civic",
+      "valdauran": "Parlamènt Nacionàld",
+      "phonetic": "ParlaMÈNT NasioNÀLD",
+      "ipa": "/parlamˈɛnt nasionˈald/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "",
+      "latin": "Parlamentum Nationale (R1 + R2 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "parlament nacionald",
+          "Parlamènt Nacionàld"
+        ],
+        "en-us": [
+          "National Parliament"
+        ],
+        "en-gb": [
+          "National Parliament"
+        ],
+        "en-ca": [
+          "National Parliament"
+        ],
+        "de": [
+          "das Nationalparlament",
+          "Nationalparlament",
+          "Nationalparlamente"
+        ],
+        "fr": [
+          "le Parlement national",
+          "Parlement national"
+        ],
+        "fr-ca": [
+          "le Parlement national",
+          "Parlement national"
+        ],
+        "cs": [
+          "Národní parlament"
+        ],
+        "la": [
+          "Conventus Nationalis"
+        ]
+      },
+      "meanings": {
+        "en-us": "National Parliament (unicameral assembly)",
+        "en-gb": "National Parliament (unicameral assembly)",
+        "en-ca": "National Parliament (unicameral assembly)",
+        "de": "das Nationalparlament",
+        "fr": "le Parlement national",
+        "fr-ca": "le Parlement national",
+        "cs": "Národní parlament",
+        "la": "Conventus Nationalis"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Parlamènt Nacionàld » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"National Parliament (unicameral assembly)\" (\"Parlamènt Nacionàld\").",
+        "en-gb": "In everyday speech, we use \"National Parliament (unicameral assembly)\" (\"Parlamènt Nacionàld\").",
+        "en-ca": "In everyday conversation, we use \"National Parliament (unicameral assembly)\" (\"Parlamènt Nacionàld\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „das Nationalparlament“ (« Parlamènt Nacionàld »).",
+        "fr": "Dans la vie courante, on emploie « le Parlement national » (« Parlamènt Nacionàld »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le Parlement national » (« Parlamènt Nacionàld »).",
+        "cs": "V každodenní řeči používáme výraz „Národní parlament“ (« Parlamènt Nacionàld »).",
+        "la": "In sermone cotidiano vocabulum « Conventus Nationalis » (« Parlamènt Nacionàld ») usurpamus."
+      }
+    },
+    {
+      "id": "law-supreme-court",
+      "cat": "civic",
+      "valdauran": "Cort Suprèma",
+      "phonetic": "kort Suprèma",
+      "ipa": "/kˈort suprˈɛma/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "",
+      "latin": "Cohors Suprema (R1)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "cort suprema",
+          "Cort Suprèma"
+        ],
+        "en-us": [
+          "Supreme Constitutional Court"
+        ],
+        "en-gb": [
+          "Supreme Constitutional Court"
+        ],
+        "en-ca": [
+          "Supreme Constitutional Court"
+        ],
+        "de": [
+          "der Oberste Verfassungsgerichtshof",
+          "Oberste Verfassungsgerichtshof"
+        ],
+        "fr": [
+          "la Cour suprême",
+          "Cour suprême"
+        ],
+        "fr-ca": [
+          "la Cour suprême",
+          "Cour suprême"
+        ],
+        "cs": [
+          "Nejvyšší ústavní soud"
+        ],
+        "la": [
+          "Curia Suprema"
+        ]
+      },
+      "meanings": {
+        "en-us": "Supreme Constitutional Court",
+        "en-gb": "Supreme Constitutional Court",
+        "en-ca": "Supreme Constitutional Court",
+        "de": "der Oberste Verfassungsgerichtshof",
+        "fr": "la Cour suprême",
+        "fr-ca": "la Cour suprême",
+        "cs": "Nejvyšší ústavní soud",
+        "la": "Curia Suprema"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Cort Suprèma » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"Supreme Constitutional Court\" (\"Cort Suprèma\").",
+        "en-gb": "In everyday speech, we use \"Supreme Constitutional Court\" (\"Cort Suprèma\").",
+        "en-ca": "In everyday conversation, we use \"Supreme Constitutional Court\" (\"Cort Suprèma\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Oberste Verfassungsgerichtshof“ (« Cort Suprèma »).",
+        "fr": "Dans la vie courante, on emploie « la Cour suprême » (« Cort Suprèma »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « la Cour suprême » (« Cort Suprèma »).",
+        "cs": "V každodenní řeči používáme výraz „Nejvyšší ústavní soud“ (« Cort Suprèma »).",
+        "la": "In sermone cotidiano vocabulum « Curia Suprema » (« Cort Suprèma ») usurpamus."
+      }
+    },
+    {
+      "id": "law-ambassador",
+      "cat": "civic",
+      "valdauran": "Ambassadòr / Ambassadritz",
+      "phonetic": "AmbassaDÒR / Ambassadritz",
+      "ipa": "/ambasadˈɔr / ambasˈadrits/",
+      "pos": "n.",
+      "gender": "",
+      "plural": "",
+      "latin": "Ambactiator (R5 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "ambassador / ambassadritz",
+          "Ambassadòr",
+          "Ambassadritz"
+        ],
+        "en-us": [
+          "ambassador",
+          "ambassadors",
+          "diplomatic envoy"
+        ],
+        "en-gb": [
+          "ambassador",
+          "ambassadors",
+          "diplomatic envoy"
+        ],
+        "en-ca": [
+          "ambassador",
+          "ambassadors",
+          "diplomatic envoy"
+        ],
+        "de": [
+          "der Botschafter",
+          "Botschafter",
+          "Botschaftern",
+          "die Botschafterin",
+          "Botschafterin",
+          "Botschafterine"
+        ],
+        "fr": [
+          "l’ambassadeur",
+          "ambassadeur",
+          "ambassadeurs",
+          "l’ambassadrice",
+          "ambassadrice",
+          "ambassadrices"
+        ],
+        "fr-ca": [
+          "l’ambassadeur",
+          "ambassadeur",
+          "ambassadeurs",
+          "l’ambassadrice",
+          "ambassadrice",
+          "ambassadrices"
+        ],
+        "cs": [
+          "velvyslanec",
+          "velvyslankyně"
+        ],
+        "la": [
+          "legatus publicus"
+        ]
+      },
+      "meanings": {
+        "en-us": "ambassador / diplomatic envoy",
+        "en-gb": "ambassador / diplomatic envoy",
+        "en-ca": "ambassador / diplomatic envoy",
+        "de": "der Botschafter / die Botschafterin",
+        "fr": "l’ambassadeur / l’ambassadrice",
+        "fr-ca": "l’ambassadeur / l’ambassadrice",
+        "cs": "velvyslanec / velvyslankyně",
+        "la": "legatus publicus"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Ambassadòr / Ambassadritz » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"ambassador\" (\"Ambassadòr / Ambassadritz\").",
+        "en-gb": "In everyday speech, we use \"ambassador\" (\"Ambassadòr / Ambassadritz\").",
+        "en-ca": "In everyday conversation, we use \"ambassador\" (\"Ambassadòr / Ambassadritz\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Botschafter“ (« Ambassadòr / Ambassadritz »).",
+        "fr": "Dans la vie courante, on emploie « l’ambassadeur » (« Ambassadòr / Ambassadritz »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « l’ambassadeur » (« Ambassadòr / Ambassadritz »).",
+        "cs": "V každodenní řeči používáme výraz „velvyslanec“ (« Ambassadòr / Ambassadritz »).",
+        "la": "In sermone cotidiano vocabulum « legatus publicus » (« Ambassadòr / Ambassadritz ») usurpamus."
+      }
+    },
+    {
+      "id": "law-treaty",
+      "cat": "civic",
+      "valdauran": "Traitàld",
+      "phonetic": "TraiTÀLD",
+      "ipa": "/traitˈald/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "Traitàlds",
+      "latin": "Tractatus / Tractalis (R1 + R2 + R3 + R6)",
+      "regionalNote": "Demonstrates Rule 3 (-CT- -> -IT) + Rule 2/6 (-àld) in a single word!",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Traitàlds",
+          "traitald",
+          "Traitàld"
+        ],
+        "en-us": [
+          "peace & rail treaty"
+        ],
+        "en-gb": [
+          "peace & rail treaty"
+        ],
+        "en-ca": [
+          "peace & rail treaty"
+        ],
+        "de": [
+          "der Staatsvertrag",
+          "Staatsvertrag",
+          "Staatsvertrage",
+          "das Abkommen",
+          "Abkommen",
+          "Abkommene"
+        ],
+        "fr": [
+          "le traité",
+          "traité",
+          "traités"
+        ],
+        "fr-ca": [
+          "le traité",
+          "traité",
+          "traités"
+        ],
+        "cs": [
+          "mezinárodní smlouva"
+        ],
+        "la": [
+          "foedus publicum"
+        ]
+      },
+      "meanings": {
+        "en-us": "peace & rail treaty",
+        "en-gb": "peace & rail treaty",
+        "en-ca": "peace & rail treaty",
+        "de": "der Staatsvertrag / das Abkommen",
+        "fr": "le traité",
+        "fr-ca": "le traité",
+        "cs": "mezinárodní smlouva",
+        "la": "foedus publicum"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Traitàld » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"peace & rail treaty\" (\"Traitàld\").",
+        "en-gb": "In everyday speech, we use \"peace & rail treaty\" (\"Traitàld\").",
+        "en-ca": "In everyday conversation, we use \"peace & rail treaty\" (\"Traitàld\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Staatsvertrag“ (« Traitàld »).",
+        "fr": "Dans la vie courante, on emploie « le traité » (« Traitàld »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le traité » (« Traitàld »).",
+        "cs": "V každodenní řeči používáme výraz „mezinárodní smlouva“ (« Traitàld »).",
+        "la": "In sermone cotidiano vocabulum « foedus publicum » (« Traitàld ») usurpamus."
+      }
+    },
+    {
+      "id": "law-passport",
+      "cat": "civic",
+      "valdauran": "Passapuort",
+      "phonetic": "Passapwort",
+      "ipa": "/pasˈapwort/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "",
+      "latin": "Passa Portam (R1 + R4)",
+      "regionalNote": "Rule 4 diphthongizes Port- -> Puort inside Passapuort.",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "passapuort",
+          "Passapuort"
+        ],
+        "en-us": [
+          "passport",
+          "passports",
+          "identity card"
+        ],
+        "en-gb": [
+          "passport",
+          "passports",
+          "identity card"
+        ],
+        "en-ca": [
+          "passport",
+          "passports",
+          "identity card"
+        ],
+        "de": [
+          "der Reisepass",
+          "Reisepass",
+          "Reisepasse",
+          "Personalausweis",
+          "Personalausweise"
+        ],
+        "fr": [
+          "le passeport",
+          "passeport",
+          "passeports"
+        ],
+        "fr-ca": [
+          "le passeport",
+          "passeport",
+          "passeports"
+        ],
+        "cs": [
+          "cestovní pas"
+        ],
+        "la": [
+          "diploma viatorium"
+        ]
+      },
+      "meanings": {
+        "en-us": "passport / identity card",
+        "en-gb": "passport / identity card",
+        "en-ca": "passport / identity card",
+        "de": "der Reisepass / Personalausweis",
+        "fr": "le passeport",
+        "fr-ca": "le passeport",
+        "cs": "cestovní pas",
+        "la": "diploma viatorium"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Passapuort » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"passport\" (\"Passapuort\").",
+        "en-gb": "In everyday speech, we use \"passport\" (\"Passapuort\").",
+        "en-ca": "In everyday conversation, we use \"passport\" (\"Passapuort\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Reisepass“ (« Passapuort »).",
+        "fr": "Dans la vie courante, on emploie « le passeport » (« Passapuort »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le passeport » (« Passapuort »).",
+        "cs": "V každodenní řeči používáme výraz „cestovní pas“ (« Passapuort »).",
+        "la": "In sermone cotidiano vocabulum « diploma viatorium » (« Passapuort ») usurpamus."
+      }
+    },
+    {
+      "id": "law-citizen",
+      "cat": "civic",
+      "valdauran": "Ciutadàn / Ciutadana",
+      "phonetic": "siutaDÀN / siutadana",
+      "ipa": "/siutadˈan / siutadˈana/",
+      "pos": "n.",
+      "gender": "",
+      "plural": "",
+      "latin": "Civitatem (R1 + R5 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "ciutadan / ciutadana",
+          "Ciutadàn",
+          "Ciutadana"
+        ],
+        "en-us": [
+          "citizen of the Republic"
+        ],
+        "en-gb": [
+          "citizen of the Republic"
+        ],
+        "en-ca": [
+          "citizen of the Republic"
+        ],
+        "de": [
+          "der Staatsbürger",
+          "Staatsbürger",
+          "Staatsbürgern",
+          "die Bürgerin",
+          "Bürgerin",
+          "Bürgerine"
+        ],
+        "fr": [
+          "le citoyen",
+          "citoyen",
+          "citoyens",
+          "la citoyenne",
+          "citoyenne",
+          "citoyennes"
+        ],
+        "fr-ca": [
+          "le citoyen",
+          "citoyen",
+          "citoyens",
+          "la citoyenne",
+          "citoyenne",
+          "citoyennes"
+        ],
+        "cs": [
+          "občan",
+          "občanka Republiky"
+        ],
+        "la": [
+          "civis, civis"
+        ]
+      },
+      "meanings": {
+        "en-us": "citizen of the Republic",
+        "en-gb": "citizen of the Republic",
+        "en-ca": "citizen of the Republic",
+        "de": "der Staatsbürger / die Bürgerin",
+        "fr": "le citoyen / la citoyenne",
+        "fr-ca": "le citoyen / la citoyenne",
+        "cs": "občan / občanka Republiky",
+        "la": "civis, civis (c.)"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Ciutadàn / Ciutadana » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"citizen of the Republic\" (\"Ciutadàn / Ciutadana\").",
+        "en-gb": "In everyday speech, we use \"citizen of the Republic\" (\"Ciutadàn / Ciutadana\").",
+        "en-ca": "In everyday conversation, we use \"citizen of the Republic\" (\"Ciutadàn / Ciutadana\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Staatsbürger“ (« Ciutadàn / Ciutadana »).",
+        "fr": "Dans la vie courante, on emploie « le citoyen » (« Ciutadàn / Ciutadana »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le citoyen » (« Ciutadàn / Ciutadana »).",
+        "cs": "V každodenní řeči používáme výraz „občan“ (« Ciutadàn / Ciutadana »).",
+        "la": "In sermone cotidiano vocabulum « civis, civis (c.) » (« Ciutadàn / Ciutadana ») usurpamus."
+      }
+    },
+    {
+      "id": "law-election",
+      "cat": "civic",
+      "valdauran": "Eleiciòn",
+      "phonetic": "EleisiÒN",
+      "ipa": "/eleisiˈɔn/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "Eleiciòns",
+      "latin": "Electionem (R1 + R3 + R6)",
+      "regionalNote": "Rule 3 turns medial -CT- in Electionem into -i- (Eleiciòn).",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Eleiciòns",
+          "eleicion",
+          "Eleiciòn"
+        ],
+        "en-us": [
+          "democratic election"
+        ],
+        "en-gb": [
+          "democratic election"
+        ],
+        "en-ca": [
+          "democratic election"
+        ],
+        "de": [
+          "die freie Wahl",
+          "freie Wahl"
+        ],
+        "fr": [
+          "l’élection démocratique",
+          "élection démocratique"
+        ],
+        "fr-ca": [
+          "l’élection démocratique",
+          "élection démocratique"
+        ],
+        "cs": [
+          "demokratické volby"
+        ],
+        "la": [
+          "comitia libera"
+        ]
+      },
+      "meanings": {
+        "en-us": "democratic election",
+        "en-gb": "democratic election",
+        "en-ca": "democratic election",
+        "de": "die freie Wahl",
+        "fr": "l’élection démocratique",
+        "fr-ca": "l’élection démocratique",
+        "cs": "demokratické volby",
+        "la": "comitia libera"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Eleiciòn » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"democratic election\" (\"Eleiciòn\").",
+        "en-gb": "In everyday speech, we use \"democratic election\" (\"Eleiciòn\").",
+        "en-ca": "In everyday conversation, we use \"democratic election\" (\"Eleiciòn\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „die freie Wahl“ (« Eleiciòn »).",
+        "fr": "Dans la vie courante, on emploie « l’élection démocratique » (« Eleiciòn »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « l’élection démocratique » (« Eleiciòn »).",
+        "cs": "V každodenní řeči používáme výraz „demokratické volby“ (« Eleiciòn »).",
+        "la": "In sermone cotidiano vocabulum « comitia libera » (« Eleiciòn ») usurpamus."
+      }
+    },
+    {
+      "id": "law-right-statute",
+      "cat": "civic",
+      "valdauran": "Drèit",
+      "phonetic": "Drèit",
+      "ipa": "/drˈɛit/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "",
+      "latin": "Directum (R1 + R3 + R6)",
+      "regionalNote": "Classic Romance evolution Directum -> Drèit via syncope and Rule 3 (-CT- -> -IT).",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "dreit",
+          "Drèit"
+        ],
+        "en-us": [
+          "constitutional right",
+          "law",
+          "laws"
+        ],
+        "en-gb": [
+          "constitutional right",
+          "law",
+          "laws"
+        ],
+        "en-ca": [
+          "constitutional right",
+          "law",
+          "laws"
+        ],
+        "de": [
+          "das Grundrecht",
+          "Grundrecht",
+          "Grundrechte",
+          "Recht",
+          "Rechte"
+        ],
+        "fr": [
+          "le droit fondamental",
+          "droit fondamental"
+        ],
+        "fr-ca": [
+          "le droit fondamental",
+          "droit fondamental"
+        ],
+        "cs": [
+          "ústavní právo"
+        ],
+        "la": [
+          "ius civile"
+        ]
+      },
+      "meanings": {
+        "en-us": "constitutional right / law",
+        "en-gb": "constitutional right / law",
+        "en-ca": "constitutional right / law",
+        "de": "das Grundrecht / Recht",
+        "fr": "le droit fondamental",
+        "fr-ca": "le droit fondamental",
+        "cs": "ústavní právo",
+        "la": "ius civile"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Drèit » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"constitutional right\" (\"Drèit\").",
+        "en-gb": "In everyday speech, we use \"constitutional right\" (\"Drèit\").",
+        "en-ca": "In everyday conversation, we use \"constitutional right\" (\"Drèit\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „das Grundrecht“ (« Drèit »).",
+        "fr": "Dans la vie courante, on emploie « le droit fondamental » (« Drèit »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le droit fondamental » (« Drèit »).",
+        "cs": "V každodenní řeči používáme výraz „ústavní právo“ (« Drèit »).",
+        "la": "In sermone cotidiano vocabulum « ius civile » (« Drèit ») usurpamus."
+      }
+    },
+    {
+      "id": "law-mountain-rescue",
+      "cat": "civic",
+      "valdauran": "Secòrs Alpìn",
+      "phonetic": "SeKÒRS ALPÌN",
+      "ipa": "/sekˈɔrs alpˈin/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "",
+      "latin": "Succursus Alpinus (R1 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "secors alpin",
+          "Secòrs Alpìn"
+        ],
+        "en-us": [
+          "Alpine Mountain Rescue Service"
+        ],
+        "en-gb": [
+          "Alpine Mountain Rescue Service"
+        ],
+        "en-ca": [
+          "Alpine Mountain Rescue Service"
+        ],
+        "de": [
+          "die Bergwacht",
+          "Bergwacht",
+          "Bergwachte",
+          "Alpenrettung",
+          "Alpenrettunge"
+        ],
+        "fr": [
+          "le secours alpin en montagne",
+          "secours alpin en montagne"
+        ],
+        "fr-ca": [
+          "le secours alpin en montagne",
+          "secours alpin en montagne"
+        ],
+        "cs": [
+          "horská záchranná služba"
+        ],
+        "la": [
+          "cohors salutis Alpinae"
+        ]
+      },
+      "meanings": {
+        "en-us": "Alpine Mountain Rescue Service",
+        "en-gb": "Alpine Mountain Rescue Service",
+        "en-ca": "Alpine Mountain Rescue Service",
+        "de": "die Bergwacht / Alpenrettung",
+        "fr": "le secours alpin en montagne",
+        "fr-ca": "le secours alpin en montagne",
+        "cs": "horská záchranná služba",
+        "la": "cohors salutis Alpinae"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Secòrs Alpìn » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"Alpine Mountain Rescue Service\" (\"Secòrs Alpìn\").",
+        "en-gb": "In everyday speech, we use \"Alpine Mountain Rescue Service\" (\"Secòrs Alpìn\").",
+        "en-ca": "In everyday conversation, we use \"Alpine Mountain Rescue Service\" (\"Secòrs Alpìn\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „die Bergwacht“ (« Secòrs Alpìn »).",
+        "fr": "Dans la vie courante, on emploie « le secours alpin en montagne » (« Secòrs Alpìn »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le secours alpin en montagne » (« Secòrs Alpìn »).",
+        "cs": "V každodenní řeči používáme výraz „horská záchranná služba“ (« Secòrs Alpìn »).",
+        "la": "In sermone cotidiano vocabulum « cohors salutis Alpinae » (« Secòrs Alpìn ») usurpamus."
+      }
+    },
+    {
+      "id": "law-fire-brigade",
+      "cat": "civic",
+      "valdauran": "Pompièrs",
+      "phonetic": "PompiÈRS",
+      "ipa": "/pompjˈɛrs/",
+      "pos": "n.m.pl.",
+      "gender": "",
+      "plural": "",
+      "latin": "Pomparii (R1 + R4 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "pompiers",
+          "Pompièrs"
+        ],
+        "en-us": [
+          "fire department",
+          "firefighters",
+          "firefighterses"
+        ],
+        "en-gb": [
+          "fire brigade",
+          "firefighters",
+          "firefighterses"
+        ],
+        "en-ca": [
+          "fire department",
+          "firefighters",
+          "firefighterses"
+        ],
+        "de": [
+          "die Feuerwehr",
+          "Feuerwehr",
+          "Feuerwehre"
+        ],
+        "fr": [
+          "les sapeurs-pompiers",
+          "sapeurs-pompiers"
+        ],
+        "fr-ca": [
+          "les sapeurs-pompiers",
+          "sapeurs-pompiers"
+        ],
+        "cs": [
+          "hasičský sbor",
+          "hasiči"
+        ],
+        "la": [
+          "vigiles urbani"
+        ]
+      },
+      "meanings": {
+        "en-us": "fire department / firefighters",
+        "en-gb": "fire brigade / firefighters",
+        "en-ca": "fire department / firefighters",
+        "de": "die Feuerwehr",
+        "fr": "les sapeurs-pompiers",
+        "fr-ca": "les sapeurs-pompiers",
+        "cs": "hasičský sbor / hasiči",
+        "la": "vigiles urbani"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Pompièrs » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"fire department\" (\"Pompièrs\").",
+        "en-gb": "In everyday speech, we use \"fire brigade\" (\"Pompièrs\").",
+        "en-ca": "In everyday conversation, we use \"fire department\" (\"Pompièrs\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „die Feuerwehr“ (« Pompièrs »).",
+        "fr": "Dans la vie courante, on emploie « les sapeurs-pompiers » (« Pompièrs »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « les sapeurs-pompiers » (« Pompièrs »).",
+        "cs": "V každodenní řeči používáme výraz „hasičský sbor“ (« Pompièrs »).",
+        "la": "In sermone cotidiano vocabulum « vigiles urbani » (« Pompièrs ») usurpamus."
+      }
+    },
+    {
+      "id": "law-post-office",
+      "cat": "civic",
+      "valdauran": "Puosta",
+      "phonetic": "Pwosta",
+      "ipa": "/pwˈosta/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "Puostas",
+      "latin": "Posita (R4)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Puostas",
+          "puosta",
+          "Puosta"
+        ],
+        "en-us": [
+          "Republic Post Office"
+        ],
+        "en-gb": [
+          "Republic Post Office"
+        ],
+        "en-ca": [
+          "Republic Post Office"
+        ],
+        "de": [
+          "das Postamt",
+          "Postamt",
+          "Postamte"
+        ],
+        "fr": [
+          "la bureau de poste",
+          "bureau de poste"
+        ],
+        "fr-ca": [
+          "le bureau de poste",
+          "bureau de poste"
+        ],
+        "cs": [
+          "poštovní úřad",
+          "pošta"
+        ],
+        "la": [
+          "cursus publicus"
+        ]
+      },
+      "meanings": {
+        "en-us": "Republic Post Office",
+        "en-gb": "Republic Post Office",
+        "en-ca": "Republic Post Office",
+        "de": "das Postamt",
+        "fr": "la bureau de poste",
+        "fr-ca": "le bureau de poste",
+        "cs": "poštovní úřad / pošta",
+        "la": "cursus publicus"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Puosta » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"Republic Post Office\" (\"Puosta\").",
+        "en-gb": "In everyday speech, we use \"Republic Post Office\" (\"Puosta\").",
+        "en-ca": "In everyday conversation, we use \"Republic Post Office\" (\"Puosta\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „das Postamt“ (« Puosta »).",
+        "fr": "Dans la vie courante, on emploie « la bureau de poste » (« Puosta »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le bureau de poste » (« Puosta »).",
+        "cs": "V každodenní řeči používáme výraz „poštovní úřad“ (« Puosta »).",
+        "la": "In sermone cotidiano vocabulum « cursus publicus » (« Puosta ») usurpamus."
+      }
+    },
+    {
+      "id": "law-accessibility-act",
+      "cat": "civic",
+      "valdauran": "Accès Universàld",
+      "phonetic": "ACSÈS UniveRSÀLD",
+      "ipa": "/aksˈɛs universˈald/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "",
+      "latin": "Accessus Universalis (R1 + R2 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "acces universald",
+          "Accès Universàld"
+        ],
+        "en-us": [
+          "Universal Step-Free Access Guarantee"
+        ],
+        "en-gb": [
+          "Universal Step-Free Access Guarantee"
+        ],
+        "en-ca": [
+          "Universal Step-Free Access Guarantee"
+        ],
+        "de": [
+          "die universelle Barrierefreiheit",
+          "universelle Barrierefreiheit"
+        ],
+        "fr": [
+          "l’accessibilité universelle sans marches",
+          "accessibilité universelle sans marches"
+        ],
+        "fr-ca": [
+          "l’accessibilité universelle sans marches",
+          "accessibilité universelle sans marches"
+        ],
+        "cs": [
+          "univerzální bezbariérový přístup"
+        ],
+        "la": [
+          "aditus planus universalis"
+        ]
+      },
+      "meanings": {
+        "en-us": "Universal Step-Free Access Guarantee",
+        "en-gb": "Universal Step-Free Access Guarantee",
+        "en-ca": "Universal Step-Free Access Guarantee",
+        "de": "die universelle Barrierefreiheit",
+        "fr": "l’accessibilité universelle sans marches",
+        "fr-ca": "l’accessibilité universelle sans marches",
+        "cs": "univerzální bezbariérový přístup",
+        "la": "aditus planus universalis"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Accès Universàld » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"Universal Step-Free Access Guarantee\" (\"Accès Universàld\").",
+        "en-gb": "In everyday speech, we use \"Universal Step-Free Access Guarantee\" (\"Accès Universàld\").",
+        "en-ca": "In everyday conversation, we use \"Universal Step-Free Access Guarantee\" (\"Accès Universàld\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „die universelle Barrierefreiheit“ (« Accès Universàld »).",
+        "fr": "Dans la vie courante, on emploie « l’accessibilité universelle sans marches » (« Accès Universàld »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « l’accessibilité universelle sans marches » (« Accès Universàld »).",
+        "cs": "V každodenní řeči používáme výraz „univerzální bezbariérový přístup“ (« Accès Universàld »).",
+        "la": "In sermone cotidiano vocabulum « aditus planus universalis » (« Accès Universàld ») usurpamus."
+      }
+    },
+    {
+      "id": "virtue-gratitude",
+      "cat": "greetings",
+      "valdauran": "Gratitùd",
+      "phonetic": "GratiTÙD",
+      "ipa": "/ɡratitˈud/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "Gratitùds",
+      "latin": "Gratitudo (R1 + R5 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Gratitùds",
+          "gratitud",
+          "Gratitùd"
+        ],
+        "en-us": [
+          "gratitude",
+          "gratitudes",
+          "heartfelt thanks"
+        ],
+        "en-gb": [
+          "gratitude",
+          "gratitudes",
+          "heartfelt thanks"
+        ],
+        "en-ca": [
+          "gratitude",
+          "gratitudes",
+          "heartfelt thanks"
+        ],
+        "de": [
+          "die Dankbarkeit",
+          "Dankbarkeit",
+          "Dankbarkeite"
+        ],
+        "fr": [
+          "la gratitude",
+          "gratitude",
+          "gratitudes",
+          "reconnaissance",
+          "reconnaissances"
+        ],
+        "fr-ca": [
+          "la gratitude",
+          "gratitude",
+          "gratitudes",
+          "reconnaissance",
+          "reconnaissances"
+        ],
+        "cs": [
+          "vděčnost"
+        ],
+        "la": [
+          "gratus animus"
+        ]
+      },
+      "meanings": {
+        "en-us": "gratitude / heartfelt thanks",
+        "en-gb": "gratitude / heartfelt thanks",
+        "en-ca": "gratitude / heartfelt thanks",
+        "de": "die Dankbarkeit",
+        "fr": "la gratitude / reconnaissance",
+        "fr-ca": "la gratitude / reconnaissance",
+        "cs": "vděčnost",
+        "la": "gratus animus"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Gratitùd » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"gratitude\" (\"Gratitùd\").",
+        "en-gb": "In everyday speech, we use \"gratitude\" (\"Gratitùd\").",
+        "en-ca": "In everyday conversation, we use \"gratitude\" (\"Gratitùd\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „die Dankbarkeit“ (« Gratitùd »).",
+        "fr": "Dans la vie courante, on emploie « la gratitude » (« Gratitùd »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « la gratitude » (« Gratitùd »).",
+        "cs": "V každodenní řeči používáme výraz „vděčnost“ (« Gratitùd »).",
+        "la": "In sermone cotidiano vocabulum « gratus animus » (« Gratitùd ») usurpamus."
+      }
+    },
+    {
+      "id": "virtue-courage",
+      "cat": "greetings",
+      "valdauran": "Coratdze",
+      "phonetic": "koratdze",
+      "ipa": "/korˈatdze/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "Coratdzes",
+      "latin": "Coraticum (R1)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Coratdzes",
+          "coratdze",
+          "Coratdze"
+        ],
+        "en-us": [
+          "quiet moral courage"
+        ],
+        "en-gb": [
+          "quiet moral courage"
+        ],
+        "en-ca": [
+          "quiet moral courage"
+        ],
+        "de": [
+          "der Mut",
+          "Mut",
+          "Mute",
+          "die Zivilcourage",
+          "Zivilcourage",
+          "Zivilcouragen"
+        ],
+        "fr": [
+          "le courage",
+          "courage",
+          "courages"
+        ],
+        "fr-ca": [
+          "le courage",
+          "courage",
+          "courages"
+        ],
+        "cs": [
+          "odvaha",
+          "statečnost"
+        ],
+        "la": [
+          "fortitudo animi"
+        ]
+      },
+      "meanings": {
+        "en-us": "quiet moral courage",
+        "en-gb": "quiet moral courage",
+        "en-ca": "quiet moral courage",
+        "de": "der Mut / die Zivilcourage",
+        "fr": "le courage",
+        "fr-ca": "le courage",
+        "cs": "odvaha / statečnost",
+        "la": "fortitudo animi"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Coratdze » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"quiet moral courage\" (\"Coratdze\").",
+        "en-gb": "In everyday speech, we use \"quiet moral courage\" (\"Coratdze\").",
+        "en-ca": "In everyday conversation, we use \"quiet moral courage\" (\"Coratdze\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Mut“ (« Coratdze »).",
+        "fr": "Dans la vie courante, on emploie « le courage » (« Coratdze »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le courage » (« Coratdze »).",
+        "cs": "V každodenní řeči používáme výraz „odvaha“ (« Coratdze »).",
+        "la": "In sermone cotidiano vocabulum « fortitudo animi » (« Coratdze ») usurpamus."
+      }
+    },
+    {
+      "id": "virtue-patience",
+      "cat": "greetings",
+      "valdauran": "Paciència",
+      "phonetic": "Pasiènsia",
+      "ipa": "/pasjˈɛnsia/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "Pacièncias",
+      "latin": "Patientia",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Pacièncias",
+          "paciencia",
+          "Paciència"
+        ],
+        "en-us": [
+          "patience",
+          "patiences"
+        ],
+        "en-gb": [
+          "patience",
+          "patiences"
+        ],
+        "en-ca": [
+          "patience",
+          "patiences"
+        ],
+        "de": [
+          "die Geduld",
+          "Geduld",
+          "Gedulde"
+        ],
+        "fr": [
+          "la patience",
+          "patience",
+          "patiences"
+        ],
+        "fr-ca": [
+          "la patience",
+          "patience",
+          "patiences"
+        ],
+        "cs": [
+          "trpělivost"
+        ],
+        "la": [
+          "patientia, patientiae"
+        ]
+      },
+      "meanings": {
+        "en-us": "patience",
+        "en-gb": "patience",
+        "en-ca": "patience",
+        "de": "die Geduld",
+        "fr": "la patience",
+        "fr-ca": "la patience",
+        "cs": "trpělivost",
+        "la": "patientia, patientiae (f.)"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Paciència » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"patience\" (\"Paciència\").",
+        "en-gb": "In everyday speech, we use \"patience\" (\"Paciència\").",
+        "en-ca": "In everyday conversation, we use \"patience\" (\"Paciència\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „die Geduld“ (« Paciència »).",
+        "fr": "Dans la vie courante, on emploie « la patience » (« Paciència »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « la patience » (« Paciència »).",
+        "cs": "V každodenní řeči používáme výraz „trpělivost“ (« Paciència »).",
+        "la": "In sermone cotidiano vocabulum « patientia, patientiae (f.) » (« Paciència ») usurpamus."
+      }
+    },
+    {
+      "id": "virtue-kindness",
+      "cat": "greetings",
+      "valdauran": "Bontàld",
+      "phonetic": "BoNTÀLD",
+      "ipa": "/bontˈald/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "Bontàlds",
+      "latin": "Bonitas / Bonitalis (R1 + R2 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Bontàlds",
+          "bontald",
+          "Bontàld"
+        ],
+        "en-us": [
+          "kindness",
+          "kindnesses",
+          "gentle warmth"
+        ],
+        "en-gb": [
+          "kindness",
+          "kindnesses",
+          "gentle warmth"
+        ],
+        "en-ca": [
+          "kindness",
+          "kindnesses",
+          "gentle warmth"
+        ],
+        "de": [
+          "die Güte",
+          "Güte",
+          "Güten",
+          "Freundlichkeit",
+          "Freundlichkeite"
+        ],
+        "fr": [
+          "la bonté",
+          "bonté",
+          "bontés",
+          "bienveillance",
+          "bienveillances"
+        ],
+        "fr-ca": [
+          "la bonté",
+          "bonté",
+          "bontés",
+          "bienveillance",
+          "bienveillances"
+        ],
+        "cs": [
+          "laskavost",
+          "dobrotivost"
+        ],
+        "la": [
+          "benignitas",
+          "humanitas"
+        ]
+      },
+      "meanings": {
+        "en-us": "kindness / gentle warmth",
+        "en-gb": "kindness / gentle warmth",
+        "en-ca": "kindness / gentle warmth",
+        "de": "die Güte / Freundlichkeit",
+        "fr": "la bonté / bienveillance",
+        "fr-ca": "la bonté / bienveillance",
+        "cs": "laskavost / dobrotivost",
+        "la": "benignitas / humanitas"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Bontàld » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"kindness\" (\"Bontàld\").",
+        "en-gb": "In everyday speech, we use \"kindness\" (\"Bontàld\").",
+        "en-ca": "In everyday conversation, we use \"kindness\" (\"Bontàld\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „die Güte“ (« Bontàld »).",
+        "fr": "Dans la vie courante, on emploie « la bonté » (« Bontàld »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « la bonté » (« Bontàld »).",
+        "cs": "V každodenní řeči používáme výraz „laskavost“ (« Bontàld »).",
+        "la": "In sermone cotidiano vocabulum « benignitas » (« Bontàld ») usurpamus."
+      }
+    },
+    {
+      "id": "virtue-curiosity",
+      "cat": "greetings",
+      "valdauran": "Curiozitàld",
+      "phonetic": "kurioziTÀLD",
+      "ipa": "/kuriozitˈald/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "Curiozitàlds",
+      "latin": "Curiositas (R1 + R2 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Curiozitàlds",
+          "curiozitald",
+          "Curiozitàld"
+        ],
+        "en-us": [
+          "intellectual curiosity"
+        ],
+        "en-gb": [
+          "intellectual curiosity"
+        ],
+        "en-ca": [
+          "intellectual curiosity"
+        ],
+        "de": [
+          "die Wissbegierde",
+          "Wissbegierde",
+          "Wissbegierden",
+          "Neugier",
+          "Neugiern"
+        ],
+        "fr": [
+          "la curiosité",
+          "curiosité",
+          "curiosités"
+        ],
+        "fr-ca": [
+          "la curiosité",
+          "curiosité",
+          "curiosités"
+        ],
+        "cs": [
+          "zvídavost"
+        ],
+        "la": [
+          "studium sciendi"
+        ]
+      },
+      "meanings": {
+        "en-us": "intellectual curiosity",
+        "en-gb": "intellectual curiosity",
+        "en-ca": "intellectual curiosity",
+        "de": "die Wissbegierde / Neugier",
+        "fr": "la curiosité",
+        "fr-ca": "la curiosité",
+        "cs": "zvídavost",
+        "la": "studium sciendi"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Curiozitàld » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"intellectual curiosity\" (\"Curiozitàld\").",
+        "en-gb": "In everyday speech, we use \"intellectual curiosity\" (\"Curiozitàld\").",
+        "en-ca": "In everyday conversation, we use \"intellectual curiosity\" (\"Curiozitàld\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „die Wissbegierde“ (« Curiozitàld »).",
+        "fr": "Dans la vie courante, on emploie « la curiosité » (« Curiozitàld »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « la curiosité » (« Curiozitàld »).",
+        "cs": "V každodenní řeči používáme výraz „zvídavost“ (« Curiozitàld »).",
+        "la": "In sermone cotidiano vocabulum « studium sciendi » (« Curiozitàld ») usurpamus."
+      }
+    },
+    {
+      "id": "virtue-memory",
+      "cat": "greetings",
+      "valdauran": "Memòria",
+      "phonetic": "Memòria",
+      "ipa": "/memˈɔria/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "Memòrias",
+      "latin": "Memoria",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Memòrias",
+          "memoria",
+          "Memòria"
+        ],
+        "en-us": [
+          "remembrance",
+          "remembrances",
+          "living memory"
+        ],
+        "en-gb": [
+          "remembrance",
+          "remembrances",
+          "living memory"
+        ],
+        "en-ca": [
+          "remembrance",
+          "remembrances",
+          "living memory"
+        ],
+        "de": [
+          "das Gedächtnis",
+          "Gedächtnis",
+          "Gedächtnise",
+          "Andenken",
+          "Andenkene"
+        ],
+        "fr": [
+          "la mémoire",
+          "mémoire",
+          "mémoires",
+          "le souvenir",
+          "souvenir",
+          "souvenirs"
+        ],
+        "fr-ca": [
+          "la mémoire",
+          "mémoire",
+          "mémoires",
+          "le souvenir",
+          "souvenir",
+          "souvenirs"
+        ],
+        "cs": [
+          "paměť",
+          "vzpomínka"
+        ],
+        "la": [
+          "memoria, memoriae"
+        ]
+      },
+      "meanings": {
+        "en-us": "remembrance / living memory",
+        "en-gb": "remembrance / living memory",
+        "en-ca": "remembrance / living memory",
+        "de": "das Gedächtnis / Andenken",
+        "fr": "la mémoire / le souvenir",
+        "fr-ca": "la mémoire / le souvenir",
+        "cs": "paměť / vzpomínka",
+        "la": "memoria, memoriae (f.)"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Memòria » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"remembrance\" (\"Memòria\").",
+        "en-gb": "In everyday speech, we use \"remembrance\" (\"Memòria\").",
+        "en-ca": "In everyday conversation, we use \"remembrance\" (\"Memòria\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „das Gedächtnis“ (« Memòria »).",
+        "fr": "Dans la vie courante, on emploie « la mémoire » (« Memòria »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « la mémoire » (« Memòria »).",
+        "cs": "V každodenní řeči používáme výraz „paměť“ (« Memòria »).",
+        "la": "In sermone cotidiano vocabulum « memoria, memoriae (f.) » (« Memòria ») usurpamus."
+      }
+    },
+    {
+      "id": "virtue-promise",
+      "cat": "greetings",
+      "valdauran": "Promessa",
+      "phonetic": "Promessa",
+      "ipa": "/promˈesa/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "Promessas",
+      "latin": "Promissa",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Promessas",
+          "promessa",
+          "Promessa"
+        ],
+        "en-us": [
+          "promise",
+          "promises",
+          "solemn pledge"
+        ],
+        "en-gb": [
+          "promise",
+          "promises",
+          "solemn pledge"
+        ],
+        "en-ca": [
+          "promise",
+          "promises",
+          "solemn pledge"
+        ],
+        "de": [
+          "das Versprechen",
+          "Versprechen",
+          "Versprechene"
+        ],
+        "fr": [
+          "la promesse",
+          "promesse",
+          "promesses"
+        ],
+        "fr-ca": [
+          "la promesse",
+          "promesse",
+          "promesses"
+        ],
+        "cs": [
+          "slib",
+          "příslib"
+        ],
+        "la": [
+          "promissum",
+          "fides data"
+        ]
+      },
+      "meanings": {
+        "en-us": "promise / solemn pledge",
+        "en-gb": "promise / solemn pledge",
+        "en-ca": "promise / solemn pledge",
+        "de": "das Versprechen",
+        "fr": "la promesse",
+        "fr-ca": "la promesse",
+        "cs": "slib / příslib",
+        "la": "promissum / fides data"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Promessa » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"promise\" (\"Promessa\").",
+        "en-gb": "In everyday speech, we use \"promise\" (\"Promessa\").",
+        "en-ca": "In everyday conversation, we use \"promise\" (\"Promessa\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „das Versprechen“ (« Promessa »).",
+        "fr": "Dans la vie courante, on emploie « la promesse » (« Promessa »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « la promesse » (« Promessa »).",
+        "cs": "V každodenní řeči používáme výraz „slib“ (« Promessa »).",
+        "la": "In sermone cotidiano vocabulum « promissum » (« Promessa ») usurpamus."
+      }
+    },
+    {
+      "id": "virtue-hospitality",
+      "cat": "greetings",
+      "valdauran": "Ospitalitàld",
+      "phonetic": "OspitaliTÀLD",
+      "ipa": "/ospitalitˈald/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "Ospitalitàlds",
+      "latin": "Hospitalitas (R1 + R2 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Ospitalitàlds",
+          "ospitalitald",
+          "Ospitalitàld"
+        ],
+        "en-us": [
+          "open-gate hospitality"
+        ],
+        "en-gb": [
+          "open-gate hospitality"
+        ],
+        "en-ca": [
+          "open-gate hospitality"
+        ],
+        "de": [
+          "die Gastfreundschaft",
+          "Gastfreundschaft",
+          "Gastfreundschafte"
+        ],
+        "fr": [
+          "l’hospitalité",
+          "hospitalité",
+          "hospitalités"
+        ],
+        "fr-ca": [
+          "l’hospitalité",
+          "hospitalité",
+          "hospitalités"
+        ],
+        "cs": [
+          "pohostinnost"
+        ],
+        "la": [
+          "hospitalitas"
+        ]
+      },
+      "meanings": {
+        "en-us": "open-gate hospitality",
+        "en-gb": "open-gate hospitality",
+        "en-ca": "open-gate hospitality",
+        "de": "die Gastfreundschaft",
+        "fr": "l’hospitalité",
+        "fr-ca": "l’hospitalité",
+        "cs": "pohostinnost",
+        "la": "hospitalitas"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Ospitalitàld » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"open-gate hospitality\" (\"Ospitalitàld\").",
+        "en-gb": "In everyday speech, we use \"open-gate hospitality\" (\"Ospitalitàld\").",
+        "en-ca": "In everyday conversation, we use \"open-gate hospitality\" (\"Ospitalitàld\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „die Gastfreundschaft“ (« Ospitalitàld »).",
+        "fr": "Dans la vie courante, on emploie « l’hospitalité » (« Ospitalitàld »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « l’hospitalité » (« Ospitalitàld »).",
+        "cs": "V každodenní řeči používáme výraz „pohostinnost“ (« Ospitalitàld »).",
+        "la": "In sermone cotidiano vocabulum « hospitalitas » (« Ospitalitàld ») usurpamus."
+      }
+    },
+    {
+      "id": "virtue-harmony",
+      "cat": "greetings",
+      "valdauran": "Armonia",
+      "phonetic": "Armonia",
+      "ipa": "/armonˈia/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "Armonias",
+      "latin": "Harmonia",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Armonias",
+          "armonia",
+          "Armonia"
+        ],
+        "en-us": [
+          "harmony",
+          "harmonies",
+          "concord",
+          "concords"
+        ],
+        "en-gb": [
+          "harmony",
+          "harmonies",
+          "concord",
+          "concords"
+        ],
+        "en-ca": [
+          "harmony",
+          "harmonies",
+          "concord",
+          "concords"
+        ],
+        "de": [
+          "die Harmonie",
+          "Harmonie",
+          "Harmonien",
+          "Eintracht",
+          "Eintrachte"
+        ],
+        "fr": [
+          "l’harmonie",
+          "harmonie",
+          "harmonies",
+          "la concorde",
+          "concorde",
+          "concordes"
+        ],
+        "fr-ca": [
+          "l’harmonie",
+          "harmonie",
+          "harmonies",
+          "la concorde",
+          "concorde",
+          "concordes"
+        ],
+        "cs": [
+          "soulad",
+          "harmonie"
+        ],
+        "la": [
+          "concordia"
+        ]
+      },
+      "meanings": {
+        "en-us": "harmony / concord",
+        "en-gb": "harmony / concord",
+        "en-ca": "harmony / concord",
+        "de": "die Harmonie / Eintracht",
+        "fr": "l’harmonie / la concorde",
+        "fr-ca": "l’harmonie / la concorde",
+        "cs": "soulad / harmonie",
+        "la": "concordia"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Armonia » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"harmony\" (\"Armonia\").",
+        "en-gb": "In everyday speech, we use \"harmony\" (\"Armonia\").",
+        "en-ca": "In everyday conversation, we use \"harmony\" (\"Armonia\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „die Harmonie“ (« Armonia »).",
+        "fr": "Dans la vie courante, on emploie « l’harmonie » (« Armonia »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « l’harmonie » (« Armonia »).",
+        "cs": "V každodenní řeči používáme výraz „soulad“ (« Armonia »).",
+        "la": "In sermone cotidiano vocabulum « concordia » (« Armonia ») usurpamus."
+      }
+    },
+    {
+      "id": "virtue-heritage",
+      "cat": "greetings",
+      "valdauran": "Patrimòni",
+      "phonetic": "Patrimòni",
+      "ipa": "/patrimˈɔni/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "Patrimònis",
+      "latin": "Patrimonium (R1)",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Patrimònis",
+          "patrimoni",
+          "Patrimòni"
+        ],
+        "en-us": [
+          "cultural & linguistic heritage"
+        ],
+        "en-gb": [
+          "cultural & linguistic heritage"
+        ],
+        "en-ca": [
+          "cultural & linguistic heritage"
+        ],
+        "de": [
+          "das Kulturerbe",
+          "Kulturerbe",
+          "Kulturerben"
+        ],
+        "fr": [
+          "le patrimoine culturel",
+          "patrimoine culturel"
+        ],
+        "fr-ca": [
+          "le patrimoine culturel",
+          "patrimoine culturel"
+        ],
+        "cs": [
+          "kulturní a jazykové dědictví"
+        ],
+        "la": [
+          "patrimonium maiorum"
+        ]
+      },
+      "meanings": {
+        "en-us": "cultural & linguistic heritage",
+        "en-gb": "cultural & linguistic heritage",
+        "en-ca": "cultural & linguistic heritage",
+        "de": "das Kulturerbe",
+        "fr": "le patrimoine culturel",
+        "fr-ca": "le patrimoine culturel",
+        "cs": "kulturní a jazykové dědictví",
+        "la": "patrimonium maiorum"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Patrimòni » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"cultural & linguistic heritage\" (\"Patrimòni\").",
+        "en-gb": "In everyday speech, we use \"cultural & linguistic heritage\" (\"Patrimòni\").",
+        "en-ca": "In everyday conversation, we use \"cultural & linguistic heritage\" (\"Patrimòni\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „das Kulturerbe“ (« Patrimòni »).",
+        "fr": "Dans la vie courante, on emploie « le patrimoine culturel » (« Patrimòni »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le patrimoine culturel » (« Patrimòni »).",
+        "cs": "V každodenní řeči používáme výraz „kulturní a jazykové dědictví“ (« Patrimòni »).",
+        "la": "In sermone cotidiano vocabulum « patrimonium maiorum » (« Patrimòni ») usurpamus."
+      }
+    },
+    {
+      "id": "virtue-hope",
+      "cat": "greetings",
+      "valdauran": "Esperança",
+      "phonetic": "Esperança",
+      "ipa": "/esperˈança/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "Esperanças",
+      "latin": "Sperantia",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Esperanças",
+          "esperanca",
+          "Esperança"
+        ],
+        "en-us": [
+          "hope",
+          "hopes"
+        ],
+        "en-gb": [
+          "hope",
+          "hopes"
+        ],
+        "en-ca": [
+          "hope",
+          "hopes"
+        ],
+        "de": [
+          "die Hoffnung",
+          "Hoffnung",
+          "Hoffnunge"
+        ],
+        "fr": [
+          "l’espérance",
+          "espérance",
+          "espérances",
+          "l’espoir",
+          "espoir",
+          "espoirs"
+        ],
+        "fr-ca": [
+          "l’espérance",
+          "espérance",
+          "espérances",
+          "l’espoir",
+          "espoir",
+          "espoirs"
+        ],
+        "cs": [
+          "naděje"
+        ],
+        "la": [
+          "spes, spei"
+        ]
+      },
+      "meanings": {
+        "en-us": "hope",
+        "en-gb": "hope",
+        "en-ca": "hope",
+        "de": "die Hoffnung",
+        "fr": "l’espérance / l’espoir",
+        "fr-ca": "l’espérance / l’espoir",
+        "cs": "naděje",
+        "la": "spes, spei (f.)"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Esperança » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"hope\" (\"Esperança\").",
+        "en-gb": "In everyday speech, we use \"hope\" (\"Esperança\").",
+        "en-ca": "In everyday conversation, we use \"hope\" (\"Esperança\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „die Hoffnung“ (« Esperança »).",
+        "fr": "Dans la vie courante, on emploie « l’espérance » (« Esperança »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « l’espérance » (« Esperança »).",
+        "cs": "V každodenní řeči používáme výraz „naděje“ (« Esperança »).",
+        "la": "In sermone cotidiano vocabulum « spes, spei (f.) » (« Esperança ») usurpamus."
+      }
+    },
+    {
+      "id": "virtue-dawn",
+      "cat": "greetings",
+      "valdauran": "Alba",
+      "phonetic": "Alba",
+      "ipa": "/ˈalba/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "Albas",
+      "latin": "Alba Luce",
+      "regionalNote": "",
+      "senses": [],
+      "aliases": {
+        "x-valdauran": [
+          "Albas",
+          "alba",
+          "Alba"
+        ],
+        "en-us": [
+          "Alpine dawn",
+          "daybreak",
+          "daybreaks"
+        ],
+        "en-gb": [
+          "Alpine dawn",
+          "daybreak",
+          "daybreaks"
+        ],
+        "en-ca": [
+          "Alpine dawn",
+          "daybreak",
+          "daybreaks"
+        ],
+        "de": [
+          "die Morgendämmerung",
+          "Morgendämmerung",
+          "Morgendämmerunge"
+        ],
+        "fr": [
+          "l’aube",
+          "aube",
+          "aubes"
+        ],
+        "fr-ca": [
+          "l’aube",
+          "aube",
+          "aubes"
+        ],
+        "cs": [
+          "úsvit",
+          "svítání"
+        ],
+        "la": [
+          "aurora",
+          "prima lux"
+        ]
+      },
+      "meanings": {
+        "en-us": "Alpine dawn / daybreak",
+        "en-gb": "Alpine dawn / daybreak",
+        "en-ca": "Alpine dawn / daybreak",
+        "de": "die Morgendämmerung",
+        "fr": "l’aube",
+        "fr-ca": "l’aube",
+        "cs": "úsvit / svítání",
+        "la": "aurora / prima lux"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Alba » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"Alpine dawn\" (\"Alba\").",
+        "en-gb": "In everyday speech, we use \"Alpine dawn\" (\"Alba\").",
+        "en-ca": "In everyday conversation, we use \"Alpine dawn\" (\"Alba\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „die Morgendämmerung“ (« Alba »).",
+        "fr": "Dans la vie courante, on emploie « l’aube » (« Alba »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « l’aube » (« Alba »).",
+        "cs": "V každodenní řeči používáme výraz „úsvit“ (« Alba »).",
+        "la": "In sermone cotidiano vocabulum « aurora » (« Alba ») usurpamus."
+      }
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "2.0.0",
+  "generatedAt": "2026-12-14",
+  "totalEntries": 525,
+  "segments": [
+    {
+      "id": "story-core-75",
+      "title": "Story Core & Sanctuary Vocabulary",
+      "entryCount": 75,
+      "url": "https://valdaura.raggiesoft.com/api/segments/story-core-75.json"
+    },
+    {
+      "id": "corpus-01-people-and-greetings",
+      "title": "People, Family & Greetings",
+      "entryCount": 47,
+      "url": "https://valdaura.raggiesoft.com/api/segments/corpus-01-people-and-greetings.json"
+    },
+    {
+      "id": "corpus-02-numbers-time-grammar",
+      "title": "Numbers, Calendar, Time & Connectors",
+      "entryCount": 113,
+      "url": "https://valdaura.raggiesoft.com/api/segments/corpus-02-numbers-time-grammar.json"
+    },
+    {
+      "id": "corpus-03-verbs-and-adjectives",
+      "title": "Core Everyday Verbs & Adjectives",
+      "entryCount": 95,
+      "url": "https://valdaura.raggiesoft.com/api/segments/corpus-03-verbs-and-adjectives.json"
+    },
+    {
+      "id": "corpus-04-daily-life-and-world",
+      "title": "Daily Life, Home, Transit & Nature",
+      "entryCount": 129,
+      "url": "https://valdaura.raggiesoft.com/api/segments/corpus-04-daily-life-and-world.json"
+    },
+    {
+      "id": "corpus-05-professions-arts-science-and-law",
+      "title": "Professions, Science, Fine Arts & Law",
+      "entryCount": 66,
+      "url": "https://valdaura.raggiesoft.com/api/segments/corpus-05-professions-arts-science-and-law.json"
+    }
+  ]
+}
