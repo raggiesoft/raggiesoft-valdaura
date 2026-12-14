@@ -2,24 +2,20 @@
  * @license MIT
  * ============================================================================
  * READ-ALONG TEACHING OVERVIEW: src/locales/index.mjs
- * Property: https://valdaura.raggiesoft.com (8-Locale Aggregator & Validator)
+ * Property: https://valdaura.raggiesoft.com (2-Way `en-US` <-> `Valdauràn` Aggregator)
  * ============================================================================
  * PLAIN-ENGLISH PURPOSE:
- *   Imports all 8 locale dictionaries (including Classical Roman Latin `la`),
- *   runs our two automatic compile-time safety gates (`assertCompleteKeyParity`
- *   across all 8 languages + `validateValdauranStrings` on `x-valdauran`), and
- *   exports a single ready-to-render `LOCALES_BY_CODE` map for `scripts/build.mjs`!
+ *   Aggregates the primary `en-US` and opt-in worldbuilding `x-valdauran`
+ *   site chrome dictionaries and runs `assertCompleteKeyParity` plus
+ *   `validateValdauranStrings` at build time.
+ *   (Note: On `valdaura.raggiesoft.com`, the in-universe 9-language Learners'
+ *   Lexicon & Etymology Dictionary in `src/data/learner-dictionary.mjs` and
+ *   `src/data/corpus/*` remains 100% preserved.)
  * ============================================================================
  */
 
 import { validateValdauranStrings } from '../data/valdauran-compiler.mjs';
-import { DE } from './de.mjs';
-import { EN_CA } from './en-ca.mjs';
-import { EN_GB } from './en-gb.mjs';
 import { EN_US } from './en-us.mjs';
-import { FR_CA } from './fr-ca.mjs';
-import { FR_FR } from './fr.mjs';
-import { LA } from './la.mjs';
 import {
   assertCompleteKeyParity,
   FLAG_SVGS,
@@ -33,10 +29,7 @@ export const LOCALES_BY_CODE = {
   'x-valdauran': X_VALDAURAN
 };
 
-// Gate 1: Verify every locale has 100% of the keys defined in `en-gb.mjs`.
 assertCompleteKeyParity(LOCALES_BY_CODE);
-
-// Gate 2: Verify `x-valdauran` obeys all 6 deterministic sound-shift & grave-accent laws.
 validateValdauranStrings(flattenLocaleTree(X_VALDAURAN));
 
 export { FLAG_SVGS, flattenLocaleTree, LOCALE_DEFINITIONS };
