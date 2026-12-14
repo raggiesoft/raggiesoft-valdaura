@@ -1,5 +1,5 @@
 {
-  "schemaVersion": "2.0.0",
+  "schemaVersion": "2.1.0",
   "segmentId": "corpus-03-verbs-and-adjectives",
   "title": "Core Everyday Verbs & Adjectives",
   "entryCount": 95,
@@ -16,6 +16,7 @@
       "latin": "*Essere (R1)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "esser",
@@ -97,6 +98,7 @@
       "latin": "Habere (R1 + R5 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "aver",
@@ -175,6 +177,7 @@
       "latin": "Ambulare / *Andare (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "anar",
@@ -255,6 +258,7 @@
       "latin": "Venire (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "venir",
@@ -333,6 +337,7 @@
       "latin": "Facere (R1)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "far",
@@ -429,6 +434,7 @@
       "latin": "Dicere",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "dire",
@@ -523,6 +529,7 @@
       "latin": "Parabolare (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "parlar",
@@ -619,6 +626,7 @@
       "latin": "Legere (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "ledzer",
@@ -695,6 +703,7 @@
       "latin": "Scribere (R5)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "escriure",
@@ -788,6 +797,7 @@
       "latin": "Apprehendere",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "aprendre",
@@ -865,6 +875,7 @@
       "latin": "Insignare (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "ensenhar",
@@ -944,6 +955,7 @@
       "latin": "Comprehendere",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "comprendre",
@@ -1022,6 +1034,7 @@
       "latin": "Sapere (R1 + R5 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "saber",
@@ -1102,6 +1115,7 @@
       "latin": "Cognoscere",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "coneisser",
@@ -1181,6 +1195,7 @@
       "latin": "Pensare (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "pensar",
@@ -1259,6 +1274,7 @@
       "latin": "Recordari (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "recordar",
@@ -1341,6 +1357,7 @@
       "latin": "Manducare (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "mandzar",
@@ -1420,6 +1437,7 @@
       "latin": "Bibere (R5)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "beure",
@@ -1497,6 +1515,7 @@
       "latin": "Coquere / Furnizare (R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "coire / fornedzar",
@@ -1593,6 +1612,7 @@
       "latin": "Dormire (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "dormir",
@@ -1670,6 +1690,7 @@
       "latin": "Habitare / Vivere (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "abitar / viure",
@@ -1768,6 +1789,7 @@
       "latin": "Aperire (R1 + R5 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "avrir",
@@ -1845,6 +1867,7 @@
       "latin": "Serare (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "serrar / barrar",
@@ -1941,6 +1964,7 @@
       "latin": "Adiutare (R1 + R5 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "adjudar",
@@ -2034,6 +2058,7 @@
       "latin": "Protegere (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "protedzir",
@@ -2132,6 +2157,7 @@
       "latin": "Amare (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "amar",
@@ -2227,6 +2253,7 @@
       "latin": "*Volere (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "voler",
@@ -2320,6 +2347,7 @@
       "latin": "*Potere (R1 + R5 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "poder",
@@ -2390,6 +2418,7 @@
       "latin": "Debere / Calere (R1 + R5 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "dever / caler",
@@ -2465,6 +2494,7 @@
       "latin": "Videre",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "veire",
@@ -2543,6 +2573,7 @@
       "latin": "Reguardare (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "regardar",
@@ -2626,6 +2657,7 @@
       "latin": "Auscultare / Audire (R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "escoltar / auzir",
@@ -2724,6 +2756,7 @@
       "latin": "Caminare (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "caminar",
@@ -2803,6 +2836,7 @@
       "latin": "Rotare (R1 + R5 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "rodar",
@@ -2887,6 +2921,7 @@
       "latin": "Portare (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "portar",
@@ -2984,6 +3019,7 @@
       "latin": "Sedere",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "seire",
@@ -3069,6 +3105,7 @@
       "latin": "Viaticare (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "viatdzar",
@@ -3148,6 +3185,7 @@
       "latin": "Adripare (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "arribar",
@@ -3227,6 +3265,7 @@
       "latin": "Partire (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "partir",
@@ -3322,6 +3361,7 @@
       "latin": "Sperare (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "esperar",
@@ -3418,6 +3458,7 @@
       "latin": "Studiare (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "estudiar",
@@ -3496,6 +3537,7 @@
       "latin": "Tripaliare (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "trabalhar",
@@ -3572,6 +3614,7 @@
       "latin": "*Bastire (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "bastir",
@@ -3669,6 +3712,7 @@
       "latin": "Comparare (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "comprar",
@@ -3763,6 +3807,7 @@
       "latin": "Pacare (R1 + R5 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "pagar",
@@ -3842,6 +3887,7 @@
       "latin": "Donare (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "donar",
@@ -3923,6 +3969,7 @@
       "latin": "Prehendere",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "prendre",
@@ -4017,6 +4064,7 @@
       "latin": "*Tropare (R1 + R5 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "trobar",
@@ -4111,6 +4159,7 @@
       "latin": "Circare (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "cercar",
@@ -4192,6 +4241,7 @@
       "latin": "Computare (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "comtar",
@@ -4285,6 +4335,7 @@
       "latin": "Cantare (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "cantar",
@@ -4363,6 +4414,7 @@
       "latin": "Subridere",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "sorriure",
@@ -4440,6 +4492,7 @@
       "latin": "*Blavus (Alpine Sky Blue)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "blau / blava",
@@ -4513,6 +4566,7 @@
       "latin": "Aureus / Galbinus",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "aur / dzaune",
@@ -4587,6 +4641,7 @@
       "latin": "Rubeus / Kermesinus (R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "rodze / carmesi",
@@ -4661,6 +4716,7 @@
       "latin": "Viridis (R1)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "verd / verda",
@@ -4728,6 +4784,7 @@
       "latin": "*Blankus",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "blanc / blanca",
@@ -4796,6 +4853,7 @@
       "latin": "Niger / Nigrum",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "negre / negra",
@@ -4864,6 +4922,7 @@
       "latin": "*Grisius",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "gris / griza",
@@ -4933,6 +4992,7 @@
       "latin": "*Brunus (root of Valbrun -> Brown!)",
       "regionalNote": "Vald-Brun (\"Brown Valley\") was translated straight into English \"Brown\" by Tomàs de Valbrun in 1917.",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "brun / bruna",
@@ -5001,6 +5061,7 @@
       "latin": "Purpureus (R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "porpre / violet",
@@ -5075,6 +5136,7 @@
       "latin": "Argenteus (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "ardzent",
@@ -5142,6 +5204,7 @@
       "latin": "Bonus / Bona (R1 + R4)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "buon / buona",
@@ -5212,6 +5275,7 @@
       "latin": "Malus / Mala (R1)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "mal / mala",
@@ -5284,6 +5348,7 @@
       "latin": "Grandis (R1)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "grand / granda",
@@ -5360,6 +5425,7 @@
       "latin": "*Pittitus (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "petit / petita",
@@ -5432,6 +5498,7 @@
       "latin": "Altus / Alta (R1)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "alt / alta",
@@ -5503,6 +5570,7 @@
       "latin": "Bassus / Bassa (R1)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "bas / bassa",
@@ -5576,6 +5644,7 @@
       "latin": "Largus / Larga",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "lardze / lardza",
@@ -5646,6 +5715,7 @@
       "latin": "Strictus (R1 + R3 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "estreit / estreita",
@@ -5715,6 +5785,7 @@
       "latin": "Calidus / Calida (R1)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "caud / cauda",
@@ -5787,6 +5858,7 @@
       "latin": "Frigidus (R1 + R5)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "fred / freda",
@@ -5859,6 +5931,7 @@
       "latin": "Novus / Nova (R1 + R4)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "nuov / nuova",
@@ -5928,6 +6001,7 @@
       "latin": "Vetulus -> *Veclus (R2 + R4 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "vield / vielda",
@@ -6005,6 +6079,7 @@
       "latin": "Iuvenis (R1)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "dzove",
@@ -6069,6 +6144,7 @@
       "latin": "Apertus / Aperta (R1 + R4 + R5 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "aviert / avierta",
@@ -6140,6 +6216,7 @@
       "latin": "Seratus (R1 + R2 + R5 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "serrald / serrada",
@@ -6212,6 +6289,7 @@
       "latin": "Liber / Libera",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "liure / liura",
@@ -6281,6 +6359,7 @@
       "latin": "Tranquillus (R1 + R2 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "tranquild / tranquilda",
@@ -6361,6 +6440,7 @@
       "latin": "Nitidus (R1)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "net / neta",
@@ -6441,6 +6521,7 @@
       "latin": "Securus (R1 + R5 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "segur / segura",
@@ -6514,6 +6595,7 @@
       "latin": "Fortis (R1 + R4)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "fuort / fuorta",
@@ -6586,6 +6668,7 @@
       "latin": "Gentilis / Politus (R1 + R2 + R5 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "dzentild / polid",
@@ -6664,6 +6747,7 @@
       "latin": "Augurosus (R1)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "uroz / uroza",
@@ -6740,6 +6824,7 @@
       "latin": "Ferus (R1 + R4 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "fier / fiera",
@@ -6809,6 +6894,7 @@
       "latin": "Rapidum (R1 + R5 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "rapid / viste",
@@ -6885,6 +6971,7 @@
       "latin": "Lentus (R1)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "lent / lenta",
@@ -6957,6 +7044,7 @@
       "latin": "Facilis (R1 + R2 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "facild",
@@ -7028,6 +7116,7 @@
       "latin": "Difficilis (R1 + R2 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "dificild",
@@ -7097,6 +7186,7 @@
       "latin": "Verax (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "verai / veritadier",
@@ -7176,6 +7266,7 @@
       "latin": "Sacratus (R1 + R2 + R5 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "sacrald / sacrada",
@@ -7248,6 +7339,7 @@
       "latin": "Bellus / Bella (R1 + R2 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "beld / belda",
@@ -7323,6 +7415,7 @@
       "latin": "Planus / Ad Libellum (R1 + R2 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "plan / a niveld",
@@ -7402,6 +7495,7 @@
       "latin": "Metipsimus",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "memeis / mateis",
@@ -7472,6 +7566,7 @@
       "latin": "Alter / Altera",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "autre / autra",

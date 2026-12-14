@@ -1,5 +1,5 @@
 {
-  "schemaVersion": "2.0.0",
+  "schemaVersion": "2.1.0",
   "segmentId": "story-core-75",
   "title": "Story Core & Sanctuary Vocabulary",
   "entryCount": 75,
@@ -16,6 +16,7 @@
       "latin": "Bonus Diurnus (R1 + R4 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "buon dzorn",
@@ -90,6 +91,7 @@
       "latin": "Bona Noctem (R1 + R3 + R4)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "buona noit",
@@ -162,6 +164,7 @@
       "latin": "Merces Plana (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "merci plan",
@@ -233,6 +236,7 @@
       "latin": "Per Placere (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "per plazer",
@@ -299,6 +303,7 @@
       "latin": "Bene Venutos (R1 + R5 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "benvenguds",
@@ -364,6 +369,7 @@
       "latin": "Perdonatis (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "perdonatz",
@@ -436,6 +442,7 @@
       "latin": "Silentium et Respectus (R1 + R3 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "silenci e respet",
@@ -500,6 +507,7 @@
       "latin": "Admordere (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Esmorzàrs",
@@ -571,6 +579,7 @@
       "latin": "Disjejunare (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Dinnàrs",
@@ -642,6 +651,7 @@
       "latin": "Suppare (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Sopàrs",
@@ -718,6 +728,7 @@
       "latin": "Finis Septimanae (R1)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "fin de setmana",
@@ -789,6 +800,7 @@
       "latin": "Autumnus (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Autòns",
@@ -864,6 +876,7 @@
       "latin": "Dies Lunae (R1)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "diluns",
@@ -934,6 +947,7 @@
       "latin": "Unus..Decem (R1 + R3 + R4)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "un, dos, tres, quatre, cinc, sieis, set, ueit, nou, detz",
@@ -998,6 +1012,7 @@
       "latin": "Familia",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Familhas",
@@ -1082,6 +1097,13 @@
       "latin": "Grandis Mater (R1 + R3)",
       "regionalNote": "",
       "senses": [],
+      "citation": {
+        "quoteValdauran": "« Sus la pissàrra de Grand-maman Colette, cada mot quebequès trobàva son bessòn valdauràn. »",
+        "quoteEnglish": "“On Grand-maman Colette’s kitchen chalkboard, every Québécois word found its Valdauràn twin.”",
+        "sourceRef": "The Keys to Pieralta — Sherbrooke to Puont-Aurel Chalkboard",
+        "bookDeepLink": "raggiesoft-books://pieralta",
+        "webUrl": "https://books.raggiesoft.com/pieralta"
+      },
       "aliases": {
         "x-valdauran": [
           "Grand-màires",
@@ -1163,6 +1185,7 @@
       "latin": "Consobrinus (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "cosin / cosina",
@@ -1244,6 +1267,7 @@
       "latin": "Avunculus (R1)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Oncles",
@@ -1318,6 +1342,13 @@
       "latin": "Tricotum Lanae (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": {
+        "quoteValdauran": "« Pòrta ton chandail de llana tèbia; el vent del cuold alpìn refresca tre que tomba el sol. »",
+        "quoteEnglish": "“Bring your warm wool sweater; the wind off the Alpine pass cools as soon as the sun drops.”",
+        "sourceRef": "The Keys to Pieralta — Autumn Walk Above Camp-Aurel",
+        "bookDeepLink": "raggiesoft-books://pieralta",
+        "webUrl": "https://books.raggiesoft.com/pieralta"
+      },
       "aliases": {
         "x-valdauran": [
           "tricot de lana",
@@ -1391,6 +1422,7 @@
       "latin": "Residentia Familialis (R2 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "residencia familhalda",
@@ -1460,6 +1492,13 @@
       "latin": "Ascensorem (R1 + R4)",
       "regionalNote": "",
       "senses": [],
+      "citation": {
+        "quoteValdauran": "« L’ascensuor de vèire puja suàu dins la pièra viva fins a la Galaria del Tesòr. »",
+        "quoteEnglish": "“The glass lift rises gently inside the living stone all the way to the Treasure Gallery.”",
+        "sourceRef": "The Keys to Pieralta — Barrier-Free Keep Tour",
+        "bookDeepLink": "raggiesoft-books://pieralta",
+        "webUrl": "https://books.raggiesoft.com/pieralta"
+      },
       "aliases": {
         "x-valdauran": [
           "Ascensuors",
@@ -1533,6 +1572,7 @@
       "latin": "Statio (R1 + R5 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "gara / estazion",
@@ -1601,6 +1641,7 @@
       "latin": "Via Metropolitana (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Metròs",
@@ -1678,6 +1719,13 @@
       "latin": "Gratuitus (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": {
+        "quoteValdauran": "« A Puont-Aurel Centrald, non i a cap torniquèt: el Metrò M1 ès gratuìt per cada ciutadàn e cada òste. »",
+        "quoteEnglish": "“At Puont-Aurel Central, there is not a single turnstile: Metrò M1 is fare-free for every citizen and every guest.”",
+        "sourceRef": "The Keys to Pieralta — First Ride on TPV Metrò M1",
+        "bookDeepLink": "raggiesoft-books://pieralta",
+        "webUrl": "https://books.raggiesoft.com/pieralta"
+      },
       "aliases": {
         "x-valdauran": [
           "gratuit (sensa bilhet)",
@@ -1750,6 +1798,7 @@
       "latin": "Parcus Dissuasionis (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "parcatge de dissuasion",
@@ -1816,6 +1865,7 @@
       "latin": "Carrus Mercatorius (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "camion de mercaderias",
@@ -1890,6 +1940,7 @@
       "latin": "Fila Sperare",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "fila d’espera",
@@ -1960,6 +2011,7 @@
       "latin": "Nivellus (R1 + R2 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "quai a niveld",
@@ -2024,6 +2076,13 @@
       "latin": "Castellum (R1 + R2 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": {
+        "quoteValdauran": "« El Castèld de Pieralta velha sus la Vald d’Aur dempuèi set sècles, non pas com una fortalesa tancàda, mas com un refùdzi avièrt. »",
+        "quoteEnglish": "“Castèld de Pieralta watches over the Golden Valley across seven centuries, not as a closed fortress, but as an open sanctuary.”",
+        "sourceRef": "The Keys to Pieralta — Arrival in the Golden Valley",
+        "bookDeepLink": "raggiesoft-books://pieralta",
+        "webUrl": "https://books.raggiesoft.com/pieralta"
+      },
       "aliases": {
         "x-valdauran": [
           "Castèlds",
@@ -2106,6 +2165,7 @@
       "latin": "Porta Principalis (R1 + R2 + R4 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "puorta principald",
@@ -2171,6 +2231,7 @@
       "latin": "Castellum Posterula (R1 + R2 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "casteld posterna",
@@ -2235,6 +2296,7 @@
       "latin": "Turris Grandis (R1)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "tor granda",
@@ -2302,6 +2364,13 @@
       "latin": "Galeria Thesauri (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": {
+        "quoteValdauran": "« Totes les vitrìnes de la Galaria del Tesòr s’alìnien a setanta-cinc centimètres perquè un infànt o un visitànt en cadièra de ròdes les vèdza dret als uelhs. »",
+        "quoteEnglish": "“Every display case in the Treasure Gallery aligns at seventy-five centimeters so a child or wheelchair user views the manuscripts straight at eye level.”",
+        "sourceRef": "The Keys to Pieralta — Inside the 75-cm Gallery Vitrines",
+        "bookDeepLink": "raggiesoft-books://pieralta",
+        "webUrl": "https://books.raggiesoft.com/pieralta"
+      },
       "aliases": {
         "x-valdauran": [
           "la galaria del tesor",
@@ -2370,6 +2439,7 @@
       "latin": "Lanterna Manus (R1)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "lanterna de man",
@@ -2444,6 +2514,7 @@
       "latin": "Pica-Petras (R4)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "picapieras",
@@ -2510,6 +2581,7 @@
       "latin": "Respublica Constitutionalis (R1 + R2 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "republica constitucionald",
@@ -2575,6 +2647,7 @@
       "latin": "Dignitas Humana (R1 + R2 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "dignitald umana",
@@ -2640,6 +2713,13 @@
       "latin": "Comes / Comitem (R1 + R4)",
       "regionalNote": "",
       "senses": [],
+      "citation": {
+        "quoteValdauran": "« Un Cuont en Valdaura non règna sus nengùn; custòdia les clàus perquè cap puorta non rèste barrèra. »",
+        "quoteEnglish": "“A Count in Valdaura rules over no one; he stewards the keys so that no doorway ever remains a barrier.”",
+        "sourceRef": "The Keys to Pieralta — Stewardship of the Sanctuary Keys",
+        "bookDeepLink": "raggiesoft-books://pieralta",
+        "webUrl": "https://books.raggiesoft.com/pieralta"
+      },
       "aliases": {
         "x-valdauran": [
           "cuont",
@@ -2710,6 +2790,7 @@
       "latin": "Scutum Valdauranum (R1 + R5 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "escud valdauran (₠)",
@@ -2774,6 +2855,7 @@
       "latin": "Universitas Nationalis (R1 + R2 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "universitald nacionald",
@@ -2839,6 +2921,7 @@
       "latin": "Lyceum Internationale (R1 + R2 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "liceu internacionald",
@@ -2909,6 +2992,7 @@
       "latin": "Chocolatum Calidum (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "chocolat caud",
@@ -2974,6 +3058,13 @@
       "latin": "Sicera Pomi Sine Alcohole (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": {
+        "quoteValdauran": "« Servìron un cidre caud de poma amb canèlda, sensa alcòl, mentre la nèu queia dolçamènt defuora. »",
+        "quoteEnglish": "“They poured warm spiced apple cider with cinnamon, completely alcohol-free, while snow fell softly outside.”",
+        "sourceRef": "The Keys to Pieralta — Evening in the Courtyard Bakery",
+        "bookDeepLink": "raggiesoft-books://pieralta",
+        "webUrl": "https://books.raggiesoft.com/pieralta"
+      },
       "aliases": {
         "x-valdauran": [
           "cidre caud de poma sensa alcol",
@@ -3039,6 +3130,7 @@
       "latin": "Galetae Furni (R1)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "galetas del forn",
@@ -3109,6 +3201,7 @@
       "latin": "Bibere Calidum (R1 + R5)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "beure caud",
@@ -3177,6 +3270,7 @@
       "latin": "Adaptatas (R5)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "toaletas adaptadas",
@@ -3246,6 +3340,7 @@
       "latin": "Faldistolium Rotans (R1 + R5)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "fautuelh rodant",
@@ -3314,6 +3409,7 @@
       "latin": "Fumus Interdictus (R1 + R3 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "fum interdit (aire net)",
@@ -3378,6 +3474,7 @@
       "latin": "Hospitalis Nationalis (R1 + R2 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "ospitald nacionald",
@@ -3443,6 +3540,7 @@
       "latin": "Fundatio Stellae Aureae (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "fondazion estela d’aur",
@@ -3507,6 +3605,13 @@
       "latin": "Petra Alta (R4)",
       "regionalNote": "Demonstrates Rule 4 short stressed E -> IE (Petra -> Piera) elided before Alta.",
       "senses": [],
+      "citation": {
+        "quoteValdauran": "« De Petra Alta nasquè Pieralta: la pièra auta ont la lùm del matìn tòca primièr les torres. »",
+        "quoteEnglish": "“From Petra Alta came Pieralta: the high rock where morning light first touches the towers.”",
+        "sourceRef": "Ben Brown’s Latin-to-Valdauràn Sound-Law Notebook (The Keys to Pieralta)",
+        "bookDeepLink": "raggiesoft-books://pieralta",
+        "webUrl": "https://books.raggiesoft.com/pieralta"
+      },
       "aliases": {
         "x-valdauran": [
           "pieralta",
@@ -3573,6 +3678,13 @@
       "latin": "Vallis Aureliae (R2)",
       "regionalNote": "Latin geminate -LL- fortifies to Alpine -LD- (Vallis -> Vald) before Aura.",
       "senses": [],
+      "citation": {
+        "quoteValdauran": "« En la Republica de Valdaura, quatre lengues convìven en patz sota els mèlzes dauràds. »",
+        "quoteEnglish": "“In the Republic of Valdaura, four languages live side by side in peace beneath the golden larches.”",
+        "sourceRef": "Civic Charter Preamble, Puont-Aurel (The Keys to Pieralta)",
+        "bookDeepLink": "raggiesoft-books://pieralta",
+        "webUrl": "https://books.raggiesoft.com/pieralta"
+      },
       "aliases": {
         "x-valdauran": [
           "valdaura",
@@ -3637,6 +3749,7 @@
       "latin": "Pons Aurelii (R1 + R4)",
       "regionalNote": "Rule 4 breaks stressed short O into UO (Pont- -> Puont).",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "puont-aurel",
@@ -3704,6 +3817,13 @@
       "latin": "Porta Semper Aperta (R4 + R5 + R6)",
       "regionalNote": "Combines Rule 4 (O -> UO, E -> IE) with Rule 5 intervocalic -P- -> -V- (Aperta -> Avièrta).",
       "senses": [],
+      "citation": {
+        "quoteValdauran": "« Puorta sempre avièrta: en aquèst castèld, tots van al somèt. »",
+        "quoteEnglish": "“The gate ever open: in this castle, everyone reaches the high keep.”",
+        "sourceRef": "Carved in limestone above the Great Gate of Castèld de Pieralta (The Keys to Pieralta)",
+        "bookDeepLink": "raggiesoft-books://pieralta",
+        "webUrl": "https://books.raggiesoft.com/pieralta"
+      },
       "aliases": {
         "x-valdauran": [
           "puorta sempre avierta",
@@ -3771,6 +3891,13 @@
       "latin": "Porta Orientis (R1 + R4)",
       "regionalNote": "Valdauran side of Checkpoint Delta facing Svatý Brod / Brod nad Lesy in Czechia.",
       "senses": [],
+      "citation": {
+        "quoteValdauran": "« El tren elèctric travèssa Puorta d’Orient vèrs Plzeň sensa barrera ni demòra, unìnt doas valls amigues. »",
+        "quoteEnglish": "“The electric train glides across Puorta d’Orient toward Plzeň without barrier or delay, uniting two friendly valleys.”",
+        "sourceRef": "The Keys to Pieralta — The BohemiaRail Express at Puorta d’Orient",
+        "bookDeepLink": "raggiesoft-books://pieralta",
+        "webUrl": "https://books.raggiesoft.com/pieralta"
+      },
       "aliases": {
         "x-valdauran": [
           "puorta d’orient",
@@ -3836,6 +3963,7 @@
       "latin": "Caput / Nulla Persona Viva",
       "regionalNote": "1889 Coinage Act rule banning living rulers or politicians from Valdauran currency.",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "cap persona viva",
@@ -3900,6 +4028,13 @@
       "latin": "Memoriale Lanternarum Obscurarum (R1 + R2 + R6)",
       "regionalNote": "Mandatory silent Stop #1 on every castle tour; lanterns hang at 75 cm seated eye level.",
       "senses": [],
+      "citation": {
+        "quoteValdauran": "« Quaranta-sièis lanternas restàven en silenci d’ambra, onorànt la memòria amb dignitàld e patz. »",
+        "quoteEnglish": "“Forty-six lanterns rested in amber silence, honoring memory with dignity and peace.”",
+        "sourceRef": "The Keys to Pieralta — The Lantern Cloister",
+        "bookDeepLink": "raggiesoft-books://pieralta",
+        "webUrl": "https://books.raggiesoft.com/pieralta"
+      },
       "aliases": {
         "x-valdauran": [
           "memoriald de las lanternas scuras",
@@ -3964,6 +4099,13 @@
       "latin": "Dies Lunae Sine Barris (R1)",
       "regionalNote": "Funded 100% by Article 7 fine revenues and Sanctuary Operational Trust grants.",
       "senses": [],
+      "citation": {
+        "quoteValdauran": "« Cada Diluns Sensa Barreras, les sales del castèld baissen la lùm i apàguen els ressòns per als visitànts que cèrquen calma. »",
+        "quoteEnglish": "“Every Barrier-Free Monday, the castle halls soften their lamps and hush their echoes for visitors seeking calm.”",
+        "sourceRef": "The Keys to Pieralta — Fondaziòn Estèla d’Aur Sanctuary Charter",
+        "bookDeepLink": "raggiesoft-books://pieralta",
+        "webUrl": "https://books.raggiesoft.com/pieralta"
+      },
       "aliases": {
         "x-valdauran": [
           "diluns sensa barreras",
@@ -4028,6 +4170,7 @@
       "latin": "Noctem (R1 + R3)",
       "regionalNote": "Classic textbook example of Rule 3 medial -CT- softening into -IT (Noct- -> Noit).",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "noit",
@@ -4099,6 +4242,7 @@
       "latin": "Pontem / Pons (R1 + R4)",
       "regionalNote": "Rule 4 diphthongizes short stressed O before nasal cluster -NT (Pont- -> Puont).",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "puont",
@@ -4178,6 +4322,7 @@
       "latin": "Petra (R4)",
       "regionalNote": "Rule 4 breaks stressed short E before -TR- into IE (Petra -> Piera).",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Pieras",
@@ -4257,6 +4402,7 @@
       "latin": "Strata (R5)",
       "regionalNote": "Rule 5 voices intervocalic -T- between two A vowels into -D- (Strata -> Strada).",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Stradas",
@@ -4335,6 +4481,7 @@
       "latin": "Privatus / Privalis (R1 + R2 + R6)",
       "regionalNote": "Marks family-only postern residence doors and sealed medical privacy.",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "privald",
@@ -4407,6 +4554,7 @@
       "latin": "Bibliotheca",
       "regionalNote": "Pieralta’s 15,000-volume Renaissance Archive Library sits directly off the wine-hoist lift.",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Bibliotecas",
@@ -4487,6 +4635,13 @@
       "latin": "Clavis (R1)",
       "regionalNote": "Two crossed golden keys appear on Valdaura’s flag and INLV’s civic crest.",
       "senses": [],
+      "citation": {
+        "quoteValdauran": "« Doas clàus crozàdes d’aur non sèrven a tancàr, mas a prometre que la casa rèmplirà sa paràula. »",
+        "quoteEnglish": "“Two crossed golden keys serve not to lock away, but to promise that the house will keep its word.”",
+        "sourceRef": "The Keys to Pieralta — Heraldry of the Crossed Sanctuary Keys",
+        "bookDeepLink": "raggiesoft-books://pieralta",
+        "webUrl": "https://books.raggiesoft.com/pieralta"
+      },
       "aliases": {
         "x-valdauran": [
           "Claus",
@@ -4560,6 +4715,7 @@
       "latin": "Sanctuarium (R1)",
       "regionalNote": "From Casa de Valbrun’s motto « Santuari e Fidelitàld ».",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Santuaris",
@@ -4640,6 +4796,7 @@
       "latin": "Vallis (R1 + R2)",
       "regionalNote": "Rule 2 signature sound shift: Latin double -LL- hardens into crisp -LD.",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Valds",
@@ -4714,6 +4871,7 @@
       "latin": "Panis Furni (R1)",
       "regionalNote": "Honors the 1887 Castle Bakehouse midnight wheat-barter ledger in Vitrine 14.",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "pan del forn",
@@ -4779,6 +4937,7 @@
       "latin": "Aqua Fontis (R1 + R4)",
       "regionalNote": "Notice Fontis -> Fuont via Rule 1 (-is drop) and Rule 4 (short O -> UO).",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "aigua de fuont",
@@ -4843,6 +5002,7 @@
       "latin": "Studiantis (R1 + R6)",
       "regionalNote": "Valdaura has zero school uniforms; UNV and Lycée students wear casual jeans and hoodies.",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "estudiant / estudianta",
@@ -4921,6 +5081,7 @@
       "latin": "Charta Constitutionalis (R1 + R2 + R6)",
       "regionalNote": "Rule 2 & Rule 6 turn -alis adjectives into stressed -àld (Constitutionalis -> Constitucionàld).",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "carta constitucionald",
@@ -4986,6 +5147,7 @@
       "latin": "Lingua Valdaurana",
       "regionalNote": "Stewarded by Institut Nacionàld de la Lengua Valdaurana (INLV) in Puont-Aurel.",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "lengua valdaurana",
@@ -5050,6 +5212,7 @@
       "latin": "Cassis / Quietus Sensorialis (R2 + R6)",
       "regionalNote": "Loaned free of charge at Puorta Principàld and during Advent evening markets.",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "cascs antiroid ( calma sensorialda )",
@@ -5114,6 +5277,7 @@
       "latin": "Fines Sine Claustris (R1 + R2 + R4 + R6)",
       "regionalNote": "Celebrates the peaceful reforested European Green Belt between Pieralta and Plzeň.",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "frontiera sensa barbelald",
@@ -5178,6 +5342,7 @@
       "latin": "Amicitas / Amicitalis (R1 + R2 + R6)",
       "regionalNote": "Final stressed -àld noun celebrating Valdaura’s bonds with its neighbors and allies.",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Amistàlds",

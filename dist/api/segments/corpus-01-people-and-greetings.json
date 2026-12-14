@@ -1,5 +1,5 @@
 {
-  "schemaVersion": "2.0.0",
+  "schemaVersion": "2.1.0",
   "segmentId": "corpus-01-people-and-greetings",
   "title": "People, Family & Greetings",
   "entryCount": 47,
@@ -16,6 +16,7 @@
       "latin": "Soror / *Sorella (R2: -LL- -> -LD-)",
       "regionalNote": "Demonstrates Valdauràn Rule 2 medial lateral fortification (*sorella -> sorèlda).",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Sorèldas",
@@ -113,6 +114,7 @@
       "latin": "Frater / Fratrem (R1 + R3)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Fraires",
@@ -200,6 +202,7 @@
       "latin": "Gemellus / Gemella (R1 + R2 + R6)",
       "regionalNote": "Rule 2 hardens Latin -LL- to -LD (Gemellus -> Dzemèld); Ben and Lucy are birthday twins (April 3).",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Dzemèlds",
@@ -288,6 +291,7 @@
       "latin": "Mater / Matrem (R1)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Maires",
@@ -382,6 +386,7 @@
       "latin": "Pater / Patrem (R1)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Paires",
@@ -476,6 +481,7 @@
       "latin": "Parentes (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Parènts",
@@ -547,6 +553,7 @@
       "latin": "Grandis Pater (R1)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Grand-paires",
@@ -635,6 +642,7 @@
       "latin": "Amita -> *Tanta",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Tantas",
@@ -712,6 +720,7 @@
       "latin": "Filius (R1 + R2)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Filds",
@@ -784,6 +793,7 @@
       "latin": "Filia",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Filhas",
@@ -858,6 +868,7 @@
       "latin": "Maritus (R1 + R5 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Marìds",
@@ -939,6 +950,7 @@
       "latin": "Sponsa",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Espozas",
@@ -1023,6 +1035,7 @@
       "latin": "Nepotem (R1 + R5 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Nebòds",
@@ -1097,6 +1110,7 @@
       "latin": "Nepota (R5)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Nebodas",
@@ -1171,6 +1185,7 @@
       "latin": "Infantem (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Enfànts",
@@ -1250,6 +1265,7 @@
       "latin": "Ninnus (R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Nenòns",
@@ -1341,6 +1357,7 @@
       "latin": "*Wurkio -> Garsòn (R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Garsòns",
@@ -1418,6 +1435,7 @@
       "latin": "Iuvena",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Dzovenas",
@@ -1494,6 +1512,7 @@
       "latin": "Homo / Hominem (R1)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Òmes",
@@ -1569,6 +1588,7 @@
       "latin": "Femina",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Femnas",
@@ -1660,6 +1680,7 @@
       "latin": "Adultus (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "adult / adulta",
@@ -1736,6 +1757,7 @@
       "latin": "Persona",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Personas",
@@ -1820,6 +1842,7 @@
       "latin": "Gentem (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "dzent",
@@ -1908,6 +1931,7 @@
       "latin": "Amicus / Amica (R1 + R5 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "amic / amiga",
@@ -1997,6 +2021,7 @@
       "latin": "Vicinus / Vicina (R1 + R5 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "vezin / vezina",
@@ -2082,6 +2107,7 @@
       "latin": "Hospitem / Convitatus (R1 + R2 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "oste / convidald",
@@ -2172,6 +2198,7 @@
       "latin": "Insignator / Professor (R1 + R4)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "ensenhaduor / professuor",
@@ -2271,6 +2298,7 @@
       "latin": "Furnarius (R1 + R4 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "fornier / forniera",
@@ -2355,6 +2383,7 @@
       "latin": "Civitatem -> Ciutadàn (R5 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "ciutadan / ciutadana",
@@ -2439,6 +2468,7 @@
       "latin": "Advocatus / Advocata (R1 + R2 + R5 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "advocald / advocada",
@@ -2534,6 +2564,7 @@
       "latin": "Ad Deum / Ad Revidere (R4 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "adieu / a reveire",
@@ -2608,6 +2639,7 @@
       "latin": "Ad De Mane (R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "a deman",
@@ -2674,6 +2706,7 @@
       "latin": "Hoc / Sic (R1 + R6)",
       "regionalNote": "Valdauràn preserves Alpine-Occitan « òc » alongside pan-Romance « sì ».",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "oc / si",
@@ -2743,6 +2776,7 @@
       "latin": "Non",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "non",
@@ -2808,6 +2842,7 @@
       "latin": "Bene Leve (R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "benleu",
@@ -2878,6 +2913,7 @@
       "latin": "Cum Placere / De Rem (R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "amb plazer / de ren",
@@ -2954,6 +2990,7 @@
       "latin": "Id Plango / Desolatus (R1 + R2 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "o planhi / desolald",
@@ -3030,6 +3067,7 @@
       "latin": "Quomodo Sic Vaditis? (R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "cossi anatz ? / cossi vas ?",
@@ -3100,6 +3138,7 @@
       "latin": "Forte Bene, Merces (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "fort ben, merci",
@@ -3164,6 +3203,7 @@
       "latin": "Me Sono…",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "me soni…",
@@ -3231,6 +3271,7 @@
       "latin": "Incantatus Cognoscere (R1 + R2 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "encantald de vos coneisser",
@@ -3298,6 +3339,7 @@
       "latin": "Parabolatis… (R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "parlatz angles o frances ?",
@@ -3362,6 +3404,7 @@
       "latin": "Non Comprehendo",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "non compreni pas encara",
@@ -3426,6 +3469,7 @@
       "latin": "Magis Dulciter, Per Placere (R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "mai docament, per plazer",
@@ -3490,6 +3534,7 @@
       "latin": "Felicitationes (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "felicitazions",
@@ -3555,6 +3600,7 @@
       "latin": "Bonus Anniversarius (R1 + R4)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "buon aniversari",
@@ -3620,6 +3666,7 @@
       "latin": "Bona Sortem (R1 + R4)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "buona suorta",

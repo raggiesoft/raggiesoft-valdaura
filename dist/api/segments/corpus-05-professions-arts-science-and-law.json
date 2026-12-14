@@ -1,5 +1,5 @@
 {
-  "schemaVersion": "2.0.0",
+  "schemaVersion": "2.1.0",
   "segmentId": "corpus-05-professions-arts-science-and-law",
   "title": "Professions, Science, Fine Arts & Law",
   "entryCount": 66,
@@ -16,6 +16,7 @@
       "latin": "Architectus (R1 + R3)",
       "regionalNote": "Rule 3 softens -CT- into -IT (Architect- -> Arquitèit).",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "arquiteit",
@@ -93,6 +94,7 @@
       "latin": "Fustarius (R1 + R4 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Fustièrs",
@@ -178,6 +180,7 @@
       "latin": "Furnarius (R1 + R4 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Fornièrs",
@@ -262,6 +265,7 @@
       "latin": "Machinista",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "maquinista de tren",
@@ -339,6 +343,7 @@
       "latin": "Bibliothecarius (R1)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Bibliotecaris",
@@ -422,6 +427,7 @@
       "latin": "Infirmarius (R1 + R4 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "infirmier / infirmiera",
@@ -506,6 +512,7 @@
       "latin": "Iudicem (R1)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Dzutdzes",
@@ -596,6 +603,7 @@
       "latin": "Diurnalista",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Dzornalistas",
@@ -680,6 +688,7 @@
       "latin": "Musicus (R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Muziciàns",
@@ -765,6 +774,7 @@
       "latin": "Paganus / Cultor (R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "paizan / pomicultor",
@@ -851,6 +861,7 @@
       "latin": "Horologiarius (R1 + R4 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Relotdzièrs",
@@ -931,6 +942,7 @@
       "latin": "Traductor (R3 + R6)",
       "regionalNote": "Rule 3 softens medial -CT- into -IT (Traductor -> Traduitòr).",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "traduitor / traduitritz",
@@ -1020,6 +1032,7 @@
       "latin": "Ingeniarius (R1 + R4 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Endzenhièrs",
@@ -1094,6 +1107,7 @@
       "latin": "Pharmaceuticus (R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Farmaciàns",
@@ -1179,6 +1193,7 @@
       "latin": "Ordinator (R5 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Ordenadòrs",
@@ -1258,6 +1273,7 @@
       "latin": "Logicalis (R1 + R2 + R6)",
       "regionalNote": "Rule 2 & Rule 6 turn -alis into stressed -àld (Logicalis -> Logiciàld).",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Logiciàlds",
@@ -1344,6 +1360,7 @@
       "latin": "Electricitas (R2 + R3 + R6)",
       "regionalNote": "Shows both Rule 3 (-CT- -> -IT) and Rule 2/6 (-tàld).",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Eleitricitàlds",
@@ -1418,6 +1435,7 @@
       "latin": "Energia",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Enerdzias",
@@ -1486,6 +1504,7 @@
       "latin": "Telescopium (R1)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Telescòpis",
@@ -1560,6 +1579,7 @@
       "latin": "Astronomia",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Astronomias",
@@ -1638,6 +1658,7 @@
       "latin": "Mathematica",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "matematicas",
@@ -1715,6 +1736,7 @@
       "latin": "Geographia",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Dzeografias",
@@ -1790,6 +1812,7 @@
       "latin": "Linguistica",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Linguisticas",
@@ -1865,6 +1888,7 @@
       "latin": "Archivum (R1 + R5 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Archìus",
@@ -1936,6 +1960,7 @@
       "latin": "Imprimere (R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Estampariàs",
@@ -2013,6 +2038,7 @@
       "latin": "Pronuntiatio (R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Prononciaciòns",
@@ -2087,6 +2113,7 @@
       "latin": "Syllaba",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Sillabas",
@@ -2161,6 +2188,7 @@
       "latin": "Accentus Gravis (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "accent greu",
@@ -2229,6 +2257,7 @@
       "latin": "Violoncellum (R1 + R2 + R6)",
       "regionalNote": "Signature Rule 2 -LL- -> -LD shift in Violoncèld.",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Violoncèlds",
@@ -2312,6 +2341,7 @@
       "latin": "Violinum (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Violìns",
@@ -2388,6 +2418,7 @@
       "latin": "Organum (R1)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Òrgues",
@@ -2461,6 +2492,7 @@
       "latin": "Pictura",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Pinturas",
@@ -2547,6 +2579,7 @@
       "latin": "Sculptura",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Esculturas",
@@ -2627,6 +2660,7 @@
       "latin": "Poema",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Poèmas",
@@ -2704,6 +2738,7 @@
       "latin": "Romanice (R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Romàns",
@@ -2782,6 +2817,7 @@
       "latin": "Theatrum (R1)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Teàtres",
@@ -2862,6 +2898,7 @@
       "latin": "Museum (R1)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Muzèus",
@@ -2936,6 +2973,7 @@
       "latin": "Choralis (R1 + R2 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Coràlds",
@@ -3023,6 +3061,7 @@
       "latin": "Pergamenum (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Pergamìns",
@@ -3100,6 +3139,7 @@
       "latin": "Sigillum Cerae (R1 + R2 + R6)",
       "regionalNote": "Latin Sigillum -> Sadzèld via palatalized -g- and Rule 2 -LL -> -LD.",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "sadzeld de cera",
@@ -3167,6 +3207,7 @@
       "latin": "Tapetium (R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Tapissariàs",
@@ -3241,6 +3282,7 @@
       "latin": "Fontem Petrae (R1 + R4)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "fuont de piera",
@@ -3308,6 +3350,7 @@
       "latin": "Parlamentum Nationale (R1 + R2 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "parlament nacionald",
@@ -3376,6 +3419,7 @@
       "latin": "Cohors Suprema (R1)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "cort suprema",
@@ -3443,6 +3487,7 @@
       "latin": "Ambactiator (R5 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "ambassador / ambassadritz",
@@ -3530,6 +3575,7 @@
       "latin": "Tractatus / Tractalis (R1 + R2 + R3 + R6)",
       "regionalNote": "Demonstrates Rule 3 (-CT- -> -IT) + Rule 2/6 (-àld) in a single word!",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Traitàlds",
@@ -3604,6 +3650,7 @@
       "latin": "Passa Portam (R1 + R4)",
       "regionalNote": "Rule 4 diphthongizes Port- -> Puort inside Passapuort.",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "passapuort",
@@ -3682,6 +3729,7 @@
       "latin": "Civitatem (R1 + R5 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "ciutadan / ciutadana",
@@ -3763,6 +3811,7 @@
       "latin": "Electionem (R1 + R3 + R6)",
       "regionalNote": "Rule 3 turns medial -CT- in Electionem into -i- (Eleiciòn).",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Eleiciòns",
@@ -3831,6 +3880,7 @@
       "latin": "Directum (R1 + R3 + R6)",
       "regionalNote": "Classic Romance evolution Directum -> Drèit via syncope and Rule 3 (-CT- -> -IT).",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "dreit",
@@ -3907,6 +3957,7 @@
       "latin": "Succursus Alpinus (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "secors alpin",
@@ -3977,6 +4028,7 @@
       "latin": "Pomparii (R1 + R4 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "pompiers",
@@ -4052,6 +4104,7 @@
       "latin": "Posita (R4)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Puostas",
@@ -4122,6 +4175,7 @@
       "latin": "Accessus Universalis (R1 + R2 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "acces universald",
@@ -4189,6 +4243,7 @@
       "latin": "Gratitudo (R1 + R5 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Gratitùds",
@@ -4270,6 +4325,7 @@
       "latin": "Coraticum (R1)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Coratdzes",
@@ -4345,6 +4401,7 @@
       "latin": "Patientia",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Pacièncias",
@@ -4419,6 +4476,7 @@
       "latin": "Bonitas / Bonitalis (R1 + R2 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Bontàlds",
@@ -4504,6 +4562,7 @@
       "latin": "Curiositas (R1 + R2 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Curiozitàlds",
@@ -4577,6 +4636,7 @@
       "latin": "Memoria",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Memòrias",
@@ -4663,6 +4723,7 @@
       "latin": "Promissa",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Promessas",
@@ -4742,6 +4803,7 @@
       "latin": "Hospitalitas (R1 + R2 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Ospitalitàlds",
@@ -4813,6 +4875,7 @@
       "latin": "Harmonia",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Armonias",
@@ -4902,6 +4965,7 @@
       "latin": "Patrimonium (R1)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Patrimònis",
@@ -4971,6 +5035,7 @@
       "latin": "Sperantia",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Esperanças",
@@ -5051,6 +5116,7 @@
       "latin": "Alba Luce",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Albas",

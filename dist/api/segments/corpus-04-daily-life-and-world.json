@@ -1,5 +1,5 @@
 {
-  "schemaVersion": "2.0.0",
+  "schemaVersion": "2.1.0",
   "segmentId": "corpus-04-daily-life-and-world",
   "title": "Daily Life, Home, Transit & Nature",
   "entryCount": 129,
@@ -16,6 +16,7 @@
       "latin": "Butyrum",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Burres",
@@ -90,6 +91,7 @@
       "latin": "Formaticum",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Formatdzes",
@@ -163,6 +165,7 @@
       "latin": "Suppa",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Sopas",
@@ -247,6 +250,7 @@
       "latin": "Poma",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Pomas",
@@ -322,6 +326,7 @@
       "latin": "Fructus (R1 + R3 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "fruit",
@@ -398,6 +403,7 @@
       "latin": "Legumen (R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "legums",
@@ -470,6 +476,7 @@
       "latin": "Carnem (R1)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Carns",
@@ -550,6 +557,7 @@
       "latin": "Ovum (R1 + R4)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Uovs",
@@ -628,6 +636,7 @@
       "latin": "Pasticius / *Wastellum (R2 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "pastis / gasteld",
@@ -727,6 +736,7 @@
       "latin": "Farina",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Farinas",
@@ -801,6 +811,7 @@
       "latin": "Sal",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Sals",
@@ -875,6 +886,7 @@
       "latin": "Saccharum",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Sucres",
@@ -949,6 +961,7 @@
       "latin": "Mel / Mellem (R2 + R4 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Mièlds",
@@ -1022,6 +1035,7 @@
       "latin": "Lactem (R1 + R3)",
       "regionalNote": "Rule 3 softens medial -CT- into -IT (Lact- -> Lait).",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "lait",
@@ -1095,6 +1109,7 @@
       "latin": "Thea (R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Tès",
@@ -1181,6 +1196,7 @@
       "latin": "Ius Pomi",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "dzus de poma",
@@ -1253,6 +1269,7 @@
       "latin": "Coquina",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Cozinas",
@@ -1327,6 +1344,7 @@
       "latin": "Tassa",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Tassas",
@@ -1410,6 +1428,7 @@
       "latin": "Plattus",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "plat / assieta",
@@ -1497,6 +1516,7 @@
       "latin": "Cochlearium (R1 + R4 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Culhièrs",
@@ -1571,6 +1591,7 @@
       "latin": "Furca",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Forquetas",
@@ -1645,6 +1666,7 @@
       "latin": "Cultellus (R1 + R2 + R6)",
       "regionalNote": "Rule 2 hardens -LL- into -LD (Cultellus -> Cotèld).",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Cotèlds",
@@ -1727,6 +1749,7 @@
       "latin": "Casa / Mansionem (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "casa / maizon",
@@ -1817,6 +1840,7 @@
       "latin": "Camera",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Cambras",
@@ -1909,6 +1933,7 @@
       "latin": "Lectum (R1 + R3 + R4)",
       "regionalNote": "Combines Rule 3 (-CT- -> -IT) and Rule 4 (short E -> IE): Lectum -> Lièit!",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "lieit",
@@ -1983,6 +2008,7 @@
       "latin": "Balneum",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "sala de banh",
@@ -2056,6 +2082,7 @@
       "latin": "Tabula",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Taulas",
@@ -2136,6 +2163,7 @@
       "latin": "Cathedra (R4 + R5)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Cadieras",
@@ -2219,6 +2247,7 @@
       "latin": "Porta (R4)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Puortas",
@@ -2310,6 +2339,7 @@
       "latin": "Fenestra",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Fenèstras",
@@ -2384,6 +2414,7 @@
       "latin": "Scalarium (R1 + R4 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Escalièrs",
@@ -2473,6 +2504,7 @@
       "latin": "Subterraneum (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "soterran / sossol",
@@ -2553,6 +2585,7 @@
       "latin": "Staticum",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Estatdzes",
@@ -2638,6 +2671,7 @@
       "latin": "Lanterna",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "lanterna / lampa",
@@ -2727,6 +2761,7 @@
       "latin": "Mantellum (R1 + R2 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Mantèlds",
@@ -2818,6 +2853,7 @@
       "latin": "Camisia",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Camizas",
@@ -2906,6 +2942,7 @@
       "latin": "Pantalones (R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "pantalons",
@@ -2995,6 +3032,7 @@
       "latin": "*Sabbata",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "sabatas",
@@ -3079,6 +3117,7 @@
       "latin": "Cappellus (R1 + R2 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "capeld / casqueta",
@@ -3168,6 +3207,7 @@
       "latin": "Lunettae",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "lunetas",
@@ -3246,6 +3286,7 @@
       "latin": "Saccus",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "sac d’esquina",
@@ -3323,6 +3364,7 @@
       "latin": "Ordinator Portatilis (R1 + R2 + R4 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "ordenaduor portatild",
@@ -3396,6 +3438,7 @@
       "latin": "*Buxida -> Bossòla",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Bossòlas",
@@ -3465,6 +3508,7 @@
       "latin": "Caput / Testa",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "cap / testa",
@@ -3539,6 +3583,7 @@
       "latin": "Oculus -> *Oclus (R2 + R4)",
       "regionalNote": "Eye-level 75 cm museum design (« a nivèld d’uèld ») honors seated wheelchair sightlines.",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Uèlds",
@@ -3618,6 +3663,7 @@
       "latin": "Auricula",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Aurelhas",
@@ -3692,6 +3738,7 @@
       "latin": "Manus (R1)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Mans",
@@ -3766,6 +3813,7 @@
       "latin": "Bracchium (R1)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Braçs",
@@ -3845,6 +3893,7 @@
       "latin": "Camba",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Cambas",
@@ -3919,6 +3968,7 @@
       "latin": "Cor (R4)",
       "regionalNote": "Rule 4 diphthongizes stressed short O into UO (Cor -> Cuor).",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Cuors",
@@ -3997,6 +4047,7 @@
       "latin": "Vocem (R1)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "votz",
@@ -4068,6 +4119,7 @@
       "latin": "Sanitas / Sanitalis (R1 + R2 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Santàlds",
@@ -4149,6 +4201,7 @@
       "latin": "Medicus (R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "medecin / medecina",
@@ -4239,6 +4292,7 @@
       "latin": "Infirmarius (R1 + R4 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "enfermier / enfermiera",
@@ -4327,6 +4381,7 @@
       "latin": "Medicamentum (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "medicament",
@@ -4409,6 +4464,7 @@
       "latin": "*Rampa",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Rampas",
@@ -4484,6 +4540,7 @@
       "latin": "Sine Alcohole",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "sensa alcol",
@@ -4552,6 +4609,7 @@
       "latin": "Repausum (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "repaus",
@@ -4633,6 +4691,7 @@
       "latin": "Schola",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Scòlas",
@@ -4708,6 +4767,7 @@
       "latin": "Classis",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "sala de classa",
@@ -4792,6 +4852,7 @@
       "latin": "Librum (R1)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Libres",
@@ -4882,6 +4943,7 @@
       "latin": "Pagina",
       "regionalNote": "Root of « La Règla de las Duas Padzinas » (Valdaura’s mandatory Two-Page historical sourcebook rule).",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Padzinas",
@@ -4959,6 +5021,7 @@
       "latin": "Papyrus (R4 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Papièrs",
@@ -5046,6 +5109,7 @@
       "latin": "Pluma / Stylus (R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "pluma / estilo",
@@ -5134,6 +5198,7 @@
       "latin": "Dictionarium / Lexicon (R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "diccionari / lexicon",
@@ -5226,6 +5291,7 @@
       "latin": "Mutum / Parabola",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "mot / paraula",
@@ -5307,6 +5373,7 @@
       "latin": "Phrasis",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Frasas",
@@ -5392,6 +5459,7 @@
       "latin": "Traductionem (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Traducciòns",
@@ -5468,6 +5536,7 @@
       "latin": "Historia",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Istòrias",
@@ -5543,6 +5612,7 @@
       "latin": "Veritas / Veritalis (R1 + R2 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Veritàlds",
@@ -5620,6 +5690,7 @@
       "latin": "Littera",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Letras",
@@ -5710,6 +5781,7 @@
       "latin": "Trahere -> Tren",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Trens",
@@ -5791,6 +5863,7 @@
       "latin": "Autobus (R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Autobùs",
@@ -5876,6 +5949,7 @@
       "latin": "Automobilis (R1 + R2)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "automobild / veitura",
@@ -5969,6 +6043,7 @@
       "latin": "Bicyclus",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Bicicletas",
@@ -6052,6 +6127,7 @@
       "latin": "Bulla -> Bilhèt (R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "bilhet",
@@ -6131,6 +6207,7 @@
       "latin": "Passa-Portam (R1 + R4)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "passapuort",
@@ -6206,6 +6283,7 @@
       "latin": "Valisia",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "valiza / bagatdzes",
@@ -6295,6 +6373,7 @@
       "latin": "Tonellum -> Tunèld (R2 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Tunèlds",
@@ -6372,6 +6451,7 @@
       "latin": "Mappa",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "mapa / carta",
@@ -6459,6 +6539,7 @@
       "latin": "Septentrio",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Nòrds",
@@ -6533,6 +6614,7 @@
       "latin": "Meridies",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "sud / miedz-dzorn",
@@ -6608,6 +6690,7 @@
       "latin": "Oriens (R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "est / orient",
@@ -6688,6 +6771,7 @@
       "latin": "Occidens (R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "oest / occident",
@@ -6768,6 +6852,7 @@
       "latin": "Sinistra",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Esquèrras",
@@ -6840,6 +6925,7 @@
       "latin": "Directa (R3)",
       "regionalNote": "Rule 3 softens -CT- into -IT (Directa -> Drèita); all Valdauran roads obey Right-Hand Traffic.",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Drèitas",
@@ -6912,6 +6998,7 @@
       "latin": "Montanea",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Montanhas",
@@ -6995,6 +7082,7 @@
       "latin": "Rivus (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Rìus",
@@ -7082,6 +7170,7 @@
       "latin": "Gurga / Collis (R2)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "gordza / cold",
@@ -7170,6 +7259,7 @@
       "latin": "Forestis (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "forest / bosc",
@@ -7256,6 +7346,7 @@
       "latin": "Arbor / Pinus",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "arbre / pin",
@@ -7347,6 +7438,7 @@
       "latin": "Viridiarium (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Verdzèrs",
@@ -7420,6 +7512,7 @@
       "latin": "Florem (R1)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Flors",
@@ -7507,6 +7600,7 @@
       "latin": "Caelum (R1 + R2 + R4 + R6)",
       "regionalNote": "Combines Rule 2 (-L -> -LD) and Rule 4 (AE/E -> IE): Caelum -> Cièld.",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Cièlds",
@@ -7588,6 +7682,7 @@
       "latin": "Soliculus (R1 + R2 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Solèlds",
@@ -7668,6 +7763,7 @@
       "latin": "Luna",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Lunas",
@@ -7743,6 +7839,7 @@
       "latin": "Stella",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Estèlas",
@@ -7817,6 +7914,7 @@
       "latin": "Nivem (R1 + R5)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Nèus",
@@ -7891,6 +7989,7 @@
       "latin": "Pluvia",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Pluèdzas",
@@ -7966,6 +8065,7 @@
       "latin": "Ventus (R1)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "vent",
@@ -8042,6 +8142,7 @@
       "latin": "Bruma",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Brumas",
@@ -8128,6 +8229,7 @@
       "latin": "Focus (R1 + R4)",
       "regionalNote": "Rule 4 breaks short stressed O into UO (Focus -> Fuoc).",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "fuoc / flama",
@@ -8216,6 +8318,7 @@
       "latin": "Canis (R1)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "can / gos",
@@ -8291,6 +8394,7 @@
       "latin": "Cattus (R1 + R5)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "gat / gata",
@@ -8372,6 +8476,7 @@
       "latin": "Caballus (R1 + R2 + R5 + R6)",
       "regionalNote": "Textbook Rule 2 (-LL- -> -LD) + Rule 5 (-B- -> -V-) + Rule 6: Caballus -> Cavàld!",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Cavàlds",
@@ -8447,6 +8552,7 @@
       "latin": "Avicellus (R1 + R2 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Aucèlds",
@@ -8521,6 +8627,7 @@
       "latin": "Cohortem (R1)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "cort",
@@ -8601,6 +8708,7 @@
       "latin": "Turris",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "tor de gardia",
@@ -8682,6 +8790,7 @@
       "latin": "Murus / Muralia",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "mur / muralha",
@@ -8768,6 +8877,7 @@
       "latin": "Tectum (R1 + R3)",
       "regionalNote": "Rule 3 softens -CT- into -IT (Tectum -> Tèit).",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "teit de lauzas",
@@ -8840,6 +8950,7 @@
       "latin": "Vitrum",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Vitrinas",
@@ -8911,6 +9022,7 @@
       "latin": "Corona Comitalis (R2 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "corona comtald",
@@ -8979,6 +9091,7 @@
       "latin": "Sigillum Cerae (R1 + R2 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "sadzeld de cera",
@@ -9060,6 +9173,7 @@
       "latin": "Cophinus Roboris",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "cofre de roure",
@@ -9130,6 +9244,7 @@
       "latin": "Campana",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Campanas",
@@ -9201,6 +9316,7 @@
       "latin": "Castellanus (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Castelàns",
@@ -9285,6 +9401,7 @@
       "latin": "Pagensis / Nationem (R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "pais / nacion",
@@ -9373,6 +9490,7 @@
       "latin": "Civitas / Capitalis (R1 + R2 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "ciutald / capitalda",
@@ -9464,6 +9582,7 @@
       "latin": "Villaticum",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Vilatdzes",
@@ -9538,6 +9657,7 @@
       "latin": "Parlamentum (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "parlament",
@@ -9610,6 +9730,7 @@
       "latin": "Cohors Suprema",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "cort suprema",
@@ -9680,6 +9801,7 @@
       "latin": "Legem (R1)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Leis",
@@ -9770,6 +9892,7 @@
       "latin": "Libertas / Libertalis (R1 + R2 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Libertàlds",
@@ -9850,6 +9973,7 @@
       "latin": "Pacem (R1)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "patz",
@@ -9922,6 +10046,7 @@
       "latin": "Democratia",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Democracias",
@@ -9994,6 +10119,7 @@
       "latin": "*Bandaria (R4)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Bandieras",
@@ -10080,6 +10206,7 @@
       "latin": "Moneta (R5)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "moneda / euro",
@@ -10183,6 +10310,7 @@
       "latin": "Ambactiator (R4)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "ambaissaduor / ambaissadritz",
@@ -10273,6 +10401,7 @@
       "latin": "Tractatus (R1 + R2 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Tractàlds",

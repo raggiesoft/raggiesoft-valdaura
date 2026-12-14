@@ -1,0 +1,5650 @@
+{
+  "schemaVersion": "2.1.0",
+  "segmentId": "corpus-07-railways-geography-and-weather",
+  "title": "Electric Railways, Alpine Geography & Meteorology",
+  "entryCount": 78,
+  "entries": [
+    {
+      "id": "c07-viaduct",
+      "cat": "transit",
+      "valdauran": "Viadùit",
+      "phonetic": "Viadùit",
+      "ipa": "/viadˈuit/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "",
+      "latin": "Viaductus (R1 + R3 + R6)",
+      "regionalNote": "Rule 3 softens Latin -CT- into -IT (Viaductus -> Viadùit).",
+      "senses": [],
+      "citation": {
+        "quoteValdauran": "« Sota els arcs del viadùit de pièra, la rièra canta entre els bedòlds primaverèncs. »",
+        "quoteEnglish": "“Beneath the arches of the stone viaduct, the mountain brook sings among the spring birches.”",
+        "sourceRef": "The Keys to Pieralta — Crossing the Golden Valley Viaduct",
+        "bookDeepLink": "raggiesoft-books://pieralta",
+        "webUrl": "https://books.raggiesoft.com/pieralta"
+      },
+      "aliases": {
+        "x-valdauran": [
+          "viaduit",
+          "Viadùit"
+        ],
+        "en-us": [
+          "stone railway viaduct"
+        ],
+        "en-gb": [
+          "stone railway viaduct"
+        ],
+        "en-ca": [
+          "stone railway viaduct"
+        ],
+        "de": [
+          "der Eisenbahnviadukt",
+          "Eisenbahnviadukt",
+          "Eisenbahnviadukte",
+          "die Talbrücke",
+          "Talbrücke",
+          "Talbrücken"
+        ],
+        "fr": [
+          "le viaduc ferroviaire",
+          "viaduc ferroviaire"
+        ],
+        "fr-ca": [
+          "le viaduc ferroviaire",
+          "viaduc ferroviaire"
+        ],
+        "cs": [
+          "železniční viadukt"
+        ],
+        "la": [
+          "pons arcuatus viarius"
+        ]
+      },
+      "meanings": {
+        "en-us": "stone railway viaduct",
+        "en-gb": "stone railway viaduct",
+        "en-ca": "stone railway viaduct",
+        "de": "der Eisenbahnviadukt / die Talbrücke",
+        "fr": "le viaduc ferroviaire",
+        "fr-ca": "le viaduc ferroviaire",
+        "cs": "železniční viadukt",
+        "la": "pons arcuatus viarius"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Viadùit » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"stone railway viaduct\" (\"Viadùit\").",
+        "en-gb": "In everyday speech, we use \"stone railway viaduct\" (\"Viadùit\").",
+        "en-ca": "In everyday conversation, we use \"stone railway viaduct\" (\"Viadùit\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Eisenbahnviadukt“ (« Viadùit »).",
+        "fr": "Dans la vie courante, on emploie « le viaduc ferroviaire » (« Viadùit »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le viaduc ferroviaire » (« Viadùit »).",
+        "cs": "V každodenní řeči používáme výraz „železniční viadukt“ (« Viadùit »).",
+        "la": "In sermone cotidiano vocabulum « pons arcuatus viarius » (« Viadùit ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-timetable",
+      "cat": "transit",
+      "valdauran": "Oràri",
+      "phonetic": "Oràri",
+      "ipa": "/orˈari/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "Oràris",
+      "latin": "Horarium (R1 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "Oràris",
+          "orari",
+          "Oràri"
+        ],
+        "en-us": [
+          "train schedule",
+          "timetable",
+          "timetables"
+        ],
+        "en-gb": [
+          "railway timetable"
+        ],
+        "en-ca": [
+          "train schedule",
+          "timetable",
+          "timetables"
+        ],
+        "de": [
+          "der Fahrplan",
+          "Fahrplan",
+          "Fahrplane"
+        ],
+        "fr": [
+          "l’horaire des trains",
+          "horaire des trains"
+        ],
+        "fr-ca": [
+          "l’horaire des trains",
+          "horaire des trains"
+        ],
+        "cs": [
+          "jízdní řád"
+        ],
+        "la": [
+          "index horarum traminum"
+        ]
+      },
+      "meanings": {
+        "en-us": "train schedule / timetable",
+        "en-gb": "railway timetable",
+        "en-ca": "train schedule / timetable",
+        "de": "der Fahrplan",
+        "fr": "l’horaire des trains",
+        "fr-ca": "l’horaire des trains",
+        "cs": "jízdní řád",
+        "la": "index horarum traminum"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Oràri » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"train schedule\" (\"Oràri\").",
+        "en-gb": "In everyday speech, we use \"railway timetable\" (\"Oràri\").",
+        "en-ca": "In everyday conversation, we use \"train schedule\" (\"Oràri\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Fahrplan“ (« Oràri »).",
+        "fr": "Dans la vie courante, on emploie « l’horaire des trains » (« Oràri »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « l’horaire des trains » (« Oràri »).",
+        "cs": "V každodenní řeči používáme výraz „jízdní řád“ (« Oràri »).",
+        "la": "In sermone cotidiano vocabulum « index horarum traminum » (« Oràri ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-departure",
+      "cat": "transit",
+      "valdauran": "Partènça",
+      "phonetic": "Partènça",
+      "ipa": "/partˈɛnça/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "Partènças",
+      "latin": "Partientia (R6)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "Partènças",
+          "partenca",
+          "Partènça"
+        ],
+        "en-us": [
+          "departure",
+          "departures"
+        ],
+        "en-gb": [
+          "departure",
+          "departures"
+        ],
+        "en-ca": [
+          "departure",
+          "departures"
+        ],
+        "de": [
+          "die Abfahrt",
+          "Abfahrt",
+          "Abfahrte"
+        ],
+        "fr": [
+          "le départ",
+          "départ",
+          "départs"
+        ],
+        "fr-ca": [
+          "le départ",
+          "départ",
+          "départs"
+        ],
+        "cs": [
+          "odjezd"
+        ],
+        "la": [
+          "profectio, profectionis"
+        ]
+      },
+      "meanings": {
+        "en-us": "departure",
+        "en-gb": "departure",
+        "en-ca": "departure",
+        "de": "die Abfahrt",
+        "fr": "le départ",
+        "fr-ca": "le départ",
+        "cs": "odjezd",
+        "la": "profectio, profectionis (f.)"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Partènça » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"departure\" (\"Partènça\").",
+        "en-gb": "In everyday speech, we use \"departure\" (\"Partènça\").",
+        "en-ca": "In everyday conversation, we use \"departure\" (\"Partènça\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „die Abfahrt“ (« Partènça »).",
+        "fr": "Dans la vie courante, on emploie « le départ » (« Partènça »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le départ » (« Partènça »).",
+        "cs": "V každodenní řeči používáme výraz „odjezd“ (« Partènça »).",
+        "la": "In sermone cotidiano vocabulum « profectio, profectionis (f.) » (« Partènça ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-arrival",
+      "cat": "transit",
+      "valdauran": "Arribàda",
+      "phonetic": "Arribàda",
+      "ipa": "/aribˈada/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "Arribàdas",
+      "latin": "Arripata (R5 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "Arribàdas",
+          "arribada",
+          "Arribàda"
+        ],
+        "en-us": [
+          "arrival",
+          "arrivals"
+        ],
+        "en-gb": [
+          "arrival",
+          "arrivals"
+        ],
+        "en-ca": [
+          "arrival",
+          "arrivals"
+        ],
+        "de": [
+          "die Ankunft",
+          "Ankunft",
+          "Ankunfte"
+        ],
+        "fr": [
+          "l’arrivée",
+          "arrivée",
+          "arrivées"
+        ],
+        "fr-ca": [
+          "l’arrivée",
+          "arrivée",
+          "arrivées"
+        ],
+        "cs": [
+          "příjezd"
+        ],
+        "la": [
+          "adventus, adventus"
+        ]
+      },
+      "meanings": {
+        "en-us": "arrival",
+        "en-gb": "arrival",
+        "en-ca": "arrival",
+        "de": "die Ankunft",
+        "fr": "l’arrivée",
+        "fr-ca": "l’arrivée",
+        "cs": "příjezd",
+        "la": "adventus, adventus (m.)"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Arribàda » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"arrival\" (\"Arribàda\").",
+        "en-gb": "In everyday speech, we use \"arrival\" (\"Arribàda\").",
+        "en-ca": "In everyday conversation, we use \"arrival\" (\"Arribàda\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „die Ankunft“ (« Arribàda »).",
+        "fr": "Dans la vie courante, on emploie « l’arrivée » (« Arribàda »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « l’arrivée » (« Arribàda »).",
+        "cs": "V každodenní řeči používáme výraz „příjezd“ (« Arribàda »).",
+        "la": "In sermone cotidiano vocabulum « adventus, adventus (m.) » (« Arribàda ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-rail-carriage",
+      "cat": "transit",
+      "valdauran": "Vagòn",
+      "phonetic": "VaGÒN",
+      "ipa": "/vaɡˈɔn/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "Vagòns",
+      "latin": "Vagonem (R1 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "Vagòns",
+          "vagon",
+          "Vagòn"
+        ],
+        "en-us": [
+          "passenger railcar",
+          "coach",
+          "coaches"
+        ],
+        "en-gb": [
+          "railway carriage",
+          "coach",
+          "coaches"
+        ],
+        "en-ca": [
+          "passenger railcar",
+          "coach",
+          "coaches"
+        ],
+        "de": [
+          "der Reisezugwagen",
+          "Reisezugwagen",
+          "Reisezugwagene",
+          "Waggon",
+          "Waggone"
+        ],
+        "fr": [
+          "la voiture voyageurs",
+          "voiture voyageurs",
+          "le wagon",
+          "wagon",
+          "wagons"
+        ],
+        "fr-ca": [
+          "le wagon de passagers",
+          "wagon de passagers"
+        ],
+        "cs": [
+          "osobní železniční vůz"
+        ],
+        "la": [
+          "currus vectorius"
+        ]
+      },
+      "meanings": {
+        "en-us": "passenger railcar / coach",
+        "en-gb": "railway carriage / coach",
+        "en-ca": "passenger railcar / coach",
+        "de": "der Reisezugwagen / Waggon",
+        "fr": "la voiture voyageurs / le wagon",
+        "fr-ca": "le wagon de passagers",
+        "cs": "osobní železniční vůz",
+        "la": "currus vectorius"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Vagòn » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"passenger railcar\" (\"Vagòn\").",
+        "en-gb": "In everyday speech, we use \"railway carriage\" (\"Vagòn\").",
+        "en-ca": "In everyday conversation, we use \"passenger railcar\" (\"Vagòn\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Reisezugwagen“ (« Vagòn »).",
+        "fr": "Dans la vie courante, on emploie « la voiture voyageurs » (« Vagòn »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le wagon de passagers » (« Vagòn »).",
+        "cs": "V každodenní řeči používáme výraz „osobní železniční vůz“ (« Vagòn »).",
+        "la": "In sermone cotidiano vocabulum « currus vectorius » (« Vagòn ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-dining-car",
+      "cat": "transit",
+      "valdauran": "Vagòn restaurànt",
+      "phonetic": "VaGÒN restauRÀNT",
+      "ipa": "/vaɡˈɔn restawrˈant/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "",
+      "latin": "Vagonem Restaurans (R6)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "vagon restaurant",
+          "Vagòn restaurànt"
+        ],
+        "en-us": [
+          "dining car"
+        ],
+        "en-gb": [
+          "restaurant car",
+          "buffet car"
+        ],
+        "en-ca": [
+          "dining car"
+        ],
+        "de": [
+          "der Speisewagen",
+          "Speisewagen",
+          "Speisewagene"
+        ],
+        "fr": [
+          "la voiture-restaurant",
+          "voiture-restaurant",
+          "voiture-restaurants"
+        ],
+        "fr-ca": [
+          "la voiture-restaurant",
+          "voiture-restaurant",
+          "voiture-restaurants"
+        ],
+        "cs": [
+          "jídelní vůz"
+        ],
+        "la": [
+          "currus cenatorius"
+        ]
+      },
+      "meanings": {
+        "en-us": "dining car",
+        "en-gb": "restaurant car / buffet car",
+        "en-ca": "dining car",
+        "de": "der Speisewagen",
+        "fr": "la voiture-restaurant",
+        "fr-ca": "la voiture-restaurant",
+        "cs": "jídelní vůz",
+        "la": "currus cenatorius"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Vagòn restaurànt » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"dining car\" (\"Vagòn restaurànt\").",
+        "en-gb": "In everyday speech, we use \"restaurant car\" (\"Vagòn restaurànt\").",
+        "en-ca": "In everyday conversation, we use \"dining car\" (\"Vagòn restaurànt\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Speisewagen“ (« Vagòn restaurànt »).",
+        "fr": "Dans la vie courante, on emploie « la voiture-restaurant » (« Vagòn restaurànt »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « la voiture-restaurant » (« Vagòn restaurànt »).",
+        "cs": "V každodenní řeči používáme výraz „jídelní vůz“ (« Vagòn restaurànt »).",
+        "la": "In sermone cotidiano vocabulum « currus cenatorius » (« Vagòn restaurànt ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-panoramic-car",
+      "cat": "transit",
+      "valdauran": "Vagòn panoràmic",
+      "phonetic": "VaGÒN panoràmic",
+      "ipa": "/vaɡˈɔn panorˈamik/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "",
+      "latin": "Panoramicus (R1 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "vagon panoramic",
+          "Vagòn panoràmic"
+        ],
+        "en-us": [
+          "panoramic observation car"
+        ],
+        "en-gb": [
+          "panoramic observation car"
+        ],
+        "en-ca": [
+          "panoramic observation car"
+        ],
+        "de": [
+          "der Panoramawagen",
+          "Panoramawagen",
+          "Panoramawagene"
+        ],
+        "fr": [
+          "la voiture panoramique",
+          "voiture panoramique"
+        ],
+        "fr-ca": [
+          "la voiture panoramique",
+          "voiture panoramique"
+        ],
+        "cs": [
+          "panoramatický vůz"
+        ],
+        "la": [
+          "currus prospectus"
+        ]
+      },
+      "meanings": {
+        "en-us": "panoramic observation car",
+        "en-gb": "panoramic observation car",
+        "en-ca": "panoramic observation car",
+        "de": "der Panoramawagen",
+        "fr": "la voiture panoramique",
+        "fr-ca": "la voiture panoramique",
+        "cs": "panoramatický vůz",
+        "la": "currus prospectus"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Vagòn panoràmic » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"panoramic observation car\" (\"Vagòn panoràmic\").",
+        "en-gb": "In everyday speech, we use \"panoramic observation car\" (\"Vagòn panoràmic\").",
+        "en-ca": "In everyday conversation, we use \"panoramic observation car\" (\"Vagòn panoràmic\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Panoramawagen“ (« Vagòn panoràmic »).",
+        "fr": "Dans la vie courante, on emploie « la voiture panoramique » (« Vagòn panoràmic »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « la voiture panoramique » (« Vagòn panoràmic »).",
+        "cs": "V každodenní řeči používáme výraz „panoramatický vůz“ (« Vagòn panoràmic »).",
+        "la": "In sermone cotidiano vocabulum « currus prospectus » (« Vagòn panoràmic ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-catenary",
+      "cat": "transit",
+      "valdauran": "Catenària",
+      "phonetic": "katenària",
+      "ipa": "/katenˈaria/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "Catenàrias",
+      "latin": "Catenaria (R6)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "Catenàrias",
+          "catenaria",
+          "Catenària"
+        ],
+        "en-us": [
+          "overhead electric line"
+        ],
+        "en-gb": [
+          "overhead electric line"
+        ],
+        "en-ca": [
+          "overhead electric line"
+        ],
+        "de": [
+          "die Oberleitung",
+          "Oberleitung",
+          "Oberleitunge"
+        ],
+        "fr": [
+          "la caténaire électrique",
+          "caténaire électrique"
+        ],
+        "fr-ca": [
+          "la caténaire électrique",
+          "caténaire électrique"
+        ],
+        "cs": [
+          "trolejové vedení"
+        ],
+        "la": [
+          "filum electricum suspensum"
+        ]
+      },
+      "meanings": {
+        "en-us": "overhead electric line",
+        "en-gb": "overhead electric line",
+        "en-ca": "overhead electric line",
+        "de": "die Oberleitung",
+        "fr": "la caténaire électrique",
+        "fr-ca": "la caténaire électrique",
+        "cs": "trolejové vedení",
+        "la": "filum electricum suspensum"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Catenària » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"overhead electric line\" (\"Catenària\").",
+        "en-gb": "In everyday speech, we use \"overhead electric line\" (\"Catenària\").",
+        "en-ca": "In everyday conversation, we use \"overhead electric line\" (\"Catenària\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „die Oberleitung“ (« Catenària »).",
+        "fr": "Dans la vie courante, on emploie « la caténaire électrique » (« Catenària »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « la caténaire électrique » (« Catenària »).",
+        "cs": "V každodenní řeči používáme výraz „trolejové vedení“ (« Catenària »).",
+        "la": "In sermone cotidiano vocabulum « filum electricum suspensum » (« Catenària ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-switch-points",
+      "cat": "transit",
+      "valdauran": "Agùlha de via",
+      "phonetic": "Agùlya de via",
+      "ipa": "/aɡˈuʎa dˈe vˈia/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "",
+      "latin": "Acucula Viae (R6)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "agulha de via",
+          "Agùlha de via"
+        ],
+        "en-us": [
+          "railroad switch"
+        ],
+        "en-gb": [
+          "railway points"
+        ],
+        "en-ca": [
+          "railway switch"
+        ],
+        "de": [
+          "die Weiche",
+          "Weiche",
+          "Weichen"
+        ],
+        "fr": [
+          "l’aiguillage",
+          "aiguillage",
+          "aiguillages"
+        ],
+        "fr-ca": [
+          "l’aiguillage",
+          "aiguillage",
+          "aiguillages"
+        ],
+        "cs": [
+          "výhybka"
+        ],
+        "la": [
+          "flexura orbitae ferreae"
+        ]
+      },
+      "meanings": {
+        "en-us": "railroad switch",
+        "en-gb": "railway points",
+        "en-ca": "railway switch",
+        "de": "die Weiche",
+        "fr": "l’aiguillage",
+        "fr-ca": "l’aiguillage",
+        "cs": "výhybka",
+        "la": "flexura orbitae ferreae"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Agùlha de via » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"railroad switch\" (\"Agùlha de via\").",
+        "en-gb": "In everyday speech, we use \"railway points\" (\"Agùlha de via\").",
+        "en-ca": "In everyday conversation, we use \"railway switch\" (\"Agùlha de via\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „die Weiche“ (« Agùlha de via »).",
+        "fr": "Dans la vie courante, on emploie « l’aiguillage » (« Agùlha de via »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « l’aiguillage » (« Agùlha de via »).",
+        "cs": "V každodenní řeči používáme výraz „výhybka“ (« Agùlha de via »).",
+        "la": "In sermone cotidiano vocabulum « flexura orbitae ferreae » (« Agùlha de via ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-luggage-rack",
+      "cat": "transit",
+      "valdauran": "Puortabagàtges",
+      "phonetic": "Pwortabagàtges",
+      "ipa": "/pwortabaɡˈatʒes/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "",
+      "latin": "Portare (R4 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "puortabagatges",
+          "Puortabagàtges"
+        ],
+        "en-us": [
+          "luggage rack"
+        ],
+        "en-gb": [
+          "luggage rack"
+        ],
+        "en-ca": [
+          "luggage rack"
+        ],
+        "de": [
+          "die Gepäckablage",
+          "Gepäckablage",
+          "Gepäckablagen"
+        ],
+        "fr": [
+          "le porte-bagages",
+          "porte-bagages"
+        ],
+        "fr-ca": [
+          "le porte-bagages",
+          "porte-bagages"
+        ],
+        "cs": [
+          "nosič zavazadel"
+        ],
+        "la": [
+          "repositorium sarcinarum"
+        ]
+      },
+      "meanings": {
+        "en-us": "luggage rack",
+        "en-gb": "luggage rack",
+        "en-ca": "luggage rack",
+        "de": "die Gepäckablage",
+        "fr": "le porte-bagages",
+        "fr-ca": "le porte-bagages",
+        "cs": "nosič zavazadel",
+        "la": "repositorium sarcinarum"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Puortabagàtges » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"luggage rack\" (\"Puortabagàtges\").",
+        "en-gb": "In everyday speech, we use \"luggage rack\" (\"Puortabagàtges\").",
+        "en-ca": "In everyday conversation, we use \"luggage rack\" (\"Puortabagàtges\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „die Gepäckablage“ (« Puortabagàtges »).",
+        "fr": "Dans la vie courante, on emploie « le porte-bagages » (« Puortabagàtges »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le porte-bagages » (« Puortabagàtges »).",
+        "cs": "V každodenní řeči používáme výraz „nosič zavazadel“ (« Puortabagàtges »).",
+        "la": "In sermone cotidiano vocabulum « repositorium sarcinarum » (« Puortabagàtges ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-suitcase",
+      "cat": "transit",
+      "valdauran": "Valìza",
+      "phonetic": "Valìza",
+      "ipa": "/valˈiza/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "Valìzas",
+      "latin": "Valisia (R6)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "Valìzas",
+          "valiza",
+          "Valìza"
+        ],
+        "en-us": [
+          "suitcase",
+          "suitcases",
+          "travel bag"
+        ],
+        "en-gb": [
+          "suitcase",
+          "suitcases",
+          "travel bag"
+        ],
+        "en-ca": [
+          "suitcase",
+          "suitcases",
+          "travel bag"
+        ],
+        "de": [
+          "der Reisekoffer",
+          "Reisekoffer",
+          "Reisekoffern",
+          "Koffer",
+          "Koffern"
+        ],
+        "fr": [
+          "la valise",
+          "valise",
+          "valises"
+        ],
+        "fr-ca": [
+          "la valise",
+          "valise",
+          "valises"
+        ],
+        "cs": [
+          "cestovní kufr"
+        ],
+        "la": [
+          "sarcina viatoria"
+        ]
+      },
+      "meanings": {
+        "en-us": "suitcase / travel bag",
+        "en-gb": "suitcase / travel bag",
+        "en-ca": "suitcase / travel bag",
+        "de": "der Reisekoffer / Koffer",
+        "fr": "la valise",
+        "fr-ca": "la valise",
+        "cs": "cestovní kufr",
+        "la": "sarcina viatoria"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Valìza » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"suitcase\" (\"Valìza\").",
+        "en-gb": "In everyday speech, we use \"suitcase\" (\"Valìza\").",
+        "en-ca": "In everyday conversation, we use \"suitcase\" (\"Valìza\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Reisekoffer“ (« Valìza »).",
+        "fr": "Dans la vie courante, on emploie « la valise » (« Valìza »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « la valise » (« Valìza »).",
+        "cs": "V každodenní řeči používáme výraz „cestovní kufr“ (« Valìza »).",
+        "la": "In sermone cotidiano vocabulum « sarcina viatoria » (« Valìza ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-backpack",
+      "cat": "transit",
+      "valdauran": "Motxìlla",
+      "phonetic": "Motxìlla",
+      "ipa": "/motxˈilla/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "Motxìllas",
+      "latin": "Saccus Dorsualis (R6)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "Motxìllas",
+          "motxilla",
+          "Motxìlla"
+        ],
+        "en-us": [
+          "backpack",
+          "backpacks"
+        ],
+        "en-gb": [
+          "rucksack",
+          "rucksacks",
+          "backpack",
+          "backpacks"
+        ],
+        "en-ca": [
+          "backpack",
+          "backpacks",
+          "knapsack",
+          "knapsacks"
+        ],
+        "de": [
+          "der Rucksack",
+          "Rucksack",
+          "Rucksacke"
+        ],
+        "fr": [
+          "le sac à dos",
+          "sac à dos"
+        ],
+        "fr-ca": [
+          "le sac à dos",
+          "sac à dos"
+        ],
+        "cs": [
+          "batoh"
+        ],
+        "la": [
+          "pera dorsualis"
+        ]
+      },
+      "meanings": {
+        "en-us": "backpack",
+        "en-gb": "rucksack / backpack",
+        "en-ca": "backpack / knapsack",
+        "de": "der Rucksack",
+        "fr": "le sac à dos",
+        "fr-ca": "le sac à dos",
+        "cs": "batoh",
+        "la": "pera dorsualis"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Motxìlla » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"backpack\" (\"Motxìlla\").",
+        "en-gb": "In everyday speech, we use \"rucksack\" (\"Motxìlla\").",
+        "en-ca": "In everyday conversation, we use \"backpack\" (\"Motxìlla\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Rucksack“ (« Motxìlla »).",
+        "fr": "Dans la vie courante, on emploie « le sac à dos » (« Motxìlla »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le sac à dos » (« Motxìlla »).",
+        "cs": "V každodenní řeči používáme výraz „batoh“ (« Motxìlla »).",
+        "la": "In sermone cotidiano vocabulum « pera dorsualis » (« Motxìlla ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-compass",
+      "cat": "transit",
+      "valdauran": "Brùixola",
+      "phonetic": "Brùixola",
+      "ipa": "/brˈuixola/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "Brùixolas",
+      "latin": "Buxida (R6)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "Brùixolas",
+          "bruixola",
+          "Brùixola"
+        ],
+        "en-us": [
+          "magnetic compass"
+        ],
+        "en-gb": [
+          "magnetic compass"
+        ],
+        "en-ca": [
+          "magnetic compass"
+        ],
+        "de": [
+          "der Kompass",
+          "Kompass",
+          "Kompasse"
+        ],
+        "fr": [
+          "la boussole",
+          "boussole",
+          "boussoles"
+        ],
+        "fr-ca": [
+          "la boussole",
+          "boussole",
+          "boussoles"
+        ],
+        "cs": [
+          "kompas"
+        ],
+        "la": [
+          "pyxis nautica"
+        ]
+      },
+      "meanings": {
+        "en-us": "magnetic compass",
+        "en-gb": "magnetic compass",
+        "en-ca": "magnetic compass",
+        "de": "der Kompass",
+        "fr": "la boussole",
+        "fr-ca": "la boussole",
+        "cs": "kompas",
+        "la": "pyxis nautica"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Brùixola » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"magnetic compass\" (\"Brùixola\").",
+        "en-gb": "In everyday speech, we use \"magnetic compass\" (\"Brùixola\").",
+        "en-ca": "In everyday conversation, we use \"magnetic compass\" (\"Brùixola\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Kompass“ (« Brùixola »).",
+        "fr": "Dans la vie courante, on emploie « la boussole » (« Brùixola »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « la boussole » (« Brùixola »).",
+        "cs": "V každodenní řeči používáme výraz „kompas“ (« Brùixola »).",
+        "la": "In sermone cotidiano vocabulum « pyxis nautica » (« Brùixola ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-footbridge",
+      "cat": "transit",
+      "valdauran": "Passarèlda",
+      "phonetic": "Passarèlda",
+      "ipa": "/pasarˈɛlda/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "Passarèldas",
+      "latin": "Passarella (R2 + R6)",
+      "regionalNote": "Rule 2 turns -ella into signature Alpine -èlda.",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "Passarèldas",
+          "passarelda",
+          "Passarèlda"
+        ],
+        "en-us": [
+          "pedestrian footbridge"
+        ],
+        "en-gb": [
+          "pedestrian footbridge"
+        ],
+        "en-ca": [
+          "pedestrian footbridge"
+        ],
+        "de": [
+          "der Fußgängersteg",
+          "Fußgängersteg",
+          "Fußgängerstege",
+          "die Überführung",
+          "Überführung",
+          "Überführunge"
+        ],
+        "fr": [
+          "la passerelle piétonne",
+          "passerelle piétonne"
+        ],
+        "fr-ca": [
+          "la passerelle piétonne",
+          "passerelle piétonne"
+        ],
+        "cs": [
+          "lávka pro pěší"
+        ],
+        "la": [
+          "ponticulus pedester"
+        ]
+      },
+      "meanings": {
+        "en-us": "pedestrian footbridge",
+        "en-gb": "pedestrian footbridge",
+        "en-ca": "pedestrian footbridge",
+        "de": "der Fußgängersteg / die Überführung",
+        "fr": "la passerelle piétonne",
+        "fr-ca": "la passerelle piétonne",
+        "cs": "lávka pro pěší",
+        "la": "ponticulus pedester"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Passarèlda » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"pedestrian footbridge\" (\"Passarèlda\").",
+        "en-gb": "In everyday speech, we use \"pedestrian footbridge\" (\"Passarèlda\").",
+        "en-ca": "In everyday conversation, we use \"pedestrian footbridge\" (\"Passarèlda\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Fußgängersteg“ (« Passarèlda »).",
+        "fr": "Dans la vie courante, on emploie « la passerelle piétonne » (« Passarèlda »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « la passerelle piétonne » (« Passarèlda »).",
+        "cs": "V každodenní řeči používáme výraz „lávka pro pěší“ (« Passarèlda »).",
+        "la": "In sermone cotidiano vocabulum « ponticulus pedester » (« Passarèlda ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-roundabout",
+      "cat": "transit",
+      "valdauran": "Rotònda",
+      "phonetic": "Rotònda",
+      "ipa": "/rotˈɔnda/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "Rotòndas",
+      "latin": "Rotunda (R6)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "Rotòndas",
+          "rotonda",
+          "Rotònda"
+        ],
+        "en-us": [
+          "traffic circle",
+          "roundabout",
+          "roundabouts"
+        ],
+        "en-gb": [
+          "roundabout",
+          "roundabouts"
+        ],
+        "en-ca": [
+          "roundabout",
+          "roundabouts",
+          "traffic circle"
+        ],
+        "de": [
+          "der Kreisverkehr",
+          "Kreisverkehr",
+          "Kreisverkehre"
+        ],
+        "fr": [
+          "le rond-point",
+          "rond-point",
+          "rond-points",
+          "carrefour giratoire"
+        ],
+        "fr-ca": [
+          "le carrefour giratoire",
+          "carrefour giratoire"
+        ],
+        "cs": [
+          "kruhový objezd"
+        ],
+        "la": [
+          "orbis viarius"
+        ]
+      },
+      "meanings": {
+        "en-us": "traffic circle / roundabout",
+        "en-gb": "roundabout",
+        "en-ca": "roundabout / traffic circle",
+        "de": "der Kreisverkehr",
+        "fr": "le rond-point / carrefour giratoire",
+        "fr-ca": "le carrefour giratoire",
+        "cs": "kruhový objezd",
+        "la": "orbis viarius"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Rotònda » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"traffic circle\" (\"Rotònda\").",
+        "en-gb": "In everyday speech, we use \"roundabout\" (\"Rotònda\").",
+        "en-ca": "In everyday conversation, we use \"roundabout\" (\"Rotònda\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Kreisverkehr“ (« Rotònda »).",
+        "fr": "Dans la vie courante, on emploie « le rond-point » (« Rotònda »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le carrefour giratoire » (« Rotònda »).",
+        "cs": "V každodenní řeči používáme výraz „kruhový objezd“ (« Rotònda »).",
+        "la": "In sermone cotidiano vocabulum « orbis viarius » (« Rotònda ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-crosswalk",
+      "cat": "transit",
+      "valdauran": "Pas de pedòns",
+      "phonetic": "Pas de peDÒNS",
+      "ipa": "/pˈas dˈe pedˈɔns/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "",
+      "latin": "Passus Pedonum (R6)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "pas de pedons",
+          "Pas de pedòns"
+        ],
+        "en-us": [
+          "crosswalk",
+          "crosswalks"
+        ],
+        "en-gb": [
+          "pedestrian crossing",
+          "zebra crossing"
+        ],
+        "en-ca": [
+          "crosswalk",
+          "crosswalks"
+        ],
+        "de": [
+          "der Zebrastreifen",
+          "Zebrastreifen",
+          "Zebrastreifene",
+          "Fußgängerüberweg",
+          "Fußgängerüberwege"
+        ],
+        "fr": [
+          "le passage piéton",
+          "passage piéton"
+        ],
+        "fr-ca": [
+          "la traverse piétonnière",
+          "traverse piétonnière"
+        ],
+        "cs": [
+          "přechod pro chodce"
+        ],
+        "la": [
+          "transitus peditum"
+        ]
+      },
+      "meanings": {
+        "en-us": "crosswalk",
+        "en-gb": "pedestrian crossing / zebra crossing",
+        "en-ca": "crosswalk",
+        "de": "der Zebrastreifen / Fußgängerüberweg",
+        "fr": "le passage piéton",
+        "fr-ca": "la traverse piétonnière",
+        "cs": "přechod pro chodce",
+        "la": "transitus peditum"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Pas de pedòns » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"crosswalk\" (\"Pas de pedòns\").",
+        "en-gb": "In everyday speech, we use \"pedestrian crossing\" (\"Pas de pedòns\").",
+        "en-ca": "In everyday conversation, we use \"crosswalk\" (\"Pas de pedòns\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Zebrastreifen“ (« Pas de pedòns »).",
+        "fr": "Dans la vie courante, on emploie « le passage piéton » (« Pas de pedòns »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « la traverse piétonnière » (« Pas de pedòns »).",
+        "cs": "V každodenní řeči používáme výraz „přechod pro chodce“ (« Pas de pedòns »).",
+        "la": "In sermone cotidiano vocabulum « transitus peditum » (« Pas de pedòns ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-sidewalk",
+      "cat": "transit",
+      "valdauran": "Vorèra",
+      "phonetic": "Vorèra",
+      "ipa": "/vorˈɛra/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "Vorèras",
+      "latin": "Ora Viae (R6)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "Vorèras",
+          "vorera",
+          "Vorèra"
+        ],
+        "en-us": [
+          "sidewalk",
+          "sidewalks"
+        ],
+        "en-gb": [
+          "pavement",
+          "pavements",
+          "footway",
+          "footways"
+        ],
+        "en-ca": [
+          "sidewalk",
+          "sidewalks"
+        ],
+        "de": [
+          "der Gehsteig",
+          "Gehsteig",
+          "Gehsteige",
+          "Bürgersteig",
+          "Bürgersteige"
+        ],
+        "fr": [
+          "le trottoir",
+          "trottoir",
+          "trottoirs"
+        ],
+        "fr-ca": [
+          "le trottoir",
+          "trottoir",
+          "trottoirs"
+        ],
+        "cs": [
+          "chodník"
+        ],
+        "la": [
+          "crepidines viae"
+        ]
+      },
+      "meanings": {
+        "en-us": "sidewalk",
+        "en-gb": "pavement / footway",
+        "en-ca": "sidewalk",
+        "de": "der Gehsteig / Bürgersteig",
+        "fr": "le trottoir",
+        "fr-ca": "le trottoir",
+        "cs": "chodník",
+        "la": "crepidines viae"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Vorèra » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"sidewalk\" (\"Vorèra\").",
+        "en-gb": "In everyday speech, we use \"pavement\" (\"Vorèra\").",
+        "en-ca": "In everyday conversation, we use \"sidewalk\" (\"Vorèra\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Gehsteig“ (« Vorèra »).",
+        "fr": "Dans la vie courante, on emploie « le trottoir » (« Vorèra »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le trottoir » (« Vorèra »).",
+        "cs": "V každodenní řeči používáme výraz „chodník“ (« Vorèra »).",
+        "la": "In sermone cotidiano vocabulum « crepidines viae » (« Vorèra ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-bike-lane",
+      "cat": "transit",
+      "valdauran": "Pista ciclàbla",
+      "phonetic": "Pista siklàbla",
+      "ipa": "/pˈista siklˈabla/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "",
+      "latin": "Via Birotaria (R6)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "pista ciclabla",
+          "Pista ciclàbla"
+        ],
+        "en-us": [
+          "protected bike lane"
+        ],
+        "en-gb": [
+          "cycle lane",
+          "cycle track"
+        ],
+        "en-ca": [
+          "bike lane"
+        ],
+        "de": [
+          "der Radweg",
+          "Radweg",
+          "Radwege"
+        ],
+        "fr": [
+          "la piste cyclable",
+          "piste cyclable"
+        ],
+        "fr-ca": [
+          "la piste cyclable",
+          "piste cyclable"
+        ],
+        "cs": [
+          "cyklostezka"
+        ],
+        "la": [
+          "semita birotarum"
+        ]
+      },
+      "meanings": {
+        "en-us": "protected bike lane",
+        "en-gb": "cycle lane / cycle track",
+        "en-ca": "bike lane",
+        "de": "der Radweg",
+        "fr": "la piste cyclable",
+        "fr-ca": "la piste cyclable",
+        "cs": "cyklostezka",
+        "la": "semita birotarum"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Pista ciclàbla » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"protected bike lane\" (\"Pista ciclàbla\").",
+        "en-gb": "In everyday speech, we use \"cycle lane\" (\"Pista ciclàbla\").",
+        "en-ca": "In everyday conversation, we use \"bike lane\" (\"Pista ciclàbla\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Radweg“ (« Pista ciclàbla »).",
+        "fr": "Dans la vie courante, on emploie « la piste cyclable » (« Pista ciclàbla »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « la piste cyclable » (« Pista ciclàbla »).",
+        "cs": "V každodenní řeči používáme výraz „cyklostezka“ (« Pista ciclàbla »).",
+        "la": "In sermone cotidiano vocabulum « semita birotarum » (« Pista ciclàbla ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-funicular",
+      "cat": "transit",
+      "valdauran": "Funiculàr",
+      "phonetic": "FunikuLÀR",
+      "ipa": "/funikulˈar/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "Funiculàrs",
+      "latin": "Funicularis (R1 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "Funiculàrs",
+          "funicular",
+          "Funiculàr"
+        ],
+        "en-us": [
+          "cliffside funicular railway"
+        ],
+        "en-gb": [
+          "cliffside funicular railway"
+        ],
+        "en-ca": [
+          "cliffside funicular railway"
+        ],
+        "de": [
+          "die Standseilbahn",
+          "Standseilbahn",
+          "Standseilbahne"
+        ],
+        "fr": [
+          "le funiculaire",
+          "funiculaire",
+          "funiculaires"
+        ],
+        "fr-ca": [
+          "le funiculaire",
+          "funiculaire",
+          "funiculaires"
+        ],
+        "cs": [
+          "pozemní lanovka"
+        ],
+        "la": [
+          "ferrovia funicularis"
+        ]
+      },
+      "meanings": {
+        "en-us": "cliffside funicular railway",
+        "en-gb": "cliffside funicular railway",
+        "en-ca": "cliffside funicular railway",
+        "de": "die Standseilbahn",
+        "fr": "le funiculaire",
+        "fr-ca": "le funiculaire",
+        "cs": "pozemní lanovka",
+        "la": "ferrovia funicularis"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Funiculàr » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"cliffside funicular railway\" (\"Funiculàr\").",
+        "en-gb": "In everyday speech, we use \"cliffside funicular railway\" (\"Funiculàr\").",
+        "en-ca": "In everyday conversation, we use \"cliffside funicular railway\" (\"Funiculàr\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „die Standseilbahn“ (« Funiculàr »).",
+        "fr": "Dans la vie courante, on emploie « le funiculaire » (« Funiculàr »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le funiculaire » (« Funiculàr »).",
+        "cs": "V každodenní řeči používáme výraz „pozemní lanovka“ (« Funiculàr »).",
+        "la": "In sermone cotidiano vocabulum « ferrovia funicularis » (« Funiculàr ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-waiting-hall",
+      "cat": "transit",
+      "valdauran": "Sala d’espèra",
+      "phonetic": "Sala d’espèra",
+      "ipa": "/sˈala d’espˈɛra/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "",
+      "latin": "Aula Sperare (R6)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "sala d’espera",
+          "Sala d’espèra"
+        ],
+        "en-us": [
+          "heated station waiting hall"
+        ],
+        "en-gb": [
+          "heated station waiting hall"
+        ],
+        "en-ca": [
+          "heated station waiting hall"
+        ],
+        "de": [
+          "der beheizte Wartesaal",
+          "beheizte Wartesaal"
+        ],
+        "fr": [
+          "la salle d’attente chauffée",
+          "salle d’attente chauffée"
+        ],
+        "fr-ca": [
+          "la salle d’attente chauffée",
+          "salle d’attente chauffée"
+        ],
+        "cs": [
+          "vyhřívaná čekárna"
+        ],
+        "la": [
+          "exedra exspectationis"
+        ]
+      },
+      "meanings": {
+        "en-us": "heated station waiting hall",
+        "en-gb": "heated station waiting hall",
+        "en-ca": "heated station waiting hall",
+        "de": "der beheizte Wartesaal",
+        "fr": "la salle d’attente chauffée",
+        "fr-ca": "la salle d’attente chauffée",
+        "cs": "vyhřívaná čekárna",
+        "la": "exedra exspectationis"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Sala d’espèra » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"heated station waiting hall\" (\"Sala d’espèra\").",
+        "en-gb": "In everyday speech, we use \"heated station waiting hall\" (\"Sala d’espèra\").",
+        "en-ca": "In everyday conversation, we use \"heated station waiting hall\" (\"Sala d’espèra\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der beheizte Wartesaal“ (« Sala d’espèra »).",
+        "fr": "Dans la vie courante, on emploie « la salle d’attente chauffée » (« Sala d’espèra »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « la salle d’attente chauffée » (« Sala d’espèra »).",
+        "cs": "V každodenní řeči používáme výraz „vyhřívaná čekárna“ (« Sala d’espèra »).",
+        "la": "In sermone cotidiano vocabulum « exedra exspectationis » (« Sala d’espèra ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-milestone",
+      "cat": "transit",
+      "valdauran": "Fita de pièra",
+      "phonetic": "Fita de pièra",
+      "ipa": "/fˈita dˈe pjˈɛra/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "",
+      "latin": "Ficta Petra (R3 + R4)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "fita de piera",
+          "Fita de pièra"
+        ],
+        "en-us": [
+          "Roman stone milestone"
+        ],
+        "en-gb": [
+          "Roman stone milestone"
+        ],
+        "en-ca": [
+          "Roman stone milestone"
+        ],
+        "de": [
+          "der römische Meilenstein",
+          "römische Meilenstein"
+        ],
+        "fr": [
+          "la borne milliaire en pierre",
+          "borne milliaire en pierre"
+        ],
+        "fr-ca": [
+          "la borne milliaire en pierre",
+          "borne milliaire en pierre"
+        ],
+        "cs": [
+          "římský kamenný milník"
+        ],
+        "la": [
+          "miliarium lapideum"
+        ]
+      },
+      "meanings": {
+        "en-us": "Roman stone milestone",
+        "en-gb": "Roman stone milestone",
+        "en-ca": "Roman stone milestone",
+        "de": "der römische Meilenstein",
+        "fr": "la borne milliaire en pierre",
+        "fr-ca": "la borne milliaire en pierre",
+        "cs": "římský kamenný milník",
+        "la": "miliarium lapideum"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Fita de pièra » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"Roman stone milestone\" (\"Fita de pièra\").",
+        "en-gb": "In everyday speech, we use \"Roman stone milestone\" (\"Fita de pièra\").",
+        "en-ca": "In everyday conversation, we use \"Roman stone milestone\" (\"Fita de pièra\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der römische Meilenstein“ (« Fita de pièra »).",
+        "fr": "Dans la vie courante, on emploie « la borne milliaire en pierre » (« Fita de pièra »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « la borne milliaire en pierre » (« Fita de pièra »).",
+        "cs": "V každodenní řeči používáme výraz „římský kamenný milník“ (« Fita de pièra »).",
+        "la": "In sermone cotidiano vocabulum « miliarium lapideum » (« Fita de pièra ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-detour",
+      "cat": "transit",
+      "valdauran": "Desviàda",
+      "phonetic": "Desviàda",
+      "ipa": "/desviˈada/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "Desviàdas",
+      "latin": "Deviata (R5 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "Desviàdas",
+          "desviada",
+          "Desviàda"
+        ],
+        "en-us": [
+          "scenic detour"
+        ],
+        "en-gb": [
+          "scenic diversion"
+        ],
+        "en-ca": [
+          "scenic detour"
+        ],
+        "de": [
+          "die Umleitung",
+          "Umleitung",
+          "Umleitunge",
+          "Panoramaroute",
+          "Panoramarouten"
+        ],
+        "fr": [
+          "le détour panoramique",
+          "détour panoramique"
+        ],
+        "fr-ca": [
+          "le détour panoramique",
+          "détour panoramique"
+        ],
+        "cs": [
+          "vyhlídková objížďka"
+        ],
+        "la": [
+          "ambitus amoenus"
+        ]
+      },
+      "meanings": {
+        "en-us": "scenic detour",
+        "en-gb": "scenic diversion",
+        "en-ca": "scenic detour",
+        "de": "die Umleitung / Panoramaroute",
+        "fr": "le détour panoramique",
+        "fr-ca": "le détour panoramique",
+        "cs": "vyhlídková objížďka",
+        "la": "ambitus amoenus"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Desviàda » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"scenic detour\" (\"Desviàda\").",
+        "en-gb": "In everyday speech, we use \"scenic diversion\" (\"Desviàda\").",
+        "en-ca": "In everyday conversation, we use \"scenic detour\" (\"Desviàda\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „die Umleitung“ (« Desviàda »).",
+        "fr": "Dans la vie courante, on emploie « le détour panoramique » (« Desviàda »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le détour panoramique » (« Desviàda »).",
+        "cs": "V každodenní řeči používáme výraz „vyhlídková objížďka“ (« Desviàda »).",
+        "la": "In sermone cotidiano vocabulum « ambitus amoenus » (« Desviàda ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-connection",
+      "cat": "transit",
+      "valdauran": "Correspondència",
+      "phonetic": "korrespondènsia",
+      "ipa": "/korespondˈɛnsia/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "Correspondèncias",
+      "latin": "Correspondentia (R6)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "Correspondèncias",
+          "correspondencia",
+          "Correspondència"
+        ],
+        "en-us": [
+          "cross-platform train connection"
+        ],
+        "en-gb": [
+          "cross-platform train connection"
+        ],
+        "en-ca": [
+          "cross-platform train connection"
+        ],
+        "de": [
+          "der Bahnsteig-Anschlusszug",
+          "Bahnsteig-Anschlusszug",
+          "Bahnsteig-Anschlusszuge"
+        ],
+        "fr": [
+          "la correspondance quai à quai",
+          "correspondance quai à quai"
+        ],
+        "fr-ca": [
+          "la correspondance quai à quai",
+          "correspondance quai à quai"
+        ],
+        "cs": [
+          "přípoj na stejném nástupišti"
+        ],
+        "la": [
+          "coniunctio traminum"
+        ]
+      },
+      "meanings": {
+        "en-us": "cross-platform train connection",
+        "en-gb": "cross-platform train connection",
+        "en-ca": "cross-platform train connection",
+        "de": "der Bahnsteig-Anschlusszug",
+        "fr": "la correspondance quai à quai",
+        "fr-ca": "la correspondance quai à quai",
+        "cs": "přípoj na stejném nástupišti",
+        "la": "coniunctio traminum"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Correspondència » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"cross-platform train connection\" (\"Correspondència\").",
+        "en-gb": "In everyday speech, we use \"cross-platform train connection\" (\"Correspondència\").",
+        "en-ca": "In everyday conversation, we use \"cross-platform train connection\" (\"Correspondència\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Bahnsteig-Anschlusszug“ (« Correspondència »).",
+        "fr": "Dans la vie courante, on emploie « la correspondance quai à quai » (« Correspondència »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « la correspondance quai à quai » (« Correspondència »).",
+        "cs": "V každodenní řeči používáme výraz „přípoj na stejném nástupišti“ (« Correspondència »).",
+        "la": "In sermone cotidiano vocabulum « coniunctio traminum » (« Correspondència ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-journey",
+      "cat": "transit",
+      "valdauran": "Tradzèit",
+      "phonetic": "Tradzèit",
+      "ipa": "/tradzˈɛit/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "",
+      "latin": "Traiectus (R1 + R3 + R6)",
+      "regionalNote": "Latin Traiectus -> Tradzèit via palatalized -i- and Rule 3 -CT- -> -IT.",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "tradzeit",
+          "Tradzèit"
+        ],
+        "en-us": [
+          "route",
+          "routes",
+          "rail journey"
+        ],
+        "en-gb": [
+          "route",
+          "routes",
+          "rail journey"
+        ],
+        "en-ca": [
+          "route",
+          "routes",
+          "rail journey"
+        ],
+        "de": [
+          "die Fahrtstrecke",
+          "Fahrtstrecke",
+          "Fahrtstrecken",
+          "Reise",
+          "Reisen"
+        ],
+        "fr": [
+          "le trajet",
+          "trajet",
+          "trajets"
+        ],
+        "fr-ca": [
+          "le trajet",
+          "trajet",
+          "trajets"
+        ],
+        "cs": [
+          "trasa",
+          "jízda"
+        ],
+        "la": [
+          "traiectus",
+          "cursus"
+        ]
+      },
+      "meanings": {
+        "en-us": "route / rail journey",
+        "en-gb": "route / rail journey",
+        "en-ca": "route / rail journey",
+        "de": "die Fahrtstrecke / Reise",
+        "fr": "le trajet",
+        "fr-ca": "le trajet",
+        "cs": "trasa / jízda",
+        "la": "traiectus / cursus"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Tradzèit » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"route\" (\"Tradzèit\").",
+        "en-gb": "In everyday speech, we use \"route\" (\"Tradzèit\").",
+        "en-ca": "In everyday conversation, we use \"route\" (\"Tradzèit\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „die Fahrtstrecke“ (« Tradzèit »).",
+        "fr": "Dans la vie courante, on emploie « le trajet » (« Tradzèit »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le trajet » (« Tradzèit »).",
+        "cs": "V každodenní řeči používáme výraz „trasa“ (« Tradzèit »).",
+        "la": "In sermone cotidiano vocabulum « traiectus » (« Tradzèit ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-mountain-pass",
+      "cat": "nature",
+      "valdauran": "Cuold alpìn",
+      "phonetic": "kwold aLPÌN",
+      "ipa": "/kwˈold alpˈin/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "",
+      "latin": "Collum Alpinum (R1 + R2 + R4 + R6)",
+      "regionalNote": "Latin Collum shows both Rule 4 (O -> UO) and Rule 2 (-LL -> -LD): Cuold.",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "cuold alpin",
+          "Cuold alpìn"
+        ],
+        "en-us": [
+          "Alpine mountain pass"
+        ],
+        "en-gb": [
+          "Alpine mountain pass"
+        ],
+        "en-ca": [
+          "Alpine mountain pass"
+        ],
+        "de": [
+          "der Alpenpass",
+          "Alpenpass",
+          "Alpenpasse",
+          "Gebirgspass",
+          "Gebirgspasse"
+        ],
+        "fr": [
+          "le col alpin",
+          "col alpin"
+        ],
+        "fr-ca": [
+          "le col alpin",
+          "col alpin"
+        ],
+        "cs": [
+          "alpský průsmyk"
+        ],
+        "la": [
+          "saltus Alpinus",
+          "iugum"
+        ]
+      },
+      "meanings": {
+        "en-us": "Alpine mountain pass",
+        "en-gb": "Alpine mountain pass",
+        "en-ca": "Alpine mountain pass",
+        "de": "der Alpenpass / Gebirgspass",
+        "fr": "le col alpin",
+        "fr-ca": "le col alpin",
+        "cs": "alpský průsmyk",
+        "la": "saltus Alpinus / iugum"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Cuold alpìn » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"Alpine mountain pass\" (\"Cuold alpìn\").",
+        "en-gb": "In everyday speech, we use \"Alpine mountain pass\" (\"Cuold alpìn\").",
+        "en-ca": "In everyday conversation, we use \"Alpine mountain pass\" (\"Cuold alpìn\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Alpenpass“ (« Cuold alpìn »).",
+        "fr": "Dans la vie courante, on emploie « le col alpin » (« Cuold alpìn »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le col alpin » (« Cuold alpìn »).",
+        "cs": "V každodenní řeči používáme výraz „alpský průsmyk“ (« Cuold alpìn »).",
+        "la": "In sermone cotidiano vocabulum « saltus Alpinus » (« Cuold alpìn ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-glacier",
+      "cat": "nature",
+      "valdauran": "Glacièr",
+      "phonetic": "GlasiÈR",
+      "ipa": "/ɡlasjˈɛr/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "Glacièrs",
+      "latin": "Glaciarium (R1 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "Glacièrs",
+          "glacier",
+          "Glacièr"
+        ],
+        "en-us": [
+          "high-altitude glacier"
+        ],
+        "en-gb": [
+          "high-altitude glacier"
+        ],
+        "en-ca": [
+          "high-altitude glacier"
+        ],
+        "de": [
+          "der Gletscher",
+          "Gletscher",
+          "Gletschern"
+        ],
+        "fr": [
+          "le glacier",
+          "glacier",
+          "glaciers"
+        ],
+        "fr-ca": [
+          "le glacier",
+          "glacier",
+          "glaciers"
+        ],
+        "cs": [
+          "ledovec"
+        ],
+        "la": [
+          "moles glacialis perpetua"
+        ]
+      },
+      "meanings": {
+        "en-us": "high-altitude glacier",
+        "en-gb": "high-altitude glacier",
+        "en-ca": "high-altitude glacier",
+        "de": "der Gletscher",
+        "fr": "le glacier",
+        "fr-ca": "le glacier",
+        "cs": "ledovec",
+        "la": "moles glacialis perpetua"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Glacièr » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"high-altitude glacier\" (\"Glacièr\").",
+        "en-gb": "In everyday speech, we use \"high-altitude glacier\" (\"Glacièr\").",
+        "en-ca": "In everyday conversation, we use \"high-altitude glacier\" (\"Glacièr\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Gletscher“ (« Glacièr »).",
+        "fr": "Dans la vie courante, on emploie « le glacier » (« Glacièr »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le glacier » (« Glacièr »).",
+        "cs": "V každodenní řeči používáme výraz „ledovec“ (« Glacièr »).",
+        "la": "In sermone cotidiano vocabulum « moles glacialis perpetua » (« Glacièr ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-waterfall",
+      "cat": "nature",
+      "valdauran": "Cascàda",
+      "phonetic": "kaskàda",
+      "ipa": "/kaskˈada/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "Cascàdas",
+      "latin": "Casicata (R5 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "Cascàdas",
+          "cascada",
+          "Cascàda"
+        ],
+        "en-us": [
+          "mountain waterfall"
+        ],
+        "en-gb": [
+          "mountain waterfall"
+        ],
+        "en-ca": [
+          "mountain waterfall"
+        ],
+        "de": [
+          "der Wasserfall",
+          "Wasserfall",
+          "Wasserfalle"
+        ],
+        "fr": [
+          "la cascade",
+          "cascade",
+          "cascades",
+          "chute d’eau"
+        ],
+        "fr-ca": [
+          "la cascade",
+          "cascade",
+          "cascades",
+          "chute d’eau"
+        ],
+        "cs": [
+          "vodopád"
+        ],
+        "la": [
+          "cataracta montana"
+        ]
+      },
+      "meanings": {
+        "en-us": "mountain waterfall",
+        "en-gb": "mountain waterfall",
+        "en-ca": "mountain waterfall",
+        "de": "der Wasserfall",
+        "fr": "la cascade / chute d’eau",
+        "fr-ca": "la cascade / chute d’eau",
+        "cs": "vodopád",
+        "la": "cataracta montana"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Cascàda » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"mountain waterfall\" (\"Cascàda\").",
+        "en-gb": "In everyday speech, we use \"mountain waterfall\" (\"Cascàda\").",
+        "en-ca": "In everyday conversation, we use \"mountain waterfall\" (\"Cascàda\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Wasserfall“ (« Cascàda »).",
+        "fr": "Dans la vie courante, on emploie « la cascade » (« Cascàda »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « la cascade » (« Cascàda »).",
+        "cs": "V každodenní řeči používáme výraz „vodopád“ (« Cascàda »).",
+        "la": "In sermone cotidiano vocabulum « cataracta montana » (« Cascàda ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-gorge",
+      "cat": "nature",
+      "valdauran": "Gòrdza",
+      "phonetic": "Gòrdza",
+      "ipa": "/ɡˈɔrdza/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "Gòrdzas",
+      "latin": "Gurga (R6)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "Gòrdzas",
+          "gordza",
+          "Gòrdza"
+        ],
+        "en-us": [
+          "limestone gorge",
+          "canyon",
+          "canyons"
+        ],
+        "en-gb": [
+          "limestone gorge",
+          "canyon",
+          "canyons"
+        ],
+        "en-ca": [
+          "limestone gorge",
+          "canyon",
+          "canyons"
+        ],
+        "de": [
+          "die Kalksteinschlucht",
+          "Kalksteinschlucht",
+          "Kalksteinschluchte",
+          "Klamm",
+          "Klamme"
+        ],
+        "fr": [
+          "les gorges calcaires",
+          "gorges calcaires"
+        ],
+        "fr-ca": [
+          "les gorges calcaires",
+          "gorges calcaires"
+        ],
+        "cs": [
+          "vápencová soutěska"
+        ],
+        "la": [
+          "fauces rupium"
+        ]
+      },
+      "meanings": {
+        "en-us": "limestone gorge / canyon",
+        "en-gb": "limestone gorge / canyon",
+        "en-ca": "limestone gorge / canyon",
+        "de": "die Kalksteinschlucht / Klamm",
+        "fr": "les gorges calcaires",
+        "fr-ca": "les gorges calcaires",
+        "cs": "vápencová soutěska",
+        "la": "fauces rupium"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Gòrdza » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"limestone gorge\" (\"Gòrdza\").",
+        "en-gb": "In everyday speech, we use \"limestone gorge\" (\"Gòrdza\").",
+        "en-ca": "In everyday conversation, we use \"limestone gorge\" (\"Gòrdza\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „die Kalksteinschlucht“ (« Gòrdza »).",
+        "fr": "Dans la vie courante, on emploie « les gorges calcaires » (« Gòrdza »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « les gorges calcaires » (« Gòrdza »).",
+        "cs": "V každodenní řeči používáme výraz „vápencová soutěska“ (« Gòrdza »).",
+        "la": "In sermone cotidiano vocabulum « fauces rupium » (« Gòrdza ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-meadow",
+      "cat": "nature",
+      "valdauran": "Pràd fiorìd",
+      "phonetic": "PRÀD fioRÌD",
+      "ipa": "/prˈad fiorˈid/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "",
+      "latin": "Pratum Floridum (R1 + R5 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "prad fiorid",
+          "Pràd fiorìd"
+        ],
+        "en-us": [
+          "wildflower Alpine meadow"
+        ],
+        "en-gb": [
+          "wildflower Alpine meadow"
+        ],
+        "en-ca": [
+          "wildflower Alpine meadow"
+        ],
+        "de": [
+          "die blühende Almwiese",
+          "blühende Almwiese"
+        ],
+        "fr": [
+          "le pré alpin fleuri",
+          "pré alpin fleuri"
+        ],
+        "fr-ca": [
+          "le pré alpin fleuri",
+          "pré alpin fleuri"
+        ],
+        "cs": [
+          "rozkvetlá horská louka"
+        ],
+        "la": [
+          "pratum floridum Alpinum"
+        ]
+      },
+      "meanings": {
+        "en-us": "wildflower Alpine meadow",
+        "en-gb": "wildflower Alpine meadow",
+        "en-ca": "wildflower Alpine meadow",
+        "de": "die blühende Almwiese",
+        "fr": "le pré alpin fleuri",
+        "fr-ca": "le pré alpin fleuri",
+        "cs": "rozkvetlá horská louka",
+        "la": "pratum floridum Alpinum"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Pràd fiorìd » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"wildflower Alpine meadow\" (\"Pràd fiorìd\").",
+        "en-gb": "In everyday speech, we use \"wildflower Alpine meadow\" (\"Pràd fiorìd\").",
+        "en-ca": "In everyday conversation, we use \"wildflower Alpine meadow\" (\"Pràd fiorìd\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „die blühende Almwiese“ (« Pràd fiorìd »).",
+        "fr": "Dans la vie courante, on emploie « le pré alpin fleuri » (« Pràd fiorìd »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le pré alpin fleuri » (« Pràd fiorìd »).",
+        "cs": "V každodenní řeči používáme výraz „rozkvetlá horská louka“ (« Pràd fiorìd »).",
+        "la": "In sermone cotidiano vocabulum « pratum floridum Alpinum » (« Pràd fiorìd ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-spring-water",
+      "cat": "nature",
+      "valdauran": "Fuont viva",
+      "phonetic": "Fwont viva",
+      "ipa": "/fwˈont vˈiva/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "",
+      "latin": "Fontem Vivam (R1 + R4)",
+      "regionalNote": "Short stressed O in Fontem diphthongizes to Fuont (Rule 4).",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "fuont viva",
+          "Fuont viva"
+        ],
+        "en-us": [
+          "fresh mountain spring"
+        ],
+        "en-gb": [
+          "fresh mountain spring"
+        ],
+        "en-ca": [
+          "fresh mountain spring"
+        ],
+        "de": [
+          "die frische Bergquelle",
+          "frische Bergquelle"
+        ],
+        "fr": [
+          "la source vive de montagne",
+          "source vive de montagne"
+        ],
+        "fr-ca": [
+          "la source vive de montagne",
+          "source vive de montagne"
+        ],
+        "cs": [
+          "živý horský pramen"
+        ],
+        "la": [
+          "fons vivus montanus"
+        ]
+      },
+      "meanings": {
+        "en-us": "fresh mountain spring",
+        "en-gb": "fresh mountain spring",
+        "en-ca": "fresh mountain spring",
+        "de": "die frische Bergquelle",
+        "fr": "la source vive de montagne",
+        "fr-ca": "la source vive de montagne",
+        "cs": "živý horský pramen",
+        "la": "fons vivus montanus"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Fuont viva » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"fresh mountain spring\" (\"Fuont viva\").",
+        "en-gb": "In everyday speech, we use \"fresh mountain spring\" (\"Fuont viva\").",
+        "en-ca": "In everyday conversation, we use \"fresh mountain spring\" (\"Fuont viva\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „die frische Bergquelle“ (« Fuont viva »).",
+        "fr": "Dans la vie courante, on emploie « la source vive de montagne » (« Fuont viva »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « la source vive de montagne » (« Fuont viva »).",
+        "cs": "V každodenní řeči používáme výraz „živý horský pramen“ (« Fuont viva »).",
+        "la": "In sermone cotidiano vocabulum « fons vivus montanus » (« Fuont viva ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-limestone",
+      "cat": "nature",
+      "valdauran": "Pièra calcària",
+      "phonetic": "Pièra kalkària",
+      "ipa": "/pjˈɛra kalkˈaria/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "",
+      "latin": "Petra Calcaria (R4 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "piera calcaria",
+          "Pièra calcària"
+        ],
+        "en-us": [
+          "pale Alpine limestone"
+        ],
+        "en-gb": [
+          "pale Alpine limestone"
+        ],
+        "en-ca": [
+          "pale Alpine limestone"
+        ],
+        "de": [
+          "der helle Alpenkalkstein",
+          "helle Alpenkalkstein"
+        ],
+        "fr": [
+          "la pierre calcaire alpine",
+          "pierre calcaire alpine"
+        ],
+        "fr-ca": [
+          "la pierre calcaire alpine",
+          "pierre calcaire alpine"
+        ],
+        "cs": [
+          "světlý alpský vápenec"
+        ],
+        "la": [
+          "lapis calcarius"
+        ]
+      },
+      "meanings": {
+        "en-us": "pale Alpine limestone",
+        "en-gb": "pale Alpine limestone",
+        "en-ca": "pale Alpine limestone",
+        "de": "der helle Alpenkalkstein",
+        "fr": "la pierre calcaire alpine",
+        "fr-ca": "la pierre calcaire alpine",
+        "cs": "světlý alpský vápenec",
+        "la": "lapis calcarius"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Pièra calcària » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"pale Alpine limestone\" (\"Pièra calcària\").",
+        "en-gb": "In everyday speech, we use \"pale Alpine limestone\" (\"Pièra calcària\").",
+        "en-ca": "In everyday conversation, we use \"pale Alpine limestone\" (\"Pièra calcària\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der helle Alpenkalkstein“ (« Pièra calcària »).",
+        "fr": "Dans la vie courante, on emploie « la pierre calcaire alpine » (« Pièra calcària »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « la pierre calcaire alpine » (« Pièra calcària »).",
+        "cs": "V každodenní řeči používáme výraz „světlý alpský vápenec“ (« Pièra calcària »).",
+        "la": "In sermone cotidiano vocabulum « lapis calcarius » (« Pièra calcària ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-granite",
+      "cat": "nature",
+      "valdauran": "Granìt",
+      "phonetic": "GraNÌT",
+      "ipa": "/ɡranˈit/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "",
+      "latin": "Granitum (R1 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "granit",
+          "Granìt"
+        ],
+        "en-us": [
+          "granite bedrock"
+        ],
+        "en-gb": [
+          "granite bedrock"
+        ],
+        "en-ca": [
+          "granite bedrock"
+        ],
+        "de": [
+          "der Granit",
+          "Granit",
+          "Granite"
+        ],
+        "fr": [
+          "le granit",
+          "granit",
+          "granits"
+        ],
+        "fr-ca": [
+          "le granit",
+          "granit",
+          "granits"
+        ],
+        "cs": [
+          "žula"
+        ],
+        "la": [
+          "saxum granitum"
+        ]
+      },
+      "meanings": {
+        "en-us": "granite bedrock",
+        "en-gb": "granite bedrock",
+        "en-ca": "granite bedrock",
+        "de": "der Granit",
+        "fr": "le granit",
+        "fr-ca": "le granit",
+        "cs": "žula",
+        "la": "saxum granitum"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Granìt » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"granite bedrock\" (\"Granìt\").",
+        "en-gb": "In everyday speech, we use \"granite bedrock\" (\"Granìt\").",
+        "en-ca": "In everyday conversation, we use \"granite bedrock\" (\"Granìt\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Granit“ (« Granìt »).",
+        "fr": "Dans la vie courante, on emploie « le granit » (« Granìt »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le granit » (« Granìt »).",
+        "cs": "V každodenní řeči používáme výraz „žula“ (« Granìt »).",
+        "la": "In sermone cotidiano vocabulum « saxum granitum » (« Granìt ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-cliff",
+      "cat": "nature",
+      "valdauran": "Cìngle",
+      "phonetic": "sìngle",
+      "ipa": "/sˈinɡle/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "Cìngles",
+      "latin": "Cingulum (R1 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "Cìngles",
+          "cingle",
+          "Cìngle"
+        ],
+        "en-us": [
+          "rocky crag",
+          "cliff spur"
+        ],
+        "en-gb": [
+          "rocky crag",
+          "cliff spur"
+        ],
+        "en-ca": [
+          "rocky crag",
+          "cliff spur"
+        ],
+        "de": [
+          "die Felswand",
+          "Felswand",
+          "Felswande",
+          "der Felssporn",
+          "Felssporn",
+          "Felssporne"
+        ],
+        "fr": [
+          "la falaise",
+          "falaise",
+          "falaises",
+          "l’éperon rocheux",
+          "éperon rocheux"
+        ],
+        "fr-ca": [
+          "la falaise",
+          "falaise",
+          "falaises",
+          "l’éperon rocheux",
+          "éperon rocheux"
+        ],
+        "cs": [
+          "skalní útes",
+          "ostroh"
+        ],
+        "la": [
+          "rupes praerupta"
+        ]
+      },
+      "meanings": {
+        "en-us": "rocky crag / cliff spur",
+        "en-gb": "rocky crag / cliff spur",
+        "en-ca": "rocky crag / cliff spur",
+        "de": "die Felswand / der Felssporn",
+        "fr": "la falaise / l’éperon rocheux",
+        "fr-ca": "la falaise / l’éperon rocheux",
+        "cs": "skalní útes / ostroh",
+        "la": "rupes praerupta"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Cìngle » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"rocky crag\" (\"Cìngle\").",
+        "en-gb": "In everyday speech, we use \"rocky crag\" (\"Cìngle\").",
+        "en-ca": "In everyday conversation, we use \"rocky crag\" (\"Cìngle\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „die Felswand“ (« Cìngle »).",
+        "fr": "Dans la vie courante, on emploie « la falaise » (« Cìngle »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « la falaise » (« Cìngle »).",
+        "cs": "V každodenní řeči používáme výraz „skalní útes“ (« Cìngle »).",
+        "la": "In sermone cotidiano vocabulum « rupes praerupta » (« Cìngle ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-ridge",
+      "cat": "nature",
+      "valdauran": "Crèsta",
+      "phonetic": "krèsta",
+      "ipa": "/krˈɛsta/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "Crèstas",
+      "latin": "Crista (R6)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "Crèstas",
+          "cresta",
+          "Crèsta"
+        ],
+        "en-us": [
+          "mountain ridge",
+          "crest",
+          "crests"
+        ],
+        "en-gb": [
+          "mountain ridge",
+          "crest",
+          "crests"
+        ],
+        "en-ca": [
+          "mountain ridge",
+          "crest",
+          "crests"
+        ],
+        "de": [
+          "der Gebirgskamm",
+          "Gebirgskamm",
+          "Gebirgskamme",
+          "Grat",
+          "Grate"
+        ],
+        "fr": [
+          "la crête montagneuse",
+          "crête montagneuse"
+        ],
+        "fr-ca": [
+          "la crête montagneuse",
+          "crête montagneuse"
+        ],
+        "cs": [
+          "horský hřeben"
+        ],
+        "la": [
+          "iugum montis"
+        ]
+      },
+      "meanings": {
+        "en-us": "mountain ridge / crest",
+        "en-gb": "mountain ridge / crest",
+        "en-ca": "mountain ridge / crest",
+        "de": "der Gebirgskamm / Grat",
+        "fr": "la crête montagneuse",
+        "fr-ca": "la crête montagneuse",
+        "cs": "horský hřeben",
+        "la": "iugum montis"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Crèsta » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"mountain ridge\" (\"Crèsta\").",
+        "en-gb": "In everyday speech, we use \"mountain ridge\" (\"Crèsta\").",
+        "en-ca": "In everyday conversation, we use \"mountain ridge\" (\"Crèsta\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Gebirgskamm“ (« Crèsta »).",
+        "fr": "Dans la vie courante, on emploie « la crête montagneuse » (« Crèsta »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « la crête montagneuse » (« Crèsta »).",
+        "cs": "V každodenní řeči používáme výraz „horský hřeben“ (« Crèsta »).",
+        "la": "In sermone cotidiano vocabulum « iugum montis » (« Crèsta ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-horizon",
+      "cat": "nature",
+      "valdauran": "Orizònt",
+      "phonetic": "OriZÒNT",
+      "ipa": "/orizˈɔnt/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "",
+      "latin": "Horizontem (R1 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "orizont",
+          "Orizònt"
+        ],
+        "en-us": [
+          "horizon",
+          "horizons"
+        ],
+        "en-gb": [
+          "horizon",
+          "horizons"
+        ],
+        "en-ca": [
+          "horizon",
+          "horizons"
+        ],
+        "de": [
+          "der Horizont",
+          "Horizont",
+          "Horizonte"
+        ],
+        "fr": [
+          "l’horizon",
+          "horizon",
+          "horizons"
+        ],
+        "fr-ca": [
+          "l’horizon",
+          "horizon",
+          "horizons"
+        ],
+        "cs": [
+          "obzor",
+          "horizont"
+        ],
+        "la": [
+          "horizon",
+          "finiens"
+        ]
+      },
+      "meanings": {
+        "en-us": "horizon",
+        "en-gb": "horizon",
+        "en-ca": "horizon",
+        "de": "der Horizont",
+        "fr": "l’horizon",
+        "fr-ca": "l’horizon",
+        "cs": "obzor / horizont",
+        "la": "horizon / finiens"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Orizònt » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"horizon\" (\"Orizònt\").",
+        "en-gb": "In everyday speech, we use \"horizon\" (\"Orizònt\").",
+        "en-ca": "In everyday conversation, we use \"horizon\" (\"Orizònt\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Horizont“ (« Orizònt »).",
+        "fr": "Dans la vie courante, on emploie « l’horizon » (« Orizònt »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « l’horizon » (« Orizònt »).",
+        "cs": "V každodenní řeči používáme výraz „obzor“ (« Orizònt »).",
+        "la": "In sermone cotidiano vocabulum « horizon » (« Orizònt ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-echo",
+      "cat": "nature",
+      "valdauran": "Ressòn",
+      "phonetic": "ReSSÒN",
+      "ipa": "/resˈɔn/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "Ressòns",
+      "latin": "Resonare (R6)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "Ressòns",
+          "resson",
+          "Ressòn"
+        ],
+        "en-us": [
+          "valley echo"
+        ],
+        "en-gb": [
+          "valley echo"
+        ],
+        "en-ca": [
+          "valley echo"
+        ],
+        "de": [
+          "das Talecho",
+          "Talecho",
+          "Talechoe",
+          "der Widerhall",
+          "Widerhall",
+          "Widerhalle"
+        ],
+        "fr": [
+          "l’écho de la vallée",
+          "écho de la vallée"
+        ],
+        "fr-ca": [
+          "l’écho de la vallée",
+          "écho de la vallée"
+        ],
+        "cs": [
+          "ozvěna v údolí"
+        ],
+        "la": [
+          "imago vocis"
+        ]
+      },
+      "meanings": {
+        "en-us": "valley echo",
+        "en-gb": "valley echo",
+        "en-ca": "valley echo",
+        "de": "das Talecho / der Widerhall",
+        "fr": "l’écho de la vallée",
+        "fr-ca": "l’écho de la vallée",
+        "cs": "ozvěna v údolí",
+        "la": "imago vocis"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Ressòn » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"valley echo\" (\"Ressòn\").",
+        "en-gb": "In everyday speech, we use \"valley echo\" (\"Ressòn\").",
+        "en-ca": "In everyday conversation, we use \"valley echo\" (\"Ressòn\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „das Talecho“ (« Ressòn »).",
+        "fr": "Dans la vie courante, on emploie « l’écho de la vallée » (« Ressòn »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « l’écho de la vallée » (« Ressòn »).",
+        "cs": "V každodenní řeči používáme výraz „ozvěna v údolí“ (« Ressòn »).",
+        "la": "In sermone cotidiano vocabulum « imago vocis » (« Ressòn ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-pebble",
+      "cat": "nature",
+      "valdauran": "Còdold",
+      "phonetic": "kòdold",
+      "ipa": "/kˈɔdold/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "Còdolds",
+      "latin": "Cotulus (R1 + R2 + R5 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "Còdolds",
+          "codold",
+          "Còdold"
+        ],
+        "en-us": [
+          "smooth river stone"
+        ],
+        "en-gb": [
+          "smooth river stone"
+        ],
+        "en-ca": [
+          "smooth river stone"
+        ],
+        "de": [
+          "der Flusskiesel",
+          "Flusskiesel",
+          "Flusskieseln"
+        ],
+        "fr": [
+          "le galet de rivière",
+          "galet de rivière"
+        ],
+        "fr-ca": [
+          "le galet de rivière",
+          "galet de rivière"
+        ],
+        "cs": [
+          "říční oblázek"
+        ],
+        "la": [
+          "calculus fluviatilis"
+        ]
+      },
+      "meanings": {
+        "en-us": "smooth river stone",
+        "en-gb": "smooth river stone",
+        "en-ca": "smooth river stone",
+        "de": "der Flusskiesel",
+        "fr": "le galet de rivière",
+        "fr-ca": "le galet de rivière",
+        "cs": "říční oblázek",
+        "la": "calculus fluviatilis"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Còdold » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"smooth river stone\" (\"Còdold\").",
+        "en-gb": "In everyday speech, we use \"smooth river stone\" (\"Còdold\").",
+        "en-ca": "In everyday conversation, we use \"smooth river stone\" (\"Còdold\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Flusskiesel“ (« Còdold »).",
+        "fr": "Dans la vie courante, on emploie « le galet de rivière » (« Còdold »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le galet de rivière » (« Còdold »).",
+        "cs": "V každodenní řeči používáme výraz „říční oblázek“ (« Còdold »).",
+        "la": "In sermone cotidiano vocabulum « calculus fluviatilis » (« Còdold ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-cave",
+      "cat": "nature",
+      "valdauran": "Bauma",
+      "phonetic": "Bauma",
+      "ipa": "/bˈawma/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "Baumas",
+      "latin": "Balma",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "Baumas",
+          "bauma",
+          "Bauma"
+        ],
+        "en-us": [
+          "sheltered rock cavern"
+        ],
+        "en-gb": [
+          "sheltered rock cavern"
+        ],
+        "en-ca": [
+          "sheltered rock cavern"
+        ],
+        "de": [
+          "die Felsenhöhle",
+          "Felsenhöhle",
+          "Felsenhöhlen",
+          "Grotte",
+          "Grotten"
+        ],
+        "fr": [
+          "la grotte",
+          "grotte",
+          "grottes",
+          "caverne",
+          "cavernes"
+        ],
+        "fr-ca": [
+          "la grotte",
+          "grotte",
+          "grottes",
+          "caverne",
+          "cavernes"
+        ],
+        "cs": [
+          "jeskyně"
+        ],
+        "la": [
+          "specus",
+          "antrum"
+        ]
+      },
+      "meanings": {
+        "en-us": "sheltered rock cavern",
+        "en-gb": "sheltered rock cavern",
+        "en-ca": "sheltered rock cavern",
+        "de": "die Felsenhöhle / Grotte",
+        "fr": "la grotte / caverne",
+        "fr-ca": "la grotte / caverne",
+        "cs": "jeskyně",
+        "la": "specus / antrum"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Bauma » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"sheltered rock cavern\" (\"Bauma\").",
+        "en-gb": "In everyday speech, we use \"sheltered rock cavern\" (\"Bauma\").",
+        "en-ca": "In everyday conversation, we use \"sheltered rock cavern\" (\"Bauma\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „die Felsenhöhle“ (« Bauma »).",
+        "fr": "Dans la vie courante, on emploie « la grotte » (« Bauma »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « la grotte » (« Bauma »).",
+        "cs": "V každodenní řeči používáme výraz „jeskyně“ (« Bauma »).",
+        "la": "In sermone cotidiano vocabulum « specus » (« Bauma ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-footpath",
+      "cat": "nature",
+      "valdauran": "Sendièr",
+      "phonetic": "SendiÈR",
+      "ipa": "/sendjˈɛr/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "Sendièrs",
+      "latin": "Semitarius (R1 + R4 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "Sendièrs",
+          "sendier",
+          "Sendièr"
+        ],
+        "en-us": [
+          "scenic mountain trail"
+        ],
+        "en-gb": [
+          "scenic mountain trail"
+        ],
+        "en-ca": [
+          "scenic mountain trail"
+        ],
+        "de": [
+          "der Wanderweg",
+          "Wanderweg",
+          "Wanderwege",
+          "Bergpfad",
+          "Bergpfade"
+        ],
+        "fr": [
+          "le sentier de randonnée",
+          "sentier de randonnée"
+        ],
+        "fr-ca": [
+          "le sentier de randonnée",
+          "sentier de randonnée"
+        ],
+        "cs": [
+          "horská stezka"
+        ],
+        "la": [
+          "callis montanus"
+        ]
+      },
+      "meanings": {
+        "en-us": "scenic mountain trail",
+        "en-gb": "scenic mountain trail",
+        "en-ca": "scenic mountain trail",
+        "de": "der Wanderweg / Bergpfad",
+        "fr": "le sentier de randonnée",
+        "fr-ca": "le sentier de randonnée",
+        "cs": "horská stezka",
+        "la": "callis montanus"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Sendièr » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"scenic mountain trail\" (\"Sendièr\").",
+        "en-gb": "In everyday speech, we use \"scenic mountain trail\" (\"Sendièr\").",
+        "en-ca": "In everyday conversation, we use \"scenic mountain trail\" (\"Sendièr\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Wanderweg“ (« Sendièr »).",
+        "fr": "Dans la vie courante, on emploie « le sentier de randonnée » (« Sendièr »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le sentier de randonnée » (« Sendièr »).",
+        "cs": "V každodenní řeči používáme výraz „horská stezka“ (« Sendièr »).",
+        "la": "In sermone cotidiano vocabulum « callis montanus » (« Sendièr ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-overlook",
+      "cat": "nature",
+      "valdauran": "Miraduor",
+      "phonetic": "Miradwor",
+      "ipa": "/mirˈadwor/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "Miraduors",
+      "latin": "Mirator (R4 + R5)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "Miraduors",
+          "miraduor",
+          "Miraduor"
+        ],
+        "en-us": [
+          "scenic valley overlook"
+        ],
+        "en-gb": [
+          "scenic valley overlook"
+        ],
+        "en-ca": [
+          "scenic valley overlook"
+        ],
+        "de": [
+          "der Aussichtspunkt",
+          "Aussichtspunkt",
+          "Aussichtspunkte"
+        ],
+        "fr": [
+          "le belvédère",
+          "belvédère",
+          "belvédères"
+        ],
+        "fr-ca": [
+          "le belvédère",
+          "belvédère",
+          "belvédères"
+        ],
+        "cs": [
+          "vyhlídka do údolí"
+        ],
+        "la": [
+          "specula prospectus"
+        ]
+      },
+      "meanings": {
+        "en-us": "scenic valley overlook",
+        "en-gb": "scenic valley overlook",
+        "en-ca": "scenic valley overlook",
+        "de": "der Aussichtspunkt",
+        "fr": "le belvédère",
+        "fr-ca": "le belvédère",
+        "cs": "vyhlídka do údolí",
+        "la": "specula prospectus"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Miraduor » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"scenic valley overlook\" (\"Miraduor\").",
+        "en-gb": "In everyday speech, we use \"scenic valley overlook\" (\"Miraduor\").",
+        "en-ca": "In everyday conversation, we use \"scenic valley overlook\" (\"Miraduor\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Aussichtspunkt“ (« Miraduor »).",
+        "fr": "Dans la vie courante, on emploie « le belvédère » (« Miraduor »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le belvédère » (« Miraduor »).",
+        "cs": "V každodenní řeči používáme výraz „vyhlídka do údolí“ (« Miraduor »).",
+        "la": "In sermone cotidiano vocabulum « specula prospectus » (« Miraduor ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-thermal-bath",
+      "cat": "nature",
+      "valdauran": "Fònt termàld",
+      "phonetic": "FÒNT teRMÀLD",
+      "ipa": "/fˈɔnt termˈald/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "",
+      "latin": "Thermalis (R1 + R2 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "font termald",
+          "Fònt termàld"
+        ],
+        "en-us": [
+          "warm mineral spring"
+        ],
+        "en-gb": [
+          "warm mineral spring"
+        ],
+        "en-ca": [
+          "warm mineral spring"
+        ],
+        "de": [
+          "die Thermalquelle",
+          "Thermalquelle",
+          "Thermalquellen"
+        ],
+        "fr": [
+          "la source thermale",
+          "source thermale"
+        ],
+        "fr-ca": [
+          "la source thermale",
+          "source thermale"
+        ],
+        "cs": [
+          "termální pramen"
+        ],
+        "la": [
+          "aquae calidae salubres"
+        ]
+      },
+      "meanings": {
+        "en-us": "warm mineral spring",
+        "en-gb": "warm mineral spring",
+        "en-ca": "warm mineral spring",
+        "de": "die Thermalquelle",
+        "fr": "la source thermale",
+        "fr-ca": "la source thermale",
+        "cs": "termální pramen",
+        "la": "aquae calidae salubres"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Fònt termàld » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"warm mineral spring\" (\"Fònt termàld\").",
+        "en-gb": "In everyday speech, we use \"warm mineral spring\" (\"Fònt termàld\").",
+        "en-ca": "In everyday conversation, we use \"warm mineral spring\" (\"Fònt termàld\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „die Thermalquelle“ (« Fònt termàld »).",
+        "fr": "Dans la vie courante, on emploie « la source thermale » (« Fònt termàld »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « la source thermale » (« Fònt termàld »).",
+        "cs": "V každodenní řeči používáme výraz „termální pramen“ (« Fònt termàld »).",
+        "la": "In sermone cotidiano vocabulum « aquae calidae salubres » (« Fònt termàld ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-orchard",
+      "cat": "nature",
+      "valdauran": "Verdzièr de pomèrs",
+      "phonetic": "VerdziÈR de poMÈRS",
+      "ipa": "/verdzjˈɛr dˈe pomˈɛrs/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "",
+      "latin": "Viridarium Pomorum (R4 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "verdzier de pomers",
+          "Verdzièr de pomèrs"
+        ],
+        "en-us": [
+          "terraced apple orchard"
+        ],
+        "en-gb": [
+          "terraced apple orchard"
+        ],
+        "en-ca": [
+          "terraced apple orchard"
+        ],
+        "de": [
+          "der Apfelgarten",
+          "Apfelgarten",
+          "Apfelgartene",
+          "Obstgarten",
+          "Obstgartene"
+        ],
+        "fr": [
+          "le verger de pommiers",
+          "verger de pommiers"
+        ],
+        "fr-ca": [
+          "le verger de pommiers",
+          "verger de pommiers"
+        ],
+        "cs": [
+          "jabloňový sad"
+        ],
+        "la": [
+          "pomarium, pomarii"
+        ]
+      },
+      "meanings": {
+        "en-us": "terraced apple orchard",
+        "en-gb": "terraced apple orchard",
+        "en-ca": "terraced apple orchard",
+        "de": "der Apfelgarten / Obstgarten",
+        "fr": "le verger de pommiers",
+        "fr-ca": "le verger de pommiers",
+        "cs": "jabloňový sad",
+        "la": "pomarium, pomarii (n.)"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Verdzièr de pomèrs » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"terraced apple orchard\" (\"Verdzièr de pomèrs\").",
+        "en-gb": "In everyday speech, we use \"terraced apple orchard\" (\"Verdzièr de pomèrs\").",
+        "en-ca": "In everyday conversation, we use \"terraced apple orchard\" (\"Verdzièr de pomèrs\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Apfelgarten“ (« Verdzièr de pomèrs »).",
+        "fr": "Dans la vie courante, on emploie « le verger de pommiers » (« Verdzièr de pomèrs »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le verger de pommiers » (« Verdzièr de pomèrs »).",
+        "cs": "V každodenní řeči používáme výraz „jabloňový sad“ (« Verdzièr de pomèrs »).",
+        "la": "In sermone cotidiano vocabulum « pomarium, pomarii (n.) » (« Verdzièr de pomèrs ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-sunrise",
+      "cat": "nature",
+      "valdauran": "Alba dauràda",
+      "phonetic": "Alba dauràda",
+      "ipa": "/ˈalba dawrˈada/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "",
+      "latin": "Alba Deaurata (R5 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "alba daurada",
+          "Alba dauràda"
+        ],
+        "en-us": [
+          "golden Alpine sunrise"
+        ],
+        "en-gb": [
+          "golden Alpine sunrise"
+        ],
+        "en-ca": [
+          "golden Alpine sunrise"
+        ],
+        "de": [
+          "der goldene Sonnenaufgang",
+          "goldene Sonnenaufgang"
+        ],
+        "fr": [
+          "l’aube dorée",
+          "aube dorée"
+        ],
+        "fr-ca": [
+          "l’aube dorée",
+          "aube dorée"
+        ],
+        "cs": [
+          "zlatý úsvit"
+        ],
+        "la": [
+          "aurora aurea"
+        ]
+      },
+      "meanings": {
+        "en-us": "golden Alpine sunrise",
+        "en-gb": "golden Alpine sunrise",
+        "en-ca": "golden Alpine sunrise",
+        "de": "der goldene Sonnenaufgang",
+        "fr": "l’aube dorée",
+        "fr-ca": "l’aube dorée",
+        "cs": "zlatý úsvit",
+        "la": "aurora aurea"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Alba dauràda » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"golden Alpine sunrise\" (\"Alba dauràda\").",
+        "en-gb": "In everyday speech, we use \"golden Alpine sunrise\" (\"Alba dauràda\").",
+        "en-ca": "In everyday conversation, we use \"golden Alpine sunrise\" (\"Alba dauràda\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der goldene Sonnenaufgang“ (« Alba dauràda »).",
+        "fr": "Dans la vie courante, on emploie « l’aube dorée » (« Alba dauràda »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « l’aube dorée » (« Alba dauràda »).",
+        "cs": "V každodenní řeči používáme výraz „zlatý úsvit“ (« Alba dauràda »).",
+        "la": "In sermone cotidiano vocabulum « aurora aurea » (« Alba dauràda ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-alpenglow",
+      "cat": "nature",
+      "valdauran": "Clarùor dels cims",
+      "phonetic": "klarùor dels sims",
+      "ipa": "/klarˈuor dˈels sˈims/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "",
+      "latin": "Clarorem (R1 + R4 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "claruor dels cims",
+          "Clarùor dels cims"
+        ],
+        "en-us": [
+          "evening alpenglow on the peaks"
+        ],
+        "en-gb": [
+          "evening alpenglow on the peaks"
+        ],
+        "en-ca": [
+          "evening alpenglow on the peaks"
+        ],
+        "de": [
+          "das Alpenglühen",
+          "Alpenglühen",
+          "Alpenglühene"
+        ],
+        "fr": [
+          "la lueur rose des sommets",
+          "lueur rose des sommets"
+        ],
+        "fr-ca": [
+          "la lueur rose des sommets",
+          "lueur rose des sommets"
+        ],
+        "cs": [
+          "červánky na vrcholcích"
+        ],
+        "la": [
+          "rubor vespertinus iugorum"
+        ]
+      },
+      "meanings": {
+        "en-us": "evening alpenglow on the peaks",
+        "en-gb": "evening alpenglow on the peaks",
+        "en-ca": "evening alpenglow on the peaks",
+        "de": "das Alpenglühen",
+        "fr": "la lueur rose des sommets",
+        "fr-ca": "la lueur rose des sommets",
+        "cs": "červánky na vrcholcích",
+        "la": "rubor vespertinus iugorum"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Clarùor dels cims » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"evening alpenglow on the peaks\" (\"Clarùor dels cims\").",
+        "en-gb": "In everyday speech, we use \"evening alpenglow on the peaks\" (\"Clarùor dels cims\").",
+        "en-ca": "In everyday conversation, we use \"evening alpenglow on the peaks\" (\"Clarùor dels cims\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „das Alpenglühen“ (« Clarùor dels cims »).",
+        "fr": "Dans la vie courante, on emploie « la lueur rose des sommets » (« Clarùor dels cims »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « la lueur rose des sommets » (« Clarùor dels cims »).",
+        "cs": "V každodenní řeči používáme výraz „červánky na vrcholcích“ (« Clarùor dels cims »).",
+        "la": "In sermone cotidiano vocabulum « rubor vespertinus iugorum » (« Clarùor dels cims ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-mist",
+      "cat": "nature",
+      "valdauran": "Boira",
+      "phonetic": "Boira",
+      "ipa": "/boˈira/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "Boiras",
+      "latin": "Borea",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "Boiras",
+          "boira",
+          "Boira"
+        ],
+        "en-us": [
+          "morning valley mist"
+        ],
+        "en-gb": [
+          "morning valley mist"
+        ],
+        "en-ca": [
+          "morning valley mist"
+        ],
+        "de": [
+          "der Morgennebel",
+          "Morgennebel",
+          "Morgennebeln"
+        ],
+        "fr": [
+          "la brume matinale",
+          "brume matinale"
+        ],
+        "fr-ca": [
+          "la brume matinale",
+          "brume matinale"
+        ],
+        "cs": [
+          "ranní mlha v údolí"
+        ],
+        "la": [
+          "nebula matutina"
+        ]
+      },
+      "meanings": {
+        "en-us": "morning valley mist",
+        "en-gb": "morning valley mist",
+        "en-ca": "morning valley mist",
+        "de": "der Morgennebel",
+        "fr": "la brume matinale",
+        "fr-ca": "la brume matinale",
+        "cs": "ranní mlha v údolí",
+        "la": "nebula matutina"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Boira » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"morning valley mist\" (\"Boira\").",
+        "en-gb": "In everyday speech, we use \"morning valley mist\" (\"Boira\").",
+        "en-ca": "In everyday conversation, we use \"morning valley mist\" (\"Boira\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Morgennebel“ (« Boira »).",
+        "fr": "Dans la vie courante, on emploie « la brume matinale » (« Boira »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « la brume matinale » (« Boira »).",
+        "cs": "V každodenní řeči používáme výraz „ranní mlha v údolí“ (« Boira »).",
+        "la": "In sermone cotidiano vocabulum « nebula matutina » (« Boira ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-frost",
+      "cat": "nature",
+      "valdauran": "Dzelàda blanca",
+      "phonetic": "Dzelàda blanka",
+      "ipa": "/dzelˈada blˈanka/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "",
+      "latin": "Gelata Alba (R5 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "dzelada blanca",
+          "Dzelàda blanca"
+        ],
+        "en-us": [
+          "hoarfrost",
+          "hoarfrosts",
+          "morning frost"
+        ],
+        "en-gb": [
+          "hoarfrost",
+          "hoarfrosts",
+          "morning frost"
+        ],
+        "en-ca": [
+          "hoarfrost",
+          "hoarfrosts",
+          "morning frost"
+        ],
+        "de": [
+          "der Raureif",
+          "Raureif",
+          "Raureife",
+          "Morgenfrost",
+          "Morgenfroste"
+        ],
+        "fr": [
+          "le givre blanc",
+          "givre blanc"
+        ],
+        "fr-ca": [
+          "le givre blanc",
+          "givre blanc"
+        ],
+        "cs": [
+          "jinovatka",
+          "mrazík"
+        ],
+        "la": [
+          "pruina candida"
+        ]
+      },
+      "meanings": {
+        "en-us": "hoarfrost / morning frost",
+        "en-gb": "hoarfrost / morning frost",
+        "en-ca": "hoarfrost / morning frost",
+        "de": "der Raureif / Morgenfrost",
+        "fr": "le givre blanc",
+        "fr-ca": "le givre blanc",
+        "cs": "jinovatka / mrazík",
+        "la": "pruina candida"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Dzelàda blanca » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"hoarfrost\" (\"Dzelàda blanca\").",
+        "en-gb": "In everyday speech, we use \"hoarfrost\" (\"Dzelàda blanca\").",
+        "en-ca": "In everyday conversation, we use \"hoarfrost\" (\"Dzelàda blanca\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Raureif“ (« Dzelàda blanca »).",
+        "fr": "Dans la vie courante, on emploie « le givre blanc » (« Dzelàda blanca »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le givre blanc » (« Dzelàda blanca »).",
+        "cs": "V každodenní řeči používáme výraz „jinovatka“ (« Dzelàda blanca »).",
+        "la": "In sermone cotidiano vocabulum « pruina candida » (« Dzelàda blanca ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-snowflake",
+      "cat": "nature",
+      "valdauran": "Flòc de nèu",
+      "phonetic": "FLÒC de nèu",
+      "ipa": "/flˈɔk dˈe nˈɛw/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "",
+      "latin": "Floccus Nivis (R1 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "floc de neu",
+          "Flòc de nèu"
+        ],
+        "en-us": [
+          "snowflake",
+          "snowflakes"
+        ],
+        "en-gb": [
+          "snowflake",
+          "snowflakes"
+        ],
+        "en-ca": [
+          "snowflake",
+          "snowflakes"
+        ],
+        "de": [
+          "die Schneeflocke",
+          "Schneeflocke",
+          "Schneeflocken"
+        ],
+        "fr": [
+          "le flocon de neige",
+          "flocon de neige"
+        ],
+        "fr-ca": [
+          "le flocon de neige",
+          "flocon de neige"
+        ],
+        "cs": [
+          "sněhová vločka"
+        ],
+        "la": [
+          "floccus nivis"
+        ]
+      },
+      "meanings": {
+        "en-us": "snowflake",
+        "en-gb": "snowflake",
+        "en-ca": "snowflake",
+        "de": "die Schneeflocke",
+        "fr": "le flocon de neige",
+        "fr-ca": "le flocon de neige",
+        "cs": "sněhová vločka",
+        "la": "floccus nivis"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Flòc de nèu » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"snowflake\" (\"Flòc de nèu\").",
+        "en-gb": "In everyday speech, we use \"snowflake\" (\"Flòc de nèu\").",
+        "en-ca": "In everyday conversation, we use \"snowflake\" (\"Flòc de nèu\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „die Schneeflocke“ (« Flòc de nèu »).",
+        "fr": "Dans la vie courante, on emploie « le flocon de neige » (« Flòc de nèu »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le flocon de neige » (« Flòc de nèu »).",
+        "cs": "V každodenní řeči používáme výraz „sněhová vločka“ (« Flòc de nèu »).",
+        "la": "In sermone cotidiano vocabulum « floccus nivis » (« Flòc de nèu ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-breeze",
+      "cat": "nature",
+      "valdauran": "Brìza frèsca",
+      "phonetic": "Brìza frèska",
+      "ipa": "/brˈiza frˈɛska/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "",
+      "latin": "Aura Frigida (R6)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "briza fresca",
+          "Brìza frèsca"
+        ],
+        "en-us": [
+          "fresh mountain breeze"
+        ],
+        "en-gb": [
+          "fresh mountain breeze"
+        ],
+        "en-ca": [
+          "fresh mountain breeze"
+        ],
+        "de": [
+          "die frische Bergbrise",
+          "frische Bergbrise"
+        ],
+        "fr": [
+          "la brise fraîche des montagnes",
+          "brise fraîche des montagnes"
+        ],
+        "fr-ca": [
+          "la brise fraîche des montagnes",
+          "brise fraîche des montagnes"
+        ],
+        "cs": [
+          "svěží horský vánek"
+        ],
+        "la": [
+          "aura montana lenis"
+        ]
+      },
+      "meanings": {
+        "en-us": "fresh mountain breeze",
+        "en-gb": "fresh mountain breeze",
+        "en-ca": "fresh mountain breeze",
+        "de": "die frische Bergbrise",
+        "fr": "la brise fraîche des montagnes",
+        "fr-ca": "la brise fraîche des montagnes",
+        "cs": "svěží horský vánek",
+        "la": "aura montana lenis"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Brìza frèsca » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"fresh mountain breeze\" (\"Brìza frèsca\").",
+        "en-gb": "In everyday speech, we use \"fresh mountain breeze\" (\"Brìza frèsca\").",
+        "en-ca": "In everyday conversation, we use \"fresh mountain breeze\" (\"Brìza frèsca\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „die frische Bergbrise“ (« Brìza frèsca »).",
+        "fr": "Dans la vie courante, on emploie « la brise fraîche des montagnes » (« Brìza frèsca »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « la brise fraîche des montagnes » (« Brìza frèsca »).",
+        "cs": "V každodenní řeči používáme výraz „svěží horský vánek“ (« Brìza frèsca »).",
+        "la": "In sermone cotidiano vocabulum « aura montana lenis » (« Brìza frèsca ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-rainbow",
+      "cat": "nature",
+      "valdauran": "Arc de Sant Martìn",
+      "phonetic": "Arc de Sant MaRTÌN",
+      "ipa": "/ˈark dˈe sˈant martˈin/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "",
+      "latin": "Arcus Caelestis (R6)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "arc de sant martin",
+          "Arc de Sant Martìn"
+        ],
+        "en-us": [
+          "rainbow across the valley"
+        ],
+        "en-gb": [
+          "rainbow across the valley"
+        ],
+        "en-ca": [
+          "rainbow across the valley"
+        ],
+        "de": [
+          "der Regenbogen",
+          "Regenbogen",
+          "Regenbogene"
+        ],
+        "fr": [
+          "l’arc-en-ciel",
+          "arc-en-ciel",
+          "arc-en-ciels"
+        ],
+        "fr-ca": [
+          "l’arc-en-ciel",
+          "arc-en-ciel",
+          "arc-en-ciels"
+        ],
+        "cs": [
+          "duha nad údolím"
+        ],
+        "la": [
+          "arcus caelestis"
+        ]
+      },
+      "meanings": {
+        "en-us": "rainbow across the valley",
+        "en-gb": "rainbow across the valley",
+        "en-ca": "rainbow across the valley",
+        "de": "der Regenbogen",
+        "fr": "l’arc-en-ciel",
+        "fr-ca": "l’arc-en-ciel",
+        "cs": "duha nad údolím",
+        "la": "arcus caelestis"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Arc de Sant Martìn » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"rainbow across the valley\" (\"Arc de Sant Martìn\").",
+        "en-gb": "In everyday speech, we use \"rainbow across the valley\" (\"Arc de Sant Martìn\").",
+        "en-ca": "In everyday conversation, we use \"rainbow across the valley\" (\"Arc de Sant Martìn\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Regenbogen“ (« Arc de Sant Martìn »).",
+        "fr": "Dans la vie courante, on emploie « l’arc-en-ciel » (« Arc de Sant Martìn »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « l’arc-en-ciel » (« Arc de Sant Martìn »).",
+        "cs": "V každodenní řeči používáme výraz „duha nad údolím“ (« Arc de Sant Martìn »).",
+        "la": "In sermone cotidiano vocabulum « arcus caelestis » (« Arc de Sant Martìn ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-constellation",
+      "cat": "nature",
+      "valdauran": "Constellaciòn",
+      "phonetic": "konstellasiÒN",
+      "ipa": "/konstellasiˈɔn/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "Constellaciòns",
+      "latin": "Constellatio (R6)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "Constellaciòns",
+          "constellacion",
+          "Constellaciòn"
+        ],
+        "en-us": [
+          "starry constellation"
+        ],
+        "en-gb": [
+          "starry constellation"
+        ],
+        "en-ca": [
+          "starry constellation"
+        ],
+        "de": [
+          "das Sternbild",
+          "Sternbild",
+          "Sternbilde"
+        ],
+        "fr": [
+          "la constellation",
+          "constellation",
+          "constellations"
+        ],
+        "fr-ca": [
+          "la constellation",
+          "constellation",
+          "constellations"
+        ],
+        "cs": [
+          "souhvězdí"
+        ],
+        "la": [
+          "sidus, sideris"
+        ]
+      },
+      "meanings": {
+        "en-us": "starry constellation",
+        "en-gb": "starry constellation",
+        "en-ca": "starry constellation",
+        "de": "das Sternbild",
+        "fr": "la constellation",
+        "fr-ca": "la constellation",
+        "cs": "souhvězdí",
+        "la": "sidus, sideris (n.)"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Constellaciòn » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"starry constellation\" (\"Constellaciòn\").",
+        "en-gb": "In everyday speech, we use \"starry constellation\" (\"Constellaciòn\").",
+        "en-ca": "In everyday conversation, we use \"starry constellation\" (\"Constellaciòn\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „das Sternbild“ (« Constellaciòn »).",
+        "fr": "Dans la vie courante, on emploie « la constellation » (« Constellaciòn »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « la constellation » (« Constellaciòn »).",
+        "cs": "V každodenní řeči používáme výraz „souhvězdí“ (« Constellaciòn »).",
+        "la": "In sermone cotidiano vocabulum « sidus, sideris (n.) » (« Constellaciòn ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-moonlight",
+      "cat": "nature",
+      "valdauran": "Clàr de luna",
+      "phonetic": "KLÀR de luna",
+      "ipa": "/klˈar dˈe lˈuna/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "",
+      "latin": "Clarum Lunae (R6)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "clar de luna",
+          "Clàr de luna"
+        ],
+        "en-us": [
+          "moonlight",
+          "moonlights"
+        ],
+        "en-gb": [
+          "moonlight",
+          "moonlights"
+        ],
+        "en-ca": [
+          "moonlight",
+          "moonlights"
+        ],
+        "de": [
+          "das Mondlicht",
+          "Mondlicht",
+          "Mondlichte",
+          "der Mondschein",
+          "Mondschein",
+          "Mondscheine"
+        ],
+        "fr": [
+          "le clair de lune",
+          "clair de lune"
+        ],
+        "fr-ca": [
+          "le clair de lune",
+          "clair de lune"
+        ],
+        "cs": [
+          "měsíční svit"
+        ],
+        "la": [
+          "lumen lunae"
+        ]
+      },
+      "meanings": {
+        "en-us": "moonlight",
+        "en-gb": "moonlight",
+        "en-ca": "moonlight",
+        "de": "das Mondlicht / der Mondschein",
+        "fr": "le clair de lune",
+        "fr-ca": "le clair de lune",
+        "cs": "měsíční svit",
+        "la": "lumen lunae"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Clàr de luna » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"moonlight\" (\"Clàr de luna\").",
+        "en-gb": "In everyday speech, we use \"moonlight\" (\"Clàr de luna\").",
+        "en-ca": "In everyday conversation, we use \"moonlight\" (\"Clàr de luna\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „das Mondlicht“ (« Clàr de luna »).",
+        "fr": "Dans la vie courante, on emploie « le clair de lune » (« Clàr de luna »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le clair de lune » (« Clàr de luna »).",
+        "cs": "V každodenní řeči používáme výraz „měsíční svit“ (« Clàr de luna »).",
+        "la": "In sermone cotidiano vocabulum « lumen lunae » (« Clàr de luna ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-dew",
+      "cat": "nature",
+      "valdauran": "Rosàda",
+      "phonetic": "Rosàda",
+      "ipa": "/rosˈada/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "Rosàdas",
+      "latin": "Rosata (R5 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "Rosàdas",
+          "rosada",
+          "Rosàda"
+        ],
+        "en-us": [
+          "morning dew"
+        ],
+        "en-gb": [
+          "morning dew"
+        ],
+        "en-ca": [
+          "morning dew"
+        ],
+        "de": [
+          "der Morgentau",
+          "Morgentau",
+          "Morgentaue"
+        ],
+        "fr": [
+          "la rosée du matin",
+          "rosée du matin"
+        ],
+        "fr-ca": [
+          "la rosée du matin",
+          "rosée du matin"
+        ],
+        "cs": [
+          "ranní rosa"
+        ],
+        "la": [
+          "ros matutinus"
+        ]
+      },
+      "meanings": {
+        "en-us": "morning dew",
+        "en-gb": "morning dew",
+        "en-ca": "morning dew",
+        "de": "der Morgentau",
+        "fr": "la rosée du matin",
+        "fr-ca": "la rosée du matin",
+        "cs": "ranní rosa",
+        "la": "ros matutinus"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Rosàda » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"morning dew\" (\"Rosàda\").",
+        "en-gb": "In everyday speech, we use \"morning dew\" (\"Rosàda\").",
+        "en-ca": "In everyday conversation, we use \"morning dew\" (\"Rosàda\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Morgentau“ (« Rosàda »).",
+        "fr": "Dans la vie courante, on emploie « la rosée du matin » (« Rosàda »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « la rosée du matin » (« Rosàda »).",
+        "cs": "V každodenní řeči používáme výraz „ranní rosa“ (« Rosàda »).",
+        "la": "In sermone cotidiano vocabulum « ros matutinus » (« Rosàda ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-larch-tree",
+      "cat": "nature",
+      "valdauran": "Mèlze",
+      "phonetic": "Mèlze",
+      "ipa": "/mˈɛlze/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "Mèlzes",
+      "latin": "Laricem (R1 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "Mèlzes",
+          "melze",
+          "Mèlze"
+        ],
+        "en-us": [
+          "golden Alpine larch tree"
+        ],
+        "en-gb": [
+          "golden Alpine larch tree"
+        ],
+        "en-ca": [
+          "golden Alpine larch tree"
+        ],
+        "de": [
+          "die Alpenlärche",
+          "Alpenlärche",
+          "Alpenlärchen"
+        ],
+        "fr": [
+          "le mélèze alpin",
+          "mélèze alpin"
+        ],
+        "fr-ca": [
+          "le mélèze alpin",
+          "mélèze alpin"
+        ],
+        "cs": [
+          "modřín opadavý"
+        ],
+        "la": [
+          "larix, laricis"
+        ]
+      },
+      "meanings": {
+        "en-us": "golden Alpine larch tree",
+        "en-gb": "golden Alpine larch tree",
+        "en-ca": "golden Alpine larch tree",
+        "de": "die Alpenlärche",
+        "fr": "le mélèze alpin",
+        "fr-ca": "le mélèze alpin",
+        "cs": "modřín opadavý",
+        "la": "larix, laricis (f.)"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Mèlze » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"golden Alpine larch tree\" (\"Mèlze\").",
+        "en-gb": "In everyday speech, we use \"golden Alpine larch tree\" (\"Mèlze\").",
+        "en-ca": "In everyday conversation, we use \"golden Alpine larch tree\" (\"Mèlze\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „die Alpenlärche“ (« Mèlze »).",
+        "fr": "Dans la vie courante, on emploie « le mélèze alpin » (« Mèlze »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le mélèze alpin » (« Mèlze »).",
+        "cs": "V každodenní řeči používáme výraz „modřín opadavý“ (« Mèlze »).",
+        "la": "In sermone cotidiano vocabulum « larix, laricis (f.) » (« Mèlze ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-birch-tree",
+      "cat": "nature",
+      "valdauran": "Bedòld",
+      "phonetic": "BeDÒLD",
+      "ipa": "/bedˈɔld/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "Bedòlds",
+      "latin": "Betulla (R2 + R5 + R6)",
+      "regionalNote": "Latin Betulla -> Bedòld via Rule 5 (-t- -> -d-) and Rule 2 (-ll- -> -ld).",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "Bedòlds",
+          "bedold",
+          "Bedòld"
+        ],
+        "en-us": [
+          "silver birch tree"
+        ],
+        "en-gb": [
+          "silver birch tree"
+        ],
+        "en-ca": [
+          "silver birch tree"
+        ],
+        "de": [
+          "die Weißbirke",
+          "Weißbirke",
+          "Weißbirken",
+          "Birke",
+          "Birken"
+        ],
+        "fr": [
+          "le bouleau blanc",
+          "bouleau blanc"
+        ],
+        "fr-ca": [
+          "le bouleau blanc",
+          "bouleau blanc"
+        ],
+        "cs": [
+          "bříza bělokorá"
+        ],
+        "la": [
+          "betulla alba"
+        ]
+      },
+      "meanings": {
+        "en-us": "silver birch tree",
+        "en-gb": "silver birch tree",
+        "en-ca": "silver birch tree",
+        "de": "die Weißbirke / Birke",
+        "fr": "le bouleau blanc",
+        "fr-ca": "le bouleau blanc",
+        "cs": "bříza bělokorá",
+        "la": "betulla alba"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Bedòld » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"silver birch tree\" (\"Bedòld\").",
+        "en-gb": "In everyday speech, we use \"silver birch tree\" (\"Bedòld\").",
+        "en-ca": "In everyday conversation, we use \"silver birch tree\" (\"Bedòld\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „die Weißbirke“ (« Bedòld »).",
+        "fr": "Dans la vie courante, on emploie « le bouleau blanc » (« Bedòld »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le bouleau blanc » (« Bedòld »).",
+        "cs": "V každodenní řeči používáme výraz „bříza bělokorá“ (« Bedòld »).",
+        "la": "In sermone cotidiano vocabulum « betulla alba » (« Bedòld ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-edelweiss",
+      "cat": "nature",
+      "valdauran": "Flùor de nèu",
+      "phonetic": "Flùor de nèu",
+      "ipa": "/flˈuor dˈe nˈɛw/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "",
+      "latin": "Florem Nivis (R1 + R4 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "fluor de neu",
+          "Flùor de nèu"
+        ],
+        "en-us": [
+          "Alpine edelweiss blossom"
+        ],
+        "en-gb": [
+          "Alpine edelweiss blossom"
+        ],
+        "en-ca": [
+          "Alpine edelweiss blossom"
+        ],
+        "de": [
+          "das Edelweiß",
+          "Edelweiß",
+          "Edelweiße"
+        ],
+        "fr": [
+          "l’edelweiss",
+          "edelweiss",
+          "étoile des glaciers"
+        ],
+        "fr-ca": [
+          "l’edelweiss",
+          "edelweiss",
+          "étoile des glaciers"
+        ],
+        "cs": [
+          "protěž alpská"
+        ],
+        "la": [
+          "flos nivalis Alpinus"
+        ]
+      },
+      "meanings": {
+        "en-us": "Alpine edelweiss blossom",
+        "en-gb": "Alpine edelweiss blossom",
+        "en-ca": "Alpine edelweiss blossom",
+        "de": "das Edelweiß",
+        "fr": "l’edelweiss / étoile des glaciers",
+        "fr-ca": "l’edelweiss / étoile des glaciers",
+        "cs": "protěž alpská",
+        "la": "flos nivalis Alpinus"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Flùor de nèu » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"Alpine edelweiss blossom\" (\"Flùor de nèu\").",
+        "en-gb": "In everyday speech, we use \"Alpine edelweiss blossom\" (\"Flùor de nèu\").",
+        "en-ca": "In everyday conversation, we use \"Alpine edelweiss blossom\" (\"Flùor de nèu\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „das Edelweiß“ (« Flùor de nèu »).",
+        "fr": "Dans la vie courante, on emploie « l’edelweiss » (« Flùor de nèu »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « l’edelweiss » (« Flùor de nèu »).",
+        "cs": "V každodenní řeči používáme výraz „protěž alpská“ (« Flùor de nèu »).",
+        "la": "In sermone cotidiano vocabulum « flos nivalis Alpinus » (« Flùor de nèu ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-gentian",
+      "cat": "nature",
+      "valdauran": "Dzenciàna blava",
+      "phonetic": "Dzensiàna blava",
+      "ipa": "/dzensiˈana blˈava/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "",
+      "latin": "Gentiana (R6)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "dzenciana blava",
+          "Dzenciàna blava"
+        ],
+        "en-us": [
+          "azure Alpine gentian flower"
+        ],
+        "en-gb": [
+          "azure Alpine gentian flower"
+        ],
+        "en-ca": [
+          "azure Alpine gentian flower"
+        ],
+        "de": [
+          "der blaue Enzian",
+          "blaue Enzian"
+        ],
+        "fr": [
+          "la gentiane bleue",
+          "gentiane bleue"
+        ],
+        "fr-ca": [
+          "la gentiane bleue",
+          "gentiane bleue"
+        ],
+        "cs": [
+          "hořec jarní"
+        ],
+        "la": [
+          "gentiana caerulea"
+        ]
+      },
+      "meanings": {
+        "en-us": "azure Alpine gentian flower",
+        "en-gb": "azure Alpine gentian flower",
+        "en-ca": "azure Alpine gentian flower",
+        "de": "der blaue Enzian",
+        "fr": "la gentiane bleue",
+        "fr-ca": "la gentiane bleue",
+        "cs": "hořec jarní",
+        "la": "gentiana caerulea"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Dzenciàna blava » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"azure Alpine gentian flower\" (\"Dzenciàna blava\").",
+        "en-gb": "In everyday speech, we use \"azure Alpine gentian flower\" (\"Dzenciàna blava\").",
+        "en-ca": "In everyday conversation, we use \"azure Alpine gentian flower\" (\"Dzenciàna blava\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der blaue Enzian“ (« Dzenciàna blava »).",
+        "fr": "Dans la vie courante, on emploie « la gentiane bleue » (« Dzenciàna blava »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « la gentiane bleue » (« Dzenciàna blava »).",
+        "cs": "V každodenní řeči používáme výraz „hořec jarní“ (« Dzenciàna blava »).",
+        "la": "In sermone cotidiano vocabulum « gentiana caerulea » (« Dzenciàna blava ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-chestnut",
+      "cat": "nature",
+      "valdauran": "Castànha",
+      "phonetic": "kastànya",
+      "ipa": "/kastˈaɲa/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "Castànhas",
+      "latin": "Castanea (R6)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "Castànhas",
+          "castanha",
+          "Castànha"
+        ],
+        "en-us": [
+          "roasted sweet chestnut"
+        ],
+        "en-gb": [
+          "roasted sweet chestnut"
+        ],
+        "en-ca": [
+          "roasted sweet chestnut"
+        ],
+        "de": [
+          "die Esskastanie",
+          "Esskastanie",
+          "Esskastanien",
+          "Marone",
+          "Maronen"
+        ],
+        "fr": [
+          "la châtaigne",
+          "châtaigne",
+          "châtaignes",
+          "le marron chaud",
+          "marron chaud"
+        ],
+        "fr-ca": [
+          "la châtaigne",
+          "châtaigne",
+          "châtaignes",
+          "le marron chaud",
+          "marron chaud"
+        ],
+        "cs": [
+          "jedlý kaštan"
+        ],
+        "la": [
+          "castanea tosta"
+        ]
+      },
+      "meanings": {
+        "en-us": "roasted sweet chestnut",
+        "en-gb": "roasted sweet chestnut",
+        "en-ca": "roasted sweet chestnut",
+        "de": "die Esskastanie / Marone",
+        "fr": "la châtaigne / le marron chaud",
+        "fr-ca": "la châtaigne / le marron chaud",
+        "cs": "jedlý kaštan",
+        "la": "castanea tosta"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Castànha » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"roasted sweet chestnut\" (\"Castànha\").",
+        "en-gb": "In everyday speech, we use \"roasted sweet chestnut\" (\"Castànha\").",
+        "en-ca": "In everyday conversation, we use \"roasted sweet chestnut\" (\"Castànha\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „die Esskastanie“ (« Castànha »).",
+        "fr": "Dans la vie courante, on emploie « la châtaigne » (« Castànha »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « la châtaigne » (« Castànha »).",
+        "cs": "V každodenní řeči používáme výraz „jedlý kaštan“ (« Castànha »).",
+        "la": "In sermone cotidiano vocabulum « castanea tosta » (« Castànha ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-rosemary",
+      "cat": "nature",
+      "valdauran": "Romanìn",
+      "phonetic": "RomaNÌN",
+      "ipa": "/romanˈin/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "Romanìns",
+      "latin": "Rosmarinus (R1 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "Romanìns",
+          "romanin",
+          "Romanìn"
+        ],
+        "en-us": [
+          "rosemary herb"
+        ],
+        "en-gb": [
+          "rosemary herb"
+        ],
+        "en-ca": [
+          "rosemary herb"
+        ],
+        "de": [
+          "der Rosmarin",
+          "Rosmarin",
+          "Rosmarine"
+        ],
+        "fr": [
+          "le romarin",
+          "romarin",
+          "romarins"
+        ],
+        "fr-ca": [
+          "le romarin",
+          "romarin",
+          "romarins"
+        ],
+        "cs": [
+          "rozmarýn"
+        ],
+        "la": [
+          "ros marinus"
+        ]
+      },
+      "meanings": {
+        "en-us": "rosemary herb",
+        "en-gb": "rosemary herb",
+        "en-ca": "rosemary herb",
+        "de": "der Rosmarin",
+        "fr": "le romarin",
+        "fr-ca": "le romarin",
+        "cs": "rozmarýn",
+        "la": "ros marinus"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Romanìn » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"rosemary herb\" (\"Romanìn\").",
+        "en-gb": "In everyday speech, we use \"rosemary herb\" (\"Romanìn\").",
+        "en-ca": "In everyday conversation, we use \"rosemary herb\" (\"Romanìn\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Rosmarin“ (« Romanìn »).",
+        "fr": "Dans la vie courante, on emploie « le romarin » (« Romanìn »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le romarin » (« Romanìn »).",
+        "cs": "V každodenní řeči používáme výraz „rozmarýn“ (« Romanìn »).",
+        "la": "In sermone cotidiano vocabulum « ros marinus » (« Romanìn ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-thyme",
+      "cat": "nature",
+      "valdauran": "Farigòla",
+      "phonetic": "Farigòla",
+      "ipa": "/fariɡˈɔla/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "Farigòlas",
+      "latin": "Thymum (R6)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "Farigòlas",
+          "farigola",
+          "Farigòla"
+        ],
+        "en-us": [
+          "wild mountain thyme"
+        ],
+        "en-gb": [
+          "wild mountain thyme"
+        ],
+        "en-ca": [
+          "wild mountain thyme"
+        ],
+        "de": [
+          "der Bergthymian",
+          "Bergthymian",
+          "Bergthymiane"
+        ],
+        "fr": [
+          "le thym sauvage",
+          "thym sauvage"
+        ],
+        "fr-ca": [
+          "le thym sauvage",
+          "thym sauvage"
+        ],
+        "cs": [
+          "mateřídouška",
+          "tymián"
+        ],
+        "la": [
+          "thymum montanum"
+        ]
+      },
+      "meanings": {
+        "en-us": "wild mountain thyme",
+        "en-gb": "wild mountain thyme",
+        "en-ca": "wild mountain thyme",
+        "de": "der Bergthymian",
+        "fr": "le thym sauvage",
+        "fr-ca": "le thym sauvage",
+        "cs": "mateřídouška / tymián",
+        "la": "thymum montanum"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Farigòla » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"wild mountain thyme\" (\"Farigòla\").",
+        "en-gb": "In everyday speech, we use \"wild mountain thyme\" (\"Farigòla\").",
+        "en-ca": "In everyday conversation, we use \"wild mountain thyme\" (\"Farigòla\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Bergthymian“ (« Farigòla »).",
+        "fr": "Dans la vie courante, on emploie « le thym sauvage » (« Farigòla »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le thym sauvage » (« Farigòla »).",
+        "cs": "V každodenní řeči používáme výraz „mateřídouška“ (« Farigòla »).",
+        "la": "In sermone cotidiano vocabulum « thymum montanum » (« Farigòla ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-chamois",
+      "cat": "nature",
+      "valdauran": "Camòs",
+      "phonetic": "kaMÒS",
+      "ipa": "/kamˈɔs/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "",
+      "latin": "Camox (R6)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "camos",
+          "Camòs"
+        ],
+        "en-us": [
+          "Alpine chamois"
+        ],
+        "en-gb": [
+          "Alpine chamois"
+        ],
+        "en-ca": [
+          "Alpine chamois"
+        ],
+        "de": [
+          "die Gämse",
+          "Gämse",
+          "Gämsen"
+        ],
+        "fr": [
+          "le chamois",
+          "chamois"
+        ],
+        "fr-ca": [
+          "le chamois",
+          "chamois"
+        ],
+        "cs": [
+          "kamzík horský"
+        ],
+        "la": [
+          "rupicapra Alpina"
+        ]
+      },
+      "meanings": {
+        "en-us": "Alpine chamois",
+        "en-gb": "Alpine chamois",
+        "en-ca": "Alpine chamois",
+        "de": "die Gämse",
+        "fr": "le chamois",
+        "fr-ca": "le chamois",
+        "cs": "kamzík horský",
+        "la": "rupicapra Alpina"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Camòs » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"Alpine chamois\" (\"Camòs\").",
+        "en-gb": "In everyday speech, we use \"Alpine chamois\" (\"Camòs\").",
+        "en-ca": "In everyday conversation, we use \"Alpine chamois\" (\"Camòs\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „die Gämse“ (« Camòs »).",
+        "fr": "Dans la vie courante, on emploie « le chamois » (« Camòs »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le chamois » (« Camòs »).",
+        "cs": "V každodenní řeči používáme výraz „kamzík horský“ (« Camòs »).",
+        "la": "In sermone cotidiano vocabulum « rupicapra Alpina » (« Camòs ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-ibex",
+      "cat": "nature",
+      "valdauran": "Cabròld de ròca",
+      "phonetic": "kaBRÒLD de ròka",
+      "ipa": "/kabrˈɔld dˈe rˈɔka/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "",
+      "latin": "Capreolus (R2 + R5 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "cabrold de roca",
+          "Cabròld de ròca"
+        ],
+        "en-us": [
+          "Alpine ibex"
+        ],
+        "en-gb": [
+          "Alpine ibex"
+        ],
+        "en-ca": [
+          "Alpine ibex"
+        ],
+        "de": [
+          "der Alpensteinbock",
+          "Alpensteinbock",
+          "Alpensteinbocke"
+        ],
+        "fr": [
+          "le bouquetin des Alpes",
+          "bouquetin des Alpes"
+        ],
+        "fr-ca": [
+          "le bouquetin des Alpes",
+          "bouquetin des Alpes"
+        ],
+        "cs": [
+          "kozorožec horský"
+        ],
+        "la": [
+          "ibex Alpinus"
+        ]
+      },
+      "meanings": {
+        "en-us": "Alpine ibex",
+        "en-gb": "Alpine ibex",
+        "en-ca": "Alpine ibex",
+        "de": "der Alpensteinbock",
+        "fr": "le bouquetin des Alpes",
+        "fr-ca": "le bouquetin des Alpes",
+        "cs": "kozorožec horský",
+        "la": "ibex Alpinus"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Cabròld de ròca » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"Alpine ibex\" (\"Cabròld de ròca\").",
+        "en-gb": "In everyday speech, we use \"Alpine ibex\" (\"Cabròld de ròca\").",
+        "en-ca": "In everyday conversation, we use \"Alpine ibex\" (\"Cabròld de ròca\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Alpensteinbock“ (« Cabròld de ròca »).",
+        "fr": "Dans la vie courante, on emploie « le bouquetin des Alpes » (« Cabròld de ròca »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le bouquetin des Alpes » (« Cabròld de ròca »).",
+        "cs": "V každodenní řeči používáme výraz „kozorožec horský“ (« Cabròld de ròca »).",
+        "la": "In sermone cotidiano vocabulum « ibex Alpinus » (« Cabròld de ròca ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-golden-eagle",
+      "cat": "nature",
+      "valdauran": "Àguila reàld",
+      "phonetic": "Àguila reÀLD",
+      "ipa": "/ˈaɡila reˈald/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "",
+      "latin": "Aquila Regalis (R2 + R5 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "aguila reald",
+          "Àguila reàld"
+        ],
+        "en-us": [
+          "golden eagle"
+        ],
+        "en-gb": [
+          "golden eagle"
+        ],
+        "en-ca": [
+          "golden eagle"
+        ],
+        "de": [
+          "der Steinadler",
+          "Steinadler",
+          "Steinadlern"
+        ],
+        "fr": [
+          "l’aigle royal",
+          "aigle royal"
+        ],
+        "fr-ca": [
+          "l’aigle royal",
+          "aigle royal"
+        ],
+        "cs": [
+          "orel skalní"
+        ],
+        "la": [
+          "aquila chrysaetos"
+        ]
+      },
+      "meanings": {
+        "en-us": "golden eagle",
+        "en-gb": "golden eagle",
+        "en-ca": "golden eagle",
+        "de": "der Steinadler",
+        "fr": "l’aigle royal",
+        "fr-ca": "l’aigle royal",
+        "cs": "orel skalní",
+        "la": "aquila chrysaetos"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Àguila reàld » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"golden eagle\" (\"Àguila reàld\").",
+        "en-gb": "In everyday speech, we use \"golden eagle\" (\"Àguila reàld\").",
+        "en-ca": "In everyday conversation, we use \"golden eagle\" (\"Àguila reàld\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Steinadler“ (« Àguila reàld »).",
+        "fr": "Dans la vie courante, on emploie « l’aigle royal » (« Àguila reàld »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « l’aigle royal » (« Àguila reàld »).",
+        "cs": "V každodenní řeči používáme výraz „orel skalní“ (« Àguila reàld »).",
+        "la": "In sermone cotidiano vocabulum « aquila chrysaetos » (« Àguila reàld ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-swallow",
+      "cat": "nature",
+      "valdauran": "Orenèta",
+      "phonetic": "Orenèta",
+      "ipa": "/orenˈɛta/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "Orenètas",
+      "latin": "Hirundinem (R6)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "Orenètas",
+          "oreneta",
+          "Orenèta"
+        ],
+        "en-us": [
+          "spring swallow"
+        ],
+        "en-gb": [
+          "spring swallow"
+        ],
+        "en-ca": [
+          "spring swallow"
+        ],
+        "de": [
+          "die Schwalbe",
+          "Schwalbe",
+          "Schwalben"
+        ],
+        "fr": [
+          "l’hirondelle",
+          "hirondelle",
+          "hirondelles"
+        ],
+        "fr-ca": [
+          "l’hirondelle",
+          "hirondelle",
+          "hirondelles"
+        ],
+        "cs": [
+          "vlaštovka"
+        ],
+        "la": [
+          "hirundo, hirundinis"
+        ]
+      },
+      "meanings": {
+        "en-us": "spring swallow",
+        "en-gb": "spring swallow",
+        "en-ca": "spring swallow",
+        "de": "die Schwalbe",
+        "fr": "l’hirondelle",
+        "fr-ca": "l’hirondelle",
+        "cs": "vlaštovka",
+        "la": "hirundo, hirundinis (f.)"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Orenèta » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"spring swallow\" (\"Orenèta\").",
+        "en-gb": "In everyday speech, we use \"spring swallow\" (\"Orenèta\").",
+        "en-ca": "In everyday conversation, we use \"spring swallow\" (\"Orenèta\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „die Schwalbe“ (« Orenèta »).",
+        "fr": "Dans la vie courante, on emploie « l’hirondelle » (« Orenèta »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « l’hirondelle » (« Orenèta »).",
+        "cs": "V každodenní řeči používáme výraz „vlaštovka“ (« Orenèta »).",
+        "la": "In sermone cotidiano vocabulum « hirundo, hirundinis (f.) » (« Orenèta ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-honeybee",
+      "cat": "nature",
+      "valdauran": "Abèlha",
+      "phonetic": "Abèlya",
+      "ipa": "/abˈɛʎa/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "Abèlhas",
+      "latin": "Apicula (R5 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "Abèlhas",
+          "abelha",
+          "Abèlha"
+        ],
+        "en-us": [
+          "orchard honeybee"
+        ],
+        "en-gb": [
+          "orchard honeybee"
+        ],
+        "en-ca": [
+          "orchard honeybee"
+        ],
+        "de": [
+          "die Honigbiene",
+          "Honigbiene",
+          "Honigbienen"
+        ],
+        "fr": [
+          "l’abeille mellifère",
+          "abeille mellifère"
+        ],
+        "fr-ca": [
+          "l’abeille mellifère",
+          "abeille mellifère"
+        ],
+        "cs": [
+          "včela medonosná"
+        ],
+        "la": [
+          "apis mellifera"
+        ]
+      },
+      "meanings": {
+        "en-us": "orchard honeybee",
+        "en-gb": "orchard honeybee",
+        "en-ca": "orchard honeybee",
+        "de": "die Honigbiene",
+        "fr": "l’abeille mellifère",
+        "fr-ca": "l’abeille mellifère",
+        "cs": "včela medonosná",
+        "la": "apis mellifera"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Abèlha » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"orchard honeybee\" (\"Abèlha\").",
+        "en-gb": "In everyday speech, we use \"orchard honeybee\" (\"Abèlha\").",
+        "en-ca": "In everyday conversation, we use \"orchard honeybee\" (\"Abèlha\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „die Honigbiene“ (« Abèlha »).",
+        "fr": "Dans la vie courante, on emploie « l’abeille mellifère » (« Abèlha »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « l’abeille mellifère » (« Abèlha »).",
+        "cs": "V každodenní řeči používáme výraz „včela medonosná“ (« Abèlha »).",
+        "la": "In sermone cotidiano vocabulum « apis mellifera » (« Abèlha ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-trout",
+      "cat": "nature",
+      "valdauran": "Trùita de riu",
+      "phonetic": "Trùita de riu",
+      "ipa": "/trˈuita dˈe rˈiu/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "",
+      "latin": "Tructa Rivi (R3 + R6)",
+      "regionalNote": "Latin Tructa -> Trùita via Rule 3 (-CT- -> -IT).",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "truita de riu",
+          "Trùita de riu"
+        ],
+        "en-us": [
+          "clear-stream mountain trout"
+        ],
+        "en-gb": [
+          "clear-stream mountain trout"
+        ],
+        "en-ca": [
+          "clear-stream mountain trout"
+        ],
+        "de": [
+          "die Bachforelle",
+          "Bachforelle",
+          "Bachforellen"
+        ],
+        "fr": [
+          "la truite de rivière",
+          "truite de rivière"
+        ],
+        "fr-ca": [
+          "la truite de rivière",
+          "truite de rivière"
+        ],
+        "cs": [
+          "pstruh potoční"
+        ],
+        "la": [
+          "tructa fluviatilis"
+        ]
+      },
+      "meanings": {
+        "en-us": "clear-stream mountain trout",
+        "en-gb": "clear-stream mountain trout",
+        "en-ca": "clear-stream mountain trout",
+        "de": "die Bachforelle",
+        "fr": "la truite de rivière",
+        "fr-ca": "la truite de rivière",
+        "cs": "pstruh potoční",
+        "la": "tructa fluviatilis"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Trùita de riu » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"clear-stream mountain trout\" (\"Trùita de riu\").",
+        "en-gb": "In everyday speech, we use \"clear-stream mountain trout\" (\"Trùita de riu\").",
+        "en-ca": "In everyday conversation, we use \"clear-stream mountain trout\" (\"Trùita de riu\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „die Bachforelle“ (« Trùita de riu »).",
+        "fr": "Dans la vie courante, on emploie « la truite de rivière » (« Trùita de riu »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « la truite de rivière » (« Trùita de riu »).",
+        "cs": "V každodenní řeči používáme výraz „pstruh potoční“ (« Trùita de riu »).",
+        "la": "In sermone cotidiano vocabulum « tructa fluviatilis » (« Trùita de riu ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-squirrel",
+      "cat": "nature",
+      "valdauran": "Esquiròld",
+      "phonetic": "EskiRÒLD",
+      "ipa": "/eskirˈɔld/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "Esquiròlds",
+      "latin": "Sciurus (R2 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "Esquiròlds",
+          "esquirold",
+          "Esquiròld"
+        ],
+        "en-us": [
+          "red pine squirrel"
+        ],
+        "en-gb": [
+          "red pine squirrel"
+        ],
+        "en-ca": [
+          "red pine squirrel"
+        ],
+        "de": [
+          "das Eichhörnchen",
+          "Eichhörnchen",
+          "Eichhörnchene"
+        ],
+        "fr": [
+          "l’écureuil roux",
+          "écureuil roux"
+        ],
+        "fr-ca": [
+          "l’écureuil roux",
+          "écureuil roux"
+        ],
+        "cs": [
+          "veverka obecná"
+        ],
+        "la": [
+          "sciurus rufus"
+        ]
+      },
+      "meanings": {
+        "en-us": "red pine squirrel",
+        "en-gb": "red pine squirrel",
+        "en-ca": "red pine squirrel",
+        "de": "das Eichhörnchen",
+        "fr": "l’écureuil roux",
+        "fr-ca": "l’écureuil roux",
+        "cs": "veverka obecná",
+        "la": "sciurus rufus"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Esquiròld » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"red pine squirrel\" (\"Esquiròld\").",
+        "en-gb": "In everyday speech, we use \"red pine squirrel\" (\"Esquiròld\").",
+        "en-ca": "In everyday conversation, we use \"red pine squirrel\" (\"Esquiròld\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „das Eichhörnchen“ (« Esquiròld »).",
+        "fr": "Dans la vie courante, on emploie « l’écureuil roux » (« Esquiròld »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « l’écureuil roux » (« Esquiròld »).",
+        "cs": "V každodenní řeči používáme výraz „veverka obecná“ (« Esquiròld »).",
+        "la": "In sermone cotidiano vocabulum « sciurus rufus » (« Esquiròld ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-marmot",
+      "cat": "nature",
+      "valdauran": "Marmòta",
+      "phonetic": "Marmòta",
+      "ipa": "/marmˈɔta/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "Marmòtas",
+      "latin": "Mures Montis (R6)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "Marmòtas",
+          "marmota",
+          "Marmòta"
+        ],
+        "en-us": [
+          "whistling Alpine marmot"
+        ],
+        "en-gb": [
+          "whistling Alpine marmot"
+        ],
+        "en-ca": [
+          "whistling Alpine marmot"
+        ],
+        "de": [
+          "das Alpenmurmeltier",
+          "Alpenmurmeltier",
+          "Alpenmurmeltiern"
+        ],
+        "fr": [
+          "la marmotte des Alpes",
+          "marmotte des Alpes"
+        ],
+        "fr-ca": [
+          "la marmotte des Alpes",
+          "marmotte des Alpes"
+        ],
+        "cs": [
+          "svišť horský"
+        ],
+        "la": [
+          "mus montanus"
+        ]
+      },
+      "meanings": {
+        "en-us": "whistling Alpine marmot",
+        "en-gb": "whistling Alpine marmot",
+        "en-ca": "whistling Alpine marmot",
+        "de": "das Alpenmurmeltier",
+        "fr": "la marmotte des Alpes",
+        "fr-ca": "la marmotte des Alpes",
+        "cs": "svišť horský",
+        "la": "mus montanus"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Marmòta » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"whistling Alpine marmot\" (\"Marmòta\").",
+        "en-gb": "In everyday speech, we use \"whistling Alpine marmot\" (\"Marmòta\").",
+        "en-ca": "In everyday conversation, we use \"whistling Alpine marmot\" (\"Marmòta\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „das Alpenmurmeltier“ (« Marmòta »).",
+        "fr": "Dans la vie courante, on emploie « la marmotte des Alpes » (« Marmòta »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « la marmotte des Alpes » (« Marmòta »).",
+        "cs": "V každodenní řeči používáme výraz „svišť horský“ (« Marmòta »).",
+        "la": "In sermone cotidiano vocabulum « mus montanus » (« Marmòta ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-firefly",
+      "cat": "nature",
+      "valdauran": "Lluèrna",
+      "phonetic": "Lluèrna",
+      "ipa": "/lluˈɛrna/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "Lluèrnas",
+      "latin": "Lucerna (R4 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "Lluèrnas",
+          "lluerna",
+          "Lluèrna"
+        ],
+        "en-us": [
+          "summer firefly",
+          "glowworm",
+          "glowworms"
+        ],
+        "en-gb": [
+          "summer firefly",
+          "glowworm",
+          "glowworms"
+        ],
+        "en-ca": [
+          "summer firefly",
+          "glowworm",
+          "glowworms"
+        ],
+        "de": [
+          "das Glühwürmchen",
+          "Glühwürmchen",
+          "Glühwürmchene"
+        ],
+        "fr": [
+          "la luciole",
+          "luciole",
+          "lucioles"
+        ],
+        "fr-ca": [
+          "la luciole",
+          "luciole",
+          "lucioles"
+        ],
+        "cs": [
+          "svatojánská muška"
+        ],
+        "la": [
+          "cicindela nocturna"
+        ]
+      },
+      "meanings": {
+        "en-us": "summer firefly / glowworm",
+        "en-gb": "summer firefly / glowworm",
+        "en-ca": "summer firefly / glowworm",
+        "de": "das Glühwürmchen",
+        "fr": "la luciole",
+        "fr-ca": "la luciole",
+        "cs": "svatojánská muška",
+        "la": "cicindela nocturna"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Lluèrna » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"summer firefly\" (\"Lluèrna\").",
+        "en-gb": "In everyday speech, we use \"summer firefly\" (\"Lluèrna\").",
+        "en-ca": "In everyday conversation, we use \"summer firefly\" (\"Lluèrna\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „das Glühwürmchen“ (« Lluèrna »).",
+        "fr": "Dans la vie courante, on emploie « la luciole » (« Lluèrna »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « la luciole » (« Lluèrna »).",
+        "cs": "V každodenní řeči používáme výraz „svatojánská muška“ (« Lluèrna »).",
+        "la": "In sermone cotidiano vocabulum « cicindela nocturna » (« Lluèrna ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-acorn",
+      "cat": "nature",
+      "valdauran": "Glàn",
+      "phonetic": "GLÀN",
+      "ipa": "/ɡlˈan/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "Glàns",
+      "latin": "Glandem (R1 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "Glàns",
+          "glan",
+          "Glàn"
+        ],
+        "en-us": [
+          "oak acorn"
+        ],
+        "en-gb": [
+          "oak acorn"
+        ],
+        "en-ca": [
+          "oak acorn"
+        ],
+        "de": [
+          "die Eichel",
+          "Eichel",
+          "Eicheln"
+        ],
+        "fr": [
+          "le gland de chêne",
+          "gland de chêne"
+        ],
+        "fr-ca": [
+          "le gland de chêne",
+          "gland de chêne"
+        ],
+        "cs": [
+          "žalud"
+        ],
+        "la": [
+          "glans quercina"
+        ]
+      },
+      "meanings": {
+        "en-us": "oak acorn",
+        "en-gb": "oak acorn",
+        "en-ca": "oak acorn",
+        "de": "die Eichel",
+        "fr": "le gland de chêne",
+        "fr-ca": "le gland de chêne",
+        "cs": "žalud",
+        "la": "glans quercina"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Glàn » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"oak acorn\" (\"Glàn\").",
+        "en-gb": "In everyday speech, we use \"oak acorn\" (\"Glàn\").",
+        "en-ca": "In everyday conversation, we use \"oak acorn\" (\"Glàn\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „die Eichel“ (« Glàn »).",
+        "fr": "Dans la vie courante, on emploie « le gland de chêne » (« Glàn »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le gland de chêne » (« Glàn »).",
+        "cs": "V každodenní řeči používáme výraz „žalud“ (« Glàn »).",
+        "la": "In sermone cotidiano vocabulum « glans quercina » (« Glàn ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-moss",
+      "cat": "nature",
+      "valdauran": "Mòssa",
+      "phonetic": "Mòssa",
+      "ipa": "/mˈɔsa/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "Mòssas",
+      "latin": "Muscus (R6)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "Mòssas",
+          "mossa",
+          "Mòssa"
+        ],
+        "en-us": [
+          "velvet forest moss"
+        ],
+        "en-gb": [
+          "velvet forest moss"
+        ],
+        "en-ca": [
+          "velvet forest moss"
+        ],
+        "de": [
+          "das Waldmoos",
+          "Waldmoos",
+          "Waldmoose"
+        ],
+        "fr": [
+          "la mousse des bois",
+          "mousse des bois"
+        ],
+        "fr-ca": [
+          "la mousse des bois",
+          "mousse des bois"
+        ],
+        "cs": [
+          "lesní mech"
+        ],
+        "la": [
+          "muscus silvestris"
+        ]
+      },
+      "meanings": {
+        "en-us": "velvet forest moss",
+        "en-gb": "velvet forest moss",
+        "en-ca": "velvet forest moss",
+        "de": "das Waldmoos",
+        "fr": "la mousse des bois",
+        "fr-ca": "la mousse des bois",
+        "cs": "lesní mech",
+        "la": "muscus silvestris"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Mòssa » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"velvet forest moss\" (\"Mòssa\").",
+        "en-gb": "In everyday speech, we use \"velvet forest moss\" (\"Mòssa\").",
+        "en-ca": "In everyday conversation, we use \"velvet forest moss\" (\"Mòssa\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „das Waldmoos“ (« Mòssa »).",
+        "fr": "Dans la vie courante, on emploie « la mousse des bois » (« Mòssa »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « la mousse des bois » (« Mòssa »).",
+        "cs": "V každodenní řeči používáme výraz „lesní mech“ (« Mòssa »).",
+        "la": "In sermone cotidiano vocabulum « muscus silvestris » (« Mòssa ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-fern",
+      "cat": "nature",
+      "valdauran": "Falguèra",
+      "phonetic": "Falguèra",
+      "ipa": "/falɡˈɛra/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "Falguèras",
+      "latin": "Filicaria (R6)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "Falguèras",
+          "falguera",
+          "Falguèra"
+        ],
+        "en-us": [
+          "woodland fern"
+        ],
+        "en-gb": [
+          "woodland fern"
+        ],
+        "en-ca": [
+          "woodland fern"
+        ],
+        "de": [
+          "der Waldfarn",
+          "Waldfarn",
+          "Waldfarne"
+        ],
+        "fr": [
+          "la fougère",
+          "fougère",
+          "fougères"
+        ],
+        "fr-ca": [
+          "la fougère",
+          "fougère",
+          "fougères"
+        ],
+        "cs": [
+          "kapradina"
+        ],
+        "la": [
+          "filix, filicis"
+        ]
+      },
+      "meanings": {
+        "en-us": "woodland fern",
+        "en-gb": "woodland fern",
+        "en-ca": "woodland fern",
+        "de": "der Waldfarn",
+        "fr": "la fougère",
+        "fr-ca": "la fougère",
+        "cs": "kapradina",
+        "la": "filix, filicis (f.)"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Falguèra » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"woodland fern\" (\"Falguèra\").",
+        "en-gb": "In everyday speech, we use \"woodland fern\" (\"Falguèra\").",
+        "en-ca": "In everyday conversation, we use \"woodland fern\" (\"Falguèra\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Waldfarn“ (« Falguèra »).",
+        "fr": "Dans la vie courante, on emploie « la fougère » (« Falguèra »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « la fougère » (« Falguèra »).",
+        "cs": "V každodenní řeči používáme výraz „kapradina“ (« Falguèra »).",
+        "la": "In sermone cotidiano vocabulum « filix, filicis (f.) » (« Falguèra ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-pinecone",
+      "cat": "nature",
+      "valdauran": "Pìnha",
+      "phonetic": "Pìnya",
+      "ipa": "/pˈiɲa/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "Pìnhas",
+      "latin": "Pinea",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "Pìnhas",
+          "pinha",
+          "Pìnha"
+        ],
+        "en-us": [
+          "pinecone",
+          "pinecones"
+        ],
+        "en-gb": [
+          "pinecone",
+          "pinecones"
+        ],
+        "en-ca": [
+          "pinecone",
+          "pinecones"
+        ],
+        "de": [
+          "der Kiefernzapfen",
+          "Kiefernzapfen",
+          "Kiefernzapfene",
+          "Tannenzapfen",
+          "Tannenzapfene"
+        ],
+        "fr": [
+          "la pomme de pin",
+          "pomme de pin"
+        ],
+        "fr-ca": [
+          "la pomme de pin",
+          "pomme de pin"
+        ],
+        "cs": [
+          "borová šiška"
+        ],
+        "la": [
+          "conus pineus"
+        ]
+      },
+      "meanings": {
+        "en-us": "pinecone",
+        "en-gb": "pinecone",
+        "en-ca": "pinecone",
+        "de": "der Kiefernzapfen / Tannenzapfen",
+        "fr": "la pomme de pin",
+        "fr-ca": "la pomme de pin",
+        "cs": "borová šiška",
+        "la": "conus pineus"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Pìnha » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"pinecone\" (\"Pìnha\").",
+        "en-gb": "In everyday speech, we use \"pinecone\" (\"Pìnha\").",
+        "en-ca": "In everyday conversation, we use \"pinecone\" (\"Pìnha\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Kiefernzapfen“ (« Pìnha »).",
+        "fr": "Dans la vie courante, on emploie « la pomme de pin » (« Pìnha »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « la pomme de pin » (« Pìnha »).",
+        "cs": "V každodenní řeči používáme výraz „borová šiška“ (« Pìnha »).",
+        "la": "In sermone cotidiano vocabulum « conus pineus » (« Pìnha ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-creek",
+      "cat": "nature",
+      "valdauran": "Rièra",
+      "phonetic": "Rièra",
+      "ipa": "/rjˈɛra/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "Rièras",
+      "latin": "Rivaria (R4 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "Rièras",
+          "riera",
+          "Rièra"
+        ],
+        "en-us": [
+          "clear mountain brook",
+          "creek",
+          "creeks"
+        ],
+        "en-gb": [
+          "clear mountain brook",
+          "creek",
+          "creeks"
+        ],
+        "en-ca": [
+          "clear mountain brook",
+          "creek",
+          "creeks"
+        ],
+        "de": [
+          "der Gebirgsbach",
+          "Gebirgsbach",
+          "Gebirgsbache"
+        ],
+        "fr": [
+          "le ruisseau de montagne",
+          "ruisseau de montagne"
+        ],
+        "fr-ca": [
+          "le ruisseau",
+          "ruisseau",
+          "ruisseaus"
+        ],
+        "cs": [
+          "horský potok"
+        ],
+        "la": [
+          "rivulus montanus"
+        ]
+      },
+      "meanings": {
+        "en-us": "clear mountain brook / creek",
+        "en-gb": "clear mountain brook / creek",
+        "en-ca": "clear mountain brook / creek",
+        "de": "der Gebirgsbach",
+        "fr": "le ruisseau de montagne",
+        "fr-ca": "le ruisseau",
+        "cs": "horský potok",
+        "la": "rivulus montanus"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Rièra » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"clear mountain brook\" (\"Rièra\").",
+        "en-gb": "In everyday speech, we use \"clear mountain brook\" (\"Rièra\").",
+        "en-ca": "In everyday conversation, we use \"clear mountain brook\" (\"Rièra\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der Gebirgsbach“ (« Rièra »).",
+        "fr": "Dans la vie courante, on emploie « le ruisseau de montagne » (« Rièra »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le ruisseau » (« Rièra »).",
+        "cs": "V každodenní řeči používáme výraz „horský potok“ (« Rièra »).",
+        "la": "In sermone cotidiano vocabulum « rivulus montanus » (« Rièra ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-summit-cairn",
+      "cat": "nature",
+      "valdauran": "Fita de cim",
+      "phonetic": "Fita de sim",
+      "ipa": "/fˈita dˈe sˈim/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "",
+      "latin": "Cumulus Lapidum",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "fita de cim",
+          "Fita de cim"
+        ],
+        "en-us": [
+          "trailside stone cairn"
+        ],
+        "en-gb": [
+          "trailside stone cairn"
+        ],
+        "en-ca": [
+          "trailside stone cairn"
+        ],
+        "de": [
+          "das Steinmännchen",
+          "Steinmännchen",
+          "Steinmännchene",
+          "der Gipfelstein",
+          "Gipfelstein",
+          "Gipfelsteine"
+        ],
+        "fr": [
+          "le cairn de sommet",
+          "cairn de sommet"
+        ],
+        "fr-ca": [
+          "le cairn de sommet",
+          "cairn de sommet"
+        ],
+        "cs": [
+          "kamenný mužík na vrcholu"
+        ],
+        "la": [
+          "acervus lapidum viarius"
+        ]
+      },
+      "meanings": {
+        "en-us": "trailside stone cairn",
+        "en-gb": "trailside stone cairn",
+        "en-ca": "trailside stone cairn",
+        "de": "das Steinmännchen / der Gipfelstein",
+        "fr": "le cairn de sommet",
+        "fr-ca": "le cairn de sommet",
+        "cs": "kamenný mužík na vrcholu",
+        "la": "acervus lapidum viarius"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Fita de cim » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"trailside stone cairn\" (\"Fita de cim\").",
+        "en-gb": "In everyday speech, we use \"trailside stone cairn\" (\"Fita de cim\").",
+        "en-ca": "In everyday conversation, we use \"trailside stone cairn\" (\"Fita de cim\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „das Steinmännchen“ (« Fita de cim »).",
+        "fr": "Dans la vie courante, on emploie « le cairn de sommet » (« Fita de cim »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le cairn de sommet » (« Fita de cim »).",
+        "cs": "V každodenní řeči používáme výraz „kamenný mužík na vrcholu“ (« Fita de cim »).",
+        "la": "In sermone cotidiano vocabulum « acervus lapidum viarius » (« Fita de cim ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-clear-sky",
+      "cat": "nature",
+      "valdauran": "Cèld serèn",
+      "phonetic": "SÈLD seRÈN",
+      "ipa": "/sˈɛld serˈɛn/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "",
+      "latin": "Caelum Serenum (R1 + R2 + R6)",
+      "regionalNote": "Latin Caelum -> Cèld.",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "celd seren",
+          "Cèld serèn"
+        ],
+        "en-us": [
+          "clear blue sky"
+        ],
+        "en-gb": [
+          "clear blue sky"
+        ],
+        "en-ca": [
+          "clear blue sky"
+        ],
+        "de": [
+          "der klare Himmel",
+          "klare Himmel"
+        ],
+        "fr": [
+          "le ciel serein",
+          "ciel serein"
+        ],
+        "fr-ca": [
+          "le ciel serein",
+          "ciel serein"
+        ],
+        "cs": [
+          "jasná obloha"
+        ],
+        "la": [
+          "caelum serenum"
+        ]
+      },
+      "meanings": {
+        "en-us": "clear blue sky",
+        "en-gb": "clear blue sky",
+        "en-ca": "clear blue sky",
+        "de": "der klare Himmel",
+        "fr": "le ciel serein",
+        "fr-ca": "le ciel serein",
+        "cs": "jasná obloha",
+        "la": "caelum serenum"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Cèld serèn » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"clear blue sky\" (\"Cèld serèn\").",
+        "en-gb": "In everyday speech, we use \"clear blue sky\" (\"Cèld serèn\").",
+        "en-ca": "In everyday conversation, we use \"clear blue sky\" (\"Cèld serèn\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „der klare Himmel“ (« Cèld serèn »).",
+        "fr": "Dans la vie courante, on emploie « le ciel serein » (« Cèld serèn »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le ciel serein » (« Cèld serèn »).",
+        "cs": "V každodenní řeči používáme výraz „jasná obloha“ (« Cèld serèn »).",
+        "la": "In sermone cotidiano vocabulum « caelum serenum » (« Cèld serèn ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-avalanche-gallery",
+      "cat": "transit",
+      "valdauran": "Galaria paraneùs",
+      "phonetic": "Galaria paraneÙS",
+      "ipa": "/ɡalarˈia paraneˈus/",
+      "pos": "n.",
+      "gender": "f.",
+      "plural": "",
+      "latin": "Porticus Nivalis",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "galaria paraneus",
+          "Galaria paraneùs"
+        ],
+        "en-us": [
+          "snow-shed railway gallery"
+        ],
+        "en-gb": [
+          "snow-shed railway gallery"
+        ],
+        "en-ca": [
+          "snow-shed railway gallery"
+        ],
+        "de": [
+          "die Lawinengalerie",
+          "Lawinengalerie",
+          "Lawinengalerien"
+        ],
+        "fr": [
+          "la galerie pare-avalanches",
+          "galerie pare-avalanches"
+        ],
+        "fr-ca": [
+          "la galerie pare-avalanches",
+          "galerie pare-avalanches"
+        ],
+        "cs": [
+          "protisněhová železniční galerie"
+        ],
+        "la": [
+          "porticus contra labinas"
+        ]
+      },
+      "meanings": {
+        "en-us": "snow-shed railway gallery",
+        "en-gb": "snow-shed railway gallery",
+        "en-ca": "snow-shed railway gallery",
+        "de": "die Lawinengalerie",
+        "fr": "la galerie pare-avalanches",
+        "fr-ca": "la galerie pare-avalanches",
+        "cs": "protisněhová železniční galerie",
+        "la": "porticus contra labinas"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Galaria paraneùs » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"snow-shed railway gallery\" (\"Galaria paraneùs\").",
+        "en-gb": "In everyday speech, we use \"snow-shed railway gallery\" (\"Galaria paraneùs\").",
+        "en-ca": "In everyday conversation, we use \"snow-shed railway gallery\" (\"Galaria paraneùs\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „die Lawinengalerie“ (« Galaria paraneùs »).",
+        "fr": "Dans la vie courante, on emploie « la galerie pare-avalanches » (« Galaria paraneùs »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « la galerie pare-avalanches » (« Galaria paraneùs »).",
+        "cs": "V každodenní řeči používáme výraz „protisněhová železniční galerie“ (« Galaria paraneùs »).",
+        "la": "In sermone cotidiano vocabulum « porticus contra labinas » (« Galaria paraneùs ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-border-bridge",
+      "cat": "transit",
+      "valdauran": "Puont frontalièr",
+      "phonetic": "Pwont frontaliÈR",
+      "ipa": "/pwˈont frontaljˈɛr/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "",
+      "latin": "Pons Frontalis (R4 + R6)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "puont frontalier",
+          "Puont frontalièr"
+        ],
+        "en-us": [
+          "open cross-border bridge"
+        ],
+        "en-gb": [
+          "open cross-border bridge"
+        ],
+        "en-ca": [
+          "open cross-border bridge"
+        ],
+        "de": [
+          "die offene Grenzbrücke",
+          "offene Grenzbrücke"
+        ],
+        "fr": [
+          "le pont frontalier ouvert",
+          "pont frontalier ouvert"
+        ],
+        "fr-ca": [
+          "le pont frontalier ouvert",
+          "pont frontalier ouvert"
+        ],
+        "cs": [
+          "otevřený hraniční most"
+        ],
+        "la": [
+          "pons confinii apertus"
+        ]
+      },
+      "meanings": {
+        "en-us": "open cross-border bridge",
+        "en-gb": "open cross-border bridge",
+        "en-ca": "open cross-border bridge",
+        "de": "die offene Grenzbrücke",
+        "fr": "le pont frontalier ouvert",
+        "fr-ca": "le pont frontalier ouvert",
+        "cs": "otevřený hraniční most",
+        "la": "pons confinii apertus"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Puont frontalièr » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"open cross-border bridge\" (\"Puont frontalièr\").",
+        "en-gb": "In everyday speech, we use \"open cross-border bridge\" (\"Puont frontalièr\").",
+        "en-ca": "In everyday conversation, we use \"open cross-border bridge\" (\"Puont frontalièr\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „die offene Grenzbrücke“ (« Puont frontalièr »).",
+        "fr": "Dans la vie courante, on emploie « le pont frontalier ouvert » (« Puont frontalièr »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « le pont frontalier ouvert » (« Puont frontalièr »).",
+        "cs": "V každodenní řeči používáme výraz „otevřený hraniční most“ (« Puont frontalièr »).",
+        "la": "In sermone cotidiano vocabulum « pons confinii apertus » (« Puont frontalièr ») usurpamus."
+      }
+    },
+    {
+      "id": "c07-station-clock",
+      "cat": "transit",
+      "valdauran": "Relòtdze d’estaciòn",
+      "phonetic": "Relòtdze d’estasiÒN",
+      "ipa": "/relˈɔtdze d’estasiˈɔn/",
+      "pos": "n.",
+      "gender": "m.",
+      "plural": "",
+      "latin": "Horologium Stationis (R6)",
+      "regionalNote": "",
+      "senses": [],
+      "citation": null,
+      "aliases": {
+        "x-valdauran": [
+          "relotdze d’estacion",
+          "Relòtdze d’estaciòn"
+        ],
+        "en-us": [
+          "illuminated station railway clock"
+        ],
+        "en-gb": [
+          "illuminated station railway clock"
+        ],
+        "en-ca": [
+          "illuminated station railway clock"
+        ],
+        "de": [
+          "die Bahnhofsuhr",
+          "Bahnhofsuhr",
+          "Bahnhofsuhre"
+        ],
+        "fr": [
+          "l’horloge de la gare",
+          "horloge de la gare"
+        ],
+        "fr-ca": [
+          "l’horloge de la gare",
+          "horloge de la gare"
+        ],
+        "cs": [
+          "nádražní hodiny"
+        ],
+        "la": [
+          "horologium stationis"
+        ]
+      },
+      "meanings": {
+        "en-us": "illuminated station railway clock",
+        "en-gb": "illuminated station railway clock",
+        "en-ca": "illuminated station railway clock",
+        "de": "die Bahnhofsuhr",
+        "fr": "l’horloge de la gare",
+        "fr-ca": "l’horloge de la gare",
+        "cs": "nádražní hodiny",
+        "la": "horologium stationis"
+      },
+      "exampleValdauran": "Dins la frasa d’estudi, emplegàm el mot « Relòtdze d’estaciòn » cada dzòrn.",
+      "examples": {
+        "en-us": "In everyday conversation, we use \"illuminated station railway clock\" (\"Relòtdze d’estaciòn\").",
+        "en-gb": "In everyday speech, we use \"illuminated station railway clock\" (\"Relòtdze d’estaciòn\").",
+        "en-ca": "In everyday conversation, we use \"illuminated station railway clock\" (\"Relòtdze d’estaciòn\").",
+        "de": "Im Alltag verwenden wir den Ausdruck „die Bahnhofsuhr“ (« Relòtdze d’estaciòn »).",
+        "fr": "Dans la vie courante, on emploie « l’horloge de la gare » (« Relòtdze d’estaciòn »).",
+        "fr-ca": "Dans la vie de tous les jours, on utilise « l’horloge de la gare » (« Relòtdze d’estaciòn »).",
+        "cs": "V každodenní řeči používáme výraz „nádražní hodiny“ (« Relòtdze d’estaciòn »).",
+        "la": "In sermone cotidiano vocabulum « horologium stationis » (« Relòtdze d’estaciòn ») usurpamus."
+      }
+    }
+  ]
+}

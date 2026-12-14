@@ -10,24 +10,17 @@
  *   conjugate verbs, and run the 6-rule Latin compiler completely offline.
  * ============================================================================
  */
-var CACHE_NAME = "rs-valdaura-lexicon-v2-0b7e79-54936a";
+var CACHE_NAME = "rs-valdaura-lexicon-v3-0b7e79-8c75c7";
 var PRECACHE_URLS = [
   "/assets/styles.0b7e79dfdb.css",
-  "/assets/client.54936ac8b6.js",
+  "/assets/client.8c75c7a87b.js",
   "/assets/lexicon-emblem.svg",
   "/assets/lexicon-icon-192.png",
   "/assets/lexicon-icon-512.png",
   "/assets/lexicon-apple-touch-icon.png",
   "/api/lexicon.json",
-  "/learn/lexicon",
-  "/x-valdauran/learn/lexicon",
-  "/en-gb/learn/lexicon",
-  "/de/learn/lexicon",
-  "/fr/learn/lexicon",
-  "/en-us/learn/lexicon",
-  "/en-ca/learn/lexicon",
-  "/fr-ca/learn/lexicon",
-  "/la/learn/lexicon"
+  "/learn",
+  "/learn/lexicon"
 ];
 
 self.addEventListener('install', function (event) {
@@ -78,7 +71,7 @@ self.addEventListener('fetch', function (event) {
 
   if (url.pathname.indexOf('/learn') !== -1 || url.pathname === '/api/lexicon.json') {
     event.respondWith(
-      fetch(req).then(function (resp) {
+      fetch(req, { cache: 'no-store' }).then(function (resp) {
         var clone = resp.clone();
         caches.open(CACHE_NAME).then(function (c) { c.put(req, clone); });
         return resp;

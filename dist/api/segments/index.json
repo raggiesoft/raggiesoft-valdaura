@@ -1,43 +1,71 @@
 {
-  "schemaVersion": "2.0.0",
+  "schemaVersion": "2.1.0",
   "generatedAt": "2026-12-14",
-  "totalEntries": 525,
+  "totalEntries": 759,
+  "languageCount": 9,
   "segments": [
     {
       "id": "story-core-75",
       "title": "Story Core & Sanctuary Vocabulary",
       "entryCount": 75,
+      "sha256": "bf93ea9c1dfdd98a5378bb30ae1afd1fc402e594cffde24210ec80fa37b2aea9",
       "url": "https://valdaura.raggiesoft.com/api/segments/story-core-75.json"
     },
     {
       "id": "corpus-01-people-and-greetings",
       "title": "People, Family & Greetings",
       "entryCount": 47,
+      "sha256": "e48b2db693e9490088f3d3ac9ee6a4715e0ac84cf64e2984eadc54994ea32583",
       "url": "https://valdaura.raggiesoft.com/api/segments/corpus-01-people-and-greetings.json"
     },
     {
       "id": "corpus-02-numbers-time-grammar",
       "title": "Numbers, Calendar, Time & Connectors",
       "entryCount": 113,
+      "sha256": "5c60edc663467cf70caaaedcb9240522617ef134de1582c084805f48aa8e3858",
       "url": "https://valdaura.raggiesoft.com/api/segments/corpus-02-numbers-time-grammar.json"
     },
     {
       "id": "corpus-03-verbs-and-adjectives",
       "title": "Core Everyday Verbs & Adjectives",
       "entryCount": 95,
+      "sha256": "b1d9965129594bc761760d526eab10765fd4d66441d8fe5a6f1fe4f240f77aea",
       "url": "https://valdaura.raggiesoft.com/api/segments/corpus-03-verbs-and-adjectives.json"
     },
     {
       "id": "corpus-04-daily-life-and-world",
       "title": "Daily Life, Home, Transit & Nature",
       "entryCount": 129,
+      "sha256": "27020a7fc70d744431b39c53aecaeac01536ca9ddb3fb33de85507a594e9e507",
       "url": "https://valdaura.raggiesoft.com/api/segments/corpus-04-daily-life-and-world.json"
     },
     {
       "id": "corpus-05-professions-arts-science-and-law",
       "title": "Professions, Science, Fine Arts & Law",
       "entryCount": 66,
+      "sha256": "53dc19a123e6fd456f68a488837f86e0fb80b6166f640efc6d982faabbb11ca4",
       "url": "https://valdaura.raggiesoft.com/api/segments/corpus-05-professions-arts-science-and-law.json"
+    },
+    {
+      "id": "corpus-06-health-emergency-and-accessibility",
+      "title": "Healthcare, Emergency & Universal Accessibility",
+      "entryCount": 78,
+      "sha256": "3e601717b6f07b5b9d9fe14224459e7a68081abe0b3c4b0c2eb62f217db87617",
+      "url": "https://valdaura.raggiesoft.com/api/segments/corpus-06-health-emergency-and-accessibility.json"
+    },
+    {
+      "id": "corpus-07-railways-geography-and-weather",
+      "title": "Electric Railways, Alpine Geography & Meteorology",
+      "entryCount": 78,
+      "sha256": "4602d2b69c4ae4ecbf5a85820ea2879decb14635fd68b0770bee6aa6c5f5dde6",
+      "url": "https://valdaura.raggiesoft.com/api/segments/corpus-07-railways-geography-and-weather.json"
+    },
+    {
+      "id": "corpus-08-commerce-crafts-and-idioms",
+      "title": "Alpine Crafts, Fair Commerce, Philology & Idioms",
+      "entryCount": 78,
+      "sha256": "e4fe3b40519a11d0394870b8241d417f3b9b375a76c6c9acf0a09048cbfe939e",
+      "url": "https://valdaura.raggiesoft.com/api/segments/corpus-08-commerce-crafts-and-idioms.json"
     }
   ]
 }

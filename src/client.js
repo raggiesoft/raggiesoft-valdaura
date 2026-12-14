@@ -289,45 +289,27 @@
     return clean === '/' ? '' : clean;
   }
 
-  function localizePortalUrl(rawHref, preferredLocale) {
-    if (!rawHref || !preferredLocale || !ALL_NETWORK_LOCALES[preferredLocale]) return rawHref;
+  function localizePortalUrl(rawHref) {
+    if (!rawHref) return rawHref;
     try {
       var u = new window.URL(rawHref, window.location.origin);
       var h = u.hostname.toLowerCase().replace(/^www\./, '');
-      var p = u.pathname || '/';
-      if (h === 'raggiesoft.com') {
-        if (p.indexOf('/assets/') === 0 || p === '/sitemap.xml' || p === '/robots.txt') return rawHref;
-        var hubSub = stripLocalePathSegment(p);
-        u.pathname = preferredLocale === 'en-us' ? (hubSub || '/') : ('/' + preferredLocale + hubSub);
-        return u.toString();
-      }
-      if (h !== 'valdaura.raggiesoft.com' && h !== 'pieralta.raggiesoft.com') {
+      if (h !== 'raggiesoft.com' && h !== 'valdaura.raggiesoft.com' && h !== 'pieralta.raggiesoft.com') {
         return rawHref;
       }
-      if (!VALID_SITE_LOCALES[preferredLocale]) return rawHref;
+      var p = u.pathname || '/';
       if (p.indexOf('/api/') === 0 || p.indexOf('/assets/') === 0 || p === '/sw.js' || p === '/404.html') {
         return rawHref;
       }
-      var portalSub = stripLocalePathSegment(p);
-      u.pathname = '/' + preferredLocale + portalSub;
+      var cleanSub = stripLocalePathSegment(p);
+      u.pathname = cleanSub || '/';
       return u.toString();
     } catch (e) {
       return rawHref;
     }
   }
 
-  function getAuthoritativeLocale() {
-    var saved = readSavedSiteLocale();
-    if (saved && ALL_NETWORK_LOCALES[saved]) return saved;
-    var explicitCode = (document.documentElement.getAttribute('data-site-locale') || '').toLowerCase();
-    if (VALID_SITE_LOCALES[explicitCode]) return explicitCode;
-    return '';
-  }
-
   function syncCrossPortalLinks() {
-    var activeLocale = getAuthoritativeLocale();
-    if (!activeLocale) return;
-
     var anchors = document.querySelectorAll(
       'a[href^="https://pieralta.raggiesoft.com"], a[href^="https://valdaura.raggiesoft.com"], a[href^="https://raggiesoft.com"]'
     );
@@ -335,7 +317,7 @@
       var a = anchors[i];
       if (a.hasAttribute('data-set-locale') || a.hasAttribute('data-switch-locale') || a.hasAttribute('data-rs-net-lang')) continue;
       var cur = a.getAttribute('href') || '';
-      var next = localizePortalUrl(cur, activeLocale);
+      var next = localizePortalUrl(cur);
       if (next && next !== cur) {
         a.setAttribute('href', next);
       }
@@ -347,12 +329,9 @@
     if (!saved || !VALID_SITE_LOCALES[saved]) return;
     if (window.location.pathname === '/404.html') return;
     var explicitNow = (document.documentElement.getAttribute('data-site-locale') || '').toLowerCase() || 'x-valdauran';
-    if (explicitNow !== saved) {
-      var sub = stripLocalePathSegment(window.location.pathname);
-      var dest = '/' + saved + sub;
-      if (window.location.pathname !== dest) {
-        window.location.replace(dest + (window.location.search || '') + (window.location.hash || ''));
-      }
+    var isRootDefault = document.documentElement.getAttribute('data-is-root-default') === 'true';
+    if (explicitNow !== saved || (isRootDefault && saved === 'x-valdauran')) {
+      window.location.reload();
     }
   }
 
@@ -360,11 +339,6 @@
     var existing = readSavedSiteLocale();
     if (existing) {
       writeSavedSiteLocale(existing);
-    } else {
-      var explicitCode = (document.documentElement.getAttribute('data-site-locale') || '').toLowerCase();
-      if (VALID_SITE_LOCALES[explicitCode]) {
-        writeSavedSiteLocale(explicitCode);
-      }
     }
 
     function recordChoiceFromEvent(ev) {
@@ -384,17 +358,6 @@
 
     syncCrossPortalLinks();
     window.addEventListener('load', syncCrossPortalLinks);
-    document.addEventListener('pointerover', function (ev) {
-      var a = ev.target && ev.target.closest ? ev.target.closest('a[href*="raggiesoft.com"]') : null;
-      if (a && !a.hasAttribute('data-set-locale') && !a.hasAttribute('data-switch-locale') && !a.hasAttribute('data-rs-net-lang')) {
-        var pref = getAuthoritativeLocale();
-        if (pref) {
-          var cur = a.getAttribute('href') || '';
-          var next = localizePortalUrl(cur, pref);
-          if (next && next !== cur) a.setAttribute('href', next);
-        }
-      }
-    });
   }
 
   function detectPreferredLocaleCode() {

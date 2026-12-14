@@ -376,6 +376,7 @@ export function entry(spec) {
     latin: spec.latin || '',
     regionalNote: spec.regionalNote || '',
     senses: spec.senses || [],
+    citation: spec.citation || null,
     aliases: aliasesByLang,
     meanings,
     exampleValdauran: defaults.exampleValdauran,

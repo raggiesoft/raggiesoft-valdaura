@@ -25,6 +25,10 @@ import { CORPUS_02_ENTRIES } from './corpus-02-numbers-time-grammar.mjs';
 import { CORPUS_03_ENTRIES } from './corpus-03-verbs-and-adjectives.mjs';
 import { CORPUS_04_ENTRIES } from './corpus-04-daily-life-and-world.mjs';
 import { CORPUS_05_ENTRIES } from './corpus-05-professions-arts-science-and-law.mjs';
+import { CORPUS_06_ENTRIES } from './corpus-06-health-emergency-and-accessibility.mjs';
+import { CORPUS_07_ENTRIES } from './corpus-07-railways-geography-and-weather.mjs';
+import { CORPUS_08_ENTRIES } from './corpus-08-commerce-crafts-and-idioms.mjs';
+import { LITERARY_CITATIONS_BY_ID } from './literary-citations.mjs';
 import {
   ARTICLE_AND_NOUN_SUMMARY,
   PRONOUN_PERSONS,
@@ -45,8 +49,18 @@ const RAW_COMBINED = [
   ...CORPUS_02_ENTRIES,
   ...CORPUS_03_ENTRIES,
   ...CORPUS_04_ENTRIES,
-  ...CORPUS_05_ENTRIES
+  ...CORPUS_05_ENTRIES,
+  ...CORPUS_06_ENTRIES,
+  ...CORPUS_07_ENTRIES,
+  ...CORPUS_08_ENTRIES
 ];
+
+// Attach attested spoiler-safe literary citations from *The Keys to Pieralta*:
+for (const item of RAW_COMBINED) {
+  if (!item.citation && LITERARY_CITATIONS_BY_ID[item.id]) {
+    item.citation = LITERARY_CITATIONS_BY_ID[item.id];
+  }
+}
 
 // Verify zero duplicate IDs and build lookup map:
 const seenIds = new Set();
@@ -63,6 +77,9 @@ for (const item of RAW_COMBINED) {
   valdauranAuditMap[`entry.${item.id}.va`] = item.valdauran;
   if (item.plural) valdauranAuditMap[`entry.${item.id}.pl`] = item.plural;
   valdauranAuditMap[`entry.${item.id}.ex`] = item.exampleValdauran;
+  if (item.citation && item.citation.quoteValdauran) {
+    valdauranAuditMap[`entry.${item.id}.cit`] = item.citation.quoteValdauran;
+  }
 }
 for (const vp of VERB_PARADIGMS) {
   valdauranAuditMap[`verb.${vp.id}.inf`] = vp.infinitive;
@@ -78,7 +95,10 @@ export const CORPUS_SEGMENTS = [
   { id: 'corpus-02-numbers-time-grammar', title: 'Numbers, Calendar, Time & Connectors', entries: CORPUS_02_ENTRIES },
   { id: 'corpus-03-verbs-and-adjectives', title: 'Core Everyday Verbs & Adjectives', entries: CORPUS_03_ENTRIES },
   { id: 'corpus-04-daily-life-and-world', title: 'Daily Life, Home, Transit & Nature', entries: CORPUS_04_ENTRIES },
-  { id: 'corpus-05-professions-arts-science-and-law', title: 'Professions, Science, Fine Arts & Law', entries: CORPUS_05_ENTRIES }
+  { id: 'corpus-05-professions-arts-science-and-law', title: 'Professions, Science, Fine Arts & Law', entries: CORPUS_05_ENTRIES },
+  { id: 'corpus-06-health-emergency-and-accessibility', title: 'Healthcare, Emergency & Universal Accessibility', entries: CORPUS_06_ENTRIES },
+  { id: 'corpus-07-railways-geography-and-weather', title: 'Electric Railways, Alpine Geography & Meteorology', entries: CORPUS_07_ENTRIES },
+  { id: 'corpus-08-commerce-crafts-and-idioms', title: 'Alpine Crafts, Fair Commerce, Philology & Idioms', entries: CORPUS_08_ENTRIES }
 ];
 
 export const MASTER_DICTIONARY_ENTRIES = RAW_COMBINED;
@@ -89,6 +109,7 @@ export {
   deriveReaderPhonetic,
   deriveValdauranIpa,
   foldDiacriticsAscii,
+  LITERARY_CITATIONS_BY_ID,
   PARTNER_LANGUAGE_CODES,
   PRONOUN_PERSONS,
   STORY_CORE_75_ENTRIES,

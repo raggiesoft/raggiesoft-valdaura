@@ -1,5 +1,5 @@
 {
-  "schemaVersion": "2.0.0",
+  "schemaVersion": "2.1.0",
   "segmentId": "corpus-02-numbers-time-grammar",
   "title": "Numbers, Calendar, Time & Connectors",
   "entryCount": 113,
@@ -16,6 +16,7 @@
       "latin": "Zephyrum",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "zero",
@@ -83,6 +84,7 @@
       "latin": "Unus / Una (R1)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "un / una",
@@ -151,6 +153,7 @@
       "latin": "Duo / Duas",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "dos / duas",
@@ -218,6 +221,7 @@
       "latin": "Tres",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "tres",
@@ -283,6 +287,7 @@
       "latin": "Quattuor",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "quatre",
@@ -348,6 +353,7 @@
       "latin": "Quinque",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "cinc",
@@ -413,6 +419,7 @@
       "latin": "Sex (R4)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "sieis",
@@ -478,6 +485,7 @@
       "latin": "Septem (R1 + R3)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "set",
@@ -543,6 +551,7 @@
       "latin": "Octo (R3 + R4)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "ueit",
@@ -608,6 +617,7 @@
       "latin": "Novem (R1 + R4)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "nuov",
@@ -673,6 +683,7 @@
       "latin": "Decem (R1)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "detz",
@@ -738,6 +749,7 @@
       "latin": "Undecim",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "onze",
@@ -803,6 +815,7 @@
       "latin": "Duodecim",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "dotze",
@@ -869,6 +882,7 @@
       "latin": "Tredecim",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "tretze",
@@ -934,6 +948,7 @@
       "latin": "Quattuordecim",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "quatorze",
@@ -999,6 +1014,7 @@
       "latin": "Quindecim",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "quinze",
@@ -1064,6 +1080,7 @@
       "latin": "Sedecim",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "setze",
@@ -1129,6 +1146,7 @@
       "latin": "Septendecim",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "detz-e-set",
@@ -1194,6 +1212,7 @@
       "latin": "Duodeviginti",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "detz-e-ueit",
@@ -1259,6 +1278,7 @@
       "latin": "Undeviginti",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "detz-e-nuov",
@@ -1324,6 +1344,7 @@
       "latin": "Viginti (R1)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "vint",
@@ -1389,6 +1410,7 @@
       "latin": "Triginta",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "trenta",
@@ -1454,6 +1476,7 @@
       "latin": "Quadraginta",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "quaranta",
@@ -1519,6 +1542,7 @@
       "latin": "Quadraginta Sex",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "quaranta-sieis",
@@ -1584,6 +1608,7 @@
       "latin": "Quinquaginta",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "cinquanta",
@@ -1649,6 +1674,7 @@
       "latin": "Sexaginta",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "seissanta",
@@ -1714,6 +1740,7 @@
       "latin": "Septuaginta Quinque",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "setanta-cinc",
@@ -1779,6 +1806,7 @@
       "latin": "Centum (R1)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "cent",
@@ -1844,6 +1872,7 @@
       "latin": "Mille / Milia",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "mila",
@@ -1909,6 +1938,7 @@
       "latin": "Millio (R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "milion",
@@ -1976,6 +2006,7 @@
       "latin": "Primarius (R1 + R4 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "primier / primiera",
@@ -2044,6 +2075,7 @@
       "latin": "Secundus (R1 + R5 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "segond / segonda",
@@ -2113,6 +2145,7 @@
       "latin": "Tertius (R1)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "terz / terza",
@@ -2179,6 +2212,7 @@
       "latin": "Metrum",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Mètres",
@@ -2253,6 +2287,7 @@
       "latin": "Centimetrum",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Centimètres",
@@ -2327,6 +2362,7 @@
       "latin": "Chiliometrum",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Quilomètres",
@@ -2402,6 +2438,7 @@
       "latin": "Chiliogramma",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Quilograms",
@@ -2477,6 +2514,7 @@
       "latin": "Medietas / Medius (R4)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "mitat / miedz",
@@ -2559,6 +2597,7 @@
       "latin": "Hodie (R4)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "uei",
@@ -2623,6 +2662,7 @@
       "latin": "De Mane (R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "deman",
@@ -2687,6 +2727,7 @@
       "latin": "Heri (R4)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "ier",
@@ -2751,6 +2792,7 @@
       "latin": "Matutinum (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Matìns",
@@ -2831,6 +2873,7 @@
       "latin": "Medius Diurnus (R1 + R4 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Mièdz-dzòrns",
@@ -2909,6 +2952,7 @@
       "latin": "Ad Pressum Disjejunare (R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Après-dinnàrs",
@@ -2983,6 +3027,7 @@
       "latin": "Sera",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Sèiras",
@@ -3063,6 +3108,7 @@
       "latin": "Diurnum (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Dzòrns",
@@ -3143,6 +3189,7 @@
       "latin": "Hora",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Oras",
@@ -3225,6 +3272,7 @@
       "latin": "Minuta",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Minutas",
@@ -3299,6 +3347,7 @@
       "latin": "Septimana",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Setmanas",
@@ -3374,6 +3423,7 @@
       "latin": "Mensis (R1)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Meses",
@@ -3446,6 +3496,7 @@
       "latin": "Annus (R1)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "an / annada",
@@ -3526,6 +3577,7 @@
       "latin": "Dies Martis (R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "dimars",
@@ -3596,6 +3648,7 @@
       "latin": "Dies Mercurii",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "dimecres",
@@ -3666,6 +3719,7 @@
       "latin": "Dies Iovis (R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "didzous",
@@ -3736,6 +3790,7 @@
       "latin": "Dies Veneris",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "divendres",
@@ -3806,6 +3861,7 @@
       "latin": "Dies Sabbati",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Dissabtes",
@@ -3879,6 +3935,7 @@
       "latin": "Dies Dominicus",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Dimèndzes",
@@ -3950,6 +4007,7 @@
       "latin": "Ianuarius (R1 + R4 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Dzenièrs",
@@ -4023,6 +4081,7 @@
       "latin": "Februarius (R1 + R4 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Febrièrs",
@@ -4094,6 +4153,7 @@
       "latin": "Martius (R1)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Marçs",
@@ -4163,6 +4223,7 @@
       "latin": "Aprilis (R1 + R2 + R5 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Abrìlds",
@@ -4234,6 +4295,7 @@
       "latin": "Maius (R1)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Mais",
@@ -4305,6 +4367,7 @@
       "latin": "Iunius (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Dzùns",
@@ -4376,6 +4439,7 @@
       "latin": "Iulius (R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "dzulhet",
@@ -4446,6 +4510,7 @@
       "latin": "Augustus (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "agost",
@@ -4516,6 +4581,7 @@
       "latin": "September",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Setèmbres",
@@ -4587,6 +4653,7 @@
       "latin": "October",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Octòbres",
@@ -4658,6 +4725,7 @@
       "latin": "November",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Novèmbres",
@@ -4729,6 +4797,7 @@
       "latin": "December",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Decèmbres",
@@ -4800,6 +4869,7 @@
       "latin": "Prima Vera",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Primaveras",
@@ -4875,6 +4945,7 @@
       "latin": "Aestivum (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Estìus",
@@ -4949,6 +5020,7 @@
       "latin": "Hibernum (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "Ivèrns",
@@ -5023,6 +5095,7 @@
       "latin": "Semper",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "sempre",
@@ -5092,6 +5165,7 @@
       "latin": "Iam Magis",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "dzamai",
@@ -5157,6 +5231,7 @@
       "latin": "Hac Hora",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "ara",
@@ -5228,6 +5303,7 @@
       "latin": "De Hora",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "d’ora",
@@ -5295,6 +5371,7 @@
       "latin": "Tarde (R1)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "tard",
@@ -5359,6 +5436,7 @@
       "latin": "Ego (R4)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "ieu",
@@ -5427,6 +5505,7 @@
       "latin": "Tu",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "tu",
@@ -5493,6 +5572,7 @@
       "latin": "Ille (R1)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "el",
@@ -5561,6 +5641,7 @@
       "latin": "Illa",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "ela",
@@ -5628,6 +5709,7 @@
       "latin": "Nos Alteros (R1)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "nosautres",
@@ -5697,6 +5779,7 @@
       "latin": "Vos / Vos Alteros",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "vos / vosautres",
@@ -5764,6 +5847,7 @@
       "latin": "Illos / Illas (R1)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "els / elas",
@@ -5837,6 +5921,7 @@
       "latin": "Ille / Illa / Illos / Illas",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "el / la / els / las",
@@ -5912,6 +5997,7 @@
       "latin": "Unus / Una",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "un / una",
@@ -5985,6 +6071,7 @@
       "latin": "Eccu-Istum (R1 + R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "aquest / aquesta",
@@ -6058,6 +6145,7 @@
       "latin": "Meum / Meam",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "mon / ma / mes",
@@ -6131,6 +6219,7 @@
       "latin": "Nostrum / Nostram (R1 + R4)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "nuostre / nuostra",
@@ -6201,6 +6290,7 @@
       "latin": "Qui",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "qui",
@@ -6267,6 +6357,7 @@
       "latin": "Quid",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "que",
@@ -6333,6 +6424,7 @@
       "latin": "Unde (R1)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "ont",
@@ -6400,6 +6492,7 @@
       "latin": "Quando (R1)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "quand",
@@ -6464,6 +6557,7 @@
       "latin": "Pro Quid",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "perque",
@@ -6530,6 +6624,7 @@
       "latin": "Quomodo Sic (R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "cossi",
@@ -6594,6 +6689,7 @@
       "latin": "Quantum (R1)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "quant / quants",
@@ -6665,6 +6761,7 @@
       "latin": "Et (R1)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "e",
@@ -6732,6 +6829,7 @@
       "latin": "Aut",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "o",
@@ -6797,6 +6895,7 @@
       "latin": "Magis",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "mas",
@@ -6866,6 +6965,7 @@
       "latin": "Pro Quid / Quare",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "perque / car",
@@ -6934,6 +7034,7 @@
       "latin": "Si",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "se",
@@ -7004,6 +7105,7 @@
       "latin": "Apud / Cum",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "amb",
@@ -7069,6 +7171,7 @@
       "latin": "Sine / Absentia",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "sensa",
@@ -7133,6 +7236,7 @@
       "latin": "In / De Intus",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "en / dins",
@@ -7207,6 +7311,7 @@
       "latin": "Sursum",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "sus",
@@ -7278,6 +7383,7 @@
       "latin": "Ad (R1)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "a",
@@ -7349,6 +7455,7 @@
       "latin": "De",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "de",
@@ -7420,6 +7527,7 @@
       "latin": "Per / Pro",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "per",
@@ -7492,6 +7600,7 @@
       "latin": "De Abante (R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "davant / abans",
@@ -7564,6 +7673,7 @@
       "latin": "Ad Pressum (R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "apres",
@@ -7633,6 +7743,7 @@
       "latin": "Ecce Hic (R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "aici",
@@ -7698,6 +7809,7 @@
       "latin": "Illac (R6)",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "ala",
@@ -7766,6 +7878,7 @@
       "latin": "Totus / Tota",
       "regionalNote": "",
       "senses": [],
+      "citation": null,
       "aliases": {
         "x-valdauran": [
           "tot / tota / tots",
