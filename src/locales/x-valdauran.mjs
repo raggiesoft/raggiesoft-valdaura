@@ -276,25 +276,25 @@ export const X_VALDAURAN = {
     desktopEyebrow: 'Institut Nacionàld de la Lengua Valdaurana · Collecziòn Multiplatafòrma',
     desktopTitle: 'Lexicòn Valdauràn — Aplicaziòn Web, Windows, Mac, iPhone e iPad',
     desktopBody:
-      'Traduzètz entre las nòu lenguas (459 entradas, 72 parelhs de lenguas, prononciaciòn IPA, conjugaziòn dels vèrbs e compiladuor latìn de 6 règlas) pertot — dirèctamènt dins el navigaduor fòra linha sus /learn/lexicon, sus Windows o nativamènt sus Mac, iPhone, iPad e Apple Vision Pro.',
-    desktopBadge: 'Ediziòn en Nòu Lenguas · 459 Entradas · Fòra Linha',
+      'Traduzètz entre las nòu lenguas (759 entradas, 72 parelhs de lenguas, prononciaciòn IPA, conjugaziòn dels vèrbs e compiladuor latìn de 6 règlas) pertot — dirèctamènt dins el navigaduor fòra linha sus /learn/lexicon, sus Windows o nativamènt sus Mac, iPhone, iPad e Apple Vision Pro.',
+    desktopBadge: 'Ediziòn en Nòu Lenguas · 759 Entradas · Fòra Linha',
     pwaLaunchCta: 'Dobrìr l’Aplicaziòn Web Lexicòn',
-    desktopCtaWeb: 'Telecargàr per Windows',
-    desktopCtaOffline: 'Instaladuor Complèt Fòra Linha'
+    desktopCtaWeb: 'Pichòt Telecargaduor Web EXE',
+    desktopCtaOffline: 'Instaladuor Fòra Linha'
   },
   lexiconPwa: {
     seoTitle: 'Lexicòn Valdauràn — Diccionari en 9 Lenguas e Fòra Linha',
     seoDesc:
-      'Traduzètz 459 mots entre el valdauràn, l’anglés (US/UK/CA), l’alemànd, el francés (Euròpa/Sherbrooke), el chèc e el latìn romàn amb vèrbs e IPA.',
+      'Traduzètz 759 mots entre el valdauràn, l’anglés (US/UK/CA), l’alemànd, el francés (Euròpa/Sherbrooke), el chèc e el latìn romàn amb vèrbs e IPA.',
     eyebrow: 'Institut Nacionàld de la Lengua Valdaurana · Publicaziòn de Referènza',
     title: 'Lexicòn Valdauràn',
     lead:
       'Estudi de traducciòn bidireccionàlda en nòu lenguas, compiladuor fonetìc de sièis règlas dempuèi el latìn romàn, glosaduor de frasas mot per mot e taulas de conjugaziòn — concebùd per foncionàr en linha e fòra linha sul Web, Windows, Mac, iPhone, iPad e Apple Vision Pro.',
     backToLearn: '← Tornàr a l’Acadèmia de la Lengua',
-    offlineReadyBadge: 'Aplicaziòn Web Fòra Linha · 459 Entradas × 9 Lenguas',
+    offlineReadyBadge: 'Aplicaziòn Web Fòra Linha · 759 Entradas × 9 Lenguas',
     pwaCardTitle: 'Aplicaziòn Web Instalabla (Tots Aparelhs)',
     pwaCardBody:
-      'Apondètz Lexicòn Valdauràn al vòstre ecran d’acuèlh, Dock o burèu en un sol clic. Un còp visitada, totas las 459 entradas, las taulas de vèrbs e las sièis leis foneticas demòran disponiblas quitamènt dins un tunèld ferroviari alpin sensa senhàld.',
+      'Apondètz Lexicòn Valdauràn al vòstre ecran d’acuèlh, Dock o burèu en un sol clic. Un còp visitada, totas las 759 entradas, las taulas de vèrbs e las sièis leis foneticas demòran disponiblas quitamènt dins un tunèld ferroviari alpin sensa senhàld.',
     winCardTitle: 'Lexicòn Valdauràn per Windows',
     winCardBody:
       'Aplicaziòn nativa per Windows amb navigaziòn rapida al clavièr, nòu paquèts de lenguas modulars, lectura vocàlda, glosaduor mot per mot e guida illustràld.',

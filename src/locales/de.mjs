@@ -275,25 +275,25 @@ export const DE = {
     desktopEyebrow: 'Institut Nacionàld de la Lengua Valdaurana · Plattformübergreifendes Wörterbuch',
     desktopTitle: 'Lexicòn Valdauràn — Web-App, Windows, Mac, iPhone, iPad & Vision',
     desktopBody:
-      'Übersetzen Sie jederzeit zwischen allen neun Sprachen (459 Stichwörter, 72 Sprachpaare, IPA-Lautschrift, Verbtabellen und 6-Regeln-Compiler) — direkt im Browser mit Offline-Modus unter /learn/lexicon, unter Windows oder nativ auf Mac, iPhone, iPad und Apple Vision Pro.',
-    desktopBadge: 'Neun-Sprachen-Ausgabe · 459 Stichwörter · Offlinefähig',
+      'Übersetzen Sie jederzeit zwischen allen neun Sprachen (759 Stichwörter, 72 Sprachpaare, IPA-Lautschrift, Verbtabellen und 6-Regeln-Compiler) — direkt im Browser mit Offline-Modus unter /learn/lexicon, unter Windows oder nativ auf Mac, iPhone, iPad und Apple Vision Pro.',
+    desktopBadge: 'Neun-Sprachen-Ausgabe · 759 Stichwörter · Offlinefähig',
     pwaLaunchCta: 'Vollständige Lexicòn-Web-App öffnen',
-    desktopCtaWeb: 'Für Windows herunterladen',
-    desktopCtaOffline: 'Vollständiges Offline-Installationsprogramm'
+    desktopCtaWeb: 'Kleiner EXE-Web-Downloader',
+    desktopCtaOffline: 'Offline-Installationsprogramm'
   },
   lexiconPwa: {
     seoTitle: 'Lexicòn Valdauràn — 9-Sprachen-Wörterbuch & Offline-App',
     seoDesc:
-      'Übersetzen Sie 459 Wörter zwischen Valdauràn, Deutsch, Englisch (US/UK/CA), Französisch (EU/Québec), Tschechisch und Latein mit Verbtabellen.',
+      'Übersetzen Sie 759 Wörter zwischen Valdauràn, Deutsch, Englisch (US/UK/CA), Französisch (EU/Québec), Tschechisch und Latein mit Verbtabellen.',
     eyebrow: 'Institut Nacionàld de la Lengua Valdaurana · Amtliche Nachschlageausgabe',
     title: 'Lexicòn Valdauràn',
     lead:
       'Neunsprachiges Übersetzungsstudio, Lautcompiler nach sechs Gesetzen aus dem römischen Latein, Wort-für-Wort-Satzanalyse und Konjugationstabellen — online wie offline nutzbar im Browser, unter Windows sowie auf Mac, iPhone, iPad und Apple Vision Pro.',
     backToLearn: '← Zurück zur Sprachakademie',
-    offlineReadyBadge: 'Offlinefähige Web-App · 459 Stichwörter × 9 Sprachen',
+    offlineReadyBadge: 'Offlinefähige Web-App · 759 Stichwörter × 9 Sprachen',
     pwaCardTitle: 'Installierbare Offline-Web-App (Alle Geräte)',
     pwaCardBody:
-      'Fügen Sie Lexicòn Valdauràn direkt aus dem Browser Ihrem Startbildschirm, Dock oder Schreibtisch hinzu. Nach dem ersten Aufruf stehen alle 459 Einträge und Verbtabellen auch ohne Mobilfunknetz im Bahntunnel bereit.',
+      'Fügen Sie Lexicòn Valdauràn direkt aus dem Browser Ihrem Startbildschirm, Dock oder Schreibtisch hinzu. Nach dem ersten Aufruf stehen alle 759 Einträge und Verbtabellen auch ohne Mobilfunknetz im Bahntunnel bereit.',
     winCardTitle: 'Lexicòn Valdauràn für Windows',
     winCardBody:
       'Eigenständige Windows-Anwendung mit schneller Tastaturbedienung, neun modularen Sprachpaketen, Sprachausgabe, Satzanalyse und illustriertem Handbuch.',

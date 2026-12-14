@@ -438,49 +438,49 @@ export const GAZETTE_UI = {
   'x-valdauran': {
     eyebrow: 'El Butletìn Constitucionàld · Tèxtes Fondamentàlds Bilingües',
     title: 'Carta de la Dignitàld Umana e Lleis de la Republica',
-    lead: 'Legissètz els quatre tèxtes constitucionàlds claus en valdauràn originàld còsta a còsta amb vòstra lenga.',
+    lead: 'Legissètz els cinc tèxtes constitucionàlds claus en valdauràn originàld còsta a còsta amb vòstra lenga.',
     stamp: 'Exibiciòn Constitucionàlda Literària · Ocean View Archives (Ficciòn)'
   },
   'en-gb': {
     eyebrow: 'Official Constitutional Gazette · Parallel Bilingual Texts',
     title: 'Foundational Statutes of Republica de Valdaura',
-    lead: 'Read the Republic’s four signature constitutional statutes in original Valdauràn side by side with English.',
+    lead: 'Read the Republic’s five signature constitutional statutes in original Valdauràn side by side with English.',
     stamp: 'Literary Constitutional Exhibit · Ocean View Archives (Work of Fiction)'
   },
   'en-us': {
     eyebrow: 'Official Constitutional Gazette · Parallel Bilingual Texts',
     title: 'Foundational Statutes of Republica de Valdaura',
-    lead: 'Inspect the Republic’s four signature statutes in original Valdauràn side by side with American English.',
+    lead: 'Inspect the Republic’s five signature statutes in original Valdauràn side by side with American English.',
     stamp: 'Literary Constitutional Exhibit · Ocean View Archives (Work of Fiction)'
   },
   'en-ca': {
     eyebrow: 'Official Constitutional Gazette · Parallel Bilingual Texts',
     title: 'Foundational Statutes of Republica de Valdaura',
-    lead: 'Read the Republic’s four foundational constitutional acts in original Valdauràn alongside Canadian English.',
+    lead: 'Read the Republic’s five foundational constitutional acts in original Valdauràn alongside Canadian English.',
     stamp: 'Literary Constitutional Exhibit · Ocean View Archives (Work of Fiction)'
   },
   de: {
     eyebrow: 'Verfassungsgesetzblatt · Zweisprachige Originaltexte',
     title: 'Grundgesetze der Republik Valdauren im Wortlaut',
-    lead: 'Lesen Sie die vier prägenden Verfassungsartikel im valdaurischen Originaltext parallel zur deutschen Fassung.',
+    lead: 'Lesen Sie die fünf prägenden Verfassungsartikel im valdaurischen Originaltext parallel zur deutschen Fassung.',
     stamp: 'Literarisches Verfassungsexponat · Ocean View Archives (Fiktion)'
   },
   fr: {
     eyebrow: 'Journal constitutionnel · Textes bilingues parallèles',
     title: 'Lois fondamentales de la République de Valdaure',
-    lead: 'Consultez les quatre textes constitutionnels emblématiques en valdauran original côte à côte avec le français.',
+    lead: 'Consultez les cinq textes constitutionnels emblématiques en valdauran original côte à côte avec le français.',
     stamp: 'Pièce constitutionnelle littéraire · Ocean View Archives (Œuvre de fiction)'
   },
   'fr-ca': {
     eyebrow: 'Journal constitutionnel · Textes bilingues côte à côte',
     title: 'Chartes et lois fondamentales de la République de Valdaure',
-    lead: 'Lisez les quatre textes constitutionnels phares en valdauran original juste à côté de leur version française.',
+    lead: 'Lisez les cinq textes constitutionnels phares en valdauran original juste à côté de leur version française.',
     stamp: 'Document constitutionnel littéraire · Ocean View Archives (Œuvre de fiction)'
   },
   la: {
     eyebrow: 'Acta Diurna Constitutionalia · Tabulae Bilingues Parallelae',
     title: 'Leges Fundamentales Rei Publicae Vallis Aureliae',
-    lead: 'Perlege quattuor leges primarias Rei Publicae in sermone Valdaurano originali iuxta versionem Latinam Romanam classicam.',
+    lead: 'Perlege quinque leges primarias Rei Publicae in sermone Valdaurano originali iuxta versionem Latinam Romanam classicam.',
     stamp: 'Monumentum Iuris Fictum · Ocean View Archives (Opus Fictum)'
   }
 };
@@ -556,6 +556,24 @@ export const GAZETTE_STATUTES = [
       fr: '« En classe de seconde et à l’Université nationale, chaque étudiant analyse sur la page de gauche les décrets originaux des trois tyrannies (Directoire de 1869, régime nazi 1933–1945 et bloc soviétique 1917–1991) et sur la page de droite les registres forensiques des victimes — complétés par le voyage mémoriel gratuit en trois étapes : Pieralta, Dachau et Auschwitz-Birkenau. »',
       'fr-ca': '« En quatrième secondaire (10e année) pis à l’Université nationale, chaque élève étudie sur la page de gauche les décrets originaux des trois tyrannies (Directoire de 1869, régime nazi 1933–1945 et bloc soviétique 1917–1991) et sur la page de droite les registres réels des victimes — avec le voyage de mémoire en trois étapes payé à 100 % par l’éducation publique : Pieralta, Dachau et Auschwitz-Birkenau. »',
       la: '“In decimo anno scholae atque in Universitate Nationali quisque discipulus in pagina sinistra decreta ipsa trium tyrannidum (Directorii 1869, dominationis Nazisticae 1933–1945, et imperii Sovietici 1917–1991), in pagina vero dextra tabulas ipsas victimarum inspicit — addito itinere memoriali triplici publico sumptu gratuito: Pieralta, Dachau, et Auschwitz-Birkenau.”'
+    }
+  },
+  {
+    id: 'subsoil-1949',
+    year: '1949',
+    citation: 'Llei Nacionàlda · Art. 3 (Sòtsòld)',
+    valdauranTitle: 'Llei del Santuari del Sòtsòld e de Non-Extracziòn',
+    valdauranClause:
+      '« Davant l’esclavatge mortàld de las minas d’urani de Jáchymov darrièr la crèsta orientàlda, la vena granìtica profunda a 600 m sota las montanhas del nòrd ès sagelada per sempre sensa extracziòn sota Parc Nacionàld Forestièr. La Republica fonciona a 100 % amb l’idroelectricitàld neta de las gòrjas, el quars pur de La Vena Blanca e la piera alpina. »',
+    translations: {
+      'x-valdauran': 'Votada a l’unanimitàld en 1949 per empachàr tota mina d’urani, gardant intactes el parc forestièr del nòrd e las aigas de las gòrjas.',
+      'en-gb': '“Witnessing the lethal slave-labour uranium pits at Jáchymov across the eastern ridge, the deep granite pitchblende and lithium-tin seam 600 m beneath the northern slate mountains is sealed unmined in perpetuity beneath a National Forest Park. The Republic powers its electric rail 100% from clean mountain gorge hydroelectricity alongside pure La Vena Blanca optical reef quartz and Alpine stone craft.”',
+      'en-us': '“Witnessing the lethal slave-labor uranium mines at Jáchymov across the eastern ridge, the deep granite pitchblende and lithium-tin vein 600 m beneath the northern slate mountains is permanently sealed unmined beneath a protected National Forest Park. The Republic powers TPV rail 100% on clean mountain gorge hydroelectricity alongside 99.8%-pure La Vena Blanca optical reef quartz and Alpine stone craft.”',
+      'en-ca': '“Witnessing the lethal slave-labour uranium mines at Jáchymov across the eastern ridge, the deep granite pitchblende and lithium-tin vein 600 m beneath the northern slate mountains is permanently sealed unmined beneath a National Forest Park. The Republic powers TPV rail 100% on clean mountain gorge hydroelectricity alongside 99.8%-pure La Vena Blanca optical reef quartz and Alpine stone craft.”',
+      de: '„Angesichts der tödlichen Zwangsarbeits-Urangruben von Jáchymov jenseits des Ostkamms bleibt die 600 m tief unter den nördlichen Schieferbergen verlaufende Pechblende- und Lithium-Granitader auf Dauer unberührt unter einem Nationalen Waldschutzpark versiegelt. Die Republik betreibt ihre Bahnen zu 100 % mit sauberer Gebirgswasserkraft neben dem reinen Quarzriff La Vena Blanca und alpinem Steinhandwerk.“',
+      fr: '« Devant l’esclavage meurtrier des mines d’uranium de Jáchymov derrière la crête orientale, le filon granitique profond de pechblende et de lithium à 600 m sous les montagnes d’ardoise du nord est scellé à perpétuité sans extraction sous Parc national forestier. La République alimente son rail à 100 % par l’hydroélectricité propre des gorges, aux côtés du quartz optique pur de La Vena Blanca et de la pierre alpine. »',
+      'fr-ca': '« Devant les mines d’uranium forcées meurtrières de Jáchymov juste de l’autre bord de la crête est, la veine profonde d’uranium et de lithium à 600 m sous les montagnes du nord est scellée pour toujours sans aucune mine sous un Parc national forestier. La République fait rouler ses trains à 100 % à l’hydroélectricité propre des gorges, avec le quartz optique pur de La Vena Blanca et la pierre alpine. »',
+      la: '“Ob servitutem mortiferam fodinarum uranii Iachimovensium trans iugum orientale, vena granitica profunda sexcentis metris sub montibus septentrionalibus in perpetuum intacta sub Silva Nationali Sacrata obsignatur. Res Publica vias ferreas electricas centum partibus ex vi aquarum faucium mundissima una cum crystallo purissimo Venae Albae et arte lapidaria Alpina sustinet.”'
     }
   }
 ];

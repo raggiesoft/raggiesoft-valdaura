@@ -274,25 +274,25 @@ export const FR_FR = {
     desktopEyebrow: 'Institut Nacionàld de la Lengua Valdaurana · Suite de Référence Multiplateforme',
     desktopTitle: 'Lexicòn Valdauràn — Application Web, Windows, Mac, iPhone & iPad',
     desktopBody:
-      'Traduisez entre neuf langues (459 entrées, 72 paires linguistiques, API, conjugaison et compilateur latin à 6 règles) partout — directement dans votre navigateur hors connexion sur /learn/lexicon, sous Windows ou nativement sur Mac, iPhone, iPad et Apple Vision Pro.',
-    desktopBadge: 'Suite en Neuf Langues · 459 Entrées · Mode Hors Connexion',
+      'Traduisez entre neuf langues (759 entrées, 72 paires linguistiques, API, conjugaison et compilateur latin à 6 règles) partout — directement dans votre navigateur hors connexion sur /learn/lexicon, sous Windows ou nativement sur Mac, iPhone, iPad et Apple Vision Pro.',
+    desktopBadge: 'Suite en Neuf Langues · 759 Entrées · Mode Hors Connexion',
     pwaLaunchCta: 'Ouvrir l’Application Web Lexicòn',
-    desktopCtaWeb: 'Télécharger pour Windows',
-    desktopCtaOffline: 'Installateur complet hors connexion'
+    desktopCtaWeb: 'Mini-téléchargeur Web EXE',
+    desktopCtaOffline: 'Installateur hors connexion'
   },
   lexiconPwa: {
     seoTitle: 'Lexicòn Valdauràn — Dictionnaire 9 Langues & Mode Hors Ligne',
     seoDesc:
-      'Traduisez 459 mots entre valdauran, français (Europe/Québec), anglais (US/UK/CA), allemand, tchèque et latin romain avec conjugaison et API.',
+      'Traduisez 759 mots entre valdauran, français (Europe/Québec), anglais (US/UK/CA), allemand, tchèque et latin romain avec conjugaison et API.',
     eyebrow: 'Institut Nacionàld de la Lengua Valdaurana · Publication de Référence',
     title: 'Lexicòn Valdauràn',
     lead:
       'Studio de traduction bidirectionnelle en neuf langues, compilateur phonétique à six règles depuis le latin romain, analyseur de phrases mot à mot et tables de conjugaison — fonctionnant en ligne comme hors connexion sur le Web, Windows, Mac, iPhone, iPad et Apple Vision Pro.',
     backToLearn: '← Retour à l’Académie',
-    offlineReadyBadge: 'Application Web Hors Connexion · 459 Entrées × 9 Langues',
+    offlineReadyBadge: 'Application Web Hors Connexion · 759 Entrées × 9 Langues',
     pwaCardTitle: 'Application Web Installable (Tous Appareils)',
     pwaCardBody:
-      'Ajoutez Lexicòn Valdauràn à votre écran d’accueil, votre Dock ou votre bureau en un clic. Une fois ouverte, l’intégralité des 459 entrées, des tables verbales et des règles phonétiques reste accessible même sous un tunnel alpin sans réseau.',
+      'Ajoutez Lexicòn Valdauràn à votre écran d’accueil, votre Dock ou votre bureau en un clic. Une fois ouverte, l’intégralité des 759 entrées, des tables verbales et des règles phonétiques reste accessible même sous un tunnel alpin sans réseau.',
     winCardTitle: 'Lexicòn Valdauràn pour Windows',
     winCardBody:
       'Application de bureau native pour Windows offrant une navigation rapide au clavier, neuf modules linguistiques, la lecture vocale, l’analyse mot à mot et un guide illustré hors connexion.',

@@ -288,25 +288,25 @@ export const LA = {
     desktopEyebrow: 'Institut Nacionàld de la Lengua Valdaurana · Thesaurus Omnium Instrumentorum',
     desktopTitle: 'Lexicòn Valdauràn — Instrumentum Web, Windows, Mac, iPhone & iPad',
     desktopBody:
-      'Verte inter omnes novem linguas (459 lemmata, 72 paria linguarum, notas IPA, coniugationes verborum, et sex leges sonorum) tam in navigatro sine nexu interretiali apud /learn/lexicon quam in Windows, Mac, iPhone, iPad, et Apple Vision Pro.',
-    desktopBadge: 'Editio Novem Linguarum · CDLVIX Lemmata · Sine Interreti',
+      'Verte inter omnes novem linguas (759 lemmata, 72 paria linguarum, notas IPA, coniugationes verborum, et sex leges sonorum) tam in navigatro sine nexu interretiali apud /learn/lexicon quam in Windows, Mac, iPhone, iPad, et Apple Vision Pro.',
+    desktopBadge: 'Editio Novem Linguarum · DCCLIX Lemmata · Sine Interreti',
     pwaLaunchCta: 'Aperi Instrumentum Web Lexicòn',
-    desktopCtaWeb: 'Deprome ad Windows',
-    desktopCtaOffline: 'Institutio Plena Sine Interreti'
+    desktopCtaWeb: 'Parvum Depromptorium Web EXE',
+    desktopCtaOffline: 'Institutio Sine Interreti'
   },
   lexiconPwa: {
     seoTitle: 'Lexicòn Valdauràn — Lexicon IX Linguarum et Grammatica',
     seoDesc:
-      'Verte CDLVIX vocabula inter Valdauranam, Latinam Romanam, Anglicam, Germanicam, Francogallicam, et Bohemicam cum tabulis verborum.',
+      'Verte DCCLIX vocabula inter Valdauranam, Latinam Romanam, Anglicam, Germanicam, Francogallicam, et Bohemicam cum tabulis verborum.',
     eyebrow: 'Institut Nacionàld de la Lengua Valdaurana · Editio Philologica',
     title: 'Lexicòn Valdauràn',
     lead:
       'Thesaurus novem linguarum mutuus, compilatrum sex legum phoneticarum ex Lingua Latina Romana, explanatio sententiarum verbum pro verbo, et tabulae octo verborum — tam cum interreti quam sine nexu operans.',
     backToLearn: '← Redi ad Scholam Linguae',
-    offlineReadyBadge: 'Instrumentum Sine Interreti · CDLVIX Lemmata × IX Linguae',
+    offlineReadyBadge: 'Instrumentum Sine Interreti · DCCLIX Lemmata × IX Linguae',
     pwaCardTitle: 'Instrumentum Web Instituendum (Omnia Genera)',
     pwaCardBody:
-      'Adde Lexicòn Valdauràn tabulae domesticae vel mensae computatrali directe ex navigatro. Semel apertum, omnia 459 lemmata et paradigmata verborum etiam sine nexu retiali praesto manent.',
+      'Adde Lexicòn Valdauràn tabulae domesticae vel mensae computatrali directe ex navigatro. Semel apertum, omnia 759 lemmata et paradigmata verborum etiam sine nexu retiali praesto manent.',
     winCardTitle: 'Lexicòn Valdauràn ad Windows',
     winCardBody:
       'Programma nativum Windows cum novem fasciculis linguarum, vocis pronuntiatione, analysi sententiarum, et libro manuali illustrato.',

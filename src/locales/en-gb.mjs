@@ -274,25 +274,25 @@ export const EN_GB = {
     desktopEyebrow: 'Institut Nacionàld de la Lengua Valdaurana · Multiplatform Reference Suite',
     desktopTitle: 'Lexicòn Valdauràn — Web App, Windows, Mac, iPhone, iPad & Vision',
     desktopBody:
-      'Translate across all nine languages (459 headwords, 72 language pairs, IPA pronunciation, verb conjugations, and live 6-rule Latin derivation) anywhere — right in your browser with full offline support at /learn/lexicon, on Windows, or natively across Mac, iPhone, iPad, and Apple Vision Pro.',
-    desktopBadge: 'Nine-Language Suite · 459 Headwords · Offline Ready',
+      'Translate across all nine languages (759 headwords, 72 language pairs, IPA pronunciation, verb conjugations, and live 6-rule Latin derivation) anywhere — right in your browser with full offline support at /learn/lexicon, on Windows, or natively across Mac, iPhone, iPad, and Apple Vision Pro.',
+    desktopBadge: 'Nine-Language Suite · 759 Headwords · Offline Ready',
     pwaLaunchCta: 'Open Full Lexicòn Web App',
-    desktopCtaWeb: 'Download for Windows',
-    desktopCtaOffline: 'Full Offline Installer'
+    desktopCtaWeb: 'Tiny EXE Web Downloader',
+    desktopCtaOffline: 'Offline Installer'
   },
   lexiconPwa: {
     seoTitle: 'Lexicòn Valdauràn — 9-Language Dictionary & Offline App',
     seoDesc:
-      'Translate 459 words across Valdauràn, US/UK/CA English, German, European & Québec French, Czech, and Roman Latin with IPA, verbs, and offline mode.',
+      'Translate 759 words across Valdauràn, US/UK/CA English, German, European & Québec French, Czech, and Roman Latin with IPA, verbs, and offline mode.',
     eyebrow: 'Institut Nacionàld de la Lengua Valdaurana · Official Reference Publication',
     title: 'Lexicòn Valdauràn',
     lead:
       'Nine-language bidirectional translation studio, six-rule Roman Latin sound-law compiler, word-by-word sentence glosser, and eight-verb conjugation reference — built to run smoothly online or offline across Web, Windows, Mac, iPhone, iPad, and Apple Vision Pro.',
     backToLearn: '← Back to Language Academy',
-    offlineReadyBadge: 'Offline-Capable Web App · 459 Headwords × 9 Languages',
+    offlineReadyBadge: 'Offline-Capable Web App · 759 Headwords × 9 Languages',
     pwaCardTitle: 'Installable Offline Web App (Any Device)',
     pwaCardBody:
-      'Add Lexicòn Valdauràn to your Home Screen, Dock, or Desktop directly from this browser page. Once visited, all 459 nine-language entries, verb tables, and sound laws remain available even on mountain rail tunnels without a signal.',
+      'Add Lexicòn Valdauràn to your Home Screen, Dock, or Desktop directly from this browser page. Once visited, all 759 nine-language entries, verb tables, and sound laws remain available even on mountain rail tunnels without a signal.',
     winCardTitle: 'Lexicòn Valdauràn for Windows',
     winCardBody:
       'Native Windows desktop studio featuring instant keyboard navigation, nine modular language packs, spoken pronunciation cues, word-by-word sentence glossing, and an illustrated offline manual.',
