@@ -102,10 +102,10 @@ export const ALL_NINE_DICTIONARY_LANGUAGES = [
   {
     code: 'fr-ca',
     shortCode: 'FR-CA',
-    label: 'Français (Québec)',
-    nativeName: 'Français (Québec / Sherbrooke)',
+    label: 'Français (CA)',
+    nativeName: 'Français (Canada / Sherbrooke)',
     speechBcp47: 'fr-CA',
-    regionNote: 'Sherbrooke / Eastern Townships Québécois French'
+    regionNote: 'Canadian & Sherbrooke Québécois French'
   },
   {
     code: 'cs',
