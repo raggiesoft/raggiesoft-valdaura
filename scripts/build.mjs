@@ -90,7 +90,7 @@ const localAssetsRoot = path.resolve(projectRoot, '../../../raggiesoft-assets');
 const SITE_ORIGIN = ORIGINS.valdaura;
 const CDN_ORIGIN = ORIGINS.assets;
 const INDEXNOW_KEY = '726167676965736f6674696e6465786e';
-const NETWORK_ASSET_VERSION = '20261214a';
+const NETWORK_ASSET_VERSION = '20261214c';
 const GA_MEASUREMENT_ID = 'G-P9RG9JVYB6';
 const BUILD_ISO_DATE = new Date().toISOString().slice(0, 10);
 
