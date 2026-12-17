@@ -4,27 +4,16 @@
  * READ-ALONG TEACHING OVERVIEW: src/locales/registry.mjs
  * Property: https://valdaura.raggiesoft.com & https://pieralta.raggiesoft.com
  * ============================================================================
- * PLAIN-ENGLISH PURPOSE (HOW OUR 8-LOCALE ARCHITECTURE WORKS):
- *   This file is the **single master control panel** for every language on the
- *   website. It defines:
- *     1. All 8 supported locales (`x-valdauran`, `en-gb`, `de`, `fr`, `la`
- *        [Classical Roman Latin], `en-us`, `en-ca`, and `fr-ca`), their URL
- *        prefixes, HTML `lang` / `hreflang` codes, OpenGraph `og:locale` tags,
- *        and crisp inline `<svg>` flags (so Windows, macOS, iOS, Android, and
- *        Linux render identical flags without relying on missing OS emojis!).
- *     2. `deriveRegionalLocale(baseTree, swapRules, overridesTree)` — our
- *        **Dialect Inheritance Helper** so `en-US` and `en-CA` inherit cleanly
- *        from `en-GB` (and `fr-CA` inherits from `fr-FR`), applying automatic
- *        regional spelling/vocabulary rules plus custom local overrides!
- *     3. `assertCompleteKeyParity(resolvedLocales)` — our **Build-Time Safety
- *        Net** that aborts `npm run build` with an exact key path if any
- *        language ever misses a translation key!
- *
- * HOW TO ADD AN 8TH OR 9TH LANGUAGE LATER (E.G., ITALIAN OR FLEMISH):
- *   1. Copy `src/locales/en-gb.mjs` -> `src/locales/it.mjs` and translate strings.
- *   2. Add one entry to `LOCALE_DEFINITIONS` below and import `it.mjs`.
- *   3. Run `npm run build` — the flag selector, `/it/...` routes, `hreflang`
- *      tags, and `sitemap.xml` are generated automatically!
+ * PLAIN-ENGLISH PURPOSE (2-WAY `en-US` <-> `Valdauràn` SITE CHROME):
+ *   This file is the locale registry for `valdaura.raggiesoft.com`:
+ *     1. Site chrome operates strictly as a 2-way toggle between primary
+ *        `English (US)` (`en-us`) and constructed `Valdauràn` (`x-valdauran`)
+ *        via a host-scoped cookie (`rs_lore_valdauran`).
+ *     2. `FLAG_SVGS` also supplies crisp inline `<svg>` badges for the
+ *        in-universe Learners' Lexicon & Alpine cognate comparison pills on
+ *        `/learn/lexicon`.
+ *     3. `deriveRegionalLocale()` and `assertCompleteKeyParity()` verify 100%
+ *        key parity between `en-US` and `Valdauràn` at build time.
  * ============================================================================
  */
 
@@ -137,40 +126,6 @@ export const EN_GB_TO_EN_US_SWAPS = [
   [/\btoilets\b/g, 'restrooms'],
   [/\bautumn\b/g, 'fall'],
   [/\bAutumn\b/g, 'Fall']
-];
-
-/**
- * Standard lexical swaps turning `en-GB` prose into natural Canadian English
- * (`en-CA`): note how Canada keeps `-our` (`colour`, `honour`, `neighbour`) and
- * `-re` (`centre`, `kilometres`, `metres`), while using North American transit
- * and everyday terms (`elevator`, `parking lot`, `washrooms`)!
- */
-export const EN_GB_TO_EN_CA_SWAPS = [
-  [/\bcar park\b/g, 'parking lot'],
-  [/\bCar Park\b/g, 'Parking Lot'],
-  [/\bcar parks\b/g, 'parking lots'],
-  [/\bpassenger lifts\b/g, 'passenger elevators'],
-  [/\bpassenger lift\b/g, 'passenger elevator'],
-  [/\bglass lifts\b/g, 'glass elevators'],
-  [/\bglass lift\b/g, 'glass elevator'],
-  [/\bstep-free lift\b/g, 'step-free elevator'],
-  [/\btoilets\b/g, 'washrooms']
-];
-
-/**
- * Standard lexical swaps turning European French (`fr-FR`) into dignified
- * Canadian / Québécois French (`fr-CA`, matching OQLF usage in Sherbrooke!).
- */
-export const FR_FR_TO_FR_CA_SWAPS = [
-  [/\bweek-ends\b/g, 'fins de semaine'],
-  [/\bweek-end\b/g, 'fin de semaine'],
-  [/\bWeek-end\b/g, 'Fin de semaine'],
-  [/\bparking\b/g, 'stationnement'],
-  [/\bParking\b/g, 'Stationnement'],
-  [/\be-mail\b/g, 'courriel'],
-  [/\bshopping\b/g, 'magasinage'],
-  [/\blycée\b/g, 'école secondaire / cégep'],
-  [/\bpetit-déjeuner\b/g, 'déjeuner']
 ];
 
 /**
